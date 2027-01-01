@@ -206,6 +206,6 @@ Nyní víte, jak **vytvořit excel sešit**, použít inteligentní značky k **
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Create Excel workbook programmatically using Smart Markers](/cells/cs/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/cs/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/cs/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

@@ -203,6 +203,6 @@ print(f"Workbook saved to: {output_path}")
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/el/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Δημιουργία & Αποθήκευση Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Δημιουργία & Αποθήκευση Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

@@ -238,6 +238,6 @@ namespace ExcelMultipleSheetsDemo
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать Excel Workbook C# – Пошаговое руководство по записи дат и сохранению как XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Создать новую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Создать Excel workbook и сохранить его в файл в C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Создать Excel Workbook C# – Пошаговое руководство по записи дат и сохранению как XLSX](/cells/ru/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Создать новую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/ru/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Создать Excel workbook и сохранить его в файл в C#](/cells/ru/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

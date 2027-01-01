@@ -218,6 +218,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [hur man tar bort rader i Excel med C# – skydda tabellrubrik](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Hur man använder Aspose.Cells för att ta bort rader i en Excel-tabell samtidigt som man behåller](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
-- [Ladda Excel-fil C# – Hur man tar bort rader och tar bort specifika rader](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [hur man tar bort rader i Excel med C# – skydda tabellrubrik](/cells/sv/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [Hur man använder Aspose.Cells för att ta bort rader i en Excel-tabell samtidigt som man behåller](/cells/sv/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
+- [Ladda Excel-fil C# – Hur man tar bort rader och tar bort specifika rader](/cells/sv/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

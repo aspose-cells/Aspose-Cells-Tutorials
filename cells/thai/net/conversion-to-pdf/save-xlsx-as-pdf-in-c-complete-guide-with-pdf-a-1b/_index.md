@@ -259,6 +259,6 @@ workbook.Save(@"C:\Data\advanced_out.pdf", advancedOptions);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกอื่นในโปรเจกต์ของคุณ
 
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

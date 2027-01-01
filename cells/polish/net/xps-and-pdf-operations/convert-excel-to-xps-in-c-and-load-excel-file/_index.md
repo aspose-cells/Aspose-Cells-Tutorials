@@ -245,6 +245,6 @@ Masz teraz kompletną, gotową do wdrożenia w produkcji metodę **konwertowania
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera pełne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [convert excel to xps with C# - Complete Guide](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Convert Excel to XPS Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [convert excel to xps with C# - Complete Guide](/cells/pl/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/pl/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Convert Excel to XPS Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/pl/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

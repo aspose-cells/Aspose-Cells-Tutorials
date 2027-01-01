@@ -255,6 +255,6 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells Java를 사용한 Excel 계산 최적화: 효율적인 워크북 처리를 위한 계산 체인 마스터링](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Aspose.Cells for .NET을 사용해 Excel 워크북 로드 및 프린터 크기 설정](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Excel 첫 페이지 번호 설정](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Aspose.Cells Java를 사용한 Excel 계산 최적화: 효율적인 워크북 처리를 위한 계산 체인 마스터링](/cells/ko/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Aspose.Cells for .NET을 사용해 Excel 워크북 로드 및 프린터 크기 설정](/cells/ko/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel 첫 페이지 번호 설정](/cells/ko/net/excel-page-setup/set-excel-first-page-number/)

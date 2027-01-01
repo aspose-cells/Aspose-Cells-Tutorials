@@ -260,6 +260,6 @@ Cobalah kode tersebut, sesuaikan rentangnya, dan biarkan petualangan otomatisasi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Otomatisasi Penataan dan Penyimpanan Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Manipulasi Tabel Pivot Excel dengan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Otomatisasi Penataan dan Penyimpanan Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipulasi Tabel Pivot Excel dengan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

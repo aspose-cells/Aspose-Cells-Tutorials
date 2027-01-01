@@ -283,6 +283,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تضمين الخطوط في HTML – دليل C# كامل](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [كيفية تصدير Excel إلى HTML – دليل خطوة بخطوة](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [كيفية تضمين الخطوط في PDF – حفظ دفتر العمل كـ PDF في C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [كيفية تضمين الخطوط في HTML – دليل C# كامل](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [كيفية تصدير Excel إلى HTML – دليل خطوة بخطوة](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [كيفية تضمين الخطوط في PDF – حفظ دفتر العمل كـ PDF في C#](/cells/ar/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

@@ -210,6 +210,6 @@ Happy coding!
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Forçar o Cálculo de Fórmulas em C# – Guia Completo de Automação Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementar um Motor de Cálculo Personalizado Usando Aspose.Cells para .NET \| Aprimoramento de Fórmulas Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Otimizar Pastas de Trabalho Excel Definindo Cálculo Manual de Fórmulas no Aspose.Cells para .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [Forçar o Cálculo de Fórmulas em C# – Guia Completo de Automação Excel](/cells/pt/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementar um Motor de Cálculo Personalizado Usando Aspose.Cells para .NET \| Aprimoramento de Fórmulas Excel](/cells/pt/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Otimizar Pastas de Trabalho Excel Definindo Cálculo Manual de Fórmulas no Aspose.Cells para .NET](/cells/pt/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

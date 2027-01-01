@@ -174,6 +174,6 @@ Bon codage, et que vos exportations Excel soient toujours aussi propres que vos 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Ajouter une feuille Excel à un classeur existant – Tutoriel C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Ajouter une feuille Excel à un classeur existant – Tutoriel C#](/cells/fr/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/fr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/fr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

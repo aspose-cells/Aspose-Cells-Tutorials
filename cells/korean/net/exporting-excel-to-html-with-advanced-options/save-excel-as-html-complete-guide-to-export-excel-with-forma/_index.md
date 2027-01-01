@@ -266,6 +266,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함합니다.
 
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Convert HTML to Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/ko/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Convert HTML to Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/ko/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

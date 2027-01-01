@@ -248,6 +248,6 @@ def apply_yesterday_highlight(worksheet, address):
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Мастерство условного форматирования в Excel с использованием Aspose.Cells .NET : Полное руководство](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Мастер Aspose.Cells .NET : Применение условного форматирования к чередующимся строкам в Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Мастерство условного форматирования с пользовательскими шрифтами в Excel с использованием Aspose.Cells для .NET и C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Мастерство условного форматирования в Excel с использованием Aspose.Cells .NET : Полное руководство](/cells/ru/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Мастер Aspose.Cells .NET : Применение условного форматирования к чередующимся строкам в Excel](/cells/ru/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Мастерство условного форматирования с пользовательскими шрифтами в Excel с использованием Aspose.Cells для .NET и C#](/cells/ru/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

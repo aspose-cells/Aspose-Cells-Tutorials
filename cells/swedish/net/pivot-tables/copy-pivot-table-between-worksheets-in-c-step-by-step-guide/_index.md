@@ -163,6 +163,6 @@ Lycka till med kodandet!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/sv/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/sv/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/sv/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

@@ -257,6 +257,6 @@ A: 将转换逻辑放在循环中，复用同一个 `HtmlSaveOptions` 实例以�
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：分步指南](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：分步指南](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [在将 Excel 文件保存为 HTML 时导出批注](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：分步指南](/cells/zh/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：分步指南](/cells/zh/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [在将 Excel 文件保存为 HTML 时导出批注](/cells/zh/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

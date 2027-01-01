@@ -212,6 +212,6 @@ Mở `customOut.xlsb` trong Excel, vào **File → Info → Properties → Advan
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/vi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/vi/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

@@ -171,6 +171,6 @@ java -cp ".:path/to/aspose-cells-23.10.jar" JapaneseEraExample
 
 以下教程涵盖与本指南技术紧密相关的主题，可帮助您在项目中进一步使用 API 功能并探索替代实现方式。
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

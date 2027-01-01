@@ -176,6 +176,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [フリーズペイン付きで Excel を HTML に保存 – 完全 C# ガイド](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Excel を HTML にエクスポートする方法 – C# でフリーズペインを保持](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel を HTML にエクスポート – C# でフリーズ行を保持](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [フリーズペイン付きで Excel を HTML に保存 – 完全 C# ガイド](/cells/ja/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Excel を HTML にエクスポートする方法 – C# でフリーズペインを保持](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel を HTML にエクスポート – C# でフリーズ行を保持](/cells/ja/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

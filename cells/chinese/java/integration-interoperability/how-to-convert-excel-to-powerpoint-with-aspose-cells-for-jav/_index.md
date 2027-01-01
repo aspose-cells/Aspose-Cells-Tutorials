@@ -240,6 +240,6 @@ public class ExcelToPowerPointDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 将 Excel 工作表导出到 PowerPoint](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：一步步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 将 Excel 图表导出为 docx](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [如何使用 Aspose.Cells for Java 将 Excel 工作表导出到 PowerPoint](/cells/zh/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：一步步指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将 Excel 图表导出为 docx](/cells/zh/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

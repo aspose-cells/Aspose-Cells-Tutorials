@@ -197,6 +197,6 @@ Si encontraste útil esta guía, dale una estrella en GitHub, compártela con tu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Tutorial de Aspose.Cells .NET: Cómo crear y modificar libros de Excel fácilmente](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [Cómo crear y dar estilo a rangos nombrados en Excel usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/es/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Tutorial de Aspose.Cells .NET: Cómo crear y modificar libros de Excel fácilmente](/cells/es/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [Cómo crear y dar estilo a rangos nombrados en Excel usando Aspose.Cells .NET | Guía paso a paso](/cells/es/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

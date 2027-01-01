@@ -250,6 +250,6 @@ Generated sheets:
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Πώς να Συνδυάσετε Φύλλα Excel σε Ένα Αρχείο Κειμένου Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Μετατροπή Φύλλων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Πώς να Συνδυάσετε Φύλλα Excel σε Ένα Αρχείο Κειμένου Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Μετατροπή Φύλλων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

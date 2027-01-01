@@ -256,6 +256,6 @@ Próbáld ki a saját Excel fájljaiddal, kísérletezz a szelektív betűtípus
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/hu/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/hu/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/hu/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

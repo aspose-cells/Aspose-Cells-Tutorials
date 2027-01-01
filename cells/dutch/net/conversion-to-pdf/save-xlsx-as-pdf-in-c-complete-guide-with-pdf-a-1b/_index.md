@@ -237,6 +237,6 @@ Heb je vragen of loop je tegen een randgeval aan? Laat een reactie achter hieron
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Maak Excel-werkmap opslaan als PDF Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Maak Excel-werkmap opslaan als PDF Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

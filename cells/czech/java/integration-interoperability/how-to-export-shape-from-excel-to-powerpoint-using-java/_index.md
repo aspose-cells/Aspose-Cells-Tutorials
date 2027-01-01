@@ -219,6 +219,6 @@ Neváhejte upravit kód pro dávkové zpracování nebo jej integrovat do větš
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat tvar pomocí ShapeExportOptions v Javě](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Jak exportovat list Excel do PowerPointu s Aspose.Cells v Javě](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Jak exportovat grafy z Excelu do PowerPointu – Kompletní Java průvodce](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Jak exportovat tvar pomocí ShapeExportOptions v Javě](/cells/cs/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Jak exportovat list Excel do PowerPointu s Aspose.Cells v Javě](/cells/cs/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Jak exportovat grafy z Excelu do PowerPointu – Kompletní Java průvodce](/cells/cs/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

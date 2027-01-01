@@ -198,6 +198,6 @@ Loaded ProjectId: 12345
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/th/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

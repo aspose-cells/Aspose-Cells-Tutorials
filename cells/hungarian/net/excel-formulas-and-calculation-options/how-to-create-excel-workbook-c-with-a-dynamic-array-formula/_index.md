@@ -270,6 +270,6 @@ Innen tovább felfedezheted a fejlettebb forgatókönyveket: több dinamikus tö
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új munkafüzet létrehozása C#‑ban – Képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel automatizálás Aspose.Cells .NET‑tel: Munkafüzet és képlet számítások elsajátítása](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Excel munkafüzet létrehozása C#‑ban – Teljes útmutató Aspose.Cells‑szel](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Új munkafüzet létrehozása C#‑ban – Képlet hozzáadása és Excel fájl mentése](/cells/hu/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel automatizálás Aspose.Cells .NET‑tel: Munkafüzet és képlet számítások elsajátítása](/cells/hu/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Excel munkafüzet létrehozása C#‑ban – Teljes útmutató Aspose.Cells‑szel](/cells/hu/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

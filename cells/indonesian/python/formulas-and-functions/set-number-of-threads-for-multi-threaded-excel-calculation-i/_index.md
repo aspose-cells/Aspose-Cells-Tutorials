@@ -237,6 +237,6 @@ Kita baru saja **mengatur jumlah thread** untuk alur kerja Excel yang dijalankan
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Optimalkan Perhitungan Excel Menggunakan Aspose.Cells Java: Menguasai Rantai Perhitungan untuk Pemrosesan Workbook yang Efisien](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Atur Nomor Halaman Pertama Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimalkan Perhitungan Excel Menggunakan Aspose.Cells Java: Menguasai Rantai Perhitungan untuk Pemrosesan Workbook yang Efisien](/cells/id/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Atur Nomor Halaman Pertama Excel](/cells/id/net/excel-page-setup/set-excel-first-page-number/)

@@ -178,6 +178,6 @@ Diese Erweiterungen ermöglichen den Aufbau robuster Excel‑Automatisierungspip
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/de/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [How to Save XLSB and Add Custom Document Properties in C#](/cells/de/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/de/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

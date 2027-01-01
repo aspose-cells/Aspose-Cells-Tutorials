@@ -211,6 +211,6 @@ Wszystkie te tematy opierają się na tych samych podstawach, które właśnie o
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach zaprezentowanych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak dodać i uzyskać dostęp do pól tekstowych w Excelu przy użyciu Aspose.Cells .NET | Przewodnik krok po kroku](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Jak eksportować pliki Excel w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak dodać i uzyskać dostęp do pól tekstowych w Excelu przy użyciu Aspose.Cells .NET | Przewodnik krok po kroku](/cells/pl/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Jak eksportować pliki Excel w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/pl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

@@ -237,6 +237,6 @@ Właśnie **ustawiliśmy liczbę wątków** dla przepływu pracy Excel sterowane
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/pl/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Set Excel First Page Number](/cells/pl/net/excel-page-setup/set-excel-first-page-number/)

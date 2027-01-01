@@ -220,6 +220,6 @@ class ExcelToCsvDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [在 C# 中将工作簿保存为 CSV – 将 Excel 导出为 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [使用 Aspose.Cells for Java 将 CSV 转换为 Excel – 工作簿与单元格操作指南](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [在 C# 中将工作簿保存为 CSV – 将 Excel 导出为 CSV](/cells/zh/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/zh/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [使用 Aspose.Cells for Java 将 CSV 转换为 Excel – 工作簿与单元格操作指南](/cells/zh/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

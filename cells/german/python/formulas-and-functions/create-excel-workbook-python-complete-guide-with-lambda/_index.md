@@ -226,6 +226,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstelle Excel-Arbeitsmappe mit Aspose.Cells Java – Vollständige Anleitung](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Erstelle Excel-Arbeitsmappe & automatisiere Berichte mit Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Wie man eine Excel-Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Erstelle Excel-Arbeitsmappe mit Aspose.Cells Java – Vollständige Anleitung](/cells/de/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Erstelle Excel-Arbeitsmappe & automatisiere Berichte mit Aspose.Cells](/cells/de/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Wie man eine Excel-Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

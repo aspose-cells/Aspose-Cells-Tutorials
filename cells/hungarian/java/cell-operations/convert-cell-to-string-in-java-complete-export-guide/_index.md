@@ -266,9 +266,9 @@ Boldog kódolást!
 
 Az oszlopkonverzió elsajátítása után felfedezheted a kapcsolódó export szcenáriókat, például a cellák képként történő megjelenítését, HTML jelentések generálását vagy a munkalapok PNG grafikává konvertálását, mindegyik az ugyanazon alap API koncepciókra épül.
 
-- [Hogyan exportáljunk Excel cellákat képként az Aspose.Cells for Java használatával](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan exportáljunk egy Excel munkalapot PNG-be az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hogyan exportáljunk Excel cellákat képként az Aspose.Cells for Java használatával](/cells/hu/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan exportáljunk egy Excel munkalapot PNG-be az Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

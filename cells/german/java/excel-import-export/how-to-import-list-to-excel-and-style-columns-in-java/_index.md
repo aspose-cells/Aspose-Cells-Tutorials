@@ -230,6 +230,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Excel‑Datenvalidierungsliste mit Aspose.Cells für Java erstellt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [XML‑Daten erstellen & importieren in Excel mit Aspose.Cells für Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Excel‑Datenimport‑ und -export‑Tutorials für Aspose.Cells Java](/cells/english/java/import-export/)
+- [Wie man eine Excel‑Datenvalidierungsliste mit Aspose.Cells für Java erstellt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [XML‑Daten erstellen & importieren in Excel mit Aspose.Cells für Java](/cells/de/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Excel‑Datenimport‑ und -export‑Tutorials für Aspose.Cells Java](/cells/de/java/import-export/)

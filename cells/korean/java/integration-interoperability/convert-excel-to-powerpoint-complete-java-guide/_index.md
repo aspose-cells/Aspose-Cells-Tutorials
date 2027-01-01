@@ -194,6 +194,6 @@ public class Main {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Java에서 Aspose.Cells를 사용하여 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [.NET용 Aspose.Cells를 사용하여 Excel을 PowerPoint로 변환하는 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [.NET용 Aspose.Cells를 사용하여 Excel 차트를 SVG로 변환하는 단계별 가이드](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Java에서 Aspose.Cells를 사용하여 Excel 차트를 SVG로 변환하는 방법](/cells/ko/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [.NET용 Aspose.Cells를 사용하여 Excel을 PowerPoint로 변환하는 완전 가이드](/cells/ko/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [.NET용 Aspose.Cells를 사용하여 Excel 차트를 SVG로 변환하는 단계별 가이드](/cells/ko/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

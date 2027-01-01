@@ -244,6 +244,6 @@ Känn dig fri att experimentera med DPI‑inställningar, anpassade bildlayouter
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel‑blad till PowerPoint med Aspose.Cells i Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Hur man exporterar diagram till docx från Excel med Aspose.Cells för Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Hur man exporterar Excel‑blad till PowerPoint med Aspose.Cells i Java](/cells/sv/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hur man exporterar diagram till docx från Excel med Aspose.Cells för Java](/cells/sv/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

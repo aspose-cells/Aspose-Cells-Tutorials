@@ -195,6 +195,6 @@ import java.io.IOException;
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีโหลดและสกัดฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: วิธีตั้งค่าการแสดงภาพสำหรับการแปลง HTML ของไฟล์ Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [วิธีโหลดและสกัดฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/th/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: วิธีตั้งค่าการแสดงภาพสำหรับการแปลง HTML ของไฟล์ Excel](/cells/th/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

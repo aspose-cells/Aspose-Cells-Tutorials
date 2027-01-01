@@ -215,6 +215,6 @@ Silakan bereksperimen dengan nama dan nilai properti yang berbeda untuk melihat 
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/id/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/id/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

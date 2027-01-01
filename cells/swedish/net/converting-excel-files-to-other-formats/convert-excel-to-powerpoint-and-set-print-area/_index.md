@@ -239,6 +239,6 @@ Du vet nu hur du **convert Excel to PowerPoint** samtidigt som du exakt **set pr
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man anger ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Ange utskriftsområde i Excel och exportera till PowerPoint – steg‑för‑steg‑guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Hur man anger ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/sv/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Ange utskriftsområde i Excel och exportera till PowerPoint – steg‑för‑steg‑guide](/cells/sv/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Ange utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)

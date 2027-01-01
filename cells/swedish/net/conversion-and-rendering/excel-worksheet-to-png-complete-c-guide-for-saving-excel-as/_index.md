@@ -225,6 +225,6 @@ Har du frågor eller stöter på kantfall? Lämna en kommentar nedan, och lycka 
 
 ## Vad bör du lära dig härnäst?
 
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/sv/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

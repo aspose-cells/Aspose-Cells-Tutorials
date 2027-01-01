@@ -213,6 +213,6 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử nối nhiều lời gọi M
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với hướng dẫn từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

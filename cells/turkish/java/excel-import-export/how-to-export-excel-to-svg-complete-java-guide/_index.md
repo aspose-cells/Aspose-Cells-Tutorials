@@ -274,6 +274,6 @@ Bu konular, burada ele aldığımız temel kavramlar üzerine inşa edildiği i�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Excel Grafiklerini SVG Olarak Dışa Aktarmak – Aspose.Cells Java ile Ölçeklenebilir Vektör Grafikler](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel Grafiklerini SVG’ye Dönüştürmek – Aspose.Cells Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Excel Workbook’u SVG Olarak Oluşturma ve Kaydetme – Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel Grafiklerini SVG Olarak Dışa Aktarmak – Aspose.Cells Java ile Ölçeklenebilir Vektör Grafikler](/cells/tr/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel Grafiklerini SVG’ye Dönüştürmek – Aspose.Cells Java](/cells/tr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Excel Workbook’u SVG Olarak Oluşturma ve Kaydetme – Aspose.Cells for Java](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

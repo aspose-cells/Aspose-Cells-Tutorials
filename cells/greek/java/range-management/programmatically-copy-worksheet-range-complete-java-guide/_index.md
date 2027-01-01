@@ -282,6 +282,6 @@ public class CopyWorksheetRange {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Αντιγράψετε Πολλές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Αντιγραφή Στηλών Excel Αποτελεσματικά Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Περιεκτικός Οδηγός](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Αντιγραφή Εικόνων μεταξύ Φύλλων στο Excel Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Περιεκτικός Οδηγός](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Πώς να Αντιγράψετε Πολλές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Αντιγραφή Στηλών Excel Αποτελεσματικά Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Περιεκτικός Οδηγός](/cells/el/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Αντιγραφή Εικόνων μεταξύ Φύλλων στο Excel Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Περιεκτικός Οδηγός](/cells/el/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

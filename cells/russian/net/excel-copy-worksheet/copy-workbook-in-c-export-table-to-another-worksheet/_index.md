@@ -191,6 +191,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Копировать лист из одной рабочей книги в другую с помощью Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Копировать листы внутри рабочей книги с помощью Aspose.Cells для .NET — пошаговое руководство](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Копировать данные внутри рабочей книги с помощью Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Копировать лист из одной рабочей книги в другую с помощью Aspose.Cells](/cells/ru/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Копировать листы внутри рабочей книги с помощью Aspose.Cells для .NET — пошаговое руководство](/cells/ru/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Копировать данные внутри рабочей книги с помощью Aspose.Cells](/cells/ru/net/worksheet-value-operations/copy-data-within-workbook/)

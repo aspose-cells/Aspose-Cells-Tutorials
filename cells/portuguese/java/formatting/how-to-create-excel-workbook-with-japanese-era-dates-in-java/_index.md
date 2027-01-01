@@ -193,6 +193,6 @@ Sinta-se à vontade para experimentar diferentes culturas, formatos numéricos p
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/pt/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/pt/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

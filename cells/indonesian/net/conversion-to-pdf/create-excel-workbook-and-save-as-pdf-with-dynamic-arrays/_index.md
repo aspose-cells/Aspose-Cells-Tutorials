@@ -207,6 +207,6 @@ Sekarang Anda tahu cara **create Excel workbook**, **spill dynamic array**, dan 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat dan Simpan Buku Kerja Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Buat dan Simpan Buku Kerja Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cara Membuat dan Menyimpan Buku Kerja Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

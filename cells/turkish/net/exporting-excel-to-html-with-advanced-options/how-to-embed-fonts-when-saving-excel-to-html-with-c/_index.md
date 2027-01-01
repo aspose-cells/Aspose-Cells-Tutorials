@@ -272,6 +272,6 @@ Farklı yazı tipleri, daha büyük çalışma sayfaları veya çok‑sayfalı �
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile Excel'i HTML'ye dışa aktarırken yazı tiplerini nasıl gömebilirsiniz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [Excel'i HTML'ye dışa aktarırken yazı tiplerini gömme – Tam C# Kılavuzu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [Excel'i HTML'ye kaydederken wrapcols kullanma ve yazı tiplerini gömme](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [C# ile Excel'i HTML'ye dışa aktarırken yazı tiplerini nasıl gömebilirsiniz](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [Excel'i HTML'ye dışa aktarırken yazı tiplerini gömme – Tam C# Kılavuzu](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [Excel'i HTML'ye kaydederken wrapcols kullanma ve yazı tiplerini gömme](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

@@ -220,6 +220,6 @@ További kérdéseid vannak az Excel fájlok konvertálásával, képek beágyaz
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel diagram képként konvertálása Aspose.Cells .NET‑tel](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [Hogyan hozzunk létre Excel diagramot trendvonallal, és exportáljuk képként az Aspose.Cells for Java segítségével](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Excel kördiagram képként konvertálása Aspose.Cells .NET‑tel: lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Excel diagram képként konvertálása Aspose.Cells .NET‑tel](/cells/hu/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [Hogyan hozzunk létre Excel diagramot trendvonallal, és exportáljuk képként az Aspose.Cells for Java segítségével](/cells/hu/java/advanced-excel-charts/trendline-analysis/)
+- [Excel kördiagram képként konvertálása Aspose.Cells .NET‑tel: lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

@@ -225,6 +225,6 @@ I den här guiden visade vi exakt hur du **skapar Excel‑arbetsbok Java**,
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerades i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Beräkna Excel‑formler i Java: Optimera med Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Mästra Excel‑arrayformler med Aspose.Cells Java: Strömlinjeforma beräkningar och formatering](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Beräkna Excel‑formler i Java: Optimera med Aspose.Cells](/cells/sv/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Mästra Excel‑arrayformler med Aspose.Cells Java: Strömlinjeforma beräkningar och formatering](/cells/sv/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)

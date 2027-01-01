@@ -242,6 +242,6 @@ DPI 設定やカスタムスライドレイアウト、生成した PPTX をメ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑by‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to export chart to docx from Excel using Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/ja/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑by‑Step Guide](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to export chart to docx from Excel using Aspose.Cells for Java](/cells/ja/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

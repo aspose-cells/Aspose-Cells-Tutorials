@@ -271,6 +271,6 @@ namespace ExcelExportDemo
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [Export Data to Excel: Populate a Template from an Array in C#](/cells/ja/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/ja/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [How to Load Template and Create Excel Report with SmartMarker](/cells/ja/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

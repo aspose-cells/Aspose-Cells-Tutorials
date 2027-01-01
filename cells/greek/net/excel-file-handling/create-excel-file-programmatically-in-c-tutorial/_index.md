@@ -199,6 +199,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/el/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

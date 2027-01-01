@@ -206,6 +206,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/el/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/el/java/templates-reporting/)

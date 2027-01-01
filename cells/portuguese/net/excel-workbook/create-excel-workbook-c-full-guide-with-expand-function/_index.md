@@ -225,6 +225,6 @@ Agora você tem uma base sólida para qualquer tarefa de automação que envolva
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Como Criar e Usar Intervalos de União no Excel com Aspose.Cells .NET (Guia C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Criar Pasta de Trabalho Excel com Gráficos Usando Aspose.Cells .NET | Guia Passo a Passo](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/pt/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Como Criar e Usar Intervalos de União no Excel com Aspose.Cells .NET (Guia C#)](/cells/pt/net/range-management/excel-union-range-aspose-cells-net/)
+- [Criar Pasta de Trabalho Excel com Gráficos Usando Aspose.Cells .NET | Guia Passo a Passo](/cells/pt/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

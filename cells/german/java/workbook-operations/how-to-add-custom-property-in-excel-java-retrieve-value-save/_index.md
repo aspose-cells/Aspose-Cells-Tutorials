@@ -214,6 +214,6 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappen‑Verwaltung benutzerdefinierter Eigenschaften mit Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Wie man benutzerdefinierte Excel‑Eigenschaften mit Aspose.Cells für Java in PDF exportiert](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Wie man auf benutzerdefinierte Dokumenteigenschaften in Excel mit Aspose.Cells für .NET zugreift](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel‑Arbeitsmappen‑Verwaltung benutzerdefinierter Eigenschaften mit Aspose.Cells .NET](/cells/de/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Wie man benutzerdefinierte Excel‑Eigenschaften mit Aspose.Cells für Java in PDF exportiert](/cells/de/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Wie man auf benutzerdefinierte Dokumenteigenschaften in Excel mit Aspose.Cells für .NET zugreift](/cells/de/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

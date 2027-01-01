@@ -172,6 +172,6 @@ While not strictly array‑based, the COT
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/id/java/calculation-engine/)
+- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/id/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/id/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

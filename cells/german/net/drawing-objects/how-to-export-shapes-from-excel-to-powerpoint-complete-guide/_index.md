@@ -267,6 +267,6 @@ Bereit für die nächste Herausforderung? Versuchen Sie, benutzerdefinierte Foli
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/de/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/de/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/de/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

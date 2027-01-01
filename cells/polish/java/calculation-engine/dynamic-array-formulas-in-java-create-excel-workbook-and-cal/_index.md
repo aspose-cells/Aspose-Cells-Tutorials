@@ -226,6 +226,6 @@ W tym przewodniku pokazaliśmy dokładnie, jak **create Excel workbook Java**,
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Obliczanie formuł Excel w Javie: optymalizacja z Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Obliczanie formuł Excel w Javie: optymalizacja z Aspose.Cells](/cells/pl/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/pl/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)

@@ -247,6 +247,6 @@ Viel Spaß beim Programmieren und genießen Sie die visuelle Klarheit, die bedin
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern der bedingten Formatierung in Excel mit Aspose.Cells .NET : Ein umfassender Leitfaden](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Meistern von Aspose.Cells .NET : Bedingte Formatierung auf alternierende Zeilen in Excel anwenden](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Meistern der bedingten Formatierung mit benutzerdefinierten Schriftarten in Excel mithilfe von Aspose.Cells für .NET und C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Meistern der bedingten Formatierung in Excel mit Aspose.Cells .NET : Ein umfassender Leitfaden](/cells/de/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Meistern von Aspose.Cells .NET : Bedingte Formatierung auf alternierende Zeilen in Excel anwenden](/cells/de/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Meistern der bedingten Formatierung mit benutzerdefinierten Schriftarten in Excel mithilfe von Aspose.Cells für .NET und C#](/cells/de/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

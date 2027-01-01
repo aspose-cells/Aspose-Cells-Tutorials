@@ -248,6 +248,6 @@ Aspose.Slides มีฟลัก `setSaveEditableShape` เมื่อกำห
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/th/java/images-shapes/convert-smartart-group-shapes-java/)
+- [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/th/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

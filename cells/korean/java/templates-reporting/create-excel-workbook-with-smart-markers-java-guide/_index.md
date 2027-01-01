@@ -259,6 +259,6 @@ Smart Markers는 프로세서가 인식하고 실제 데이터로 교체하는 �
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells Java로 Excel을 HTML로 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java로 Excel을 HTML로 내보내는 방법 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)

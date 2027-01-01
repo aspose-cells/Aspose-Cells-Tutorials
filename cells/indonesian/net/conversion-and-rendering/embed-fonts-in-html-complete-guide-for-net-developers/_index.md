@@ -231,6 +231,6 @@ Punya pertanyaan, atau menemukan bug penyematan font yang aneh? Tinggalkan komen
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/id/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/id/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/id/java/workbook-operations/convert-excel-html-aspose-cells-java/)

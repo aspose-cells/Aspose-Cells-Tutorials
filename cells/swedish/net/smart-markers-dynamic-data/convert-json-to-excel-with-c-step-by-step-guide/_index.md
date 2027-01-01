@@ -283,6 +283,6 @@ Redo för nästa utmaning? Prova att lägga till flera SmartMarker‑tabeller p�
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
-- [Effektiv import av JSON till Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Smidig import av JSON till Excel med Aspose.Cells för .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Effektiv import av JSON till Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/sv/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Smidig import av JSON till Excel med Aspose.Cells för .NET](/cells/sv/net/import-export/import-json-excel-aspose-cells-net/)

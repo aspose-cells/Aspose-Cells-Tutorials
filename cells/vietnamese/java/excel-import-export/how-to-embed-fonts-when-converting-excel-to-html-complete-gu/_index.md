@@ -199,6 +199,6 @@ Happy coding, and may your web‑generated spreadsheets always look as polished 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/vi/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/vi/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/vi/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

@@ -210,6 +210,6 @@ A: Χρησιμοποιήστε `SaveFormat.PDF` και τις ίδιες `PdfSa
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε σε εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Πώς να μετατρέψετε γραφήματα Excel σε SVG χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Πώς να μετατρέψετε Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells&#58; Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε σε εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/advanced-excel-charts/trendline-analysis/)
+- [Πώς να μετατρέψετε γραφήματα Excel σε SVG χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Πώς να μετατρέψετε Excel σε PDF σε Java χρησιμοποιώντας Aspose.Cells&#58; Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

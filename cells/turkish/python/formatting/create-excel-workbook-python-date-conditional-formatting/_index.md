@@ -246,6 +246,6 @@ Artık **create Excel workbook Python** nesnelerini nasıl oluşturacağınızı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım‑Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells .NET ile Grafikler İçeren Excel Çalışma Kitabı Oluşturma | Adım‑Adım Kılavuz](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel Otomasyonu: Aspose.Cells for .NET ile Bir Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım‑Adım Kılavuz](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells .NET ile Grafikler İçeren Excel Çalışma Kitabı Oluşturma | Adım‑Adım Kılavuz](/cells/tr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel Otomasyonu: Aspose.Cells for .NET ile Bir Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

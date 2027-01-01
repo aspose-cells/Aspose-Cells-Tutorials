@@ -230,6 +230,6 @@ Van kérdésed vagy találtál egy olyan esetet, amit nem fedtünk le? Írj egy 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel CSV-re konvertálása Aspose.Cells .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Hogyan konvertáljunk Excel fájlokat MHTML-re Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [Hogyan konvertáljunk Excel munkalapokat képekké Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Excel CSV-re konvertálása Aspose.Cells .NET használatával: Teljes útmutató](/cells/hu/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Hogyan konvertáljunk Excel fájlokat MHTML-re Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel munkalapokat képekké Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

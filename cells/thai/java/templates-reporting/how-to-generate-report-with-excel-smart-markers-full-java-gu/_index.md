@@ -288,6 +288,6 @@ Smart Markers จะเคารพรูปแบบที่ตั้งไว
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/th/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/th/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

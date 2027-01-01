@@ -216,6 +216,6 @@ A partir daqui, você pode expandir a técnica para processar em lote várias li
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Adicionar Comentário ao Excel – Como Preencher um Modelo do Excel com Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Adicionar Imagem ao Comentário do Excel com Aspose.Cells para Java: Um Guia Completo](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Adicionar Comentário ao Excel – Como Preencher um Modelo do Excel com Smart Markers](/cells/pt/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Adicionar Imagem ao Comentário do Excel com Aspose.Cells para Java: Um Guia Completo](/cells/pt/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

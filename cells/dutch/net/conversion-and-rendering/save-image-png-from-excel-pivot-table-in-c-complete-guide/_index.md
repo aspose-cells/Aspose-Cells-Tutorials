@@ -236,6 +236,6 @@ Al deze ideeën gebruiken dezelfde kernstappen—**read xlsx file c#**, **export
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel-draaitabelcompatibiliteit te beheren met Aspose.Cells voor .NET | Data‑analyse‑gids](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Hoe specifieke pagina's van een Excel‑bestand opslaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Hoe Excel-draaitabelcompatibiliteit te beheren met Aspose.Cells voor .NET | Data‑analyse‑gids](/cells/nl/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Hoe specifieke pagina's van een Excel‑bestand opslaan als PDF met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/nl/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

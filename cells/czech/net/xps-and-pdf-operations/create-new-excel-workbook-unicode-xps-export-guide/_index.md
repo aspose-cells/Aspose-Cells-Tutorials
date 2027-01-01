@@ -236,6 +236,6 @@ Máte otázku nebo zajímavý případ použití? Zanechte komentář níže a �
 
 ## Co byste se měli naučit dál?
 
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

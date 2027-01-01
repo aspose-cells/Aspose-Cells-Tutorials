@@ -228,6 +228,6 @@ Känn dig fri att experimentera med olika tabellnamn, arbetsboksstrukturer och f
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/sv/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/sv/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

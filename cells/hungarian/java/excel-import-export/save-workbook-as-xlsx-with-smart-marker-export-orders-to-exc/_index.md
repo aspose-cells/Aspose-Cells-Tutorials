@@ -299,6 +299,6 @@ Futtasd az osztályt, keresd meg `
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/hu/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

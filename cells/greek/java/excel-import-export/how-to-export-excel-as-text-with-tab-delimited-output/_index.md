@@ -197,6 +197,6 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [πώς να εξάγετε το excel – Οδηγός κειμένου διαχωρισμένου με Tab](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Αποθήκευση Excel ως αρχείο κειμένου με προσαρμοσμένο διαχωριστικό χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Πώς να αποθηκεύσετε το Excel ως κείμενο με Aspose.Cells – οδηγός βήμα‑βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [πώς να εξάγετε το excel – Οδηγός κειμένου διαχωρισμένου με Tab](/cells/el/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Αποθήκευση Excel ως αρχείο κειμένου με προσαρμοσμένο διαχωριστικό χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Πώς να αποθηκεύσετε το Excel ως κείμενο με Aspose.Cells – οδηγός βήμα‑βήμα](/cells/el/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

@@ -187,6 +187,6 @@ Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar oder stöbern Sie in 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markern generieren](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel‑Arbeitsmappen mit Aspose.Cells .NET automatisieren&#58; Smart Marker für effiziente Datenverarbeitung nutzen](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Excel‑Arbeitsmappe in ASP.NET mit Aspose.Cells als PDF erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markern generieren](/cells/de/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel‑Arbeitsmappen mit Aspose.Cells .NET automatisieren&#58; Smart Marker für effiziente Datenverarbeitung nutzen](/cells/de/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Excel‑Arbeitsmappe in ASP.NET mit Aspose.Cells als PDF erstellen und speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

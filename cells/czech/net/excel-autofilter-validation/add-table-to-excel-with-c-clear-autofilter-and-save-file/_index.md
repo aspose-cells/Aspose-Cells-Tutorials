@@ -254,6 +254,6 @@ Pokud narazíte na problémy – třeba filtr se nevymaže nebo se soubor neulo�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (Průvodce analýzou dat)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Jak přidat Slicery do Excel tabulek pomocí Aspose.Cells pro .NET: Komplexní průvodce](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [Jak přidat okraje do Excel buněk pomocí Aspose.Cells pro .NET: Krok za krokem průvodce](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (Průvodce analýzou dat)](/cells/cs/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Jak přidat Slicery do Excel tabulek pomocí Aspose.Cells pro .NET: Komplexní průvodce](/cells/cs/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [Jak přidat okraje do Excel buněk pomocí Aspose.Cells pro .NET: Krok za krokem průvodce](/cells/cs/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

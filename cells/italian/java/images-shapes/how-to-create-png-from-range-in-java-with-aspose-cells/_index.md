@@ -270,6 +270,6 @@ Sentiti libero di adattare questo modello a grafici, tabelle o interi fogli di l
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Convertire Excel in PNG usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Creare un intervallo unito in Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/it/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Convertire Excel in PNG usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Creare un intervallo unito in Excel usando Aspose.Cells Java: Guida completa](/cells/it/java/range-management/create-union-range-excel-aspose-cells-java/)

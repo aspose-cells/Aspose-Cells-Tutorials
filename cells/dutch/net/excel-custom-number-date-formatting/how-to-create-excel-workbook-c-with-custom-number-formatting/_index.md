@@ -273,6 +273,6 @@ Voel je vrij om te experimenteren met verschillende opmaakstrings, decimalen of 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-werkmap maken C# – Valuta‑opmaak toepassen en DataTable importeren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Excel-werkmap maken C# – Stapsgewijze gids met voorwaardelijke opmaak](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Excel-werkmap maken C# – Opmerking toevoegen & opslaan als XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Excel-werkmap maken C# – Valuta‑opmaak toepassen en DataTable importeren](/cells/nl/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Excel-werkmap maken C# – Stapsgewijze gids met voorwaardelijke opmaak](/cells/nl/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Excel-werkmap maken C# – Opmerking toevoegen & opslaan als XLSX](/cells/nl/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

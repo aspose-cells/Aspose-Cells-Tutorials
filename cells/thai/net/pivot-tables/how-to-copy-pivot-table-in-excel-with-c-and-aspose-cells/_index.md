@@ -245,6 +245,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/th/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/th/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/th/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

@@ -203,6 +203,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/el/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/el/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/el/java/tables-structured-references/aspose-cells-java-custom-content-types/)

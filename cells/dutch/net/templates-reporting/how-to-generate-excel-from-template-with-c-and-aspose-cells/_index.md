@@ -342,6 +342,6 @@ The following tutorials cover closely related topics that build on the technique
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑rapport te genereren door een Excel‑sjabloon te combineren met Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [Hoe een Excel‑rapport te genereren in C# – volledige gids met SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers: Excel genereren vanuit model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Hoe een Excel‑rapport te genereren door een Excel‑sjabloon te combineren met Smart Markers](/cells/nl/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [Hoe een Excel‑rapport te genereren in C# – volledige gids met SmartMarker](/cells/nl/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers: Excel genereren vanuit model in C#](/cells/nl/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

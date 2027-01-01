@@ -166,6 +166,6 @@ Banana|5|0.30|1.50
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจคของคุณ
 
-- [บันทึก Excel เป็นไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเองโดยใช้ Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [บันทึก Excel เป็นไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเองโดยใช้ Aspose.Cells](/cells/th/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [บันทึกข้อความ Excel ตัวคั่นแบบกำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [บันทึกข้อความ Excel ตัวคั่นแบบกำหนดเอง Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

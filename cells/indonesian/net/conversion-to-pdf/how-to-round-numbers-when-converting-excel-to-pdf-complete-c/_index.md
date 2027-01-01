@@ -233,6 +233,6 @@ Selamat coding, dan semoga PDF Anda selalu menampilkan angka persis seperti yang
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Cara Mengonversi Excel ke PDF/A Menggunakan Aspose.Cells untuk .NET (Panduan Komprehensif)](/cells/id/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

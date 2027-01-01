@@ -184,6 +184,6 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（分步指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/zh/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体](/cells/zh/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（分步指南）](/cells/zh/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

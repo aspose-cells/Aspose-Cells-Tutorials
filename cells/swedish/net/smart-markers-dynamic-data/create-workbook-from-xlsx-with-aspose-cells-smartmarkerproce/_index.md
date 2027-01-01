@@ -205,6 +205,6 @@ Alla dessa bygger på samma **Aspose.Cells**‑grund som du just har satt upp, v
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Hur man skapar arbetsboksomfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel‑automation: Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hur man skapar arbetsboksomfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/sv/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel‑automation: Skapa en arbetsbok och lägg till en ListBox med Aspose.Cells för .NET](/cells/sv/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -230,6 +230,6 @@ Lycka till med kodningen, och må dina PDF‑filer alltid visa tal precis som du
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel till PDF/A med Aspose.Cells för .NET (Omfattande guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Hur man konverterar Excel till PDF/A med Aspose.Cells för .NET (Omfattande guide)](/cells/sv/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

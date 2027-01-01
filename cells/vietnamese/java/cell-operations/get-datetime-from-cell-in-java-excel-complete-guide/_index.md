@@ -248,9 +248,9 @@ Có định dạng ngày khó mà bạn chưa phá giải? Hãy để lại bìn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/vi/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/vi/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/vi/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 --- 
 

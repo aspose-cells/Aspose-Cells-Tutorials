@@ -280,6 +280,6 @@ Worksheets after processing:
 
 ## 接下来应该学习什么？
 
-- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 更改 Excel 工作表 ID：完整指南](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中对行列进行分组](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/zh/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 更改 Excel 工作表 ID：完整指南](/cells/zh/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中对行列进行分组](/cells/zh/net/data-analysis/excel-grouping-aspose-cells-net/)

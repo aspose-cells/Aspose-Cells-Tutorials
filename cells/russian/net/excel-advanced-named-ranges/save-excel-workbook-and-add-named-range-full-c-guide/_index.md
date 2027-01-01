@@ -202,6 +202,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/ru/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

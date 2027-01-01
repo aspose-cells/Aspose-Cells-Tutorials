@@ -167,6 +167,6 @@ Banana|5|0.30|1.50
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить Excel как текстовый файл с пользовательским разделителем с помощью Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Сохранить Excel как текстовый файл с пользовательским разделителем с помощью Aspose.Cells](/cells/ru/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Сохранить Excel текст с пользовательским разделителем Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Сохранить Excel текст с пользовательским разделителем Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

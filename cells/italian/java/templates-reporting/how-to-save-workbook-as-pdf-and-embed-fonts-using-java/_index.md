@@ -239,6 +239,6 @@ Sentiti libero di adattare il codice per i tuoi progetti, sostituire i dati di e
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come incorporare i font in PDF – Salva cartella di lavoro come PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [come incorporare i font durante la conversione di Excel in PDF con Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Come esportare PDF da Excel – Guida completa per salvare cartella di lavoro come PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Come incorporare i font in PDF – Salva cartella di lavoro come PDF in C#](/cells/it/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [come incorporare i font durante la conversione di Excel in PDF con Java](/cells/it/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Come esportare PDF da Excel – Guida completa per salvare cartella di lavoro come PDF](/cells/it/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

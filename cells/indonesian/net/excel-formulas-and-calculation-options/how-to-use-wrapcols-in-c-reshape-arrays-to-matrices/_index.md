@@ -203,6 +203,6 @@ Sekarang Anda telah **mengonversi 1d ke 2d** untuk panjang berapa pun, dan Anda 
 
 ## Tutorial Terkait
 
-- [Cara Menggunakan Aspose.Cells untuk .NET untuk Menampilkan Rentang Sel sebagai Label Data pada Grafik](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Cara Menggunakan Aspose.Cells untuk .NET untuk Mengelompokkan Baris dan Kolom di Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Cara Menggunakan Fungsi IF di Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cara Menggunakan Aspose.Cells untuk .NET untuk Menampilkan Rentang Sel sebagai Label Data pada Grafik](/cells/id/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Cara Menggunakan Aspose.Cells untuk .NET untuk Mengelompokkan Baris dan Kolom di Excel](/cells/id/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Cara Menggunakan Fungsi IF di Excel](/cells/id/java/basic-excel-functions/how-to-use-excel-if-function/)

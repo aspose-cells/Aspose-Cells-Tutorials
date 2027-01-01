@@ -248,6 +248,6 @@ namespace ExcelCustomPropertiesDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel ワークブックの作成 – カスタム プロパティを追加して XLSB として保存](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Aspose.Cells for .NET を使用して Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [データ管理を強化するための Aspose.Cells .NET を使用した Excel カスタム プロパティのマスター](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Excel ワークブックの作成 – カスタム プロパティを追加して XLSB として保存](/cells/ja/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Aspose.Cells for .NET を使用して Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/ja/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [データ管理を強化するための Aspose.Cells .NET を使用した Excel カスタム プロパティのマスター](/cells/ja/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

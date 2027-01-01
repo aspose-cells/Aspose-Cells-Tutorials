@@ -230,6 +230,6 @@ Ahora sabes cómo **renombrar una tabla de Excel** de forma segura en Java usand
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/es/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

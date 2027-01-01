@@ -266,6 +266,6 @@ Nếu bạn gặp bất kỳ vấn đề nào, hãy để lại bình luận ho�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách nhập DataTable vào Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Cách đặt kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Cách áp dụng bóng văn bản trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Cách nhập DataTable vào Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/vi/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Cách đặt kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/vi/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Cách áp dụng bóng văn bản trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/vi/net/formatting/apply-text-shadow-aspose-cells-net/)

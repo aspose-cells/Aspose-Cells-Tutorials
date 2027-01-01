@@ -202,6 +202,6 @@ Tem perguntas sobre como ajustar a exportação, ou curiosidade sobre exportar g
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Exportar Propriedades da Pasta de Trabalho e da Planilha do Excel para HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Como Exportar Excel para HTML com Linhas de Grade usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportar Excel para HTML Preservando Estilos de Borda usando Aspose.Cells para Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Exportar Propriedades da Pasta de Trabalho e da Planilha do Excel para HTML usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Como Exportar Excel para HTML com Linhas de Grade usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportar Excel para HTML Preservando Estilos de Borda usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

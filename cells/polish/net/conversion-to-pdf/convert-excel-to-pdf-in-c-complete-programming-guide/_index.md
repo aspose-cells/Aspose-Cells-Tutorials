@@ -227,6 +227,6 @@ Miłego kodowania i ciesz się niezawodnością wyjścia PDF/A‑1b dla wszystki
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/pl/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/pl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

@@ -230,6 +230,6 @@ Veel plezier met coderen, en moge je spreadsheets altijd net zo schoon zijn als 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe XLSX‑bestanden opslaan met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Hoe een Excel‑werkboek opslaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hoe XLSX‑bestanden opslaan met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/nl/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Hoe een Excel‑werkboek opslaan in Java met Aspose.Cells](/cells/nl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

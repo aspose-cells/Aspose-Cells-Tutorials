@@ -241,6 +241,6 @@ Veel programmeerplezier, en moge je spreadsheets altijd gesorteerd blijven!
 
 ## Related Tutorials
 
-- [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Hoe Excel‑tabellen maken en opmaken met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hoe Excel‑tabellen maken en opmaken met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/nl/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

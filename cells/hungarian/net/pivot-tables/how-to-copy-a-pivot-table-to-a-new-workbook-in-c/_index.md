@@ -277,6 +277,6 @@ Nyugodtan kísérletezzen különböző tartományokkal, adjon hozzá egyedi st�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Create New Workbook in C# – Copy Pivot Table](/cells/hu/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Copy pivot table to new workbook, export shape to PowerPoint](/cells/hu/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

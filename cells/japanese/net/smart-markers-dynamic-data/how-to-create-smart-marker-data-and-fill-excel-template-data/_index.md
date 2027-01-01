@@ -261,6 +261,6 @@ namespace SmartMarkerDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells .NET で Excel ワークブックを自動化：スマートマーカーを活用した効率的なデータ処理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Aspose.Cells .NET スマートマーカーと DataTable 統合で Excel の効率的なデータ管理をマスター](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [C# における Excel データマージ – 完全スマートマーカーガイド](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Aspose.Cells .NET で Excel ワークブックを自動化：スマートマーカーを活用した効率的なデータ処理](/cells/ja/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Aspose.Cells .NET スマートマーカーと DataTable 統合で Excel の効率的なデータ管理をマスター](/cells/ja/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [C# における Excel データマージ – 完全スマートマーカーガイド](/cells/ja/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

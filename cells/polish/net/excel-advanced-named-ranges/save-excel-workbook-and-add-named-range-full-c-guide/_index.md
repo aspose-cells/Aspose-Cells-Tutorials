@@ -201,6 +201,6 @@ Wypróbuj to, zmodyfikuj odwołanie lub użyj nazwy w tabeli przestawnej — mo�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Utwórz i zapisz skoroszyt Excel jako PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/pl/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Utwórz i zapisz skoroszyt Excel jako PDF Aspnet Aspose Cells](/cells/pl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

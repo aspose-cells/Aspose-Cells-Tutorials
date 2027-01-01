@@ -239,6 +239,6 @@ Szczęśliwego kodowania i niech Twoje arkusze kalkulacyjne zawsze wyświetlają
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

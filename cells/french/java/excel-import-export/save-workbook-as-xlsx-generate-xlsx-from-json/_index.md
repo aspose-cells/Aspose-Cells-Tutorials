@@ -232,6 +232,6 @@ Bon codage, et que vos feuilles de calcul soient toujours aussi propres que votr
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer des fichiers XLSX avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Comment enregistrer des fichiers XLSX avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/fr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

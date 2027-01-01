@@ -237,6 +237,6 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [How to delete rows from an Excel table and change its name in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/ru/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [How to delete rows from an Excel table and change its name in C#](/cells/ru/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/ru/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

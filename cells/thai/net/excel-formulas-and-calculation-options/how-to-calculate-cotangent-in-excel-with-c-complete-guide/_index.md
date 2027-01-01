@@ -177,6 +177,6 @@ Cotangent of π/4: 1
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานสมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [วิธีปรับขนาดเซลล์ Excel เป็นพิกเซลโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel โดยใช้ Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [วิธีปรับขนาดเซลล์ Excel เป็นพิกเซลโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel โดยใช้ Aspose.Cells .NET](/cells/th/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

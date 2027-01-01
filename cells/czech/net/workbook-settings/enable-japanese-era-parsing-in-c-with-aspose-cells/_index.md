@@ -185,6 +185,6 @@ Jste připraveni na další výzvu? Zkuste zkombinovat **set workbook culture** 
 
 ## Co byste se měli naučit dál?
 
-- [Načíst Excel sešity s kulturou‑specifickými daty pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [Jak nastavit jazyk v Excel souborech pomocí Aspose.Cells .NET pro vícejazyčnou podporu](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Načíst Excel sešity s kulturou‑specifickými daty pomocí Aspose.Cells pro .NET](/cells/cs/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Jak nastavit jazyk v Excel souborech pomocí Aspose.Cells .NET pro vícejazyčnou podporu](/cells/cs/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Načíst sešit s kulturou‑specifickými daty Aspose Cells .NET](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

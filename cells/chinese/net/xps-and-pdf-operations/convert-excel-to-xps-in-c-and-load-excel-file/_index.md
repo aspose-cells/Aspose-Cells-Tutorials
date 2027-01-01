@@ -243,6 +243,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [convert excel to xps with C# - Complete Guide](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Convert Excel to XPS Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [convert excel to xps with C# - Complete Guide](/cells/zh/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/zh/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Convert Excel to XPS Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/zh/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

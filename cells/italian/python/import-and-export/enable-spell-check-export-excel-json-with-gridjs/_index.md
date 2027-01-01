@@ -263,6 +263,6 @@ Hai altre domande o un workbook ostico con cui stai lottando? Lascia un commento
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta Excel in JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Importa dati JSON in Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Come filtrare efficientemente i dati durante il caricamento di cartelle di lavoro Excel usando Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Esporta Excel in JSON](/cells/it/java/excel-import-export/export-excel-to-json/)
+- [Importa dati JSON in Excel usando Aspose.Cells Java: Guida completa](/cells/it/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Come filtrare efficientemente i dati durante il caricamento di cartelle di lavoro Excel usando Aspose.Cells in Java](/cells/it/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

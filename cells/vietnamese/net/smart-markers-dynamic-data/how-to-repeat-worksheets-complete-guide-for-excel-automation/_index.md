@@ -239,6 +239,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một sao, chia 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/vi/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/vi/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/vi/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

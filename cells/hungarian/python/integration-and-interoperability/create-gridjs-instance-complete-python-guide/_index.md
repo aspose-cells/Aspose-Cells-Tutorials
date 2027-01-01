@@ -242,6 +242,6 @@ Próbáld ki, módosítsd a modal méreteit, cseréld le a worksheet‑et egy va
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
-- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Egyedi méretű diagram PDF létrehozása az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Egyedi méretű diagram PDF létrehozása az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/hu/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

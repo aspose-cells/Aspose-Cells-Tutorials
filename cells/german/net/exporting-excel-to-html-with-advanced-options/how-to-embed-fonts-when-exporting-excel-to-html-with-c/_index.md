@@ -216,6 +216,6 @@ Fühlen Sie sich frei, mit verschiedenen Schriftarten, Arbeitsbuchgrößen und B
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel nach HTML exportiert – Vollständiger Programmierleitfaden](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Wie man Excel nach HTML exportiert – Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Vollständiger Leitfaden](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Wie man Excel nach HTML exportiert – Vollständiger Programmierleitfaden](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Wie man Excel nach HTML exportiert – Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Vollständiger Leitfaden](/cells/de/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

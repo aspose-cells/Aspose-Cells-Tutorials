@@ -302,6 +302,6 @@ Apa yang dapat Anda eksplorasi selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Ekspor Data Excel ke DataTable Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Ekspor String HTML dari Excel ke DataTable menggunakan Aspose.Cells untuk .NET: Panduan Langkah-demi-Langkah](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/id/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Ekspor Data Excel ke DataTable Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Ekspor String HTML dari Excel ke DataTable menggunakan Aspose.Cells untuk .NET: Panduan Langkah-demi-Langkah](/cells/id/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

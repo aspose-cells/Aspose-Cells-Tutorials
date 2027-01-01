@@ -223,6 +223,6 @@ Sinta-se à vontade para experimentar diferentes tipos de dados, múltiplas plan
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar e salvar pasta de trabalho Excel Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Como criar e salvar uma pasta de trabalho Excel como SVG usando Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Criar pasta de trabalho Excel e adicionar rótulos com Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Criar e salvar pasta de trabalho Excel Aspose Cells Java](/cells/pt/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Como criar e salvar uma pasta de trabalho Excel como SVG usando Aspose.Cells for Java](/cells/pt/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Criar pasta de trabalho Excel e adicionar rótulos com Aspose.Cells for Java](/cells/pt/java/advanced-excel-charts/data-labeling/)

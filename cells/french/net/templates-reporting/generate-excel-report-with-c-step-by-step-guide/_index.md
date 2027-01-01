@@ -321,6 +321,6 @@ Oui. Utilisez un Smart Marker de **groupement** comme `&=Orders[Customer].OrderI
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/fr/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)

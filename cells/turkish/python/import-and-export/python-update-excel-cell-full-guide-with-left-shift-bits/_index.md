@@ -222,6 +222,6 @@ Deneyin, kaydırma miktarını değiştirin ya da `BITLSHIFT` yerine `BITRSHIFT`
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/tr/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/tr/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/tr/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

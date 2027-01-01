@@ -240,6 +240,6 @@ ProjectId = 12345
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/ar/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/ar/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/ar/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

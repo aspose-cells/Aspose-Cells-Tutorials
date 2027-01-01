@@ -192,6 +192,6 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Конвертация Excel в HTML с помощью Aspose.Cells Java: Пошаговое руководство](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Как экспортировать данные Excel в HTML5 с помощью Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Конвертация Excel в HTML с помощью Aspose.Cells Java: Пошаговое руководство](/cells/ru/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Как экспортировать данные Excel в HTML5 с помощью Aspose.Cells Java](/cells/ru/java/import-export/aspose-cells-java-export-excel-html5/)

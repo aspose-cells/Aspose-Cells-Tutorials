@@ -216,4 +216,4 @@ Farklı grafik tipleriyle denemeler yapın, veri etiketleri ekleyin veya bu iş 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

@@ -286,6 +286,6 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je een Excel‑grafiek met trendlijn en exporteer je deze naar afbeelding met Aspose.Cells voor Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap‑gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe maak je een Excel‑grafiek met trendlijn en exporteer je deze naar afbeelding met Aspose.Cells voor Java](/cells/nl/java/advanced-excel-charts/trendline-analysis/)
+- [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap‑gids](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel-werkmap als afbeelding met Aspose Cells voor Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

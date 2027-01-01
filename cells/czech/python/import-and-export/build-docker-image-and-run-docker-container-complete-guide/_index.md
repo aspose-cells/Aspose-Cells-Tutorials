@@ -280,6 +280,6 @@ Co dál? Zkuste nahradit Flask aplikaci Go binárkou, přidejte proměnné prost
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/cs/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/cs/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/cs/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

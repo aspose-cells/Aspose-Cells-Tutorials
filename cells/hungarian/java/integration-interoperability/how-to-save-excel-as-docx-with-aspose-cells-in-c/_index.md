@@ -243,6 +243,6 @@ class Program
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [Hogyan konvertáljunk Excel fájlokat DOCX formátumba Aspose.Cells for .NET használatával C#-ban](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Excel munkafüzet létrehozása és mentése PDF formátumban ASP.NET-ben Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel fájlokat DOCX formátumba Aspose.Cells for .NET használatával C#-ban](/cells/hu/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Excel munkafüzet létrehozása és mentése PDF formátumban ASP.NET-ben Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

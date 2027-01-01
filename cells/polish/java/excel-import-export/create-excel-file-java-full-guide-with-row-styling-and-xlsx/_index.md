@@ -244,6 +244,6 @@ Każdy z tych tematów opiera się na tej samej podstawie, którą tutaj przedst
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak ustawić wysokość wierszy w Excelu przy użyciu Aspose.Cells dla Java — kompletny przewodnik](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [Jak utworzyć plik Excel w Javie i stylizować go przy użyciu Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak ustawić wysokość wierszy w Excelu przy użyciu Aspose.Cells dla Java — kompletny przewodnik](/cells/pl/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [Jak utworzyć plik Excel w Javie i stylizować go przy użyciu Aspose.Cells](/cells/pl/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

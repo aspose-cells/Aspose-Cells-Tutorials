@@ -181,6 +181,6 @@ Máte otázky nebo chcete vidět podrobnější rozbor stylování či výkonov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/cs/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel sešit Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

@@ -264,6 +264,6 @@ Pruébalo, ajusta la plantilla y observa cómo tu automatización de Excel se vu
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

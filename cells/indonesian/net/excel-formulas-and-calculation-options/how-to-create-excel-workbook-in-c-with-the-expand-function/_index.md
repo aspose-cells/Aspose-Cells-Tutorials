@@ -204,6 +204,6 @@ Silakan bereksperimen dengan rentang, nama lembar, dan format output yang berbed
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghitung Cotangent di Excel dengan C# – Buat Workbook, Gunakan EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Cara Menggunakan WRAPCOLS di C# – Buat Workbook Excel dengan Fungsi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cara Menghitung Cotangent di Excel dengan C# – Buat Workbook, Gunakan EXPAND](/cells/id/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Cara Menggunakan WRAPCOLS di C# – Buat Workbook Excel dengan Fungsi Wrap](/cells/id/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

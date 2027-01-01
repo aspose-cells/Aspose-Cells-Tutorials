@@ -249,6 +249,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz poniżej l
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/pl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/pl/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

@@ -186,6 +186,6 @@ Dále se podívejte na související témata jako **převod Excelu do PDF**, **v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to export chart to docx from excel using Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/cs/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to export chart to docx from excel using Aspose.Cells for Java](/cells/cs/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

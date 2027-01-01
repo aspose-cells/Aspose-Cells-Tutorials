@@ -200,6 +200,6 @@ If you found this guide helpful, give it a star, share it with your team, or dro
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

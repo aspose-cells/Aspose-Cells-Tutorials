@@ -236,6 +236,6 @@ A: การฝังฟอนต์ที่มีข้อจำกัดอ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java : คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : วิธีตั้งค่าการแสดงผลรูปภาพสำหรับการแปลง HTML ของไฟล์ Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells Java : คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java : คู่มือขั้นตอนโดยละเอียด](/cells/th/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : วิธีตั้งค่าการแสดงผลรูปภาพสำหรับการแปลง HTML ของไฟล์ Excel](/cells/th/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells Java : คู่มือฉบับสมบูรณ์](/cells/th/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

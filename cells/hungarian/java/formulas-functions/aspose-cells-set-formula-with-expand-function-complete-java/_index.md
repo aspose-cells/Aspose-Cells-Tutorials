@@ -225,6 +225,6 @@ Nyugodtan kísérletezz különböző kezdőcellákkal, változó méretekkel va
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Az Aspose.Cells Java mesterfogása: Hogyan szakítsuk meg a képletszámítást Excelben](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Excel táblázatok konvertálása tartományokká Aspose.Cells Java-val: lépésről‑lépésre útmutató](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Excel dokumentum verzió beállítása Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Az Aspose.Cells Java mesterfogása: Hogyan szakítsuk meg a képletszámítást Excelben](/cells/hu/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Excel táblázatok konvertálása tartományokká Aspose.Cells Java-val: lépésről‑lépésre útmutató](/cells/hu/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Excel dokumentum verzió beállítása Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/set-excel-version-aspose-cells-java/)

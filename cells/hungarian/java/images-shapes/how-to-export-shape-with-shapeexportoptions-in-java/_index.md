@@ -251,6 +251,6 @@ Nyugodtan kísérletezzen különböző alakzatokkal, kimeneti formátumokkal é
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [How to Adjust Shape Margins in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [How to Adjust Shape Margins in Excel Using Aspose.Cells for Java](/cells/hu/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java](/cells/hu/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java Workbook Shape Copying Guide](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

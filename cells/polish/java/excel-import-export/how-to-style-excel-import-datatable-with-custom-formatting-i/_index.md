@@ -214,6 +214,6 @@ Spróbuj: dostosuj tablicę stylów, dodaj więcej kolumn lub podłącz rzeczywi
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/pl/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/pl/java/getting-started/aspose-cells-java-workbook-creation-guide/)

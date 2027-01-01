@@ -229,6 +229,6 @@ Miłego kodowania i ciesz się perfekcyjnym HTML, który możesz teraz serwować
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Konwertowanie Excela do HTML w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Eksportowanie Excela do HTML przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Eksportowanie Excela do HTML przy użyciu IStreamProvider i Aspose.Cells dla Javy: Kompleksowy przewodnik](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Konwertowanie Excela do HTML w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Eksportowanie Excela do HTML przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Eksportowanie Excela do HTML przy użyciu IStreamProvider i Aspose.Cells dla Javy: Kompleksowy przewodnik](/cells/pl/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

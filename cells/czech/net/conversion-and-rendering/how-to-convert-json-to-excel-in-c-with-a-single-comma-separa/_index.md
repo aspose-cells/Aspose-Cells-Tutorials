@@ -244,6 +244,6 @@ Neváhejte experimentovat s různými oddělovači, většími datovými sadami 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [json data to excel – Kompletní průvodce převodem JSON pole do Excelu](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Převod JSON do Excelu s C# – Krok za krokem](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Vytvoření Excel sešitu v C# – Vložení JSON a uložení jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data to excel – Kompletní průvodce převodem JSON pole do Excelu](/cells/cs/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Převod JSON do Excelu s C# – Krok za krokem](/cells/cs/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Vytvoření Excel sešitu v C# – Vložení JSON a uložení jako XLSX](/cells/cs/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

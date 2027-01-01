@@ -228,6 +228,6 @@ Pivot ที่ทำสำเนาจะยังคงใช้การเ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีคัดลอกตาราง Pivot ใน Java ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [วิธีคัดลอกตาราง Pivot ระหว่าง Excel workbook ใน Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [วิธีสร้างตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [วิธีคัดลอกตาราง Pivot ใน Java ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](/cells/th/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [วิธีคัดลอกตาราง Pivot ระหว่าง Excel workbook ใน Java](/cells/th/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [วิธีสร้างตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

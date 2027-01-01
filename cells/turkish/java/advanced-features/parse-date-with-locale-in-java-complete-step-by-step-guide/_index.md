@@ -244,6 +244,6 @@ Zor bir yerel ayar ya da beklenmedik bir ayrıştırma hatası mı var? Aşağı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Excel'de Veri Sunumunu Ustalaştırma: Sayı ve Özel Tarih Biçimlendirme Aspose.Cells for Java ile](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Aspose.Cells for Java Kullanarak Özel Tarih Biçimleriyle Excel'i PDF'e Verimli Bir Şekilde Dönüştürme](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Excel'de 1904 Tarih Sistemini Aspose.Cells Java ile Ustalaştırma: Etkili Hücre İşlemleri](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Excel'de Veri Sunumunu Ustalaştırma: Sayı ve Özel Tarih Biçimlendirme Aspose.Cells for Java ile](/cells/tr/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Aspose.Cells for Java Kullanarak Özel Tarih Biçimleriyle Excel'i PDF'e Verimli Bir Şekilde Dönüştürme](/cells/tr/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Excel'de 1904 Tarih Sistemini Aspose.Cells Java ile Ustalaştırma: Etkili Hücre İşlemleri](/cells/tr/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

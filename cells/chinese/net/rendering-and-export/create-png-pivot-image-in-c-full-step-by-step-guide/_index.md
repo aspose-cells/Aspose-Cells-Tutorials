@@ -243,6 +243,6 @@ output/
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/zh/net/pivot-tables/create-pivot-table/)
+- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/zh/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Create a New Pivot Table Programmatically in .NET](/cells/zh/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

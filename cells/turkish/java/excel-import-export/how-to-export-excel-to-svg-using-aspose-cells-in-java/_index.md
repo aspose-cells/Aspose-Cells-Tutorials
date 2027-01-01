@@ -213,6 +213,6 @@ Bu seçeneklerle deneyler yapın ve Aspose.Cells’in esnekliği sayesinde Excel
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan tam çalışan kod örnekleri içerir; adım adım açıklamalarla API özelliklerini daha iyi öğrenmenizi ve alternatif uygulama yaklaşımlarını keşfetmenizi sağlar.
 
-- [Aspose.Cells Java kullanarak Excel Grafiklerini SVG olarak dışa aktarma (Scalable Vector Graphics)](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells for Java ile bir Excel Çalışma Kitabını SVG olarak oluşturma ve kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel'i SVG olarak dışa aktarma – Adım‑adım Java Rehberi](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
+- [Aspose.Cells Java kullanarak Excel Grafiklerini SVG olarak dışa aktarma (Scalable Vector Graphics)](/cells/tr/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for Java ile bir Excel Çalışma Kitabını SVG olarak oluşturma ve kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel'i SVG olarak dışa aktarma – Adım‑adım Java Rehberi](/cells/tr/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)

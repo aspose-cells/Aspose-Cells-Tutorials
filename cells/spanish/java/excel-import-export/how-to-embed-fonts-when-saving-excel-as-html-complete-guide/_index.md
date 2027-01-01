@@ -211,6 +211,6 @@ Ahora sabes **cómo incrustar fuentes** al **guardar Excel HTML** usando Aspose.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo incrustar fuentes al guardar Excel como HTML con Aspose.Cells para C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Cómo usar wrapcols e incrustar fuentes al guardar Excel como HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Cómo incrustar fuentes en HTML al guardar un libro](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Cómo incrustar fuentes al guardar Excel como HTML con Aspose.Cells para C#](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Cómo usar wrapcols e incrustar fuentes al guardar Excel como HTML](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Cómo incrustar fuentes en HTML al guardar un libro](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

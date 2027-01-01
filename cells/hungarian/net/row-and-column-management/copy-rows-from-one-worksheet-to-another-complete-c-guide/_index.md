@@ -219,6 +219,6 @@ Kísérletezz nyugodtan, és ha elakadsz, írj egy megjegyzést alul. Boldog kó
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess és alternatív megvalósítási módokat próbálhass ki.
 
-- [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/hu/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/hu/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/hu/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

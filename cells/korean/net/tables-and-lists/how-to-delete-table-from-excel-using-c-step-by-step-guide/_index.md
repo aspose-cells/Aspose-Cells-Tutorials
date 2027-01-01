@@ -234,6 +234,6 @@ C#를 사용하여 **delete table from Excel** 하는 방법을 배웠습니다.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Excel 파일 읽기 C# – Excel 워크북 C# 효율적으로 로드하는 방법](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [C#에서 Excel 테이블의 행 삭제 및 이름 변경 방법](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [C#로 Excel에서 테이블 이름 바꾸기 – 단계별 가이드](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Excel 파일 읽기 C# – Excel 워크북 C# 효율적으로 로드하는 방법](/cells/ko/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [C#에서 Excel 테이블의 행 삭제 및 이름 변경 방법](/cells/ko/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [C#로 Excel에서 테이블 이름 바꾸기 – 단계별 가이드](/cells/ko/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

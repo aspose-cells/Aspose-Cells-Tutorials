@@ -249,6 +249,6 @@ Uruchom
 
 ## Powiązane samouczki
 
-- [Generuj dynamiczne raporty Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Wypełnij Excel danymi przy użyciu Aspose.Cells i Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Jak uzyskać dostęp do komórki Excel po nazwie przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Generuj dynamiczne raporty Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/pl/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Wypełnij Excel danymi przy użyciu Aspose.Cells i Smart Markers](/cells/pl/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Jak uzyskać dostęp do komórki Excel po nazwie przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/pl/net/cell-operations/access-cell-by-name-aspose-cells-net/)

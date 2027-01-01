@@ -266,6 +266,6 @@ Boom—**parse japanese era date** ολοκληρώθηκε, και έχετε �
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/el/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/el/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/el/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

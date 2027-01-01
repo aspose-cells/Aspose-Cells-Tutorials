@@ -271,6 +271,6 @@ Agora você sabe **como copiar células** entre pastas de trabalho do Excel em J
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Salvar Nova Pasta de Trabalho em Java – Tutorial de Copiar Intervalo Entre Pastas de Trabalho](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [Como copiar tabelas dinâmicas entre pastas de trabalho do Excel em Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Como copiar intervalo em Java – Copiar Tabela Dinâmica com Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Salvar Nova Pasta de Trabalho em Java – Tutorial de Copiar Intervalo Entre Pastas de Trabalho](/cells/pt/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [Como copiar tabelas dinâmicas entre pastas de trabalho do Excel em Java](/cells/pt/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Como copiar intervalo em Java – Copiar Tabela Dinâmica com Aspose.Cells](/cells/pt/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

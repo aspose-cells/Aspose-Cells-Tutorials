@@ -297,6 +297,6 @@ File size: 1,254,876 bytes
 
 以下教程与本指南紧密相关，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -241,6 +241,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تحويل ملفات Excel إلى DOCX باستخدام Aspose.Cells for .NET في C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [كيفية تحويل ملفات Excel إلى DOCX باستخدام Aspose.Cells for .NET في C#](/cells/ar/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

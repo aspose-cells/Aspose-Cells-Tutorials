@@ -284,6 +284,6 @@ Co dalej? Spróbuj eksperymentować z:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z instrukcjami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Jak ukrywać wiersze i kolumny w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Jak tworzyć i konfigurować skoroszyty Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/pl/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Jak ukrywać wiersze i kolumny w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Jak tworzyć i konfigurować skoroszyty Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/pl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

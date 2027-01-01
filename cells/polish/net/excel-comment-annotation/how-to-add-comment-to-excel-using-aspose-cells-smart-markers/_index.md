@@ -216,6 +216,6 @@ Od tego momentu możesz rozszerzyć technikę o przetwarzanie wsadowe wielu wier
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/pl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/pl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

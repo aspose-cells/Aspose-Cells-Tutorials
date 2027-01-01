@@ -188,6 +188,6 @@ Feel free to experiment with different column counts, source ranges, or even com
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

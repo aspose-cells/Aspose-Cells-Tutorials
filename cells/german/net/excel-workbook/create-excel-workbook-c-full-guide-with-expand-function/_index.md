@@ -227,6 +227,6 @@ Sie haben nun eine solide Grundlage für jede Automatisierungsaufgabe, die das E
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man arbeitsmappenbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Wie man Union‑Bereiche in Excel mit Aspose.Cells .NET (C#‑Leitfaden) erstellt und verwendet](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Excel‑Arbeitsmappe mit Diagrammen mithilfe von Aspose.Cells .NET erstellen | Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Wie man arbeitsmappenbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/de/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Wie man Union‑Bereiche in Excel mit Aspose.Cells .NET (C#‑Leitfaden) erstellt und verwendet](/cells/de/net/range-management/excel-union-range-aspose-cells-net/)
+- [Excel‑Arbeitsmappe mit Diagrammen mithilfe von Aspose.Cells .NET erstellen | Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

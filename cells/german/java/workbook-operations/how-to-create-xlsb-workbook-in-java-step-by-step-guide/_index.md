@@ -183,6 +183,6 @@ Sie wissen jetzt, wie man **ein XLSB‑Arbeitsbuch in Java erstellt** und **das 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man XLSB‑Dateien mit benutzerdefinierten Eigenschaften mit Aspose.Cells für Java speichert](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Neues Arbeitsbuch mit Aspose erstellen – benutzerdefinierte Eigenschaft zu Excel hinzufügen und als XLSB speichern](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Excel‑Arbeitsbuch in Java mit Aspose.Cells erstellen – Komplett‑Leitfaden](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Wie man XLSB‑Dateien mit benutzerdefinierten Eigenschaften mit Aspose.Cells für Java speichert](/cells/de/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Neues Arbeitsbuch mit Aspose erstellen – benutzerdefinierte Eigenschaft zu Excel hinzufügen und als XLSB speichern](/cells/de/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Excel‑Arbeitsbuch in Java mit Aspose.Cells erstellen – Komplett‑Leitfaden](/cells/de/java/automation-batch-processing/automate-excel-aspose-cells-java/)

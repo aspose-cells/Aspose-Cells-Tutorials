@@ -206,6 +206,6 @@ Python에서 Excel로 **동적 배열** 수식을 만들고, **SEQUENCE 함수**
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 주제들을 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-- [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
+- [Processing Data Using Array Function in Excel](/cells/ko/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/ko/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/ko/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)

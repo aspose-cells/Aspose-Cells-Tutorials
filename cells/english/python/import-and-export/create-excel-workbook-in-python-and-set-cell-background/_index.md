@@ -227,6 +227,6 @@ Open the generated file in Excel – cells `I19:K20` will show a pink background
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Create Excel Workbook Python – Full Guide](/cells/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

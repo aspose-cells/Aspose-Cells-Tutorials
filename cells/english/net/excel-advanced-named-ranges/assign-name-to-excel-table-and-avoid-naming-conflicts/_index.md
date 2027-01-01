@@ -220,6 +220,6 @@ Experiment with different naming schemes, multiple worksheets, or dynamic ranges
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Convert Table to Range in Excel](/cells/net/tables-and-lists/converting-table-to-range/)
+- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -250,6 +250,6 @@ Har du frågor eller ett coolt användningsfall du vill dela? Lämna en kommenta
 
 ## Vad du bör lära dig härnäst?
 
-- [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Konvertera Excel till PNG med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/sv/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Konvertera Excel till PNG med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Exportera Excel till PNG med Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

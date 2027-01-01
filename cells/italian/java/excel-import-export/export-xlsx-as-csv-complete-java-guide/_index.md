@@ -240,6 +240,6 @@ Provalo, regola il delimitatore per adattarlo al tuo parser a valle, e vedrai qu
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Caricare e Salvare Excel come CSV Usando Aspose.Cells per Java: Guida Completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Ritaglia e Salva File Excel come CSV Usando Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Converti Excel in CSV usando Aspose.Cells .NET: Guida Completa](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Come Caricare e Salvare Excel come CSV Usando Aspose.Cells per Java: Guida Completa](/cells/it/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Ritaglia e Salva File Excel come CSV Usando Aspose.Cells in Java](/cells/it/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Converti Excel in CSV usando Aspose.Cells .NET: Guida Completa](/cells/it/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

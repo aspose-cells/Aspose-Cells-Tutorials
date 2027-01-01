@@ -219,6 +219,6 @@ Od tego punktu możesz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel C# – Dodaj komentarz i zapisz jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Utwórz skoroszyt Excel – Zawijaj kolumny i zapisz jako XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Utwórz skoroszyt Excel C# – Dodaj komentarz i zapisz jako XLSX](/cells/pl/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/pl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Utwórz skoroszyt Excel – Zawijaj kolumny i zapisz jako XLSX](/cells/pl/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

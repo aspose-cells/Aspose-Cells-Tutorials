@@ -259,6 +259,6 @@ Opanowując ten przepływ pracy, usprawnisz każdy proces raportowania, który z
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak załadować Markdown do Excela – Import pliku Markdown przy użyciu Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Jak załadować i zapisać Excel jako Markdown przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Tworzenie skoroszytu Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak załadować Markdown do Excela – Import pliku Markdown przy użyciu Aspose.Cells](/cells/pl/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Jak załadować i zapisać Excel jako Markdown przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Tworzenie skoroszytu Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)

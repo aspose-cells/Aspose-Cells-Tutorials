@@ -220,6 +220,6 @@ Teraz wiesz **jak używać funkcji expand** w środowisku Java, aby dynamicznie 
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać SEQUENCE w skoroszycie Excel w Javie – przewodnik krok po kroku](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-- [Jak używać WRAPCOLS w Javie – kompletny przykład Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Jak używać Reduce w Excelu z Javą – przewodnik po formułach Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Jak używać SEQUENCE w skoroszycie Excel w Javie – przewodnik krok po kroku](/cells/pl/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Jak używać WRAPCOLS w Javie – kompletny przykład Excel WRAPCOLS](/cells/pl/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Jak używać Reduce w Excelu z Javą – przewodnik po formułach Lambda](/cells/pl/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

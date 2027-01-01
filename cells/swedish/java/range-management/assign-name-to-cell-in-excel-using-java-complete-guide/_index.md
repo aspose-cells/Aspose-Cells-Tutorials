@@ -210,6 +210,6 @@ I den här guiden har vi
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på de tekniker som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel‑cellnamn till index med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Behärska arbetsboks‑cellmanipulation med Aspose.Cells i Java: En komplett guide till Excel‑automatisering](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Excel‑arbetsbok och cell‑iteration med Aspose.Cells Java: En utvecklarguide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Hur man konverterar Excel‑cellnamn till index med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Behärska arbetsboks‑cellmanipulation med Aspose.Cells i Java: En komplett guide till Excel‑automatisering](/cells/sv/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Excel‑arbetsbok och cell‑iteration med Aspose.Cells Java: En utvecklarguide](/cells/sv/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

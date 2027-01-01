@@ -204,6 +204,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera pełne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Konwertuj Excel do zgodnego PDF przy użyciu Aspose.Cells w Javie: Kompletny przewodnik](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Kompletny przewodnik konwersji skoroszytów Excel do PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Konwertuj Excel do zgodnego PDF przy użyciu Aspose.Cells w Javie: Kompletny przewodnik](/cells/pl/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Kompletny przewodnik konwersji skoroszytów Excel do PDF](/cells/pl/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

@@ -344,6 +344,6 @@ class ConditionalFormatting:
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automação Excel com Aspose.Cells .NET: Criar Workbook e Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Domine a Formatação de Células Excel e Gerenciamento de Workbooks com Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Automação Excel: Crie um Workbook e Adicione um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automação Excel com Aspose.Cells .NET: Criar Workbook e Definir Links Externos](/cells/pt/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Domine a Formatação de Células Excel e Gerenciamento de Workbooks com Aspose.Cells para .NET](/cells/pt/net/formatting/excel-formatting-aspose-cells-net/)
+- [Automação Excel: Crie um Workbook e Adicione um ListBox Usando Aspose.Cells para .NET](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

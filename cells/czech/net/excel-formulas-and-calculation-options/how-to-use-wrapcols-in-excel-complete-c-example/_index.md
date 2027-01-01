@@ -177,6 +177,6 @@ Jste připraveni experimentovat? Zkuste vyměnit obsah pole, změnit počet slou
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Ovládání Aspose.Cells Java: Jak přerušit výpočet vzorců v Excel sešitech](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Jak vytvořit a použít union rozsahy v Excelu s Aspose.Cells .NET (průvodce C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Ovládání Aspose.Cells Java: Jak přerušit výpočet vzorců v Excel sešitech](/cells/cs/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/cs/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Jak vytvořit a použít union rozsahy v Excelu s Aspose.Cells .NET (průvodce C#)](/cells/cs/net/range-management/excel-union-range-aspose-cells-net/)

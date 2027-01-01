@@ -218,6 +218,6 @@ Nyugodtan kísérletezz különböző szám‑ID‑kkel vagy egyedi karakterlán
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
-- [apply number format excel – Step‑by‑Step Guide to Formatting Columns](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Set date format in Excel with C# – Full Import Formatting Guide](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [apply number format excel – Step‑by‑Step Guide to Formatting Columns](/cells/hu/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/hu/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Set date format in Excel with C# – Full Import Formatting Guide](/cells/hu/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

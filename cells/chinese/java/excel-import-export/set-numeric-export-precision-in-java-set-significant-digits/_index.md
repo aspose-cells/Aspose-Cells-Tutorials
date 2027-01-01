@@ -198,6 +198,6 @@ public class ExportPrecisionDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/zh/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/zh/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/zh/java/headers-footers/master-excel-page-margins-aspose-cells-java/)

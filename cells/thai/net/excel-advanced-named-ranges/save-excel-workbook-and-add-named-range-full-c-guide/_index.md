@@ -199,6 +199,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ  
 
-- [สร้างและบันทึก Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)  
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)  
-- [สร้างและบันทึก Excel Workbook เป็น PDF ด้วย Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)  
+- [สร้างและบันทึก Excel Workbook Aspose Cells Dotnet](/cells/th/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)  
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)  
+- [สร้างและบันทึก Excel Workbook เป็น PDF ด้วย Aspnet Aspose Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)  

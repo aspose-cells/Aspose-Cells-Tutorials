@@ -251,6 +251,6 @@ Vậy là bạn đã có một ví dụ đầy đủ, có thể chạy được,
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/vi/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/vi/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/vi/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

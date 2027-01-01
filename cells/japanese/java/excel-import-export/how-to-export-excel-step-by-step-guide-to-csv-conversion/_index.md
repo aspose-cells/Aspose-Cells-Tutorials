@@ -183,6 +183,6 @@ public class ExcelToCsvExporter {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した空白行付き Excel の CSV エクスポート](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した空白行付き Excel の CSV エクスポート](/cells/ja/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose Cells Net を使用した空白行付き Excel CSV エクスポート](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose Cells Net を使用した空白行付き Excel CSV エクスポート](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

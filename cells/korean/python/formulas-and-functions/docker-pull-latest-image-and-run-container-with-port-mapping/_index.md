@@ -182,6 +182,6 @@ fi
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Cells for .NET로 차트에 이미지 추가하기: 단계별 가이드](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Java에서 Excel을 이미지로 변환하기: Aspose.Cells 사용 단계별 가이드](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 워크북을 이미지로 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells for .NET로 차트에 이미지 추가하기: 단계별 가이드](/cells/ko/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Java에서 Excel을 이미지로 변환하기: Aspose.Cells 사용 단계별 가이드](/cells/ko/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 워크북을 이미지로 내보내기: 단계별 가이드](/cells/ko/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

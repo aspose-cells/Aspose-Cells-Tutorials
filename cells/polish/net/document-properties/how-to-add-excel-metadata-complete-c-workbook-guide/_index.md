@@ -221,6 +221,6 @@ Miłego kodowania i niech Twoje arkusze zawsze niosą właściwe metadane!
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/pl/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

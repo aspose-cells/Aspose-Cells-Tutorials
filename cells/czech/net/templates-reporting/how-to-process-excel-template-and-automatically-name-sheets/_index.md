@@ -289,6 +289,6 @@ Nyní víte, jak **process Excel template** soubory v C# a nechat knihovnu **aut
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel ze šablony – krok za krokem průvodce pro .NET vývojáře](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak propojit listy v Excelu pomocí SmartMarker – krok za krokem průvodce](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [Vytvořit Excel ze šablony – krok za krokem průvodce pro .NET vývojáře](/cells/cs/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/cs/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak propojit listy v Excelu pomocí SmartMarker – krok za krokem průvodce](/cells/cs/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

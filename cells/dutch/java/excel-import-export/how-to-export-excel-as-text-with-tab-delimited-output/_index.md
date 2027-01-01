@@ -197,6 +197,6 @@ Na het uitvoeren van het programma:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [hoe excel exporteren – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Excel opslaan als tekstbestand met aangepaste scheidingsteken met Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Hoe Excel opslaan als tekst met Aspose.Cells – stap‑voor‑stap gids](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [hoe excel exporteren – Tab‑Delimited Text Guide](/cells/nl/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Excel opslaan als tekstbestand met aangepaste scheidingsteken met Aspose.Cells](/cells/nl/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Hoe Excel opslaan als tekst met Aspose.Cells – stap‑voor‑stap gids](/cells/nl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

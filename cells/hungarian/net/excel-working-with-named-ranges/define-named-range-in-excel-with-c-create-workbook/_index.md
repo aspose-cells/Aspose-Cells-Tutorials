@@ -218,6 +218,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **diagramok hozzáadá
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Nevesített cellatartomány létrehozása Excelben](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Hogyan valósítsuk meg a nevesített tartomány képleteket .NET‑ben az Aspose.Cells for Excel Automation segítségével](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Hogyan hozzunk létre munkafüzet‑szintű nevesített tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Nevesített cellatartomány létrehozása Excelben](/cells/hu/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Hogyan valósítsuk meg a nevesített tartomány képleteket .NET‑ben az Aspose.Cells for Excel Automation segítségével](/cells/hu/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Hogyan hozzunk létre munkafüzet‑szintű nevesített tartományokat Excelben az Aspose.Cells .NET használatával](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

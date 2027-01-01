@@ -293,6 +293,6 @@ Feel free to experiment with different comment texts, multiple placeholders, or 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

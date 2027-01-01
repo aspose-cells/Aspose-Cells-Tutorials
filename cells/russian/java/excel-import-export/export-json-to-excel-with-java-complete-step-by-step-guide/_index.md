@@ -221,6 +221,6 @@ Aspose.Cells автоматически создаст строки для ка�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Создание Excel Workbook с использованием Aspose.Cells в Java: Пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Создание Excel Workbook с использованием Aspose.Cells в Java: Пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)

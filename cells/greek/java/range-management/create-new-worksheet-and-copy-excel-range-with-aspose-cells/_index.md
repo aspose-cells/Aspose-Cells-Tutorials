@@ -214,6 +214,6 @@ public class ExcelRangeCopy {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αντιγραφή Σχημάτων μεταξύ Φύλλων Excel χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
-- [Αντιγραφή Εικόνων μεταξύ Φύλλων στο Excel χρησιμοποιώντας Aspose.Cells για Java: Αναλυτικός Οδηγός](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Αντιγραφή Σχημάτων μεταξύ Φύλλων Excel χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
+- [Αντιγραφή Εικόνων μεταξύ Φύλλων στο Excel χρησιμοποιώντας Aspose.Cells για Java: Αναλυτικός Οδηγός](/cells/el/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Αντιγραφή Δεδομένων Περιοχής](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

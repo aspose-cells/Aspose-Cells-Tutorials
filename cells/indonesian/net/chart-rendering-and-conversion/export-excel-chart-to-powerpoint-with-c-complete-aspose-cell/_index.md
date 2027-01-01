@@ -269,6 +269,6 @@ Siap mengotomatisasi alur kerja pelaporan Anda? Cobalah mengganti file sumber, m
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Mengekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Mengekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/id/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

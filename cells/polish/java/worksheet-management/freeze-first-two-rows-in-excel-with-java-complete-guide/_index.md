@@ -215,6 +215,6 @@ Spróbuj, zmień liczbę zamrażanych wierszy lub poeksperymentuj z zamrażaniem
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/pl/java/advanced-features/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/pl/java/workbook-operations/excel-to-html-aspose-cells-java/)

@@ -260,6 +260,6 @@ class AddChartToWord
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Excel에서 DOCX 저장 방법 – 차트를 Word로 내보내는 완전 가이드](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Aspose.Cells .NET을 사용하여 파이 차트가 포함된 Excel 워크북 만들기 - 종합 가이드](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용하여 Excel에서 버블 차트 만들기: 단계별 가이드](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Excel에서 DOCX 저장 방법 – 차트를 Word로 내보내는 완전 가이드](/cells/ko/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Aspose.Cells .NET을 사용하여 파이 차트가 포함된 Excel 워크북 만들기 - 종합 가이드](/cells/ko/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 버블 차트 만들기: 단계별 가이드](/cells/ko/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

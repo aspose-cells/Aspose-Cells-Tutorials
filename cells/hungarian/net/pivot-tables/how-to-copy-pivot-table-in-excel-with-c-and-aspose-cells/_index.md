@@ -246,6 +246,6 @@ Készen állsz a következő lépésre? Próbálj meg kódot hozzáadni a másol
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/hu/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/hu/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

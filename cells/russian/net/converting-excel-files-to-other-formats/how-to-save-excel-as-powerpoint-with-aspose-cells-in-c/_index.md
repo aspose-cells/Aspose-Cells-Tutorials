@@ -204,6 +204,6 @@ namespace ExcelToPowerPointDemo
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to save Excel as PowerPoint using C# and Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Convert Excel to PowerPoint – Full Step‑by‑Step Guide](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [How to save Excel as PowerPoint using C# and Aspose.Cells](/cells/ru/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/ru/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Convert Excel to PowerPoint – Full Step‑by‑Step Guide](/cells/ru/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

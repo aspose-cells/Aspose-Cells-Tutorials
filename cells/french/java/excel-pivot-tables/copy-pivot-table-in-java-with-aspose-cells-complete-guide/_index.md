@@ -280,6 +280,6 @@ Essayez avec vos propres fichiers, ajustez la plage, et voyez le tableau migrer 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment mettre à jour la source d’un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Optimiser le chargement des tableaux croisés dynamiques en Java avec Aspose.Cells : guide complet](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Manipulation des tableaux croisés dynamiques Excel avec Aspose.Cells Java : guide complet](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Comment mettre à jour la source d’un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Optimiser le chargement des tableaux croisés dynamiques en Java avec Aspose.Cells : guide complet](/cells/fr/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Manipulation des tableaux croisés dynamiques Excel avec Aspose.Cells Java : guide complet](/cells/fr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

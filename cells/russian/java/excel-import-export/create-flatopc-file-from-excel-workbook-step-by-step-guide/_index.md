@@ -298,6 +298,6 @@ File size: 1,254,876 bytes
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать и сохранить Excel Workbook в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Создание и сохранение Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Как создать и сохранить Excel Workbook в формате SVG с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Создание и сохранение Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -204,6 +204,6 @@ Ezek a kiterjesztések mind a bemutatott Smart Marker munkafolyamaton alapulnak,
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

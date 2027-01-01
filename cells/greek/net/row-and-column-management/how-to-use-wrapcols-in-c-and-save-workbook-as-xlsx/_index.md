@@ -223,6 +223,6 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [πώς να χρησιμοποιήσετε wrapcols σε C# – Πλήρης Οδηγός με Excel WRAPROWS & Επαναϋπολογισμό Τύπων](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Πώς να χρησιμοποιήσετε WRAPCOLS σε C# – Μετασχηματισμός Πίνακα σε Μήτρα στο Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-- [Πώς να χρησιμοποιήσετε WRAPCOLS – Πλήρης Οδηγός για Αυτοματοποίηση Excel με C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [πώς να χρησιμοποιήσετε wrapcols σε C# – Πλήρης Οδηγός με Excel WRAPROWS & Επαναϋπολογισμό Τύπων](/cells/el/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Πώς να χρησιμοποιήσετε WRAPCOLS σε C# – Μετασχηματισμός Πίνακα σε Μήτρα στο Excel](/cells/el/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [Πώς να χρησιμοποιήσετε WRAPCOLS – Πλήρης Οδηγός για Αυτοματοποίηση Excel με C#](/cells/el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)

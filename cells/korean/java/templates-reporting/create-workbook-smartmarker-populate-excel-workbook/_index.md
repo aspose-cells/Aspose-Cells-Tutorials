@@ -163,6 +163,6 @@ SmartMarker는 *템플릿*—`${Name}` 같은 플레이스홀더를 포함한 �
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/ko/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

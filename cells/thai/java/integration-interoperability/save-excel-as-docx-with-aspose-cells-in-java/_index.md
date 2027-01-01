@@ -185,6 +185,6 @@ Happy coding!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to export chart to docx from excel using Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/th/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to export chart to docx from excel using Aspose.Cells for Java](/cells/th/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

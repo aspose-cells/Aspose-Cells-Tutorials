@@ -251,6 +251,6 @@ Tady to máte — kompletní, spustitelný příklad, který demonstruje **jak
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Jak přidat okraje do buněk Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Jak přidat zalomení stránky v Excelu pomocí Aspose.Cells pro .NET – komplexní průvodce](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Jak přidat okraje do buněk Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Jak přidat zalomení stránky v Excelu pomocí Aspose.Cells pro .NET – komplexní průvodce](/cells/cs/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

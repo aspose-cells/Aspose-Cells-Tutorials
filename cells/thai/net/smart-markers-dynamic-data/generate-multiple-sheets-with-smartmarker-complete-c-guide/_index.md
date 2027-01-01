@@ -249,6 +249,6 @@ Generated sheets:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีรวมและเปลี่ยนชื่อชีต Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [วิธีรวมชีต Excel เป็นไฟล์ข้อความเดียวด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [แปลงชีต Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [วิธีรวมและเปลี่ยนชื่อชีต Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [วิธีรวมชีต Excel เป็นไฟล์ข้อความเดียวด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [แปลงชีต Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

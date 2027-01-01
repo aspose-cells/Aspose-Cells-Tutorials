@@ -266,6 +266,6 @@ using (Workbook wb = new Workbook())
 
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Πώς να Εισάγετε Δεδομένα XML στο Excel με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Πώς να Δημιουργήσετε Λίστα Επικύρωσης Δεδομένων Excel με Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Πώς να Εισάγετε Δεδομένα XML στο Excel με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Πώς να Δημιουργήσετε Λίστα Επικύρωσης Δεδομένων Excel με Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/data-validation/excel-data-validation-aspose-cells-java/)

@@ -237,6 +237,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/ar/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/ar/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/ar/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

@@ -244,6 +244,6 @@ public class FullLocaleExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose Cells Date Format: Πώς να ορίσετε προσαρμοσμένη μορφή ημερομηνίας σε Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [Πώς να ορίσετε γλώσσα σε αρχεία Excel χρησιμοποιώντας Aspose.Cells .NET για πολυγλωσσική υποστήριξη](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Πώς να ορίσετε μορφή αριθμού κελιού και να μετατρέψετε Ιαπωνικές ημερομηνίες σε C# χρησιμοποιώντας Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [Aspose Cells Date Format: Πώς να ορίσετε προσαρμοσμένη μορφή ημερομηνίας σε Java](/cells/el/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [Πώς να ορίσετε γλώσσα σε αρχεία Excel χρησιμοποιώντας Aspose.Cells .NET για πολυγλωσσική υποστήριξη](/cells/el/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Πώς να ορίσετε μορφή αριθμού κελιού και να μετατρέψετε Ιαπωνικές ημερομηνίες σε C# χρησιμοποιώντας Aspose.Cells](/cells/el/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

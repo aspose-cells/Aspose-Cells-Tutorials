@@ -219,6 +219,6 @@ N’hésitez pas à expérimenter avec différentes plages, à explorer d’autr
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Automatiser l’exportation de données Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Comment exporter des graphiques Excel vers PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Exporter des cellules Excel en image avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Automatiser l’exportation de données Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Comment exporter des graphiques Excel vers PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Exporter des cellules Excel en image avec Aspose.Cells .NET : Guide étape par étape](/cells/fr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

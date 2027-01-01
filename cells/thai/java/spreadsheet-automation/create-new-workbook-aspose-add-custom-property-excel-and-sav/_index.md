@@ -220,6 +220,6 @@ public class CustomPropertiesXlsb {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [สร้าง Excel Workbook และเพิ่ม Labels ด้วย Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Java](/cells/th/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/th/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [สร้าง Excel Workbook และเพิ่ม Labels ด้วย Aspose.Cells for Java](/cells/th/java/advanced-excel-charts/data-labeling/)

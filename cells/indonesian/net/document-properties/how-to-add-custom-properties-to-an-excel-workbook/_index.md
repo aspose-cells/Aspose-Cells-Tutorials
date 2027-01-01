@@ -268,6 +268,6 @@ Bereksperimenlah dengan berbagai tipe data, gabungkan properti khusus dengan kom
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel – Tambahkan Properti Khusus dan Simpan sebagai XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Cara Mengakses Properti Dokumen Khusus di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Menguasai Properti Khusus Excel Menggunakan Aspose.Cells .NET untuk Manajemen Data yang Ditingkatkan](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Buat Workbook Excel – Tambahkan Properti Khusus dan Simpan sebagai XLSB](/cells/id/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Cara Mengakses Properti Dokumen Khusus di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Menguasai Properti Khusus Excel Menggunakan Aspose.Cells .NET untuk Manajemen Data yang Ditingkatkan](/cells/id/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

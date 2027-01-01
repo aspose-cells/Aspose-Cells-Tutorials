@@ -238,6 +238,6 @@ PowerPoint에서 파일을 열어 레이아웃이 정의한 인쇄 영역과 일
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정 방법](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Excel에서 인쇄 영역 설정 및 PowerPoint로 내보내기 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정 방법](/cells/ko/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel에서 인쇄 영역 설정 및 PowerPoint로 내보내기 – 단계별 가이드](/cells/ko/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Excel 인쇄 영역 설정 Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)

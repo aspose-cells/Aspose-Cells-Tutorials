@@ -250,6 +250,6 @@ Sorularınız mı var ya da kendi düzenlemelerinizi paylaşmak mı istiyorsunuz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells Java’da Çalışma Kitabı Kapsamı ile Adlandırılmış Aralık Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel’de Birden Fazla Sütunu Kopyalama: Tam Kılavuz](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Aspose.Cells Java’da Çalışma Kitabı Kapsamı ile Adlandırılmış Aralık Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/tr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel’de Birden Fazla Sütunu Kopyalama: Tam Kılavuz](/cells/tr/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Aralık Verisini Kopyalama](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

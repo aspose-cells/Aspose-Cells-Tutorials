@@ -251,6 +251,6 @@ class ExcelTemplateDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة للكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [كيفية حفظ ملفات Excel بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/ar/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [كيفية حفظ ملفات Excel بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/ar/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/ar/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

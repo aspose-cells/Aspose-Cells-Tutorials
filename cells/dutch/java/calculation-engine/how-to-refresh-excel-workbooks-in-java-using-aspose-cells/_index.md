@@ -215,6 +215,6 @@ Vanaf hier kun je meer geavanceerde scenario's verkennen — zoals batchverwerki
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑bestand te openen met Aspose.Cells voor Java: Een volledige gids](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Hoe Excel‑bestanden te laden zonder grafieken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Hoe een Excel‑werkboek op te slaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hoe een Excel‑bestand te openen met Aspose.Cells voor Java: Een volledige gids](/cells/nl/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Hoe Excel‑bestanden te laden zonder grafieken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Hoe een Excel‑werkboek op te slaan in Java met Aspose.Cells](/cells/nl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

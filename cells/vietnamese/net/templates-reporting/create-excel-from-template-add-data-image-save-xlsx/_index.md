@@ -96,6 +96,6 @@ Với workbook đã được nạp vào bộ nhớ, bước tiếp theo hợp l�
 
 ## Các Bài Hướng Dẫn Liên Quan
 
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/vi/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/vi/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

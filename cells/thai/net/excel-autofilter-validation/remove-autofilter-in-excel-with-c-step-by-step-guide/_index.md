@@ -255,6 +255,6 @@ Filter successfully removed.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/th/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Remove AutoFilter from Excel – Complete C# Guide](/cells/th/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/th/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

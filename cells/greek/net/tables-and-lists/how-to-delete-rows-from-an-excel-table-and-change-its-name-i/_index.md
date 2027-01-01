@@ -247,6 +247,6 @@ using (Workbook wb = new Workbook(inputPath))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετονομάσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Δημιουργία πίνακα Excel σε C# – Οδηγός βήμα‑βήμα](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Λήψη πρώτου πίνακα από βιβλίο εργασίας Excel σε C# – Πλήρης οδηγός](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Πώς να μετονομάσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/el/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Δημιουργία πίνακα Excel σε C# – Οδηγός βήμα‑βήμα](/cells/el/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Λήψη πρώτου πίνακα από βιβλίο εργασίας Excel σε C# – Πλήρης οδηγός](/cells/el/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

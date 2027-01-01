@@ -226,6 +226,6 @@ Ahora tienes una base sólida para cualquier tarea de automatización que impliq
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear rangos con nombre de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Cómo crear y usar rangos de unión en Excel con Aspose.Cells .NET (Guía C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Crear libro de Excel con gráficos usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Cómo crear rangos con nombre de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/es/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cómo crear y usar rangos de unión en Excel con Aspose.Cells .NET (Guía C#)](/cells/es/net/range-management/excel-union-range-aspose-cells-net/)
+- [Crear libro de Excel con gráficos usando Aspose.Cells .NET | Guía paso a paso](/cells/es/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

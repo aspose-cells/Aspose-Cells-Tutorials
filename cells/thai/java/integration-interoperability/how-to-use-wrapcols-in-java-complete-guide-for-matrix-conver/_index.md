@@ -186,6 +186,6 @@ Happy coding, and may your matrices always spill exactly where you expect them t
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/th/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/th/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/th/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

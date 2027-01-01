@@ -294,6 +294,6 @@ Kodlamanın tadını çıkarın ve sorunsuz Excel otomasyonunun keyfini sürün!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Şablondan Excel Oluşturma – .NET Geliştiricileri için Adım Adım Kılavuz](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [SmartMarker ile Excel Sayfalarını Bağlama – Adım Adım Kılavuz](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [Şablondan Excel Oluşturma – .NET Geliştiricileri için Adım Adım Kılavuz](/cells/tr/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/tr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [SmartMarker ile Excel Sayfalarını Bağlama – Adım Adım Kılavuz](/cells/tr/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

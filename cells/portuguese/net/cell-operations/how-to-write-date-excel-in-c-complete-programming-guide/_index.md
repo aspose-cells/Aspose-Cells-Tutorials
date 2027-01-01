@@ -265,6 +265,6 @@ Se encontrar algum obstáculo, deixe um comentário abaixo ou explore a document
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Carregar um Workbook Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Como Criar e Salvar um Workbook Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Domine Operações de Workbook no Aspose.Cells .NET: Carregar Arquivos Excel e Rastrear Precedentes de Células de Forma Eficaz](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Como Carregar um Workbook Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Como Criar e Salvar um Workbook Excel como ODS Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Domine Operações de Workbook no Aspose.Cells .NET: Carregar Arquivos Excel e Rastrear Precedentes de Células de Forma Eficaz](/cells/pt/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

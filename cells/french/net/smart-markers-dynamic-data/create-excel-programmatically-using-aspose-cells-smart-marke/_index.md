@@ -215,6 +215,6 @@ Essayez, modifiez les données, ajoutez d’autres marqueurs, et constatez à qu
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/fr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/fr/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/fr/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)

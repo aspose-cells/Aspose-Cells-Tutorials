@@ -188,6 +188,6 @@ worksheet.Cells["C1"].PutValue("Result");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Δυναμικών Εκθέσεων Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Αυτοματοποίηση Βιβλίων Εργασίας Excel με Aspose.Cells .NET&#58; Χρήση Smart Markers για Αποτελεσματική Επεξεργασία Δεδομένων](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Δημιουργία Δυναμικών Εκθέσεων Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/el/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Αυτοματοποίηση Βιβλίων Εργασίας Excel με Aspose.Cells .NET&#58; Χρήση Smart Markers για Αποτελεσματική Επεξεργασία Δεδομένων](/cells/el/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

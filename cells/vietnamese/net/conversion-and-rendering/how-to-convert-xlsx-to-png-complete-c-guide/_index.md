@@ -253,6 +253,6 @@ Nếu có câu hỏi, hãy để lại bình luận—chúc bạn lập trình v
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/vi/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/vi/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/vi/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)

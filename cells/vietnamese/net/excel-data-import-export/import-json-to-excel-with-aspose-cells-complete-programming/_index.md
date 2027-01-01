@@ -287,6 +287,6 @@ Có câu hỏi về các trường hợp đặc biệt, như JSON lồng nhau ho
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Nhập JSON vào Excel một cách Hiệu Quả bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Nhập Dữ Liệu JSON vào Excel bằng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Nhập JSON vào Excel một cách Dễ Dàng bằng Aspose.Cells cho .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Nhập JSON vào Excel một cách Hiệu Quả bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Nhập Dữ Liệu JSON vào Excel bằng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Nhập JSON vào Excel một cách Dễ Dàng bằng Aspose.Cells cho .NET](/cells/vi/net/import-export/import-json-excel-aspose-cells-net/)

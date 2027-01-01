@@ -241,6 +241,6 @@ Farklı aralıklar, çözünürlükler ve çalışma sayfası seçimleriyle dene
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java Kullanarak Bir Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells Kullanarak Java'da Excel'i PNG, TIFF ve PDF'ye Dönüştürme](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Aspose.Cells Java'da Uzmanlaşma: Özel Akış Sağlayıcı ile Excel'i PNG'ye Dönüştürme](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Aspose.Cells Java Kullanarak Bir Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells Kullanarak Java'da Excel'i PNG, TIFF ve PDF'ye Dönüştürme](/cells/tr/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Aspose.Cells Java'da Uzmanlaşma: Özel Akış Sağlayıcı ile Excel'i PNG'ye Dönüştürme](/cells/tr/java/advanced-features/aspose-cells-java-custom-stream-provider/)

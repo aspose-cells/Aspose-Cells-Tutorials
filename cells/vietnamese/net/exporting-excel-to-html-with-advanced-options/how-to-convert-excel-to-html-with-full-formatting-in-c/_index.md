@@ -191,6 +191,6 @@ Bạn đã học cách **convert Excel to HTML** với đầy đủ kiểu dáng
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất Excel sang HTML – Bảo tồn các pane cố định trong C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Lưu Excel dưới dạng HTML – Hướng dẫn đầy đủ xuất Excel với định dạng](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Xuất thuộc tính Workbook và Worksheet của Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Cách xuất Excel sang HTML – Bảo tồn các pane cố định trong C#](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Lưu Excel dưới dạng HTML – Hướng dẫn đầy đủ xuất Excel với định dạng](/cells/vi/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Xuất thuộc tính Workbook và Worksheet của Excel sang HTML bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

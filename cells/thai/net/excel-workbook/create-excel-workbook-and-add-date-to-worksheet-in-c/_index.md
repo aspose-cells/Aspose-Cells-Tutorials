@@ -215,6 +215,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณเอง.
 
-- [สร้าง Excel Workbook C# – เพิ่มคอมเมนต์และบันทึกเป็น XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [สร้าง Excel Workbook – ห่อคอลัมน์และบันทึกเป็น XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [สร้าง Excel Workbook C# – เพิ่มคอมเมนต์และบันทึกเป็น XLSX](/cells/th/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/th/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [สร้าง Excel Workbook – ห่อคอลัมน์และบันทึกเป็น XLSX](/cells/th/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

@@ -219,6 +219,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Ορισμός Ύψους Γραμμής σε Φύλλο Εργασίας με Aspose.Cells για .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Μετατροπή Ονομάτων Κελιών Excel σε Δείκτες Γραμμής και Στήλης Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Ορισμός Χρωμάτων Καρτέλας Φύλλου Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells .NET - Ένας Πλήρης Οδηγός](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Ορισμός Ύψους Γραμμής σε Φύλλο Εργασίας με Aspose.Cells για .NET](/cells/el/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Μετατροπή Ονομάτων Κελιών Excel σε Δείκτες Γραμμής και Στήλης Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Ορισμός Χρωμάτων Καρτέλας Φύλλου Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells .NET - Ένας Πλήρης Οδηγός](/cells/el/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

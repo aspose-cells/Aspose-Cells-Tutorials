@@ -197,6 +197,6 @@ Neváhejte experimentovat s různými oblastmi tisku, orientacemi stránky a mo�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET&#58; Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak zkopírovat kontingenční tabulku v C# – převést Excel na PPTX, kopírovat rozsah a vytvořit textové pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET&#58; Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak zkopírovat kontingenční tabulku v C# – převést Excel na PPTX, kopírovat rozsah a vytvořit textové pole](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

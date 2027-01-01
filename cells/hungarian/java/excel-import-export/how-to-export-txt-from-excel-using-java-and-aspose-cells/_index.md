@@ -238,6 +238,6 @@ Nyugodtan kísérletezzen különböző számjegyszámokkal, elválasztókkal é
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [How to export Excel to TXT with limited significant digits using Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Set Custom Cell Separator – Export Excel Table to TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/hu/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [How to export Excel to TXT with limited significant digits using Java](/cells/hu/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Set Custom Cell Separator – Export Excel Table to TXT](/cells/hu/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

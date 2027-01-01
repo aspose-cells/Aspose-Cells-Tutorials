@@ -188,6 +188,6 @@ System.out.println(sheet.getCells().get("C1").getStringValue());
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/ru/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/ru/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/ru/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

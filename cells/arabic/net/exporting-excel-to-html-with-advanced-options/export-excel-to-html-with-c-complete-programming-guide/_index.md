@@ -250,6 +250,6 @@ namespace ExcelToHtmlDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تصدير Excel إلى HTML باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [تصدير خصائص مصنف Excel وورقة العمل إلى HTML باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [تصدير Excel إلى HTML باستخدام Aspose.Cells for .NET: دليل كامل](/cells/ar/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [تصدير خصائص مصنف Excel وورقة العمل إلى HTML باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

@@ -205,6 +205,6 @@ Spróbuj, zmodyfikuj adres zakresu i zobacz, jak szybko możesz automatyzować z
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/pl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/pl/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/pl/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

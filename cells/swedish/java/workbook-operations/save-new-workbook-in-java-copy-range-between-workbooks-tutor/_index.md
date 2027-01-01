@@ -204,6 +204,6 @@ Prova det, justera områdesadressen, och se hur snabbt du kan automatisera Excel
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Spara Excel‑arbetsbok med Aspose.Cells för Java – Komplett guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Spara Excel‑fil Java med Aspose.Cells – Mästra arbetsboksautomatisering](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/sv/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Spara Excel‑arbetsbok med Aspose.Cells för Java – Komplett guide](/cells/sv/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Spara Excel‑fil Java med Aspose.Cells – Mästra arbetsboksautomatisering](/cells/sv/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

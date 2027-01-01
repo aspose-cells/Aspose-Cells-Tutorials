@@ -217,6 +217,6 @@ Van egy saját megoldásod, amit meg szeretnél osztani? Írj kommentet, vagy k�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel diagramokat SVG-re Aspose.Cells Java-val](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Hogyan hozzunk létre és konfiguráljunk szövegdobozokat Excelben Aspose.Cells Java-val a jobb adatmegjelenítéshez](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan konvertáljunk Excel diagramokat SVG-re Aspose.Cells Java-val](/cells/hu/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és konfiguráljunk szövegdobozokat Excelben Aspose.Cells Java-val a jobb adatmegjelenítéshez](/cells/hu/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

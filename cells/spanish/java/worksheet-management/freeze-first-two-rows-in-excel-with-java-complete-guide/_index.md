@@ -210,6 +210,6 @@ Pruébalo, ajusta el número de filas o experimenta con congelar columnas. La AP
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo congelar paneles en Excel usando Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Convertir Excel a HTML usando Aspose.Cells Java&#58; Guía paso a paso](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Cómo congelar paneles en Excel usando Java – Aspose.Cells](/cells/es/java/advanced-features/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de workbook](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Convertir Excel a HTML usando Aspose.Cells Java&#58; Guía paso a paso](/cells/es/java/workbook-operations/excel-to-html-aspose-cells-java/)

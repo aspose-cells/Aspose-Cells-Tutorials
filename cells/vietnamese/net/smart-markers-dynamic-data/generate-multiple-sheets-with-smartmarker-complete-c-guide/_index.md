@@ -250,6 +250,6 @@ Nếu gặp khó khăn, để lại bình luận bên dưới hoặc tham khảo
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/vi/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/vi/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

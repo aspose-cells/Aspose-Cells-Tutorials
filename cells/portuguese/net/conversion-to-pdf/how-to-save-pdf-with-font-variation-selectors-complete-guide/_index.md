@@ -222,6 +222,6 @@ Sinta‑se à vontade para ajustar o código, experimentar fontes diferentes ou 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como salvar páginas específicas de um arquivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Criar e salvar pasta de trabalho Excel como PDF em ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Como salvar páginas específicas de um arquivo Excel como PDF usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Criar e salvar pasta de trabalho Excel como PDF em ASP.NET usando Aspose.Cells](/cells/pt/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

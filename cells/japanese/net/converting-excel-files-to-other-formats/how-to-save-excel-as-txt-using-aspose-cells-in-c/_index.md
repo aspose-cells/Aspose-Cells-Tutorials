@@ -204,6 +204,6 @@ A: `txtOptions.ExportFormattedValues = true` を使用します。これによ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Create New Workbook and Export Excel to TXT with Precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [Create new workbook – Export Excel to TXT with Full Precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/ja/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Create New Workbook and Export Excel to TXT with Precision](/cells/ja/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [Create new workbook – Export Excel to TXT with Full Precision](/cells/ja/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

@@ -296,6 +296,6 @@ Smart Markers تحترم تنسيق الخلية. إذا قمت بتنسيق خ�
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [ملء Excel ببيانات متداخلة باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [ملء Excel ببيانات متداخلة باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/ar/java/formatting/aspose-cells-java-excel-automation-guide/)

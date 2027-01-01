@@ -230,6 +230,6 @@ Denemeler yapın—dönem dizesini değiştirin, kenar durumlarını test edin v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, projelerinizde ek API özelliklerini ustalaşmanız ve alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Kullanarak .NET'te Tarih Doğrulamasını Nasıl Uygularsınız: Kapsamlı Bir Kılavuz](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Aspose.Cells .NET ile Excel Tarih Sistemini 1904'e Değiştirme](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel Yorumlarını Uygulama ve Biçimlendirme: Adım Adım Kılavuz](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Aspose.Cells Kullanarak .NET'te Tarih Doğrulamasını Nasıl Uygularsınız: Kapsamlı Bir Kılavuz](/cells/tr/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Aspose.Cells .NET ile Excel Tarih Sistemini 1904'e Değiştirme](/cells/tr/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Yorumlarını Uygulama ve Biçimlendirme: Adım Adım Kılavuz](/cells/tr/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

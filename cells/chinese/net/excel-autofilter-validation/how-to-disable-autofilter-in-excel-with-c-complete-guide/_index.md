@@ -221,6 +221,6 @@ foreach (var tbl in worksheet.Tables)
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 C# 从 Excel 表中移除自动筛选](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [如何在 C# Excel 自动化中使用 AutoFilter – 完整分步指南](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [如何使用 C# 从 Excel 表中移除自动筛选](/cells/zh/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/zh/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [如何在 C# Excel 自动化中使用 AutoFilter – 完整分步指南](/cells/zh/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

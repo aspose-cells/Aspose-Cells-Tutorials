@@ -226,6 +226,6 @@ Unendo tutto, ecco il programma completo che puoi inserire in un’app console e
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/it/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/it/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/it/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

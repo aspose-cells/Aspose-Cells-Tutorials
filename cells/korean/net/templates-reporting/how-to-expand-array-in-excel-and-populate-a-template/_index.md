@@ -187,6 +187,6 @@ Workbook saved successfully.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#에서 배열을 사용해 템플릿 채우기: Excel로 데이터 내보내기](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [C#로 Excel에서 배열 만들기 – 단계별 가이드](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Excel에서 배열 함수를 사용한 데이터 처리](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [C#에서 배열을 사용해 템플릿 채우기: Excel로 데이터 내보내기](/cells/ko/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [C#로 Excel에서 배열 만들기 – 단계별 가이드](/cells/ko/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Excel에서 배열 함수를 사용한 데이터 처리](/cells/ko/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

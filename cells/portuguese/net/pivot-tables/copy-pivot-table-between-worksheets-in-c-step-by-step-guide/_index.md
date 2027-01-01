@@ -163,6 +163,6 @@ Feliz codificação!
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/pt/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/pt/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

@@ -315,6 +315,6 @@ public class ExcelExportDemo {
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel feltételes formázás automatizálása Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Hogyan valósítsd meg az egyéni betűkészlet beállításokat Aspose.Cells Java-ban az Excel formázáshoz](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Betűméret beállítása Excelben Aspose.Cells Java használatával – Átfogó útmutató](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Excel feltételes formázás automatizálása Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Hogyan valósítsd meg az egyéni betűkészlet beállításokat Aspose.Cells Java-ban az Excel formázáshoz](/cells/hu/java/formatting/aspose-cells-java-custom-fonts/)
+- [Betűméret beállítása Excelben Aspose.Cells Java használatával – Átfogó útmutató](/cells/hu/java/formatting/aspose-cells-java-set-font-size-excel/)

@@ -239,6 +239,6 @@ Siéntete libre de adaptar el código a tus propias fuentes de datos—ya sea un
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)

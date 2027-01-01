@@ -247,6 +247,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells 在 .NET 中高效加载 Excel 文件](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [如何使用 Aspose.Cells for Java 在不带图表的情况下加载 Excel 文件：完整指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [如何使用 Aspose.Cells for .NET 加载和修改 Excel 文件：完整指南](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells 在 .NET 中高效加载 Excel 文件](/cells/zh/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [如何使用 Aspose.Cells for Java 在不带图表的情况下加载 Excel 文件：完整指南](/cells/zh/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 加载和修改 Excel 文件：完整指南](/cells/zh/net/workbook-operations/load-modify-excel-aspose-cells-net/)

@@ -238,6 +238,6 @@ Bon codage, et que vos feuilles de calcul conservent toujours exactement l’app
 
 ## Tutoriels associés
 
-- [Convertir Excel en HTML en Java avec Aspose.Cells : guide étape par étape](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Exporter Excel en HTML avec Aspose.Cells Java : guide étape par étape](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Convertir Excel en HTML avec infobulles en utilisant Aspose.Cells Java : guide complet](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convertir Excel en HTML en Java avec Aspose.Cells : guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Exporter Excel en HTML avec Aspose.Cells Java : guide étape par étape](/cells/fr/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Convertir Excel en HTML avec infobulles en utilisant Aspose.Cells Java : guide complet](/cells/fr/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

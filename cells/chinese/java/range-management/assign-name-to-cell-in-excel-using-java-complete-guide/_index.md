@@ -209,6 +209,6 @@ public class NamedCellDemo {
 
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/zh/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/zh/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/zh/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

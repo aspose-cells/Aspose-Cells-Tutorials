@@ -202,6 +202,6 @@ table.getDefaultStyle().setHorizontalAlignment(TextAlignmentType.LEFT);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java&#58; دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [استيراد JSON إلى Excel بسهولة باستخدام Aspose.Cells for .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java&#58; دليل شامل](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/ar/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [استيراد JSON إلى Excel بسهولة باستخدام Aspose.Cells for .NET](/cells/ar/net/import-export/import-json-excel-aspose-cells-net/)

@@ -265,6 +265,6 @@ Ahora tienes un ejemplo completo y listo para producción que **elimina filas de
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar archivo Excel C# – Cómo eliminar filas y quitar filas específicas](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Cargar archivo Excel C# – Cómo eliminar filas y quitar filas específicas](/cells/es/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/es/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

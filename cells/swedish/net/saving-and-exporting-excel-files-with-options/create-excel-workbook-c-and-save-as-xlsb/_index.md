@@ -213,6 +213,6 @@ Känn dig fri att experimentera med olika egenskapsnamn, flera kalkylblad eller 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel-arbetsbok C# – Lägg till anpassad egenskap & spara XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Skapa Excel-arbetsbok – Lägg till anpassade egenskaper och spara som XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Hur man skapar Excel-arbetsbok C# med anpassad formatering och sparar som XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Skapa Excel-arbetsbok C# – Lägg till anpassad egenskap & spara XLSB](/cells/sv/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Skapa Excel-arbetsbok – Lägg till anpassade egenskaper och spara som XLSB](/cells/sv/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Hur man skapar Excel-arbetsbok C# med anpassad formatering och sparar som XLSX](/cells/sv/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

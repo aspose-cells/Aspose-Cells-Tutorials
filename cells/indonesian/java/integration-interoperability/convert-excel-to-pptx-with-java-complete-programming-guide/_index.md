@@ -216,6 +216,6 @@ Ada trik lain yang ingin Anda bagikan? Tinggalkan komentar, atau coba kode terse
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Diagram Excel ke SVG Menggunakan Aspose.Cells di Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Cara Membuat dan Mengonfigurasi Kotak Teks di Excel Menggunakan Aspose.Cells Java untuk Presentasi Data yang Lebih Baik](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cara Mengonversi Diagram Excel ke SVG Menggunakan Aspose.Cells di Java](/cells/id/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Cara Membuat dan Mengonfigurasi Kotak Teks di Excel Menggunakan Aspose.Cells Java untuk Presentasi Data yang Lebih Baik](/cells/id/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

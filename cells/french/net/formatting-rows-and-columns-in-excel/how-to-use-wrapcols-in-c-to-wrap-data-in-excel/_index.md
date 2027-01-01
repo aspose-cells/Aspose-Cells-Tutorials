@@ -194,5 +194,5 @@ N’hésitez pas à expérimenter avec différentes plages sources, différents 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser WRAPCOLS en C# pour les tableaux Excel et l’enregistrement du classeur](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Comment créer un classeur Excel et diviser les données avec WRAPCOLS en C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Comment utiliser WRAPCOLS en C# pour les tableaux Excel et l’enregistrement du classeur](/cells/fr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Comment créer un classeur Excel et diviser les données avec WRAPCOLS en C#](/cells/fr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

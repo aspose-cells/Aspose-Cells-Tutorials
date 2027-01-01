@@ -172,6 +172,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/ar/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/ar/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

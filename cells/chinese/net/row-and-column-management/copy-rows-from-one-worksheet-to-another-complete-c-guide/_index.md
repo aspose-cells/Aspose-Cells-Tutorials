@@ -215,6 +215,6 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 复制 Excel 行：C# 指南](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [如何使用 Aspose.Cells for .NET 导出可见的 Excel 行：分步指南](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 复制 Excel 行：C# 指南](/cells/zh/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿](/cells/zh/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [如何使用 Aspose.Cells for .NET 导出可见的 Excel 行：分步指南](/cells/zh/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

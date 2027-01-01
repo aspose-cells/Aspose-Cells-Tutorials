@@ -212,6 +212,6 @@ Feel free to experiment with the alternative approaches shown in the edge‑case
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [hide filter arrows excel with C# – Complete Guide](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [hide filter arrows excel with C# – Complete Guide](/cells/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

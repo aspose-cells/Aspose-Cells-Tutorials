@@ -300,6 +300,6 @@ Smart Markers はセルの書式設定を尊重します。テンプレートで
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコードサンプルが含まれています。
 
-- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ja/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/ja/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/ja/java/formatting/aspose-cells-java-excel-automation-guide/)

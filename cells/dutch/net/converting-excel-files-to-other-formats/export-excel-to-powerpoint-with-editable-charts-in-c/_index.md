@@ -226,4 +226,4 @@ Voel u vrij om te experimenteren met verschillende grafiektype­n, gegevenslabel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [Hoe Excel naar PowerPoint te converteren met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hoe Excel naar PowerPoint te converteren met Aspose.Cells voor .NET: Een volledige gids](/cells/nl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

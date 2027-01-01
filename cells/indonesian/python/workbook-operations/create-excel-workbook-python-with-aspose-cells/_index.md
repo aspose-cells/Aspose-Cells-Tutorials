@@ -196,6 +196,6 @@ Ada pertanyaan atau variasi keren yang Anda coba? Bagikan di komentar; saya sena
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel dengan Diagram Menggunakan Aspose.Cells .NET | Panduan Langkah-demi-Langkah](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Buat Workbook Excel dengan Diagram Pai Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Buat Workbook Excel dengan Diagram Menggunakan Aspose.Cells .NET | Panduan Langkah-demi-Langkah](/cells/id/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Buat Workbook Excel dengan Diagram Pai Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/id/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/id/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

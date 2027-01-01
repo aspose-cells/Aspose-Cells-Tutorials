@@ -207,6 +207,6 @@ Cobalah dengan jumlah kolom yang berbeda, rentang dinamis, atau konversi opsiona
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to use wrapcols to convert a list into multiple columns in Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [How to use wrapcols to convert a list into multiple columns in Java](/cells/id/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/id/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/id/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

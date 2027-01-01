@@ -294,6 +294,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Применение цветов и фонов в Excel с помощью Aspose.Cells для .NET](/cells/english/net/formatting/colors-and-background/)
-- [Автоматизация цветов темы Excel с использованием Aspose.Cells .NET для эффективного форматирования](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/ru/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Применение цветов и фонов в Excel с помощью Aspose.Cells для .NET](/cells/ru/net/formatting/colors-and-background/)
+- [Автоматизация цветов темы Excel с использованием Aspose.Cells .NET для эффективного форматирования](/cells/ru/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

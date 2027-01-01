@@ -206,6 +206,6 @@ Successfully converted 'C:\YourFolder\varSelector.xlsx' to XPS at 'C:\YourFolder
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/ar/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/ar/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/ar/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

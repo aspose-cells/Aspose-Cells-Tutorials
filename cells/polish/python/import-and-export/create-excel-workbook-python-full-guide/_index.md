@@ -206,6 +206,6 @@ Masz inny pomysł na konwersję? zostaw komentarz i odkryjmy to razem. Szczęśl
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

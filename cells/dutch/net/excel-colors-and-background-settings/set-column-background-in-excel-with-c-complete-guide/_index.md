@@ -265,6 +265,6 @@ Voel je vrij om de kleuren aan te passen, de stijl‑array uit te breiden, of je
 
 ## Gerelateerde tutorials
 
-- [Hoe stel je de kolombreedte in Excel in pixels in met Aspose.Cells .NET | Gids voor ontwikkelaars](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Hoe stel je kolombreedte in Excel in met Aspose.Cells voor .NET - Een complete gids](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Stel kolombreedtes in Excel in pixels in met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Hoe stel je de kolombreedte in Excel in pixels in met Aspose.Cells .NET | Gids voor ontwikkelaars](/cells/nl/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Hoe stel je kolombreedte in Excel in met Aspose.Cells voor .NET - Een complete gids](/cells/nl/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Stel kolombreedtes in Excel in pixels in met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/nl/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

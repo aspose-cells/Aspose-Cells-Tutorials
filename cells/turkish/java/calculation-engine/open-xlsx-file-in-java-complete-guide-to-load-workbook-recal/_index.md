@@ -234,6 +234,6 @@ Bunları deneyin, ve yakında bir profesyonel gibi Excel‑ağır iş akışlar�
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.Cells ile Excel Dosyası Manipülasyonu Ustalığı | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Aspose.Cells Kullanarak Java’da Excel Dosyası İşlemlerinde Ustalık](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Aspose.Cells ile Java’da Excel XLSB Dosya Yönetimi: DB Bağlantılarını Yükleme ve Değiştirme](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Java için Aspose.Cells ile Excel Dosyası Manipülasyonu Ustalığı | Çalışma Kitabı İşlemleri Kılavuzu](/cells/tr/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Aspose.Cells Kullanarak Java’da Excel Dosyası İşlemlerinde Ustalık](/cells/tr/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Aspose.Cells ile Java’da Excel XLSB Dosya Yönetimi: DB Bağlantılarını Yükleme ve Değiştirme](/cells/tr/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

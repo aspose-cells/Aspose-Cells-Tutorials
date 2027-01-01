@@ -270,6 +270,6 @@ Od tego momentu możesz badać bardziej zaawansowane scenariusze: łączenie wie
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/pl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/pl/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/pl/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

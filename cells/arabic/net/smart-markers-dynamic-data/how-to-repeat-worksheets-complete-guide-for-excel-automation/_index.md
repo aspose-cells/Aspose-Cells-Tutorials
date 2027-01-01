@@ -239,6 +239,6 @@ namespace ExcelWorksheetRepeater
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [كيفية دمج أوراق العمل في Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/ar/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [كيفية دمج أوراق العمل في Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/ar/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

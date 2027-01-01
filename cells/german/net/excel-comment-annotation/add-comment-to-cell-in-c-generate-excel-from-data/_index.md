@@ -174,6 +174,6 @@ Viel Spaß beim Coden, und möge Ihr Excel‑Export immer so ordentlich sein wie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsblatt zu vorhandener Arbeitsmappe hinzufügen C#‑Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel-Arbeitsmappe erstellen und als PDF speichern in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel-Arbeitsblatt zu vorhandener Arbeitsmappe hinzufügen C#‑Tutorial](/cells/de/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel-Arbeitsmappe erstellen und als PDF speichern in ASP.NET mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

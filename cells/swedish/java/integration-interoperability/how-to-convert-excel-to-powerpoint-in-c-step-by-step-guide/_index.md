@@ -206,6 +206,6 @@ Om du fann den här handledningen hjälpsam, överväg att ge ett stjärnmärke 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hur man omsluter celler och konverterar Excel till PowerPoint i C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
-- [Hur man konverterar Excel‑filer till MHTML med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/sv/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hur man omsluter celler och konverterar Excel till PowerPoint i C#](/cells/sv/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
+- [Hur man konverterar Excel‑filer till MHTML med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)

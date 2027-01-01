@@ -228,6 +228,6 @@ Probieren Sie verschiedene Tabellennamen, Workbook‑Strukturen und Fehlerbehand
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Meistern Sie die Verwaltung von Excel‑Abfrage‑Tabellen mit Aspose.Cells in Java: Ein umfassender Leitfaden](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [Wie Sie die Datenquelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisieren: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Meistern Sie die Verwaltung von Excel‑Abfrage‑Tabellen mit Aspose.Cells in Java: Ein umfassender Leitfaden](/cells/de/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Wie Sie die Datenquelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisieren: Ein umfassender Leitfaden](/cells/de/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel‑Abfrage‑Tabellenverwaltung Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

@@ -222,6 +222,6 @@ Känn dig fri att experimentera med ytterligare tabeller, villkorlig logik eller
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man tar bort autofilter från Excel‑tabeller med C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Hur man använder AutoFilter i C# Excel‑automatisering – Fullständig steg‑för‑steg‑guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [Hur man tar bort autofilter från Excel‑tabeller med C#](/cells/sv/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/sv/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Hur man använder AutoFilter i C# Excel‑automatisering – Fullständig steg‑för‑steg‑guide](/cells/sv/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

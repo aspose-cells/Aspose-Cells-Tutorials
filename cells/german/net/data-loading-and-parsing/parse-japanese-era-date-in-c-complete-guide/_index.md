@@ -230,6 +230,6 @@ Fühlen Sie sich frei zu experimentieren – tauschen Sie den Ära‑String aus,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Datumsvalidierung in .NET mit Aspose.Cells implementiert: Ein umfassender Leitfaden](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Excel‑Datumsystem auf 1904 mit Aspose.Cells .NET ändern](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Wie man Excel‑Kommentare mit Aspose.Cells für .NET implementiert und formatiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Wie man Datumsvalidierung in .NET mit Aspose.Cells implementiert: Ein umfassender Leitfaden](/cells/de/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel‑Datumsystem auf 1904 mit Aspose.Cells .NET ändern](/cells/de/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Wie man Excel‑Kommentare mit Aspose.Cells für .NET implementiert und formatiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

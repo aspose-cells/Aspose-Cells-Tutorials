@@ -227,6 +227,6 @@ Viel Spaß beim Programmieren und fühlen Sie sich frei, mit verschiedenen Berei
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel-Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Meisterung von Zeilen‑ und Spalten‑Styling in Excel mit Aspose.Cells .NET&#58; Ein umfassender Leitfaden für Entwickler](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Excel‑Arbeitsmappe mit Kreisdiagramm erstellen mit Aspose.Cells .NET – Umfassender Leitfaden](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel-Datei speichern](/cells/de/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Meisterung von Zeilen‑ und Spalten‑Styling in Excel mit Aspose.Cells .NET&#58; Ein umfassender Leitfaden für Entwickler](/cells/de/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Excel‑Arbeitsmappe mit Kreisdiagramm erstellen mit Aspose.Cells .NET – Umfassender Leitfaden](/cells/de/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

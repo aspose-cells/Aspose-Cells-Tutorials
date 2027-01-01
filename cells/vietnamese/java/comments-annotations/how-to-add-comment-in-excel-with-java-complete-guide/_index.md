@@ -230,6 +230,6 @@ Có câu hỏi hoặc một trường hợp sử dụng thú vị muốn chia s�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Hình Ảnh vào Bình Luận Excel với Aspose.Cells cho Java: Hướng Dẫn Đầy Đủ](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Cách Thêm Dòng Chữ Ký vào Hình Ảnh trong Excel Sử Dụng Java và Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Cách Thêm Văn Bản Định Dạng HTML trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Đầy Đủ](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Thêm Hình Ảnh vào Bình Luận Excel với Aspose.Cells cho Java: Hướng Dẫn Đầy Đủ](/cells/vi/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Cách Thêm Dòng Chữ Ký vào Hình Ảnh trong Excel Sử Dụng Java và Aspose.Cells](/cells/vi/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Cách Thêm Văn Bản Định Dạng HTML trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Đầy Đủ](/cells/vi/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

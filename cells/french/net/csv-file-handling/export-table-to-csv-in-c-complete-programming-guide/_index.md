@@ -288,6 +288,6 @@ Des questions sur les cas limites comme les données multilingues ou les caract�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Charger CSV et exporter vers JSON avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Charger CSV et exporter vers JSON avec Aspose.Cells pour .NET : Guide complet](/cells/fr/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Exporter Excel CSV lignes vides Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Exporter Excel CSV lignes vides Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

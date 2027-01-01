@@ -192,6 +192,6 @@ Miłego kodowania i śmiało dostosowuj przykład do własnych potoków danych!
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportuj Excel do CSV z pustymi wierszami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Eksportuj Excel do CSV z pustymi wierszami przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Eksport Excel Csv Puste Wiersze Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Jak wyeksportować niestandardowe właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Jak wyeksportować niestandardowe właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

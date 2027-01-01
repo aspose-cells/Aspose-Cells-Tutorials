@@ -261,6 +261,6 @@ N’hésitez pas à expérimenter avec le code, à adapter les options d’enreg
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment convertir Excel en PDF avec Java en utilisant Aspose.Cells : guide pas à pas](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convertir Excel au format XPS avec Aspose.Cells for Java : guide pas à pas](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Convertir Excel en HTML avec Aspose.Cells Java : guide pas à pas](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Comment convertir Excel en PDF avec Java en utilisant Aspose.Cells : guide pas à pas](/cells/fr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convertir Excel au format XPS avec Aspose.Cells for Java : guide pas à pas](/cells/fr/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Convertir Excel en HTML avec Aspose.Cells Java : guide pas à pas](/cells/fr/java/workbook-operations/excel-to-html-aspose-cells-java/)

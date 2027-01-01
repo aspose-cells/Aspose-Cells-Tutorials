@@ -182,6 +182,6 @@ Happy coding!
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式：
 
-- [使用 Aspose.Cells for Java 创建工作簿并设置自定义纸张大小](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [使用 Aspose.Cells for Java 创建工作簿并设置自定义纸张大小](/cells/zh/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/zh/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -145,6 +145,6 @@ A continuación, podrías explorar temas relacionados como **cómo ocultar el au
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Eliminar el autofiltro de Excel con Java – Guía completa](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [Cómo limpiar AutoFilter en Excel usando Java – Guía completa](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [Cómo desactivar AutoFilter en Excel con Java – Guía completa](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Eliminar el autofiltro de Excel con Java – Guía completa](/cells/es/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [Cómo limpiar AutoFilter en Excel usando Java – Guía completa](/cells/es/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [Cómo desactivar AutoFilter en Excel con Java – Guía completa](/cells/es/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

@@ -197,6 +197,6 @@ Anda kini memiliki cara yang dapat diandalkan dan programatik untuk **melindungi
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [cara menghapus baris di Excel dengan C# – lindungi header tabel](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Cara Mengunci Sel dan Melindungi Lembar di Excel menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/id/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [cara menghapus baris di Excel dengan C# – lindungi header tabel](/cells/id/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [Cara Mengunci Sel dan Melindungi Lembar di Excel menggunakan Aspose.Cells untuk .NET](/cells/id/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

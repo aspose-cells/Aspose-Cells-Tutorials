@@ -233,6 +233,6 @@ Von hier aus können Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappe in C# erstellen – Kommentar hinzufügen & als XLSX speichern](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel-Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel-Arbeitsmappe erstellen – Spalten umbrechen und als XLSX speichern](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Excel-Arbeitsmappe in C# erstellen – Kommentar hinzufügen & als XLSX speichern](/cells/de/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel-Datei speichern](/cells/de/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel-Arbeitsmappe erstellen – Spalten umbrechen und als XLSX speichern](/cells/de/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

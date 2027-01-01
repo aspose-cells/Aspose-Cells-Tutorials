@@ -214,6 +214,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Mistrzowskie formuły zewnętrznych odnośników w Excelu przy użyciu Aspose.Cells dla Javy](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Mistrzowskie dynamiczne arkusze Excel w Javie z Aspose.Cells&#58; Kompletny przewodnik](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Mistrzowskie dynamiczne raporty Excel przy użyciu Aspose.Cells Java&#58; Nazwane zakresy i złożone formuły](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Mistrzowskie formuły zewnętrznych odnośników w Excelu przy użyciu Aspose.Cells dla Javy](/cells/pl/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Mistrzowskie dynamiczne arkusze Excel w Javie z Aspose.Cells&#58; Kompletny przewodnik](/cells/pl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Mistrzowskie dynamiczne raporty Excel przy użyciu Aspose.Cells Java&#58; Nazwane zakresy i złożone formuły](/cells/pl/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

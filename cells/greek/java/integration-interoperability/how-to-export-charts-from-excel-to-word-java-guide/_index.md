@@ -203,6 +203,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Εξαγωγή Διαγραμμάτων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [Πώς να Εξάγετε Ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/el/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Εξαγωγή Διαγραμμάτων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/el/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Πώς να Εξάγετε Ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -254,6 +254,6 @@ Selamat coding, dan silakan bereksperimen dengan rentang yang lebih besar, beber
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Menyalin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/id/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Menyalin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

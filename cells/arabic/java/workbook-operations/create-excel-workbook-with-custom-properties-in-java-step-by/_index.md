@@ -231,6 +231,6 @@ Loaded Author: Alice
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells for Java](/cells/ar/java/advanced-excel-charts/data-labeling/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/ar/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

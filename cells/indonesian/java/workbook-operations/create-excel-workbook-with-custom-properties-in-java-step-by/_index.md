@@ -237,6 +237,6 @@ Silakan bereksperimen dengan nama properti yang berbeda, beberapa lembar kerja, 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/id/java/advanced-excel-charts/data-labeling/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/id/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

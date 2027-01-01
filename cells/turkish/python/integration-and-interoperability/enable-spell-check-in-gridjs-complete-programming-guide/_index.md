@@ -283,6 +283,6 @@ Herhangi bir sorunla karşılaştıysanız ya da işlevselliği genişletmek iç
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak konuları içerir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar.
 
-- [Excel Dosyalarında Dil Ayarlama (Aspose.Cells .NET) Çok Dilli Destek İçin](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Excel’de Çalışma Sayfası Parola Korumasını Kontrol Etme (Aspose.Cells for .NET)](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Excel Dosyalarında VBA Proje Kilitlerini Kontrol Etme (Aspose.Cells for .NET)](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Excel Dosyalarında Dil Ayarlama (Aspose.Cells .NET) Çok Dilli Destek İçin](/cells/tr/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Excel’de Çalışma Sayfası Parola Korumasını Kontrol Etme (Aspose.Cells for .NET)](/cells/tr/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Excel Dosyalarında VBA Proje Kilitlerini Kontrol Etme (Aspose.Cells for .NET)](/cells/tr/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

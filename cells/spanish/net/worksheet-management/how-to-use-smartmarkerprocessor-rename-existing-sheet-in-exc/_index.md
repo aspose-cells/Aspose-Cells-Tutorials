@@ -284,6 +284,6 @@ Siéntete libre de experimentar—tal vez crees una hoja “Report_2024_Q1” qu
 
 ## ¿Qué deberías aprender a continuación?
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/es/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/es/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/es/net/data-analysis/excel-grouping-aspose-cells-net/)

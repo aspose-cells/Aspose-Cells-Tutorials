@@ -249,6 +249,6 @@ Give it a spin, tweak the formulas, and watch how quickly you can automate Excel
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [บันทึกไฟล์ Excel ด้วย Java ด้วย Aspose.Cells – การทำงานอัตโนมัติของ Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/th/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [บันทึกไฟล์ Excel ด้วย Java ด้วย Aspose.Cells – การทำงานอัตโนมัติของ Workbook](/cells/th/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

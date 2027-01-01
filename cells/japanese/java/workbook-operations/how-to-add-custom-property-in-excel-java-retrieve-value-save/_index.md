@@ -214,6 +214,6 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API のさらなる機能習得や代替実装方法の検討に役立ちます。
 
-- [Excel ワークブック カスタム プロパティ管理（Aspose.Cells .NET）](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Aspose.Cells for Java でカスタム Excel プロパティを PDF にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Aspose.Cells for .NET で Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel ワークブック カスタム プロパティ管理（Aspose.Cells .NET）](/cells/ja/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Aspose.Cells for Java でカスタム Excel プロパティを PDF にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells for .NET で Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/ja/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

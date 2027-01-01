@@ -246,6 +246,6 @@ Ezután nézd meg a kapcsolódó témákat, például **cellák értékének fri
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket és lépésről‑lépésre magyarázatokat, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/hu/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/hu/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/hu/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

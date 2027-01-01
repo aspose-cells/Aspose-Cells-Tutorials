@@ -265,6 +265,6 @@ Következő lépések? Próbáld meg kombinálni ezeket a technikákat feltétel
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hatékony sorkezelés Excelben az Aspose.Cells for Java‑val: Sorok beszúrása és törlése](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Hogyan távolítsunk el üres sorokat Excel fájlokból az Aspose.Cells for Java használatával](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató és tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hatékony sorkezelés Excelben az Aspose.Cells for Java‑val: Sorok beszúrása és törlése](/cells/hu/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Hogyan távolítsunk el üres sorokat Excel fájlokból az Aspose.Cells for Java használatával](/cells/hu/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató és tutorial](/cells/hu/java/worksheet-management/delete-row-excel-aspose-cells-java/)

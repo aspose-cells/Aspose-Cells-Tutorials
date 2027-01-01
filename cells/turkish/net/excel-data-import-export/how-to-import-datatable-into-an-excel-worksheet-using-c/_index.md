@@ -233,6 +233,6 @@ Raporlama iş akışınızı otomatikleştirmeye hazır mısınız? Örnek `Data
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Excel'e Dizi İçe Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'e XML Verisi İçe Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Aspose.Cells for .NET ile Excel'e HTML Biçimli DataTable'lar İçe Aktarma](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
+- [Aspose.Cells for .NET ile Excel'e Dizi İçe Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'e XML Verisi İçe Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET ile Excel'e HTML Biçimli DataTable'lar İçe Aktarma](/cells/tr/net/import-export/aspose-cells-net-data-table-import-html-formatting/)

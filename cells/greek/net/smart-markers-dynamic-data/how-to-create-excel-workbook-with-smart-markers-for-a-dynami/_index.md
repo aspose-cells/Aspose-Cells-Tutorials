@@ -209,6 +209,6 @@ namespace ExcelSmartMarkerDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Create Excel workbook programmatically using Smart Markers](/cells/el/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/el/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/el/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

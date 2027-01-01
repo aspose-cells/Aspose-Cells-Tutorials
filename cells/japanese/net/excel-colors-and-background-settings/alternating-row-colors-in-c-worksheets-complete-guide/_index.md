@@ -215,6 +215,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## 次に学ぶべきこと
 
-- [Worksheet の行高さを設定する (Aspose.Cells for .NET)](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Aspose.Cells for .NET を使用して Excel セル名を行・列インデックスに変換する](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Aspose.Cells .NET で Excel のワークシートタブ色を設定する – 包括的ガイド](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Worksheet の行高さを設定する (Aspose.Cells for .NET)](/cells/ja/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Aspose.Cells for .NET を使用して Excel セル名を行・列インデックスに変換する](/cells/ja/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Aspose.Cells .NET で Excel のワークシートタブ色を設定する – 包括的ガイド](/cells/ja/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

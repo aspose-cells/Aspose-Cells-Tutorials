@@ -209,6 +209,6 @@ Smart Marker 引擎支持 Aspose.Cells 能读取的所有格式，包括 `.xlsx`
 
 ## 相关教程
 
-- [使用 Aspose.Cells for Java 为 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 为 Excel 批注添加图片：完整指南](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 批注添加图片](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 批注添加图片](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

@@ -241,6 +241,6 @@ Sama
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menghasilkan nama lembar dinamis di Excel dengan Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Cara membuat Excel dari templat dan menghasilkan lembar berulang](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Cara Menghasilkan Laporan dengan Excel Smart Markers – Panduan Java Lengkap](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Cara menghasilkan nama lembar dinamis di Excel dengan Java](/cells/id/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Cara membuat Excel dari templat dan menghasilkan lembar berulang](/cells/id/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Cara Menghasilkan Laporan dengan Excel Smart Markers – Panduan Java Lengkap](/cells/id/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

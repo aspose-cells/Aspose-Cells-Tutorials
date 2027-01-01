@@ -186,6 +186,6 @@ Feliz codificação!
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/pt/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/pt/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)

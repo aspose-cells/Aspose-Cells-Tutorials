@@ -189,6 +189,6 @@ Siéntete libre de experimentar con diferentes rangos, configuraciones de DPI o 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/es/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/es/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/es/net/headers-footers/set-print-area-excel-aspose-cells-net/)

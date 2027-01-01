@@ -209,6 +209,6 @@ Hemos cubierto **cómo exportar gráficos** de un libro de trabajo Excel a un do
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar gráficos de Excel como SVG usando Aspose.Cells Java para Gráficos Vectoriales Escalables](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Exportar gráficos de Excel a PDF usando Aspose.Cells para Java: Guía de tamaños de página personalizados](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [Cómo exportar una hoja de cálculo Excel a PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cómo exportar gráficos de Excel como SVG usando Aspose.Cells Java para Gráficos Vectoriales Escalables](/cells/es/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Exportar gráficos de Excel a PDF usando Aspose.Cells para Java: Guía de tamaños de página personalizados](/cells/es/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Cómo exportar una hoja de cálculo Excel a PNG usando Aspose.Cells Java](/cells/es/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

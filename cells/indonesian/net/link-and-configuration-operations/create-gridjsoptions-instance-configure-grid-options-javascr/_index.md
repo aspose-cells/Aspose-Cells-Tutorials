@@ -249,6 +249,6 @@ Punya kasus penggunaan yang belum pasti? Tinggalkan komentar, dan kami akan menj
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah‑per‑Langkah](/cells/id/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -213,6 +213,6 @@ Feel free to adapt the code for your own data‑export scenarios, and happy codi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 생성 및 저장](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 생성 및 저장](/cells/ko/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

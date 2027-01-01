@@ -186,6 +186,6 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/ar/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/ar/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/ar/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

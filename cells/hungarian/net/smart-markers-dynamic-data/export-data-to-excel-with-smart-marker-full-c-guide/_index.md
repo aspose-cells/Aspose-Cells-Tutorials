@@ -202,6 +202,6 @@ Boldog kódolást, és legyenek a táblázataid mindig hibamentesek!
 
 ## Mit tanulj meg legközelebb?
 
-- [Hogyan exportálj Excel adatot HTML5‑re Aspose.Cells Java‑val](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [XML adat exportálása Excelből Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Hogyan olvass ki adatot Excel cellákból Aspose.Cells Java‑val: Átfogó útmutató](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Hogyan exportálj Excel adatot HTML5‑re Aspose.Cells Java‑val](/cells/hu/java/import-export/aspose-cells-java-export-excel-html5/)
+- [XML adat exportálása Excelből Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/hu/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Hogyan olvass ki adatot Excel cellákból Aspose.Cells Java‑val: Átfogó útmutató](/cells/hu/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

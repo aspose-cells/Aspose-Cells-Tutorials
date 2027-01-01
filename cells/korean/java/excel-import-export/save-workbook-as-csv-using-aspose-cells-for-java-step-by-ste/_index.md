@@ -225,6 +225,6 @@ ID,NAME,DATE,AMOUNT
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells in Java를 사용하여 Excel 파일을 트림하고 CSV로 저장하기](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장하기](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells in Java를 사용하여 Excel 파일을 트림하고 CSV로 저장하기](/cells/ko/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장하기](/cells/ko/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

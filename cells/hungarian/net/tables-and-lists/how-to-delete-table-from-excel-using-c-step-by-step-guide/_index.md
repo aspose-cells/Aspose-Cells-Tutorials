@@ -218,6 +218,6 @@ Nyugodtan kísérletezz több táblázattal, különböző munkalapokkal vagy al
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Excel fájl olvasása C# – Hogyan töltsünk be Excel munkafüzetet C#‑ban hatékonyan](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Hogyan töröljünk sorokat egy Excel táblázatból és változtassuk meg a nevét C#‑ban](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Hogyan nevezzen át egy táblázatot Excelben C#‑val – Lépésről‑lépésre útmutató](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Excel fájl olvasása C# – Hogyan töltsünk be Excel munkafüzetet C#‑ban hatékonyan](/cells/hu/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Hogyan töröljünk sorokat egy Excel táblázatból és változtassuk meg a nevét C#‑ban](/cells/hu/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Hogyan nevezzen át egy táblázatot Excelben C#‑val – Lépésről‑lépésre útmutató](/cells/hu/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

@@ -227,6 +227,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Create Excel Workbook Python – Full Guide](/cells/sv/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/sv/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/sv/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

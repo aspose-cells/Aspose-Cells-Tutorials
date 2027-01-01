@@ -154,6 +154,6 @@ Prêt à explorer davantage ? Essayez d'ajouter des en‑têtes/pieds de page,
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer un classeur au format PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Comment définir les options PDF en C# – Export Excel to PDF avec contrôle total](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Enregistrer un classeur au format PDF en C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer un classeur au format PDF](/cells/fr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Comment définir les options PDF en C# – Export Excel to PDF avec contrôle total](/cells/fr/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Enregistrer un classeur au format PDF en C# – Export Excel to PDF/A‑3b](/cells/fr/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

@@ -179,6 +179,6 @@ Happy coding, and may your worksheets always calculate exactly when you need the
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/nl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/nl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/nl/net/range-management/excel-union-range-aspose-cells-net/)

@@ -216,6 +216,6 @@ Máte další otázky ohledně převodu Excel souborů, vkládání obrázků ne
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod Excel grafu na obrázek pomocí Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [Jak vytvořit Excel graf s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Převod Excel koláčového grafu na obrázek pomocí Aspose.Cells .NET: krok za krokem](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Převod Excel grafu na obrázek pomocí Aspose.Cells .NET](/cells/cs/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [Jak vytvořit Excel graf s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/cs/java/advanced-excel-charts/trendline-analysis/)
+- [Převod Excel koláčového grafu na obrázek pomocí Aspose.Cells .NET: krok za krokem](/cells/cs/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

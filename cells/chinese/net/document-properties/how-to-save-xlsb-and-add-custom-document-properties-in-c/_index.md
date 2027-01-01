@@ -198,6 +198,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 访问 Excel 中的自定义文档属性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [如何使用 Aspose.Cells for .NET 访问 Excel 中的自定义文档属性](/cells/zh/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/zh/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/zh/java/tables-structured-references/aspose-cells-java-custom-content-types/)

@@ -214,6 +214,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat file excel c# – gaya sel dan atur format mata uang](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Cara Memformat Kolom Excel di C# – Panduan Lengkap](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Buat Workbook Excel C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Buat file excel c# – gaya sel dan atur format mata uang](/cells/id/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Cara Memformat Kolom Excel di C# – Panduan Lengkap](/cells/id/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Buat Workbook Excel C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/id/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

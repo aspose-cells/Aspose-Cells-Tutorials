@@ -173,5 +173,5 @@ Hãy thoải mái thử nghiệm với các phạm vi nguồn khác nhau, số c
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng hàm expand trong xử lý Excel bằng Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Cách sử dụng Expand trong Java – Hướng dẫn Excel đầy đủ](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Cách sử dụng hàm expand trong xử lý Excel bằng Java](/cells/vi/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Cách sử dụng Expand trong Java – Hướng dẫn Excel đầy đủ](/cells/vi/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

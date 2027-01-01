@@ -231,6 +231,6 @@ public class DuplicatePivotExample {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีสร้าง Pivot Tables ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [วิธีอัปเดตแหล่งข้อมูล Pivot Table ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [การจัดกลุ่ม Pivot Fields ใน Excel Workbooks ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
+- [วิธีสร้าง Pivot Tables ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [วิธีอัปเดตแหล่งข้อมูล Pivot Table ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [การจัดกลุ่ม Pivot Fields ใน Excel Workbooks ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)

@@ -231,6 +231,6 @@ Od tady můžete
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit C# – Přidat komentář a uložit jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Vytvořit Excel sešit – Zalamovat sloupce a uložit jako XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Vytvořit Excel sešit C# – Přidat komentář a uložit jako XLSX](/cells/cs/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor](/cells/cs/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Vytvořit Excel sešit – Zalamovat sloupce a uložit jako XLSX](/cells/cs/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

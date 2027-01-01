@@ -200,6 +200,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz, poekspery
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Dodaj własne właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Dodaj własne właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/pl/java/tables-structured-references/aspose-cells-java-custom-content-types/)

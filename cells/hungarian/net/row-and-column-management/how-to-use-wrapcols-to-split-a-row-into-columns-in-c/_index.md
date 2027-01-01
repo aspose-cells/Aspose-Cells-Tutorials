@@ -237,6 +237,6 @@ Nyugodtan kísérletezz különböző forrás tartományokkal és oszlopszámokk
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [hogyan használjuk a wrapcols-t C#‑ban – Teljes útmutató Excel WRAPROWS‑szel és képletek újraszámolásával](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Hogyan használjuk a WRAPCOLS‑t – Teljes útmutató C# Excel automatizáláshoz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-- [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Tömb átalakítása mátrixszá Excelben](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [hogyan használjuk a wrapcols-t C#‑ban – Teljes útmutató Excel WRAPROWS‑szel és képletek újraszámolásával](/cells/hu/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Hogyan használjuk a WRAPCOLS‑t – Teljes útmutató C# Excel automatizáláshoz](/cells/hu/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Tömb átalakítása mátrixszá Excelben](/cells/hu/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)

@@ -263,6 +263,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [كيفية حفظ دفتر عمل Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [كيفية حفظ XLSB مع خاصية مخصصة – دليل خطوة بخطوة C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [كيفية حفظ دفتر عمل Excel في Java باستخدام Aspose.Cells](/cells/ar/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [كيفية حفظ XLSB مع خاصية مخصصة – دليل خطوة بخطوة C#](/cells/ar/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

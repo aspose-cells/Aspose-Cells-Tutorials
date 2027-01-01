@@ -280,6 +280,6 @@ Miłego kodowania i niech Twoje pliki Excel zawsze pozostają uporządkowane!
 
 ## Co warto nauczyć się dalej?
 
-- [Jak scalać i zmieniać nazwy arkuszy Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak zmienić identyfikatory arkuszy Excel w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Jak scalać i zmieniać nazwy arkuszy Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak zmienić identyfikatory arkuszy Excel w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/pl/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/pl/net/data-analysis/excel-grouping-aspose-cells-net/)

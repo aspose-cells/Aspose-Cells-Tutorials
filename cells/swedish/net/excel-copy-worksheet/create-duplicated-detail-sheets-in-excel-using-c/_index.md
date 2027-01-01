@@ -249,6 +249,6 @@ Att öppna `DuplicatedDetailSheets.xlsx` bör visa exakt denna struktur.
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur du automatiskt namnger blad – Generera flera blad i C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Hur du skapar kalkylblad – Steg‑för‑steg‑guide för dynamisk Excel‑generering](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [Hur du genererar Excel‑rapport i C# – Fullständig guide med SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Hur du automatiskt namnger blad – Generera flera blad i C#](/cells/sv/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Hur du skapar kalkylblad – Steg‑för‑steg‑guide för dynamisk Excel‑generering](/cells/sv/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [Hur du genererar Excel‑rapport i C# – Fullständig guide med SmartMarker](/cells/sv/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

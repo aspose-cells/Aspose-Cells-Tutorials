@@ -232,6 +232,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
+- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/fr/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/fr/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/fr/java/import-export/)

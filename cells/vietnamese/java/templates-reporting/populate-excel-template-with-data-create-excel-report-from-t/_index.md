@@ -296,6 +296,6 @@ Hãy thử nghiệm, tinh chỉnh các marker, và xem quy trình báo cáo củ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/vi/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/vi/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/vi/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -255,6 +255,6 @@ public class ExcelAlternatingColorsExport {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية فرز بيانات Excel حسب لون العمود باستخدام Aspose.Cells Java: دليل كامل](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [إتقان حماية أعمدة Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [كيفية إدراج عمود في Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [كيفية فرز بيانات Excel حسب لون العمود باستخدام Aspose.Cells Java: دليل كامل](/cells/ar/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [إتقان حماية أعمدة Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [كيفية إدراج عمود في Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/ar/java/worksheet-management/aspose-cells-java-insert-column-excel/)

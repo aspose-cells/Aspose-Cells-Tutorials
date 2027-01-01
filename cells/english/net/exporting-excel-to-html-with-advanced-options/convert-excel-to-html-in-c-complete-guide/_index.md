@@ -241,6 +241,6 @@ Give it a try—swap out the input file, tweak the `HtmlSaveOptions`, and watch 
 
 ## Related Tutorials
 
-- [How to Convert Excel Files to HTML Using Aspose.Cells for .NET&#58; Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [How to Convert Excel Files to HTML Using Aspose.Cells for .NET&#58; Hiding Overlaid Content](/cells/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

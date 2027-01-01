@@ -223,6 +223,6 @@ Experimentieren Sie gern und teilen Sie uns mit, welche Sonderfälle Sie begegne
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man Excel‑Diagramme nach PDF exportiert mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Wie man Excel‑Diagramme nach SVG konvertiert mit Aspose.Cells für .NET (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Wie man Themen auf Excel‑Diagramme anwendet mit Aspose.Cells .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Wie man Excel‑Diagramme nach PDF exportiert mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Wie man Excel‑Diagramme nach SVG konvertiert mit Aspose.Cells für .NET (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Wie man Themen auf Excel‑Diagramme anwendet mit Aspose.Cells .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

@@ -220,6 +220,6 @@ Har du frågor om hur du hanterar specifika JSON‑strukturer eller justerar utd
 
 ## Relaterade handledningar
 
-- [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/sv/java/import-export/import-json-data-excel-aspose-cells-java/)

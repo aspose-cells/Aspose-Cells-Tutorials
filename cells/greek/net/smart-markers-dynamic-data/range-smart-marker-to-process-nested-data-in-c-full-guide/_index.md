@@ -292,6 +292,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Αυτοματοποίηση Βιβλίων Excel με Aspose.Cells .NET: Χρήση Smart Markers για Αποδοτική Επεξεργασία Δεδομένων](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Διαχείριση Ένθετων Αντικειμένων με Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Κατάκτηση των Aspose.Cells .NET Smart Markers & Ενσωμάτωση DataTable για Αποτελεσματική Διαχείριση Δεδομένων σε Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Αυτοματοποίηση Βιβλίων Excel με Aspose.Cells .NET: Χρήση Smart Markers για Αποδοτική Επεξεργασία Δεδομένων](/cells/el/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Διαχείριση Ένθετων Αντικειμένων με Smart Markers Aspose.Cells](/cells/el/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Κατάκτηση των Aspose.Cells .NET Smart Markers & Ενσωμάτωση DataTable για Αποτελεσματική Διαχείριση Δεδομένων σε Excel](/cells/el/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)

@@ -218,6 +218,6 @@ Console.WriteLine(cellContent == json ? "Conversion verified" : "Mismatch detect
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Create Workbook and Insert JSON into Excel](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [How to Create Workbook and Insert JSON into Excel](/cells/ar/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)

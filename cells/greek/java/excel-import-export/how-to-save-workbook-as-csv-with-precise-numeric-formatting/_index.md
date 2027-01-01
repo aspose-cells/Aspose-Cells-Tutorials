@@ -212,6 +212,6 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση βιβλίου εργασίας ως CSV – Πλήρης οδηγός Java για εξαγωγή Excel σε CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Αποθήκευση βιβλίου εργασίας ως CSV χρησιμοποιώντας Aspose.Cells for Java – οδηγός βήμα‑βήμα](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Αποθήκευση βιβλίου εργασίας ως CSV – Πλήρης οδηγός Java για εξαγωγή Excel σε CSV](/cells/el/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Αποθήκευση βιβλίου εργασίας ως CSV χρησιμοποιώντας Aspose.Cells for Java – οδηγός βήμα‑βήμα](/cells/el/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

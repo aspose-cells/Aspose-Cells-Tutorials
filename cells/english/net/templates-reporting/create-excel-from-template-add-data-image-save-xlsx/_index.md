@@ -92,6 +92,6 @@ A template lets designers work in Excel’s UI, applying styles, protecting cell
 
 ## Related Tutorials
 
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

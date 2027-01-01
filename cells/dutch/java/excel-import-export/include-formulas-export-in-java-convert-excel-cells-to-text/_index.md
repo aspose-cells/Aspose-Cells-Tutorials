@@ -269,6 +269,6 @@ Als een formule naar een andere werkmap verwijst, behoudt Aspose.Cells de refere
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Excel‑werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe Excel exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/nl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Excel‑werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -224,6 +224,6 @@ Có câu hỏi nào về các trường hợp góc cạnh hoặc triển khai? H
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lưu Các Trang Cụ thể của Tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Lưu Workbook Excel dưới dạng PDF với Font Tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Chuyển đổi Excel sang PDF với Điều chỉnh Cột trong Java bằng Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Cách Lưu Các Trang Cụ thể của Tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Lưu Workbook Excel dưới dạng PDF với Font Tùy chỉnh bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Chuyển đổi Excel sang PDF với Điều chỉnh Cột trong Java bằng Aspose.Cells](/cells/vi/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

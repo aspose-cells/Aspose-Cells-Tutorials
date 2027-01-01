@@ -295,6 +295,6 @@ namespace ExcelRenameDemo
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Assegna un nome a una tabella Excel e evita conflitti di denominazione](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
-- [Come rinominare una tabella in Excel con C# – Guida passo‑per‑passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Crea un workbook Excel in C# – Aggiungi intervallo nominato e imposta il nome della tabella](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
+- [Assegna un nome a una tabella Excel e evita conflitti di denominazione](/cells/it/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
+- [Come rinominare una tabella in Excel con C# – Guida passo‑per‑passo](/cells/it/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Crea un workbook Excel in C# – Aggiungi intervallo nominato e imposta il nome della tabella](/cells/it/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)

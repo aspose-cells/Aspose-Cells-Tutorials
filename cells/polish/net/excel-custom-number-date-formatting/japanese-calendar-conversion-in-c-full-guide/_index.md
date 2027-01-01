@@ -262,6 +262,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz i szczęś
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj system dat 1904 w Excelu przy użyciu Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Konwersja odwołań komórek w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Opanuj konwersję HTML do Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Opanuj system dat 1904 w Excelu przy użyciu Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/pl/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Konwersja odwołań komórek w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Opanuj konwersję HTML do Excel przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

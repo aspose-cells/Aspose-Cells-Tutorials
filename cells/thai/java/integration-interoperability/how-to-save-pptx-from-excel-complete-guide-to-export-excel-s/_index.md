@@ -269,6 +269,6 @@ public class ExcelToPptxDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีแปลง Excel ไปเป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือเต็ม](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [วิธีแปลง Excel ไปเป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [วิธีแปลง Excel ไปเป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือเต็ม](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [วิธีแปลง Excel ไปเป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอน](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

@@ -311,6 +311,6 @@ Sample Numbers
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용하여 빈 행이 포함된 Excel을 CSV로 내보내기](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용한 Excel to CSV 변환: 완전 가이드](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Aspose.Cells for .NET을 사용하여 빈 행이 포함된 Excel을 CSV로 내보내기](/cells/ko/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용한 Excel to CSV 변환: 완전 가이드](/cells/ko/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기](/cells/ko/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

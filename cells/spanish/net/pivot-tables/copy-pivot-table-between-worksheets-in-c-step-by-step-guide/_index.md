@@ -163,6 +163,6 @@ Ahora sabe cómo **copy pivot table** entre hojas de cálculo en C# usando Aspos
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear nuevo libro – Cómo copiar una hoja con una tabla dinámica](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Cómo copiar rango con tablas dinámicas en C# – Guía completa](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Crear nuevo libro – Cómo copiar una hoja con una tabla dinámica](/cells/es/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/es/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Cómo copiar rango con tablas dinámicas en C# – Guía completa](/cells/es/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

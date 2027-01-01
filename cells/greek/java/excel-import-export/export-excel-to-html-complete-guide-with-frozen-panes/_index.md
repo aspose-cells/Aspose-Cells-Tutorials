@@ -202,6 +202,6 @@ Got questions about tweaking the export, or curious about exporting charts along
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Εξαγωγή Excel σε HTML Διατηρώντας Στυλ Περιγραμμάτων χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Εξαγωγή Excel σε HTML Διατηρώντας Στυλ Περιγραμμάτων χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

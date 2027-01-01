@@ -234,6 +234,6 @@ Pivot table copied successfully.
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να αντιγράψετε περιοχή σε Java – Αντιγραφή Πίνακα Pivot με Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Πώς να αντιγράψετε Πίνακα Pivot σε Java – Πλήρης Οδηγός Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Αντιγραφή Πίνακα Pivot Excel – Οδηγός βήμα‑βήμα χρησιμοποιώντας Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Πώς να αντιγράψετε περιοχή σε Java – Αντιγραφή Πίνακα Pivot με Aspose.Cells](/cells/el/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Πώς να αντιγράψετε Πίνακα Pivot σε Java – Πλήρης Οδηγός Aspose.Cells](/cells/el/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Αντιγραφή Πίνακα Pivot Excel – Οδηγός βήμα‑βήμα χρησιμοποιώντας Java](/cells/el/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

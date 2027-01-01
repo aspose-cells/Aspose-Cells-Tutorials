@@ -282,6 +282,6 @@ Siap untuk tantangan berikutnya? Coba tambahkan beberapa tabel SmartMarker pada 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Impor JSON ke Excel Secara Efisien Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Impor JSON ke Excel dengan Mudah menggunakan Aspose.Cells untuk .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Impor JSON ke Excel Secara Efisien Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/id/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Impor JSON ke Excel dengan Mudah menggunakan Aspose.Cells untuk .NET](/cells/id/net/import-export/import-json-excel-aspose-cells-net/)

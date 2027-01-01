@@ -249,6 +249,6 @@ Jeśli napotkasz problemy, zostaw komentarz lub sprawdź oficjalną dokumentacj�
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Jak ustawić style czcionki w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Jak zastosować cień tekstu w Excelu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/pl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Jak ustawić style czcionki w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/pl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Jak zastosować cień tekstu w Excelu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/pl/net/formatting/apply-text-shadow-aspose-cells-net/)

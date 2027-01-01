@@ -225,6 +225,6 @@ Masz pytania lub trudny plik Excel, którego nie możesz rozgryźć? zostaw kome
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Eksportuj dane Excel do DataTable przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Eksportuj ciągi HTML z Excela do DataTable przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/pl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Eksportuj dane Excel do DataTable przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Eksportuj ciągi HTML z Excela do DataTable przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

@@ -241,6 +241,6 @@ public class ExcelToTsv {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你在此基础上进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [使用 Aspose.Cells for Java 轻松导出 Excel 数据](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/zh/java/import-export/aspose-cells-java-export-excel-html5/)
+- [使用 Aspose.Cells for Java 轻松导出 Excel 数据](/cells/zh/java/import-export/aspose-cells-java-excel-data-export/)
+- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

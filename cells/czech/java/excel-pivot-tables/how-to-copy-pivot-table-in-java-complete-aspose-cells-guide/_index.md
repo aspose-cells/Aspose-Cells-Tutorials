@@ -263,6 +263,6 @@ Nyní máte jasnou, kompletní odpověď na **jak zkopírovat kontingenční tab
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak implementovat řezače v kontingenčních tabulkách pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak implementovat řezače v kontingenčních tabulkách pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

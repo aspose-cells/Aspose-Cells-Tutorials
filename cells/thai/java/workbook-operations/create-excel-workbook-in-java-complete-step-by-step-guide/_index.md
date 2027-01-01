@@ -223,6 +223,6 @@ public class WrapDemo {
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง Excel Workbook ด้วย Aspose.Cells Java - คู่มือเต็ม](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [วิธีตั้งค่า Active Cell ใน Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [วิธีสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดีขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [สร้าง Excel Workbook ด้วย Aspose.Cells Java - คู่มือเต็ม](/cells/th/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [วิธีตั้งค่า Active Cell ใน Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/th/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [วิธีสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดีขึ้น](/cells/th/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

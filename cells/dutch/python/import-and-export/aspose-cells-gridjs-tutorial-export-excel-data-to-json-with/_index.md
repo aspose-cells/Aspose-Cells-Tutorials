@@ -255,6 +255,6 @@ Klaar voor de volgende stap? Probeer kolomsortering, aangepaste cel‑renderers,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [JSON-gegevens importeren in Excel met Aspose.Cells Java&#58; Een uitgebreide gids](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [CSV laden & exporteren naar JSON met Aspose.Cells voor .NET&#58; Een uitgebreide gids](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [Excel‑gegevens exporteren met Aspose.Cells .NET&#58; Een complete gids voor naadloze gegevens‑export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [JSON-gegevens importeren in Excel met Aspose.Cells Java&#58; Een uitgebreide gids](/cells/nl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [CSV laden & exporteren naar JSON met Aspose.Cells voor .NET&#58; Een uitgebreide gids](/cells/nl/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Excel‑gegevens exporteren met Aspose.Cells .NET&#58; Een complete gids voor naadloze gegevens‑export](/cells/nl/net/import-export/export-excel-data-aspose-cells-net-guide/)

@@ -277,6 +277,6 @@ Ada variasi yang ingin Anda coba? Mungkin menjumlahkan hanya baris yang terlihat
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menghapus Baris Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Cara Menyembunyikan Header Baris dan Kolom di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Cara Membatalkan Pengelompokan Baris & Kolom di Excel menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Cara Menghapus Baris Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/id/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Cara Menyembunyikan Header Baris dan Kolom di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Cara Membatalkan Pengelompokan Baris & Kolom di Excel menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/id/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

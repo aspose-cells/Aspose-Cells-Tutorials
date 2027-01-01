@@ -227,6 +227,6 @@ workbook.Save("YOUR_DIRECTORY/Presentation.pptx", SaveFormat.Pptx);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف جديد – كيفية نسخ ورقة عمل تحتوي على جدول محوري](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [نسخ جدول محوري وتصدير Excel إلى PPTX باستخدام Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [إنشاء مصنف جديد في C# – نسخ جدول محوري](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [إنشاء مصنف جديد – كيفية نسخ ورقة عمل تحتوي على جدول محوري](/cells/ar/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [نسخ جدول محوري وتصدير Excel إلى PPTX باستخدام Aspose.Cells](/cells/ar/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+- [إنشاء مصنف جديد في C# – نسخ جدول محوري](/cells/ar/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)

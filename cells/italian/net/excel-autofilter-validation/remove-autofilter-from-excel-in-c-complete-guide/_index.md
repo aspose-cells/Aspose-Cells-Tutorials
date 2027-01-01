@@ -240,6 +240,6 @@ Sentiti libero di sperimentare con tabelle multiple, cartelle di lavoro di grand
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Cancella l'interfaccia filtro in Excel con C# – Rimuovi pulsante AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Come implementare AutoFilter in Excel usando Aspose.Cells per .NET (Guida all'analisi dei dati)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Come implementare Excel Autofilter 'EndsWith' usando Aspose.Cells per .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Cancella l'interfaccia filtro in Excel con C# – Rimuovi pulsante AutoFilter](/cells/it/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Come implementare AutoFilter in Excel usando Aspose.Cells per .NET (Guida all'analisi dei dati)](/cells/it/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Come implementare Excel Autofilter 'EndsWith' usando Aspose.Cells per .NET](/cells/it/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

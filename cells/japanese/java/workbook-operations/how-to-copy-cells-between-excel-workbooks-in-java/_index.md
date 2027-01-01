@@ -281,6 +281,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Javaで新しいブックを保存 – ワークブック間で範囲をコピーするチュートリアル](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [JavaでExcelブック間のピボットテーブルをコピーする方法](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Javaで範囲をコピーする方法 – Aspose.Cellsでピボットテーブルをコピー](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Javaで新しいブックを保存 – ワークブック間で範囲をコピーするチュートリアル](/cells/ja/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [JavaでExcelブック間のピボットテーブルをコピーする方法](/cells/ja/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Javaで範囲をコピーする方法 – Aspose.Cellsでピボットテーブルをコピー](/cells/ja/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

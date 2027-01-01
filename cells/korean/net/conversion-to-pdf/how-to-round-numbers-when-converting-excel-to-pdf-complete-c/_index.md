@@ -245,6 +245,6 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 다른 구현 방식을 탐색하는 데 도움이 됩니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Aspose.Cells for .NET을 사용해 Excel을 PDF/A로 변환하는 방법 (포괄적인 가이드)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용해 Excel 차트를 PDF로 내보내는 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel을 PDF/A로 변환하는 방법 (포괄적인 가이드)](/cells/ko/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용해 Excel 차트를 PDF로 내보내는 단계별 가이드](/cells/ko/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/ko/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

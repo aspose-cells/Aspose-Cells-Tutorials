@@ -189,6 +189,6 @@ Van kérdésed összetettebb szcenáriókkal kapcsolatban – például egyedi b
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be betűtípus‑stílusokat Excelben az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Hogyan nyerj ki betűtípusokat Excel fájlokból az Aspose.Cells for .NET használatával](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Hogyan konvertálj Excel lapokat képekké az Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hogyan állíts be betűtípus‑stílusokat Excelben az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Hogyan nyerj ki betűtípusokat Excel fájlokból az Aspose.Cells for .NET használatával](/cells/hu/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Hogyan konvertálj Excel lapokat képekké az Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

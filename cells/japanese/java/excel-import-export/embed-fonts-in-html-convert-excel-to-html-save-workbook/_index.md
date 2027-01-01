@@ -228,6 +228,6 @@ Happy coding, and enjoy the pixel‑perfect HTML you can now serve directly from
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/ja/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/ja/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/ja/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

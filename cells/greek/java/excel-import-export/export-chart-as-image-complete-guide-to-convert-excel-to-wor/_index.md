@@ -235,6 +235,6 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή Διαγράμματος Excel σε Εικόνα με Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [Πώς να Δημιουργήσετε Διάγραμμα Excel με Γραμμή Τάσης και να το Εξάγετε σε Εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Μετατροπή Διάγραμμα Πίτας Excel σε Εικόνα Χρησιμοποιώντας Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Μετατροπή Διαγράμματος Excel σε Εικόνα με Aspose.Cells .NET](/cells/el/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [Πώς να Δημιουργήσετε Διάγραμμα Excel με Γραμμή Τάσης και να το Εξάγετε σε Εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/advanced-excel-charts/trendline-analysis/)
+- [Μετατροπή Διάγραμμα Πίτας Excel σε Εικόνα Χρησιμοποιώντας Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

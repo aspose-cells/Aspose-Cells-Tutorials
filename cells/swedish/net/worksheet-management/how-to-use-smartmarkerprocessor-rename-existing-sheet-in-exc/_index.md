@@ -283,6 +283,6 @@ Lycka till med kodandet, och må dina Excel‑filer alltid förbli organiserade!
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur du slår ihop och byter namn på Excel‑blad med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hur du ändrar Excel‑blad‑ID:n i .NET med Aspose.Cells: En omfattande guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Hur du använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hur du slår ihop och byter namn på Excel‑blad med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hur du ändrar Excel‑blad‑ID:n i .NET med Aspose.Cells: En omfattande guide](/cells/sv/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Hur du använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/sv/net/data-analysis/excel-grouping-aspose-cells-net/)

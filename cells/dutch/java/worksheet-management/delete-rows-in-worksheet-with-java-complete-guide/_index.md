@@ -264,6 +264,6 @@ Volgende stappen? Probeer deze technieken te combineren met voorwaardelijke logi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Efficiënt rijenbeheer in Excel met Aspose.Cells for Java: rijen invoegen en verwijderen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Hoe lege rijen uit Excel‑bestanden te verwijderen met Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Hoe rijen te verwijderen in Excel met Aspose.Cells for Java | Gids & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Efficiënt rijenbeheer in Excel met Aspose.Cells for Java: rijen invoegen en verwijderen](/cells/nl/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Hoe lege rijen uit Excel‑bestanden te verwijderen met Aspose.Cells for Java](/cells/nl/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Hoe rijen te verwijderen in Excel met Aspose.Cells for Java | Gids & Tutorial](/cells/nl/java/worksheet-management/delete-row-excel-aspose-cells-java/)

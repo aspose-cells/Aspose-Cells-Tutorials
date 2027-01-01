@@ -231,6 +231,6 @@ Most már van egy szilárd alapod bármilyen automatizálási feladathoz, amely 
 
 A következő oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bemutatott technikákra építenek. Mindegyik teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat sajátíthass el, vagy alternatív megvalósítási módokat fedezhess fel saját projektjeidben.
 
-- [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET segítségével](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Hogyan hozzunk létre és használjunk unió‑tartományokat Excelben az Aspose.Cells .NET (C# útmutató) segítségével](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET‑el | Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET segítségével](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Hogyan hozzunk létre és használjunk unió‑tartományokat Excelben az Aspose.Cells .NET (C# útmutató) segítségével](/cells/hu/net/range-management/excel-union-range-aspose-cells-net/)
+- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET‑el | Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

@@ -187,6 +187,6 @@ Känn dig fri att experimentera med olika källarrayar, markörnamn och arbetsbo
 
 De följande tutorialerna täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Export Data to Excel: Populate a Template from an Array in C#](/cells/sv/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [How to create array in Excel with C# – Step-by-Step Guide](/cells/sv/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Processing Data Using Array Function in Excel](/cells/sv/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

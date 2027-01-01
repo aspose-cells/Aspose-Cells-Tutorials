@@ -197,6 +197,6 @@ Du har nu ett pålitligt, programatiskt sätt att **skydda tabellhuvudet** och h
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Aspose Cells Ta bort rader – Skydda radhuvud i Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [hur man tar bort rader i Excel med C# – skydda tabellhuvud](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Hur du låser celler och skyddar blad i Excel med Aspose.Cells för .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Ta bort rader – Skydda radhuvud i Excel](/cells/sv/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [hur man tar bort rader i Excel med C# – skydda tabellhuvud](/cells/sv/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [Hur du låser celler och skyddar blad i Excel med Aspose.Cells för .NET](/cells/sv/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

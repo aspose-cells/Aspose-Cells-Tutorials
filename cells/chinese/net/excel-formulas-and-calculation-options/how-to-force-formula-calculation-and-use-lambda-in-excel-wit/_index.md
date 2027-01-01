@@ -207,6 +207,6 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [在 C# 中强制公式计算 – Excel 自动化完整指南](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [使用 Aspose.Cells for .NET 实现自定义计算引擎 | Excel 公式增强](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [通过在 Aspose.Cells for .NET 中设置手动公式计算来优化 Excel 工作簿](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [在 C# 中强制公式计算 – Excel 自动化完整指南](/cells/zh/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [使用 Aspose.Cells for .NET 实现自定义计算引擎 | Excel 公式增强](/cells/zh/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [通过在 Aspose.Cells for .NET 中设置手动公式计算来优化 Excel 工作簿](/cells/zh/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

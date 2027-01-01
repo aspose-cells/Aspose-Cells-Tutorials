@@ -273,6 +273,6 @@ Neváhejte experimentovat s různými limity číslic a locale. Pokud narazíte 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést text na čísla v Excelu pomocí Aspose.Cells pro Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak exportovat vlastní vlastnosti Excelu do PDF pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Jak převést text na čísla v Excelu pomocí Aspose.Cells pro Java](/cells/cs/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak exportovat vlastní vlastnosti Excelu do PDF pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

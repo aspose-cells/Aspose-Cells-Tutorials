@@ -207,6 +207,6 @@ namespace WorkbookFromXlsxDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/el/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -249,6 +249,6 @@ Hãy thoải mái thử nghiệm các định dạng ảnh khác (`ImageFormat.J
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất Workbook Excel thành hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cách tạo biểu đồ Excel với đường xu hướng và xuất ra hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Xuất các ô Excel thành hình ảnh bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Xuất Workbook Excel thành hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách tạo biểu đồ Excel với đường xu hướng và xuất ra hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)
+- [Xuất các ô Excel thành hình ảnh bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/vi/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

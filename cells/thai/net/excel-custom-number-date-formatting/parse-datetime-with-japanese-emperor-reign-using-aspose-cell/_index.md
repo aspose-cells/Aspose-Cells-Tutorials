@@ -247,6 +247,6 @@ Parsed Gregorian date: 2021-05-10
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [แปลงวันที่ตามยุคญี่ปุ่นใน Excel – คู่มือเต็มสำหรับนักพัฒนา C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [วิธีแปลงวันที่ญี่ปุ่นใน C# – คู่มือครบถ้วน](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [วิธีทำการตรวจสอบความถูกต้องของวันที่ใน .NET ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [แปลงวันที่ตามยุคญี่ปุ่นใน Excel – คู่มือเต็มสำหรับนักพัฒนา C#](/cells/th/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [วิธีแปลงวันที่ญี่ปุ่นใน C# – คู่มือครบถ้วน](/cells/th/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [วิธีทำการตรวจสอบความถูกต้องของวันที่ใน .NET ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/th/net/data-validation/implement-date-validation-net-aspose-cells/)

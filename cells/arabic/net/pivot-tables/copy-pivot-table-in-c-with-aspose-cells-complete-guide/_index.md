@@ -195,6 +195,6 @@ Happy coding, and feel free to experiment with the code to fit your specific Exc
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel جديد – نسخ وتكرار جدول محوري](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [تغيير تخطيطات جدول محوري في Excel بكفاءة باستخدام Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [إنشاء مصنف Excel جديد – نسخ وتكرار جدول محوري](/cells/ar/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells for .NET](/cells/ar/net/pivot-tables/create-pivot-table/)
+- [تغيير تخطيطات جدول محوري في Excel بكفاءة باستخدام Aspose.Cells for .NET](/cells/ar/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

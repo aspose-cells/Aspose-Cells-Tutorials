@@ -214,6 +214,6 @@ Próbáld ki: módosítsd a stílustömböt, adj hozzá több oszlopot, vagy csa
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Hogyan formázzunk Excel cellákat és adjunk hozzá hiperhivatkozásokat az Aspose.Cells for Java használatával](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/hu/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hogyan formázzunk Excel cellákat és adjunk hozzá hiperhivatkozásokat az Aspose.Cells for Java használatával](/cells/hu/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/hu/java/getting-started/aspose-cells-java-workbook-creation-guide/)

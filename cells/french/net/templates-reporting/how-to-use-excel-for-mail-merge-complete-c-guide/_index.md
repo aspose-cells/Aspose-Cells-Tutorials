@@ -250,6 +250,6 @@ Voilà — un exemple complet et exécutable qui démontre **comment utiliser 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment accéder à une cellule Excel par son nom avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Comment ajouter des sauts de page dans Excel avec Aspose.Cells pour .NET – guide complet](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Comment accéder à une cellule Excel par son nom avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Comment ajouter des sauts de page dans Excel avec Aspose.Cells pour .NET – guide complet](/cells/fr/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

@@ -321,6 +321,6 @@ detail.Cells["A1"].PutValue("Order Summary");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Πλαίσια Ελέγχου (Checkboxes) σε Excel χρησιμοποιώντας Aspose.Cells for .NET | Tutorial Επικύρωσης Δεδομένων](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Πώς να Δημιουργήσετε Πλαίσια Ελέγχου (Checkboxes) σε Excel χρησιμοποιώντας Aspose.Cells for .NET | Tutorial Επικύρωσης Δεδομένων](/cells/el/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)

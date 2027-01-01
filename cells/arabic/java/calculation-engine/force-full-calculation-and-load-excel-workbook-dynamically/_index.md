@@ -187,6 +187,6 @@ A1 after calculation: 42
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إجبار حساب الصيغ في Java باستخدام Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [كيفية تحميل دفتر عمل Excel بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [كيفية إجبار حساب الصيغ واستخدام lambda في Excel مع C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [كيفية إجبار حساب الصيغ في Java باستخدام Aspose.Cells](/cells/ar/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [كيفية تحميل دفتر عمل Excel بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [كيفية إجبار حساب الصيغ واستخدام lambda في Excel مع C#](/cells/ar/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

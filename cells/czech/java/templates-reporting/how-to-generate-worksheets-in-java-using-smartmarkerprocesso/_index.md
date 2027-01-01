@@ -236,6 +236,6 @@ Stejné
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak generovat dynamické názvy listů v Excelu pomocí Javy](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Jak vytvořit Excel ze šablony a generovat opakované listy](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Jak generovat report s Excel Smart Markery – kompletní Java průvodce](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Jak generovat dynamické názvy listů v Excelu pomocí Javy](/cells/cs/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Jak vytvořit Excel ze šablony a generovat opakované listy](/cells/cs/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Jak generovat report s Excel Smart Markery – kompletní Java průvodce](/cells/cs/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

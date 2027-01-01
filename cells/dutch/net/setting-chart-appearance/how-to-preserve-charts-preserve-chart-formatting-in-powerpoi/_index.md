@@ -194,6 +194,6 @@ Probeer het, pas de exportopties aan, en al snel automatiseer je presentatiewijz
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hoe Excel‑grafieken converteren naar SVG met Aspose.Cells voor .NET (stapsgewijze gids)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Hoe grafieken maken in Excel met Aspose.Cells voor .NET&#58; Een ontwikkelaarsgids](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/nl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hoe Excel‑grafieken converteren naar SVG met Aspose.Cells voor .NET (stapsgewijze gids)](/cells/nl/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Hoe grafieken maken in Excel met Aspose.Cells voor .NET&#58; Een ontwikkelaarsgids](/cells/nl/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

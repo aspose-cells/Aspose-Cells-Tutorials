@@ -298,6 +298,6 @@ Nếu bạn có bất kỳ câu hỏi nào — có thể bạn cần **load exce
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo và Lưu Sổ Làm Việc Excel dưới Dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Cách Tạo và Lưu Sổ Làm Việc Excel dưới Dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Tạo và Lưu Sổ Làm Việc Excel dưới Dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cách Tạo và Lưu Sổ Làm Việc Excel dưới Dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách Tạo và Lưu Sổ Làm Việc Excel dưới Dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tạo và Lưu Sổ Làm Việc Excel dưới Dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

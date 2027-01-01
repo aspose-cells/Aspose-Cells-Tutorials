@@ -211,6 +211,6 @@ Pronto para o próximo passo? Explore tópicos relacionados como **saving Excel 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como incorporar fontes ao salvar Excel para HTML com Aspose.Cells para C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Como usar wrapcols e incorporar fontes ao salvar Excel para HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Como incorporar fontes em HTML ao salvar uma pasta de trabalho](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Como incorporar fontes ao salvar Excel para HTML com Aspose.Cells para C#](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Como usar wrapcols e incorporar fontes ao salvar Excel para HTML](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Como incorporar fontes em HTML ao salvar uma pasta de trabalho](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

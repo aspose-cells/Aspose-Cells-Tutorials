@@ -227,6 +227,6 @@ Az alábbi **teljes forrásfájl**, amelyet beilleszthetsz a fejlesztői környe
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az Excel IF függvényt](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Hogyan állítsuk be az Excel dokumentum verzióját Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Hogyan állítsuk be a nyelvet Excel fájlokban Aspose.Cells .NET használatával többnyelvű támogatáshoz](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hogyan használjuk az Excel IF függvényt](/cells/hu/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Hogyan állítsuk be az Excel dokumentum verzióját Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Hogyan állítsuk be a nyelvet Excel fájlokban Aspose.Cells .NET használatával többnyelvű támogatáshoz](/cells/hu/net/formulas-functions/specify-language-excel-aspose-cells-net/)

@@ -257,6 +257,6 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells Java を使用した Excel の 1904 日付システムのマスターと効果的なセル操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Aspose.Cells .NET を使用した Excel セル参照変換：包括的ガイド](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した HTML から Excel への変換マスター](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Aspose.Cells Java を使用した Excel の 1904 日付システムのマスターと効果的なセル操作](/cells/ja/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells .NET を使用した Excel セル参照変換：包括的ガイド](/cells/ja/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した HTML から Excel への変換マスター](/cells/ja/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

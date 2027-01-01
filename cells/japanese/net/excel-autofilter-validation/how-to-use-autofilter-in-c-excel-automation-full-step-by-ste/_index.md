@@ -287,6 +287,6 @@ A: もちろん可能です。`worksheet.AutoFilter.Range = "A1:C5";` を設定�
 
 ## 次に学ぶべきことは？
 
-- [Aspose.Cells for .NET を使用した Excel での AutoFilter 実装方法 (データ分析ガイド)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Aspose.Cells .NET で Excel データ分析のための Autofilter Not Contains の使い方](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel Autofilter 'EndsWith' の実装方法](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel での AutoFilter 実装方法 (データ分析ガイド)](/cells/ja/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Aspose.Cells .NET で Excel データ分析のための Autofilter Not Contains の使い方](/cells/ja/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel Autofilter 'EndsWith' の実装方法](/cells/ja/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

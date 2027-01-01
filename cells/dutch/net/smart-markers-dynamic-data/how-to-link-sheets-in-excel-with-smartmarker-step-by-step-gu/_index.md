@@ -198,6 +198,6 @@ Alles samenvoegend, hier is een compleet, kant‑klaar programma dat je direct k
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Externe koppelformules in Excel met Aspose.Cells voor Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Dynamische Excel‑bladen in Java met Aspose.Cells: Een uitgebreide gids](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamische Excel‑rapporten met Aspose.Cells Java: benoemde bereiken & complexe formules](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Externe koppelformules in Excel met Aspose.Cells voor Java](/cells/nl/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Dynamische Excel‑bladen in Java met Aspose.Cells: Een uitgebreide gids](/cells/nl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamische Excel‑rapporten met Aspose.Cells Java: benoemde bereiken & complexe formules](/cells/nl/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

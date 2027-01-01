@@ -265,6 +265,6 @@ eto.setSeparator(',');
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）&#58; 步骤指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像&#58; 步骤指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）&#58; 步骤指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像&#58; 步骤指南](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -223,6 +223,6 @@ Experimentera gärna med alternativen och anpassa koden till din egen rapporteri
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel till PowerPoint – Steg‑för‑steg‑guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Hur man kopierar flera kolumner i Excel med Aspose.Cells Java&#58; En komplett guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET&#58; En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hur man exporterar Excel till PowerPoint – Steg‑för‑steg‑guide](/cells/sv/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Hur man kopierar flera kolumner i Excel med Aspose.Cells Java&#58; En komplett guide](/cells/sv/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET&#58; En komplett guide](/cells/sv/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

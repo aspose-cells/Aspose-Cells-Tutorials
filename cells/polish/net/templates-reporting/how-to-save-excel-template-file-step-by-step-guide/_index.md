@@ -255,6 +255,6 @@ Masz trudny scenariusz, z którym się mierzysz? zostaw komentarz poniżej, a ws
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak tworzyć i zapisywać pliki Excel przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Jak zapisywać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Jak zapisywać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak tworzyć i zapisywać pliki Excel przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Jak zapisywać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/pl/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Jak zapisywać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/pl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

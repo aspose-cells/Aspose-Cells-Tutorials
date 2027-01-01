@@ -243,6 +243,6 @@ Masz skomplikowany układ Markdown, którego nie wiesz, jak obsłużyć? Dodaj k
 
 ## Co warto nauczyć się dalej?
 
-- [Konwertuj Excel do Markdown przy użyciu Aspose.Cells .NET&#58; Kompletny przewodnik](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells for .NET (Przewodnik krok po kroku)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Jak zaimportować tablice do Excela przy użyciu Aspose.Cells for .NET&#58; Przewodnik krok po kroku](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Konwertuj Excel do Markdown przy użyciu Aspose.Cells .NET&#58; Kompletny przewodnik](/cells/pl/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Jak zaimportować DataTable do Excela przy użyciu Aspose.Cells for .NET (Przewodnik krok po kroku)](/cells/pl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Jak zaimportować tablice do Excela przy użyciu Aspose.Cells for .NET&#58; Przewodnik krok po kroku](/cells/pl/net/import-export/import-arrays-excel-aspose-cells-net/)

@@ -253,6 +253,6 @@ namespace ExcelRoundingDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/ru/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

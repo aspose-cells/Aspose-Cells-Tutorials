@@ -277,6 +277,6 @@ print(grid_config_json)   # export GridJs JSON
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να διαγράψετε μια σειρά Excel χρησιμοποιώντας Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Πώς να κρύψετε τις κεφαλίδες σειρών και στηλών σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Πώς να απομακρύνετε την ομαδοποίηση σειρών & στηλών σε Excel χρησιμοποιώντας Aspose.Cells Java: Ένας βήμα‑βήμα οδηγός](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Πώς να διαγράψετε μια σειρά Excel χρησιμοποιώντας Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός](/cells/el/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Πώς να κρύψετε τις κεφαλίδες σειρών και στηλών σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Πώς να απομακρύνετε την ομαδοποίηση σειρών & στηλών σε Excel χρησιμοποιώντας Aspose.Cells Java: Ένας βήμα‑βήμα οδηγός](/cells/el/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

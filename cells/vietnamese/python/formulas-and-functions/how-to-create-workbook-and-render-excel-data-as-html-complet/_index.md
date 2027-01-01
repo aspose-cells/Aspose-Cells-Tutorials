@@ -253,6 +253,6 @@ Hãy thử, phá vỡ và sau đó cải tiến nó. Đó là cách tốt nhất
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ hoạt động cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo và Xuất Excel sang HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Thao Tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách Xuất Dữ liệu Excel sang HTML5 Sử dụng Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Cách Lọc Dữ liệu Hiệu Quả Khi Tải Workbook Excel Sử dụng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Cách Tạo và Xuất Excel sang HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Thao Tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách Xuất Dữ liệu Excel sang HTML5 Sử dụng Aspose.Cells Java](/cells/vi/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Cách Lọc Dữ liệu Hiệu Quả Khi Tải Workbook Excel Sử dụng Aspose.Cells trong Java](/cells/vi/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

@@ -262,6 +262,6 @@ Ahora sabes cómo **crear datos de marcador inteligente**, **rellenar datos de p
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Automatizar libros de Excel con Aspose.Cells .NET: Utilizar Smart Markers para un procesamiento de datos eficiente](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Dominar los Smart Markers de Aspose.Cells .NET e integración con DataTable para una gestión de datos eficiente en Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Fusión de datos de Excel en C# – Guía completa de Smart Marker](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Automatizar libros de Excel con Aspose.Cells .NET: Utilizar Smart Markers para un procesamiento de datos eficiente](/cells/es/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Dominar los Smart Markers de Aspose.Cells .NET e integración con DataTable para una gestión de datos eficiente en Excel](/cells/es/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Fusión de datos de Excel en C# – Guía completa de Smart Marker](/cells/es/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

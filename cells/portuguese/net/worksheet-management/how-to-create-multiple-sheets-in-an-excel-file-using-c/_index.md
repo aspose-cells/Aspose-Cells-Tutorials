@@ -240,6 +240,6 @@ Sinta-se à vontade para experimentar diferentes fontes de dados (JSON, XML ou u
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Pasta de Trabalho Excel C# – Guia passo a passo para escrever datas e salvar como XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Criar pasta de trabalho excel e salvá-la em arquivo em C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Criar Pasta de Trabalho Excel C# – Guia passo a passo para escrever datas e salvar como XLSX](/cells/pt/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel](/cells/pt/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Criar pasta de trabalho excel e salvá-la em arquivo em C#](/cells/pt/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

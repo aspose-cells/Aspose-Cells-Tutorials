@@ -264,6 +264,6 @@ foreach (int rowIdx in rowsToRemove)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Φόρτωση αρχείου Excel C# – Πώς να διαγράψετε γραμμές και να αφαιρέσετε συγκεκριμένες γραμμές](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Πώς να εισάγετε και να διαγράψετε γραμμές στο Excel με Aspose.Cells για .NET: Ένας ολοκληρωμένος οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Πώς να διαγράψετε κενές γραμμές στο Excel χρησιμοποιώντας Aspose.Cells .NET για καθαρισμό δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Φόρτωση αρχείου Excel C# – Πώς να διαγράψετε γραμμές και να αφαιρέσετε συγκεκριμένες γραμμές](/cells/el/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Πώς να εισάγετε και να διαγράψετε γραμμές στο Excel με Aspose.Cells για .NET: Ένας ολοκληρωμένος οδηγός](/cells/el/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Πώς να διαγράψετε κενές γραμμές στο Excel χρησιμοποιώντας Aspose.Cells .NET για καθαρισμό δεδομένων](/cells/el/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

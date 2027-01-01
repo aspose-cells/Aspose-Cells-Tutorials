@@ -264,6 +264,6 @@ Got a twist you’re wrestling with? Drop a comment, and let’s troubleshoot to
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [วิธีทำการตรวจสอบวันที่ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [เปลี่ยนระบบวันที่ของ Excel เป็น 1904 ด้วย Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [แปลง Excel เป็น PDF อย่างมีประสิทธิภาพพร้อมรูปแบบวันที่กำหนดเองโดยใช้ Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [วิธีทำการตรวจสอบวันที่ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/th/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [เปลี่ยนระบบวันที่ของ Excel เป็น 1904 ด้วย Aspose.Cells .NET](/cells/th/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [แปลง Excel เป็น PDF อย่างมีประสิทธิภาพพร้อมรูปแบบวันที่กำหนดเองโดยใช้ Aspose.Cells for Java](/cells/th/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

@@ -197,6 +197,6 @@ Je hebt nu een betrouwbare, programmeerbare manier om de **tabelkop te bescherme
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aspose Cells Delete Rows – Koprij in Excel beschermen](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Rijen verwijderen in Excel met C# – tabelkop beschermen](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Cellen vergrendelen en bladen beschermen in Excel met Aspose.Cells voor .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Delete Rows – Koprij in Excel beschermen](/cells/nl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Rijen verwijderen in Excel met C# – tabelkop beschermen](/cells/nl/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [Cellen vergrendelen en bladen beschermen in Excel met Aspose.Cells voor .NET](/cells/nl/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

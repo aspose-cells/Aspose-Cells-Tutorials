@@ -232,6 +232,6 @@ Siéntete libre de experimentar, romper cosas y luego volver con tus propias mod
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/es/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/es/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

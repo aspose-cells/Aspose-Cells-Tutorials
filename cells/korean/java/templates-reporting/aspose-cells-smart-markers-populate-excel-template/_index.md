@@ -219,6 +219,6 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용한 Excel 스마트 마커 자동화 방법](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Aspose.Cells Java 마스터하기: Excel 자동화를 위한 스마트 마커 및 수식 구현](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Aspose.Cells와 스마트 마커를 사용하여 Excel에 데이터 채우기](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells for Java를 사용한 Excel 스마트 마커 자동화 방법](/cells/ko/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Aspose.Cells Java 마스터하기: Excel 자동화를 위한 스마트 마커 및 수식 구현](/cells/ko/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Aspose.Cells와 스마트 마커를 사용하여 Excel에 데이터 채우기](/cells/ko/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

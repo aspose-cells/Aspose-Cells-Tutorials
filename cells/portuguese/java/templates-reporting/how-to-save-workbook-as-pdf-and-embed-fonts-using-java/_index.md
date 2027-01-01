@@ -239,6 +239,6 @@ Sinta‑se à vontade para adaptar o código aos seus próprios projetos, substi
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como incorporar fontes em PDF – Salvar pasta de trabalho como PDF em C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [Como incorporar fontes ao converter Excel para PDF com Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Como exportar PDF do Excel – Guia completo para salvar pasta de trabalho como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Como incorporar fontes em PDF – Salvar pasta de trabalho como PDF em C#](/cells/pt/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Como incorporar fontes ao converter Excel para PDF com Java](/cells/pt/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Como exportar PDF do Excel – Guia completo para salvar pasta de trabalho como PDF](/cells/pt/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

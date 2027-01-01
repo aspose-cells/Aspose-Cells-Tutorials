@@ -202,6 +202,6 @@ Van valami saját trükköd, amit megosztanál? Írj kommentet, kísérletezz, �
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/hu/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/hu/java/tables-structured-references/aspose-cells-java-custom-content-types/)

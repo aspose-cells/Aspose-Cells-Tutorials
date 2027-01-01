@@ -157,6 +157,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET Kullanarak Grafiklerle Excel Çalışma Kitabı Oluştur | Adım Adım Kılavuz](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluştur ve Kaydet](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET Kullanarak Grafiklerle Excel Çalışma Kitabı Oluştur | Adım Adım Kılavuz](/cells/tr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

@@ -156,6 +156,6 @@ Happy coding!
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать и сохранить Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Создать Excel Workbook с диаграммами, используя Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Создать и сохранить Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Создать Excel Workbook с диаграммами, используя Aspose.Cells .NET | Пошаговое руководство](/cells/ru/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

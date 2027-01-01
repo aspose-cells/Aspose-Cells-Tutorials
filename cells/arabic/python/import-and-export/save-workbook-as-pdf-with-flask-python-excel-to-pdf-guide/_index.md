@@ -220,6 +220,6 @@ print("PDF saved as downloaded.pdf")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ صفحات محددة من ملف Excel كملف PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [تحويل Excel إلى PDF مع ضبط الأعمدة في Java باستخدام Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [كيفية حفظ صفحات محددة من ملف Excel كملف PDF باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [تحويل Excel إلى PDF مع ضبط الأعمدة في Java باستخدام Aspose.Cells](/cells/ar/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

@@ -197,6 +197,6 @@ pres.save("YOUR_DIRECTORY/FinalPresentation.pptx", SaveFormat.Pptx);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحديد منطقة طباعة في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [كيفية نسخ جدول Pivot في C# – تحويل Excel إلى PPTX، نسخ النطاق وإنشاء مربع نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [كيفية تحديد منطقة طباعة في Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/ar/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [كيفية نسخ جدول Pivot في C# – تحويل Excel إلى PPTX، نسخ النطاق وإنشاء مربع نص](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

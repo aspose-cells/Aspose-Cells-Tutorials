@@ -319,6 +319,6 @@ Igen. Használj egy **csoportosító** Smart Marker‑t, például `&=Orders[Cus
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési útmutató](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési útmutató](/cells/hu/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Excel adatok feltöltése](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Hogyan hozzunk létre és exportáljunk Excelt HTML-be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan hozzunk létre és exportáljunk Excelt HTML-be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)

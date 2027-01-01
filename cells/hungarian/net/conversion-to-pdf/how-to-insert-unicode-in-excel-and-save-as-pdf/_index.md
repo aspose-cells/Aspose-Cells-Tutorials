@@ -208,6 +208,6 @@ Próbáld ki, állítsd a betűméretet, adj hozzá egy képet, és nézd, ahogy
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Hogyan exportáljuk az Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hogyan exportáljuk az Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

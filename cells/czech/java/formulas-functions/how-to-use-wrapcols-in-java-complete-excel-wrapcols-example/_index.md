@@ -235,6 +235,6 @@ Pokud narazíte na problémy, zanechte komentář níže nebo prozkoumejte rozs�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Jak vložit řádky do Excel sešitů pomocí Aspose.Cells pro Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/cs/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Jak vložit řádky do Excel sešitů pomocí Aspose.Cells pro Java](/cells/cs/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

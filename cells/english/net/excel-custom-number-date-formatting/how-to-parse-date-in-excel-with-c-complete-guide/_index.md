@@ -252,6 +252,6 @@ Got a quirky date format you can’t crack? Drop a comment, and we’ll troubles
 
 ## Related Tutorials
 
-- [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
-- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel Custom Number and Date Formatting](/cells/net/excel-custom-number-date-formatting/)
+- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)

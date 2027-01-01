@@ -222,6 +222,6 @@ public class NewFunctionsDemo {
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как использовать Aspose Cells – учебники по Excel‑движку для Java](/cells/english/java/calculation-engine/)
-- [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells for Java: Как эффективно создавать и форматировать Excel‑книги](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Как использовать Aspose Cells – учебники по Excel‑движку для Java](/cells/ru/java/calculation-engine/)
+- [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/ru/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells for Java: Как эффективно создавать и форматировать Excel‑книги](/cells/ru/java/getting-started/aspose-cells-java-workbook-creation-guide/)

@@ -241,6 +241,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีแปลงไฟล์ Excel เป็น DOCX ด้วย Aspose.Cells สำหรับ .NET ใน C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [สร้างและบันทึกเวิร์กบุ๊ก Excel เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [วิธีแปลงไฟล์ Excel เป็น DOCX ด้วย Aspose.Cells สำหรับ .NET ใน C#](/cells/th/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [สร้างและบันทึกเวิร์กบุ๊ก Excel เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -223,6 +223,6 @@ Comenzamos con una pregunta clara: **cómo exportar gráficos** de un archivo Po
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/es/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/es/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/es/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

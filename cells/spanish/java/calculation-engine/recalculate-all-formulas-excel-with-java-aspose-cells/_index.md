@@ -253,6 +253,6 @@ A continuación, explora temas relacionados como **load excel file java** para l
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Calcular fórmulas de Excel en Java: Optimizar con Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Automatización de Excel en Java: Cargar libros y aplicar fórmulas compartidas con Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Detectar y encontrar fórmulas en Excel usando Aspose.Cells para Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Calcular fórmulas de Excel en Java: Optimizar con Aspose.Cells](/cells/es/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Automatización de Excel en Java: Cargar libros y aplicar fórmulas compartidas con Aspose.Cells](/cells/es/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Detectar y encontrar fórmulas en Excel usando Aspose.Cells para Java](/cells/es/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

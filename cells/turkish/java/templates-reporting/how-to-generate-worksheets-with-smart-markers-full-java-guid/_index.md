@@ -220,6 +220,6 @@ Denemekten çekinmeyin—`Employee` listesini müşteriler, siparişler veya her
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells for Java ile Excel Akıllı İşaretçileri Otomatikleştirme](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Aspose.Cells for Java Kullanarak Excel’e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Aspose.Cells ile Java’da Excel’i PDF’ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Akıllı İşaretçileri Otomatikleştirme](/cells/tr/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Aspose.Cells for Java Kullanarak Excel’e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/tr/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Aspose.Cells ile Java’da Excel’i PDF’ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

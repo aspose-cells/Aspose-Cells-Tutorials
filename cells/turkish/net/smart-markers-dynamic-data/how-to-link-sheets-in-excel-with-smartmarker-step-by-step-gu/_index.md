@@ -216,6 +216,6 @@ Her şeyi bir araya getirerek, hemen çalıştırabileceğiniz eksiksiz, kopyala
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java Kullanarak Excel'de Dış Bağlantı Formüllerini Yönetme](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Aspose.Cells ile Java'da Dinamik Excel Sayfaları: Kapsamlı Bir Kılavuz](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Aspose.Cells Java ile Dinamik Excel Raporları: Adlandırılmış Aralıklar ve Karmaşık Formüller](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'de Dış Bağlantı Formüllerini Yönetme](/cells/tr/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Aspose.Cells ile Java'da Dinamik Excel Sayfaları: Kapsamlı Bir Kılavuz](/cells/tr/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Aspose.Cells Java ile Dinamik Excel Raporları: Adlandırılmış Aralıklar ve Karmaşık Formüller](/cells/tr/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

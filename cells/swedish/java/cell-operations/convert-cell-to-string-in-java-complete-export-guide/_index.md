@@ -261,9 +261,9 @@ Lycklig kodning!
 
 Efter att ha bemästrat kolumnkonvertering kan du utforska relaterade export‑scenarier som att rendera celler som bilder, generera HTML‑rapporter eller konvertera kalkylblad till PNG‑grafik, alla bygger på samma grundläggande API‑koncept.
 
-- [Hur man exporterar Excel‑celler som bilder med Aspose.Cells för Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hur man exporterar ett Excel‑kalkylblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hur man exporterar Excel‑celler som bilder med Aspose.Cells för Java](/cells/sv/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hur man exporterar ett Excel‑kalkylblad till PNG med Aspose.Cells Java](/cells/sv/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

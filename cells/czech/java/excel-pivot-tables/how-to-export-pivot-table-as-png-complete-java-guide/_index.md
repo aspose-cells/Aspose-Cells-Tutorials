@@ -195,6 +195,6 @@ Pokud narazíte na problém, zkontrolujte cesty k souborům, ujistěte se, že p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

@@ -163,6 +163,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új munkafüzet létrehozása – Hogyan másoljunk munkalapot pivot táblával](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Új Excel munkafüzet – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Hogyan másoljunk tartományt pivot táblákkal C#‑ban – Teljes útmutató](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Új munkafüzet létrehozása – Hogyan másoljunk munkalapot pivot táblával](/cells/hu/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Új Excel munkafüzet – Pivot tábla másolása és duplikálása](/cells/hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Hogyan másoljunk tartományt pivot táblákkal C#‑ban – Teljes útmutató](/cells/hu/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

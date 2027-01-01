@@ -206,6 +206,6 @@ Probeer het, pas het bereik‑adres aan, en zie hoe snel je Excel‑rapportageta
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een benoemd bereik met werkboek‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Excel‑werkboek opslaan met Aspose.Cells voor Java – Complete gids](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Excel‑bestand opslaan Java met Aspose.Cells – Werkboek‑automatisering onder de knie](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Hoe een benoemd bereik met werkboek‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/nl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Excel‑werkboek opslaan met Aspose.Cells voor Java – Complete gids](/cells/nl/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Excel‑bestand opslaan Java met Aspose.Cells – Werkboek‑automatisering onder de knie](/cells/nl/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

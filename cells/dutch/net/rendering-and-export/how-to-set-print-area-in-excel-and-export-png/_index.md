@@ -185,6 +185,6 @@ Vervolgens kun je verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Printgebied instellen in Excel en exporteren naar PowerPoint – Stapsgewijze gids](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Excel‑printgebied exporteren naar HTML met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Hoe een print area in Excel instellen met Aspose.Cells voor .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Printgebied instellen in Excel en exporteren naar PowerPoint – Stapsgewijze gids](/cells/nl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Excel‑printgebied exporteren naar HTML met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Hoe een print area in Excel instellen met Aspose.Cells voor .NET](/cells/nl/net/headers-footers/set-print-area-excel-aspose-cells-net/)

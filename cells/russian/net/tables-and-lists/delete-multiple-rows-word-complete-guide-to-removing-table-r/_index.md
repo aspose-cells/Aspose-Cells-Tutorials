@@ -198,6 +198,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как вставлять и удалять строки в Excel с Aspose.Cells для .NET: Полное руководство](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Удаление нескольких строк в Excel с Aspose.Cells .NET: Полное руководство по манипуляции данными](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Удаление нескольких строк в Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [Как вставлять и удалять строки в Excel с Aspose.Cells для .NET: Полное руководство](/cells/ru/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Удаление нескольких строк в Excel с Aspose.Cells .NET: Полное руководство по манипуляции данными](/cells/ru/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Удаление нескольких строк в Aspose.Cells .NET](/cells/ru/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

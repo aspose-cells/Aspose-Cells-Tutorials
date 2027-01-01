@@ -217,6 +217,6 @@ Aşağıda, bir konsol uygulamasına kopyalayıp yapıştırabileceğiniz tam, b
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veriyle Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells for .NET ile Excel Hücrelerini Doldurma: Adım Adım Kılavuz](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Aspose.Cells for .NET ile Excel Veri Dışa Aktarımını Otomatikleştirme: Adım Adım Kılavuz](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veriyle Doldurma](/cells/tr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells for .NET ile Excel Hücrelerini Doldurma: Adım Adım Kılavuz](/cells/tr/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Aspose.Cells for .NET ile Excel Veri Dışa Aktarımını Otomatikleştirme: Adım Adım Kılavuz](/cells/tr/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

@@ -251,6 +251,6 @@ Got a use‑case you’re unsure about? Drop a comment, and we’ll explore it t
 
 ## What Should You Learn Next?
 
-- [Excel Çalışma Kitapları Oluşturma ve Yapılandırma – Aspose.Cells .NET ile Adım Adım Rehber](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme – Adım Adım Rehber](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Aspose.Cells for Java ile Excel Hücreleri Oluşturma ve Biçimlendirme – Adım Adım Rehber](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Excel Çalışma Kitapları Oluşturma ve Yapılandırma – Aspose.Cells .NET ile Adım Adım Rehber](/cells/tr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme – Adım Adım Rehber](/cells/tr/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells for Java ile Excel Hücreleri Oluşturma ve Biçimlendirme – Adım Adım Rehber](/cells/tr/java/formatting/aspose-cells-java-excel-automation-guide/)

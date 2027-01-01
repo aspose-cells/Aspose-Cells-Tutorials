@@ -234,6 +234,6 @@ Chúng ta vừa **set number of threads** cho quy trình làm việc Excel bằn
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/vi/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Set Excel First Page Number](/cells/vi/net/excel-page-setup/set-excel-first-page-number/)

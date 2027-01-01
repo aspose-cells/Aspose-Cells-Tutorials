@@ -223,6 +223,6 @@ public class DynamicArrayDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 실행 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/ko/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/ko/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)

@@ -222,6 +222,6 @@ Experimente, ajuste a quantidade de deslocamento ou substitua `BITLSHIFT` por `B
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Acessar uma Célula do Excel por Nome Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Conversão de Referência de Célula do Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Domine a Manipulação de Células de Workbook com Aspose.Cells em Java: Um Guia Completo para Automação Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Como Acessar uma Célula do Excel por Nome Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Conversão de Referência de Célula do Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/pt/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Domine a Manipulação de Células de Workbook com Aspose.Cells em Java: Um Guia Completo para Automação Excel](/cells/pt/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

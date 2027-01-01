@@ -224,6 +224,6 @@ Heb je vragen of een lastig Excel‑bestand dat je niet kunt kraken? Laat een re
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DataTable te importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Excel‑gegevens exporteren naar DataTable met Aspose.Cells voor .NET: Een complete gids](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [HTML‑strings exporteren van Excel naar DataTable met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Hoe DataTable te importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Excel‑gegevens exporteren naar DataTable met Aspose.Cells voor .NET: Een complete gids](/cells/nl/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [HTML‑strings exporteren van Excel naar DataTable met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/nl/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

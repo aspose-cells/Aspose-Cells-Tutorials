@@ -251,6 +251,6 @@ N’hésitez pas à expérimenter, à casser des choses, et à poser des questio
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Export Excel to XPS with Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Export Excel to XPS with Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/fr/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)

@@ -192,6 +192,6 @@ Experimente — ajuste as fórmulas, troque pelos seus próprios dados e veja o 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/pt/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/pt/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/pt/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

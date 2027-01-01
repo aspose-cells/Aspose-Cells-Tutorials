@@ -217,6 +217,6 @@ Känn dig fri att experimentera med olika områden, utforska andra Office‑365�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Automatisera export av Excel-data med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Hur du exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Exportera Excel-celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Automatisera export av Excel-data med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Hur du exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Exportera Excel-celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

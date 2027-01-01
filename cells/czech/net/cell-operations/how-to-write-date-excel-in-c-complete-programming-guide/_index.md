@@ -265,6 +265,6 @@ Pokud narazíte na problém, zanechte komentář níže nebo prozkoumejte dokume
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok za krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Mistrovství operací sešitu v Aspose.Cells .NET: Načíst Excel soubory a efektivně sledovat předchůdce buněk](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Mistrovství operací sešitu v Aspose.Cells .NET: Načíst Excel soubory a efektivně sledovat předchůdce buněk](/cells/cs/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

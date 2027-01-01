@@ -275,6 +275,6 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Cara Memuat File Excel Secara Efisien Menggunakan Aspose.Cells di .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Cara Memuat dan Memodifikasi File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Cara Menetapkan Bahasa pada File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Cara Memuat File Excel Secara Efisien Menggunakan Aspose.Cells di .NET](/cells/id/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Cara Memuat dan Memodifikasi File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Cara Menetapkan Bahasa pada File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/id/net/formulas-functions/specify-language-excel-aspose-cells-net/)

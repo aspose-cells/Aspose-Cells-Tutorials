@@ -202,6 +202,6 @@ Experimentieren Sie mit verschiedenen Druckbereichen, Skalierungsoptionen und Po
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel als PowerPoint mit C# und Aspose.Cells speichert](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Wie man PPTX aus Excel speichert – Vollständiger Leitfaden zum Export von Excel‑Blättern nach PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Excel nach PowerPoint konvertieren – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Wie man Excel als PowerPoint mit C# und Aspose.Cells speichert](/cells/de/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Wie man PPTX aus Excel speichert – Vollständiger Leitfaden zum Export von Excel‑Blättern nach PowerPoint](/cells/de/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Excel nach PowerPoint konvertieren – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/cells/de/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

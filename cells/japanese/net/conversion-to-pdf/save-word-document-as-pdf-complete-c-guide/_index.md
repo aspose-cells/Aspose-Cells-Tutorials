@@ -311,6 +311,6 @@ Adobe Reader、Edge、または任意の最新ビューアで PDF を開くと�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose.Cells を使って ASP.NET で Excel ワークブックを PDF として作成・保存する](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/ja/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells を使って ASP.NET で Excel ワークブックを PDF として作成・保存する](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

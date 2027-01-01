@@ -98,6 +98,6 @@ Dengan workbook di memori, langkah logis berikutnya adalah **menambahkan data ke
 
 ## Tutorial Terkait
 
-- [Cara Menyisipkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑ demi‑Langkah](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Buat Workbook Excel dengan Diagram Menggunakan Aspose.Cells .NET | Panduan Langkah‑ demi‑Langkah](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cara Menyisipkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑ demi‑Langkah](/cells/id/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Buat Workbook Excel dengan Diagram Menggunakan Aspose.Cells .NET | Panduan Langkah‑ demi‑Langkah](/cells/id/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

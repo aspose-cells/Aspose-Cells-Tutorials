@@ -233,6 +233,6 @@ Workbook saved as sample_modified.xlsx
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel에서 행 삭제하기 | 가이드 및 튜토리얼](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 Excel 효율적인 행 관리: 행 삽입 및 삭제](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Aspose.Cells for Java를 사용하여 Excel 파일에서 빈 행 제거하기](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel에서 행 삭제하기 | 가이드 및 튜토리얼](/cells/ko/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 효율적인 행 관리: 행 삽입 및 삭제](/cells/ko/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Aspose.Cells for Java를 사용하여 Excel 파일에서 빈 행 제거하기](/cells/ko/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

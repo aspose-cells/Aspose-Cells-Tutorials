@@ -216,6 +216,6 @@ Otwórz `customOut.xlsb` w Excelu, przejdź do **Plik → Informacje → Właśc
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny, działający kod oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Zarządzanie własnymi właściwościami skoroszytu Excel przy użyciu Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Zarządzanie własnymi właściwościami skoroszytu Excel przy użyciu Aspose.Cells .NET](/cells/pl/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells for .NET](/cells/pl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

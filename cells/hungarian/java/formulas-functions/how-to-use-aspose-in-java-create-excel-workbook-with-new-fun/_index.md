@@ -222,6 +222,6 @@ Nyugodtan módosítsd a képleteket, adj hozzá további munkalapokat, vagy komb
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciókat elsajátítani és alternatív megvalósítási megközelítéseket felfedezni saját projektjeidben.
 
-- [Hogyan használjuk az Aspose Cells-et – Excel Engine oktatóanyagok Java-hoz](/cells/english/java/calculation-engine/)
-- [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hogyan használjuk az Aspose Cells-et – Excel Engine oktatóanyagok Java-hoz](/cells/hu/java/calculation-engine/)
+- [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/hu/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/hu/java/getting-started/aspose-cells-java-workbook-creation-guide/)

@@ -277,6 +277,6 @@ class Program
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇均附完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.Cells for .NET 在 Excel 中对行和列进行分组](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [如何使用 Aspose.Cells .NET 隐藏 Excel 中的行和列：全面指南](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：分步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中对行和列进行分组](/cells/zh/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 隐藏 Excel 中的行和列：全面指南](/cells/zh/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：分步指南](/cells/zh/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

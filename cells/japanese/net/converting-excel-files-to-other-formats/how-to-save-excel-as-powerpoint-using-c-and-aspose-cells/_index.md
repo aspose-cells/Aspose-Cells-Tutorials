@@ -196,6 +196,6 @@ Microsoft PowerPoint で `output.pptx` を開くと、元の Excel シートを�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Aspose.Cells .NET を使用して Excel ファイルを複数形式で保存する方法（2023 ガイド）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/ja/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Aspose.Cells .NET を使用して Excel ファイルを複数形式で保存する方法（2023 ガイド）](/cells/ja/net/workbook-operations/aspose-cells-net-save-excel-formats/)

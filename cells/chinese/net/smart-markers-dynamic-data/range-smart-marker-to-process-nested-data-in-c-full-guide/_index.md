@@ -286,6 +286,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [使用智能标记处理嵌套对象 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [精通 Aspose.Cells .NET 智能标记与 DataTable 集成，实现 Excel 中高效数据管理](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理](/cells/zh/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [使用智能标记处理嵌套对象 Aspose.Cells](/cells/zh/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [精通 Aspose.Cells .NET 智能标记与 DataTable 集成，实现 Excel 中高效数据管理](/cells/zh/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)

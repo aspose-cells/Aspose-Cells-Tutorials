@@ -218,6 +218,6 @@ Nyugodtan kísérletezz – cseréld le az `Employee` listát ügyfelekre, rende
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan automatizáljuk az Excel okos jelölőket az Aspose.Cells for Java-val](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Hogyan adjunk hozzá munkalapokat Excelhez az Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Hogyan konvertáljuk az Excelt PDF‑be Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hogyan automatizáljuk az Excel okos jelölőket az Aspose.Cells for Java-val](/cells/hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Hogyan adjunk hozzá munkalapokat Excelhez az Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Hogyan konvertáljuk az Excelt PDF‑be Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

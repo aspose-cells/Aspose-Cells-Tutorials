@@ -227,6 +227,6 @@ If you target Excel 2019 or earlier, the engine will return `#NAME?`. In such 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Mistrovství v Aspose.Cells Java: Jak přerušit výpočet vzorců v sešitech Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Jak převést názvy buněk Excel na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Mistrovství v Aspose.Cells Java: Jak přerušit výpočet vzorců v sešitech Excel](/cells/cs/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Jak převést názvy buněk Excel na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/formatting/aspose-cells-java-excel-automation-guide/)

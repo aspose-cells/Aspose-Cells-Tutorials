@@ -276,6 +276,6 @@ Experimenteer met het naamgevingspatroon, voeg meer markers toe, en integreer de
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Dynamische Excel‑rapporten genereren met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel vullen met gegevens met Aspose.Cells en Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hoe Excel‑werkboeken maken en samenvoegen met Aspose.Cells voor Java | Complete gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Dynamische Excel‑rapporten genereren met Aspose.Cells .NET Smart Markers](/cells/nl/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel vullen met gegevens met Aspose.Cells en Smart Markers](/cells/nl/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hoe Excel‑werkboeken maken en samenvoegen met Aspose.Cells voor Java | Complete gids](/cells/nl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

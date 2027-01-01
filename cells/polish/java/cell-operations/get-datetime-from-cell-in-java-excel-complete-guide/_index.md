@@ -244,9 +244,9 @@ Masz trudny format daty, którego nie możesz rozgryźć? Dodaj komentarz poniż
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj system dat 1904 w Excelu używając Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Jak zaimplementować rekurencyjne obliczenia komórek w Aspose.Cells Java dla zaawansowanej automatyzacji Excel](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Opanuj system dat 1904 w Excelu używając Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/pl/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Jak zaimplementować rekurencyjne obliczenia komórek w Aspose.Cells Java dla zaawansowanej automatyzacji Excel](/cells/pl/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/pl/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

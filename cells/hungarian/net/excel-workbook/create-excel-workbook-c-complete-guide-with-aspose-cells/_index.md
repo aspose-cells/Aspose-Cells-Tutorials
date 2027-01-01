@@ -245,6 +245,6 @@ Kísérletezz nyugodtan, és ne habozz kommentet írni, ha elakadsz. Boldog kód
 
 ## Mit érdemes még tanulni?
 
-- [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/hu/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/hu/net/automation-batch-processing/excel-automation-aspose-cells-net/)

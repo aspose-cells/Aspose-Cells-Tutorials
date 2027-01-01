@@ -206,6 +206,6 @@ Všechny tyto funkce staví na stejné základně **Aspose.Cells**, kterou jste 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel automatizace: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/cs/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel automatizace: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/cs/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -220,6 +220,6 @@ Nyugodtan kísérletezz különböző színekkel, időszakokkal és tartományok
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Az Excel feltételes formázásának mestersége Aspose.Cells .NET használatával: Átfogó útmutató](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Hogyan nyerjünk ki feltételes formázási színeket az Aspose.Cells for .NET használatával](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
-- [Feltételes formázás mestersége egyedi betűtípusokkal Excelben az Aspose.Cells for .NET és C# használatával](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Az Excel feltételes formázásának mestersége Aspose.Cells .NET használatával: Átfogó útmutató](/cells/hu/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Hogyan nyerjünk ki feltételes formázási színeket az Aspose.Cells for .NET használatával](/cells/hu/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
+- [Feltételes formázás mestersége egyedi betűtípusokkal Excelben az Aspose.Cells for .NET és C# használatával](/cells/hu/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

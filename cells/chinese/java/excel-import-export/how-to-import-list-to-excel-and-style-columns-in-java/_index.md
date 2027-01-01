@@ -229,6 +229,6 @@ public class ImportListToExcelFull {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：分步指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 创建并导入 XML 数据到 Excel](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java 的 Excel 数据导入与导出教程](/cells/english/java/import-export/)
+- [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：分步指南](/cells/zh/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 创建并导入 XML 数据到 Excel](/cells/zh/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java 的 Excel 数据导入与导出教程](/cells/zh/java/import-export/)

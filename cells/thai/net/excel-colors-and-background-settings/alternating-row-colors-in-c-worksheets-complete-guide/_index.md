@@ -217,6 +217,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
-- [ตั้งค่าความสูงของแถวใน Worksheet ด้วย Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [แปลงชื่อเซลล์ Excel เป็นดัชนีแถวและคอลัมน์โดยใช้ Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [ตั้งค่าสีแท็บ Worksheet ใน Excel ด้วย Aspose.Cells .NET - คู่มือฉบับสมบูรณ์](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [ตั้งค่าความสูงของแถวใน Worksheet ด้วย Aspose.Cells for .NET](/cells/th/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [แปลงชื่อเซลล์ Excel เป็นดัชนีแถวและคอลัมน์โดยใช้ Aspose.Cells for .NET](/cells/th/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [ตั้งค่าสีแท็บ Worksheet ใน Excel ด้วย Aspose.Cells .NET - คู่มือฉบับสมบูรณ์](/cells/th/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

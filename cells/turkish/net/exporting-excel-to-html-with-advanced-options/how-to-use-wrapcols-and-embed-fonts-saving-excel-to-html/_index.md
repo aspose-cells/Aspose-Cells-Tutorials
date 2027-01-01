@@ -137,6 +137,6 @@ class HtmlExportDemo
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [HTML'de Yazı Tiplerini Gömme – C# ile Excel'i HTML'e Dönüştürme](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Aspose.Cells for .NET Kullanarak Excel Dosyalarını HTML'e Dönüştürme: Üst Üste Gelen İçeriği Gizleme](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [C#'ta WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/tr/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [HTML'de Yazı Tiplerini Gömme – C# ile Excel'i HTML'e Dönüştürme](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Aspose.Cells for .NET Kullanarak Excel Dosyalarını HTML'e Dönüştürme: Üst Üste Gelen İçeriği Gizleme](/cells/tr/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

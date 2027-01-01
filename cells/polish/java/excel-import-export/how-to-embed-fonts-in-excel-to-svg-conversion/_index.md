@@ -167,6 +167,6 @@ Zaczęliśmy od pytania **how to embed fonts** w przepływie pracy Excel‑to‑
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step‑By‑Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step‑By‑Step Guide](/cells/pl/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/pl/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/pl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

@@ -231,6 +231,6 @@ The following tutorials cover closely related topics that build on the technique
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [How to export Excel to PNG – full step‑by‑step guide](/cells/nl/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [How to export excel range as image with C# and Aspose.Cells](/cells/nl/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/nl/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

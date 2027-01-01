@@ -253,6 +253,6 @@ Spróbuj, złam go, a potem udoskonal. To najlepszy sposób, aby opanować potok
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak wyeksportować dane Excel do HTML5 przy użyciu Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Jak wydajnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak wyeksportować dane Excel do HTML5 przy użyciu Aspose.Cells Java](/cells/pl/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Jak wydajnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/pl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

@@ -198,6 +198,6 @@ Spojením všeho dohromady získáte kompletní, připravený program ke kopíro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Mistrovské externí vzorce v Excelu pomocí Aspose.Cells pro Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Mistrovské dynamické listy Excelu v Java s Aspose.Cells: komplexní průvodce](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Mistrovské dynamické Excel zprávy pomocí Aspose.Cells Java: pojmenované oblasti a složité vzorce](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Mistrovské externí vzorce v Excelu pomocí Aspose.Cells pro Java](/cells/cs/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Mistrovské dynamické listy Excelu v Java s Aspose.Cells: komplexní průvodce](/cells/cs/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Mistrovské dynamické Excel zprávy pomocí Aspose.Cells Java: pojmenované oblasti a složité vzorce](/cells/cs/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

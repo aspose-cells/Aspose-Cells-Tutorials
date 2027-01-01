@@ -254,6 +254,6 @@ Experimente, quebre, e depois melhore. Essa é a melhor forma de dominar pipelin
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Como Filtrar Dados de Forma Eficiente ao Carregar Workbooks Excel Usando Aspose.Cells em Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/pt/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Como Filtrar Dados de Forma Eficiente ao Carregar Workbooks Excel Usando Aspose.Cells em Java](/cells/pt/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

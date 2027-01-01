@@ -259,6 +259,6 @@ Viel Spaß beim Programmieren und teilen Sie gerne Ihre eigenen Varianten in den
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern Sie die Excel-Zellformatierung und das Arbeitsbuch-Management mit Aspose.Cells für .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Wie man ein Excel-Arbeitsbuch als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Wie man arbeitsbuchbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Meistern Sie die Excel-Zellformatierung und das Arbeitsbuch-Management mit Aspose.Cells für .NET](/cells/de/net/formatting/excel-formatting-aspose-cells-net/)
+- [Wie man ein Excel-Arbeitsbuch als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man arbeitsbuchbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/de/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

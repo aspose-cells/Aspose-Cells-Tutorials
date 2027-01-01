@@ -206,6 +206,6 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تنفيذ نطاق مسمى بنطاق مصنف في Aspose.Cells Java لإدارة بيانات Excel محسّنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [كيفية تعيين تعليقات على كائنات قائمة Excel باستخدام Aspose.Cells for Java | دليل خطوة بخطوة](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [كيفية تنفيذ نطاق مسمى بنطاق مصنف في Aspose.Cells Java لإدارة بيانات Excel محسّنة](/cells/ar/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [كيفية تعيين تعليقات على كائنات قائمة Excel باستخدام Aspose.Cells for Java | دليل خطوة بخطوة](/cells/ar/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

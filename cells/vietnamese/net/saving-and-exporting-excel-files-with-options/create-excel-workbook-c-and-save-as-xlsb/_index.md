@@ -213,6 +213,6 @@ Bạn có thể tự do thử nghiệm với các tên thuộc tính khác nhau,
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook C# – Thêm Thuộc tính Tùy chỉnh & Lưu XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Tạo Excel Workbook – Thêm Thuộc tính Tùy chỉnh và Lưu dưới dạng XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Cách tạo Excel workbook C# với định dạng tùy chỉnh và lưu dưới dạng XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Tạo Excel Workbook C# – Thêm Thuộc tính Tùy chỉnh & Lưu XLSB](/cells/vi/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Tạo Excel Workbook – Thêm Thuộc tính Tùy chỉnh và Lưu dưới dạng XLSB](/cells/vi/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Cách tạo Excel workbook C# với định dạng tùy chỉnh và lưu dưới dạng XLSX](/cells/vi/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

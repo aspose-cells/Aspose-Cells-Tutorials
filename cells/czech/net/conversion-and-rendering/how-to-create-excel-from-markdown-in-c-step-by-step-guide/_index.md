@@ -285,6 +285,6 @@ Klidně experimentujte s vlastními listy, podmíněným formátováním nebo do
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Převod markdown do Excel – Kompletní C# průvodce](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [Jak načíst markdown do Excel – Kompletní C# průvodce](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [Jak načíst markdown do Excel – Import markdown souboru s Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Převod markdown do Excel – Kompletní C# průvodce](/cells/cs/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [Jak načíst markdown do Excel – Kompletní C# průvodce](/cells/cs/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [Jak načíst markdown do Excel – Import markdown souboru s Aspose.Cells](/cells/cs/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

@@ -179,6 +179,6 @@ Boldog kódolást, és legyenek a munkalapjaid mindig pontosan akkor számolva, 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Az Aspose.Cells Java mesterfogása: Hogyan szakítsuk meg a képlet számítását Excel munkafüzetekben](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Hogyan exportáljunk látható Excel sorokat az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Hogyan hozzunk létre és használjunk egyesített tartományokat Excelben az Aspose.Cells .NET (C# útmutató) segítségével](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Az Aspose.Cells Java mesterfogása: Hogyan szakítsuk meg a képlet számítását Excel munkafüzetekben](/cells/hu/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Hogyan exportáljunk látható Excel sorokat az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hogyan hozzunk létre és használjunk egyesített tartományokat Excelben az Aspose.Cells .NET (C# útmutató) segítségével](/cells/hu/net/range-management/excel-union-range-aspose-cells-net/)

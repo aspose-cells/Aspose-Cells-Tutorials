@@ -253,6 +253,6 @@ imgOptions.Margin = new MarginInfo(5, 5, 5, 5);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [كيفية تحويل Excel إلى PDF/A باستخدام Aspose.Cells for .NET (دليل شامل)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/ar/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/ar/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [كيفية تحويل Excel إلى PDF/A باستخدام Aspose.Cells for .NET (دليل شامل)](/cells/ar/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)

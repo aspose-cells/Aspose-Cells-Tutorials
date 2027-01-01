@@ -268,6 +268,6 @@ Most mutattuk be, **hogyan generálj jelentést** az **Excel sablon kitöltésé
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan automatizáljuk az Excel Smart Markereket az Aspose.Cells for Java segítségével](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Excel feltöltése adatokkal az Aspose.Cells és Smart Markerek használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hogyan hozzunk létre Pivot táblákat Excelben az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hogyan automatizáljuk az Excel Smart Markereket az Aspose.Cells for Java segítségével](/cells/hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Excel feltöltése adatokkal az Aspose.Cells és Smart Markerek használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hogyan hozzunk létre Pivot táblákat Excelben az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

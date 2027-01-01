@@ -255,6 +255,6 @@ Silakan bereksperimen dengan variasi—seperti menghapus filter dari beberapa le
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Hapus AutoFilter dari Excel – Panduan C# Lengkap](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Tambahkan Tabel ke Excel dengan C# – Bersihkan Autofilter dan Simpan File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/id/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Hapus AutoFilter dari Excel – Panduan C# Lengkap](/cells/id/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Tambahkan Tabel ke Excel dengan C# – Bersihkan Autofilter dan Simpan File](/cells/id/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

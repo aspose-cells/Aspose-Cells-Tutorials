@@ -204,6 +204,6 @@ Próbáld ki, módosítsd a hivatkozást, vagy használd a nevet egy pivot tábl
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat is felfedezhess saját projektjeidben.
 
-- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hu/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

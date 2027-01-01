@@ -233,6 +233,6 @@ txtOptions.setEnableMemoryOptimization(true);
 
 以下教程涵盖与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [将 Excel 保存为 txt – 完整的 C# 指南：使用有效数字导出数字](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [如何使用 Java 将 Excel 导出为 TXT 并限制有效数字](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [设置自定义单元格分隔符 – 将 Excel 表导出为 TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [将 Excel 保存为 txt – 完整的 C# 指南：使用有效数字导出数字](/cells/zh/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [如何使用 Java 将 Excel 导出为 TXT 并限制有效数字](/cells/zh/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [设置自定义单元格分隔符 – 将 Excel 表导出为 TXT](/cells/zh/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

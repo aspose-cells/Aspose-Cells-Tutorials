@@ -230,6 +230,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Create Excel Workbook Python – Full Guide](/cells/el/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/el/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Create Excel Workbook Python – Complete Guide with Lambda](/cells/el/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

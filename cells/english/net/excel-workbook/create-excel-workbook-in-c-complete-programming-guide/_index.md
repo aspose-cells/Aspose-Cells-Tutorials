@@ -269,6 +269,6 @@ Got more questions about Excel automation in C#? Drop a comment, and happy codin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/net/formatting/excel-formatting-aspose-cells-net/)
+- [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/net/advanced-features/excel-aspose-cells-net-create-manage/)

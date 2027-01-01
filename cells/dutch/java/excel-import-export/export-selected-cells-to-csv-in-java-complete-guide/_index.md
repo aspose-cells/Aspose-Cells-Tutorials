@@ -190,6 +190,6 @@ Veel programmeerplezier, en voel je vrij om het voorbeeld aan te passen aan je e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel CSV lege rijen Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Hoe aangepaste Excel‑eigenschappen exporteren naar PDF met Aspose.Cells voor Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Hoe aangepaste Excel‑eigenschappen exporteren naar PDF met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

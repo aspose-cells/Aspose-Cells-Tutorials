@@ -189,6 +189,6 @@ Workbook saved successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή δεδομένων σε Excel: Συμπλήρωση προτύπου από έναν πίνακα σε C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Πώς να δημιουργήσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Επεξεργασία δεδομένων χρησιμοποιώντας τη λειτουργία Array στο Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Εξαγωγή δεδομένων σε Excel: Συμπλήρωση προτύπου από έναν πίνακα σε C#](/cells/el/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Πώς να δημιουργήσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/el/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Επεξεργασία δεδομένων χρησιμοποιώντας τη λειτουργία Array στο Excel](/cells/el/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

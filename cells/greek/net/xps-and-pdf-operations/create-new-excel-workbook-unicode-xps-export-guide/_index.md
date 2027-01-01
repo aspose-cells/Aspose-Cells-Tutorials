@@ -237,6 +237,6 @@ A: Ελάχιστη. Το Aspose.Cells επεξεργάζεται τις συμ�
 
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Φύλλου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Δημιουργία και Αποθήκευση Φύλλου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Εξαγωγή Φύλλου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Φύλλου Εργασίας](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Δημιουργία και Αποθήκευση Φύλλου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Εξαγωγή Φύλλου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

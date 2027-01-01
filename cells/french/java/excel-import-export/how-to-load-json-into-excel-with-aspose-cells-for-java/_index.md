@@ -234,6 +234,6 @@ Si vous préférez chaque objet sur une ligne séparée, remplacez le marqueur p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Créer un classeur Excel C# – Insérer du JSON et enregistrer au format XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Enregistrer un classeur Excel à partir de JSON – Guide complet](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Créer un classeur Excel à partir de JSON – Guide complet Aspose.Cells](/cells/fr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Créer un classeur Excel C# – Insérer du JSON et enregistrer au format XLSX](/cells/fr/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Enregistrer un classeur Excel à partir de JSON – Guide complet](/cells/fr/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

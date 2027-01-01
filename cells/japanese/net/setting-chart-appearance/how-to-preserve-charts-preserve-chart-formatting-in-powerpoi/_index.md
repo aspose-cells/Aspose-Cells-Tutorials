@@ -188,6 +188,6 @@ A: スライドサイズはプレゼンテーションのメタデータに保�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel のチャートを PDF にエクスポートする方法：ステップバイステップ ガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel のチャートを SVG に変換する方法（ステップバイステップ ガイド）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel にチャートを作成する方法：開発者向けガイド](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用して Excel のチャートを PDF にエクスポートする方法：ステップバイステップ ガイド](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel のチャートを SVG に変換する方法（ステップバイステップ ガイド）](/cells/ja/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel にチャートを作成する方法：開発者向けガイド](/cells/ja/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

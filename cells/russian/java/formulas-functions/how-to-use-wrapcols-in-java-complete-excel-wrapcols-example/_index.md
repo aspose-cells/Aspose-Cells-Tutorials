@@ -238,6 +238,6 @@ public class WrapColsDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как выбрать диапазоны ячеек в Excel с помощью Aspose.Cells для Java (руководство 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Как установить активную ячейку в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Как вставлять строки в рабочие книги Excel с помощью Aspose.Cells для Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Как выбрать диапазоны ячеек в Excel с помощью Aspose.Cells для Java (руководство 2023)](/cells/ru/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Как установить активную ячейку в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Как вставлять строки в рабочие книги Excel с помощью Aspose.Cells для Java](/cells/ru/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

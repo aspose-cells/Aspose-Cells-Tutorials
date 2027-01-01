@@ -231,6 +231,6 @@ Ne feledd, a **save excel as pdf** és a **convert excel to pdf** alapgondolata 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/hu/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

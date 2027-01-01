@@ -241,6 +241,6 @@ Deneyimlemekten çekinmeyin: tarih dizesini değiştirin, farklı bir hücre den
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma & Harici Bağlantılar Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabını Yükleme & Yazıcı Boyutlarını Ayarlama](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma & Harici Bağlantılar Ayarlama](/cells/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabını Yükleme & Yazıcı Boyutlarını Ayarlama](/cells/tr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

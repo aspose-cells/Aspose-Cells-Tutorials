@@ -265,6 +265,6 @@ Khám phá các chủ đề này sẽ giúp bạn hiểu sâu hơn về xử lý
 
 ## Bạn nên học gì tiếp theo?
 
-- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/vi/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/vi/java/data-validation/excel-data-validation-aspose-cells-java/)

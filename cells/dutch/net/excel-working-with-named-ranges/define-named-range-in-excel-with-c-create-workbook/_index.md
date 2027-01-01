@@ -218,6 +218,6 @@ Verken vervolgens gerelateerde onderwerpen zoals **grafieken aan een werkblad to
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een benoemd bereik van cellen in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Hoe Named Range‑formules te implementeren in .NET met Aspose.Cells voor Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Hoe Workbook‑scoped Named Ranges te maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Maak een benoemd bereik van cellen in Excel](/cells/nl/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Hoe Named Range‑formules te implementeren in .NET met Aspose.Cells voor Excel‑automatisering](/cells/nl/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Hoe Workbook‑scoped Named Ranges te maken in Excel met Aspose.Cells .NET](/cells/nl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

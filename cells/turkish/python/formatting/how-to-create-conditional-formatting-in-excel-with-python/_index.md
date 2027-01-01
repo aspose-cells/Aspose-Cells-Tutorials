@@ -202,6 +202,6 @@ Bundan sonra şunları yapabilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Create Excel workbook Python date conditional formatting](/cells/tr/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [How to apply time period conditional formatting in Excel using Python](/cells/tr/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/tr/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)

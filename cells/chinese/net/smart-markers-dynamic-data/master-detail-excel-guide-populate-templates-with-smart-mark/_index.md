@@ -237,6 +237,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本示例的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [掌握动态 Excel 报表：使用 Aspose.Cells for .NET 的 Smart Markers 与图表](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [精通 Aspose.Cells .NET Smart Markers 在 Excel 中的数据集成](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/zh/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [掌握动态 Excel 报表：使用 Aspose.Cells for .NET 的 Smart Markers 与图表](/cells/zh/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [精通 Aspose.Cells .NET Smart Markers 在 Excel 中的数据集成](/cells/zh/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

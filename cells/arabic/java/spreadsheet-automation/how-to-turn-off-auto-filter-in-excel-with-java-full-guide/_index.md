@@ -221,6 +221,6 @@ table.setShowAutoFilter(true);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصفية الخلايا الفارغة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [الحصول على مؤشرات الصفوف المخفية بعد تحديث الفلتر التلقائي في Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [كيفية تصفية الخلايا الفارغة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/ar/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/ar/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [الحصول على مؤشرات الصفوف المخفية بعد تحديث الفلتر التلقائي في Excel](/cells/ar/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

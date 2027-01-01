@@ -214,6 +214,6 @@ Kísérletezzen a szélső eset táblázatban bemutatott alternatív megközelí
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [hide filter arrows excel with C# – Complete Guide](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [hide filter arrows excel with C# – Complete Guide](/cells/hu/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/hu/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/hu/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

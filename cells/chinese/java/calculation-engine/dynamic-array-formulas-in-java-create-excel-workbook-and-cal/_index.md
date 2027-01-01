@@ -222,6 +222,6 @@ public class DynamicArrayDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方案，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.Cells for Java 创建 Excel 工作簿：分步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Java 中的 Excel 公式计算：使用 Aspose.Cells 优化](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [使用 Aspose.Cells Java 精通 Excel 数组公式：简化计算与格式化](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [使用 Aspose.Cells for Java 创建 Excel 工作簿：分步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Java 中的 Excel 公式计算：使用 Aspose.Cells 优化](/cells/zh/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [使用 Aspose.Cells Java 精通 Excel 数组公式：简化计算与格式化](/cells/zh/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)

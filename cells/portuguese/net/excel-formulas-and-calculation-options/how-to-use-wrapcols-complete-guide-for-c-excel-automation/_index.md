@@ -337,6 +337,6 @@ Se quiser ir mais longe:
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Aspose.Cells .NET: Como Criar e Estilizar Pastas de Trabalho Excel Programaticamente](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: Como Criar e Estilizar Pastas de Trabalho Excel Programaticamente](/cells/pt/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/pt/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

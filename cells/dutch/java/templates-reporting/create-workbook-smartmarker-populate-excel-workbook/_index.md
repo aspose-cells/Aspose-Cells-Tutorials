@@ -165,6 +165,6 @@ Veel plezier met coderen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een Excel‑werkboek met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hoe maak en exporteer je Excel naar HTML met Aspose.Cells Java \| Workbook Operations‑gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Maak een Excel‑werkboek met een knop met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Maak een Excel‑werkboek met Aspose.Cells in Java: Een stapsgewijze gids](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hoe maak en exporteer je Excel naar HTML met Aspose.Cells Java \| Workbook Operations‑gids](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Maak een Excel‑werkboek met een knop met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

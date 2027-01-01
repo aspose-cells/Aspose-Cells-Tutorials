@@ -254,6 +254,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Tworzenie dynamicznych raportów Excel przy użyciu Aspose.Cells Java i Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Mistrzostwo w Aspose.Cells Java: implementacja Smart Markers i formuł dla automatyzacji Excela](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Tworzenie dynamicznych raportów Excel przy użyciu Aspose.Cells Java i Smart Markers](/cells/pl/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Mistrzostwo w Aspose.Cells Java: implementacja Smart Markers i formuł dla automatyzacji Excela](/cells/pl/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

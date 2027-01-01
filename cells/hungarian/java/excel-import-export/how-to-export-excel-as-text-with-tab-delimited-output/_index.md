@@ -199,6 +199,6 @@ A program futtatása után:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [hogyan exportáljunk excel‑t – Tab‑Delimited Text útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Excel mentése szövegfájlként egyedi elválasztóval az Aspose.Cells használatával](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Hogyan mentse el az Excelt szövegként az Aspose.Cells‑szel – lépésről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [hogyan exportáljunk excel‑t – Tab‑Delimited Text útmutató](/cells/hu/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Excel mentése szövegfájlként egyedi elválasztóval az Aspose.Cells használatával](/cells/hu/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Hogyan mentse el az Excelt szövegként az Aspose.Cells‑szel – lépésről‑lépésre útmutató](/cells/hu/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

@@ -200,6 +200,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
 
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/zh/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

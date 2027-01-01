@@ -163,6 +163,6 @@ A **set print area excel**, **export excel to pptx**, **convert worksheet to pow
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben – Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben – Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

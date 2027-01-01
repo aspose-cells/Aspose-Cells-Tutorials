@@ -265,6 +265,6 @@ Sie wissen jetzt, **wie man einen Bereich** in Java mit Aspose.Cells kopiert, ei
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Excel‑Pivot‑Tabellenquelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Pivot‑Tabellen‑Laden in Java mit Aspose.Cells optimieren – Ein umfassender Leitfaden](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Wie man Pivot‑Tabellen in C# kopiert – Excel nach PPTX konvertieren, Bereich kopieren & Textfeld erstellen](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Wie man die Excel‑Pivot‑Tabellenquelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/de/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Pivot‑Tabellen‑Laden in Java mit Aspose.Cells optimieren – Ein umfassender Leitfaden](/cells/de/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Wie man Pivot‑Tabellen in C# kopiert – Excel nach PPTX konvertieren, Bereich kopieren & Textfeld erstellen](/cells/de/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

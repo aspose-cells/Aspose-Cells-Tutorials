@@ -296,6 +296,6 @@ Smart Markers는 셀 서식을 그대로 따릅니다. 템플릿에서 셀을 *�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 제공되어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용한 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 Excel에서 XML 데이터 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 Excel 셀 생성 및 서식 지정: 단계별 가이드](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for Java를 사용한 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/ko/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel에서 XML 데이터 내보내기: 단계별 가이드](/cells/ko/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel 셀 생성 및 서식 지정: 단계별 가이드](/cells/ko/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -186,6 +186,6 @@ Chúc bạn lập trình vui vẻ, và tận hưởng sự đơn giản khi chuy
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
+- [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/vi/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/vi/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/vi/java/import-export/)

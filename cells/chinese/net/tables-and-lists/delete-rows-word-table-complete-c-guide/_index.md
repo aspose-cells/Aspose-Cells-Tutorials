@@ -222,6 +222,6 @@ class TableCleaner
 
 ## 接下来你应该学习什么？
 
-- [如何使用 Aspose.Cells for Java 删除 Excel 行 | 指南与教程](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells .NET 删除 Excel 空白行以进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 插入和删除 Excel 行：全面指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [如何使用 Aspose.Cells for Java 删除 Excel 行 | 指南与教程](/cells/zh/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells .NET 删除 Excel 空白行以进行数据清理](/cells/zh/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 插入和删除 Excel 行：全面指南](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

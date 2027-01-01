@@ -228,6 +228,6 @@ Känn dig fri att experimentera:
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Generate Excel File Java – Excel SUM Formula Guide](/cells/sv/java/basic-excel-functions/excel-sum-formula-guide/)
+- [How to create Excel workbook C# with a dynamic array formula](/cells/sv/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/sv/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

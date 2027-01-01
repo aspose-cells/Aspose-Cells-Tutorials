@@ -265,6 +265,6 @@ Van egy sajátos problémád? Írj egy megjegyzést, és együtt megoldjuk. Bold
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan valósíts meg dátumvalidációt .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Excel dátumrendszer 1904‑re módosítása Aspose.Cells .NET‑tel](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Hatékony Excel‑PDF konvertálás egyedi dátumformátumokkal az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hogyan valósíts meg dátumvalidációt .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/hu/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel dátumrendszer 1904‑re módosítása Aspose.Cells .NET‑tel](/cells/hu/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Hatékony Excel‑PDF konvertálás egyedi dátumformátumokkal az Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

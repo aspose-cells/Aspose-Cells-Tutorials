@@ -251,6 +251,6 @@ imgOptions.Margin = new MarginInfo(5, 5, 5, 5);
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικούς τομείς που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Πώς να Μετατρέψετε Διαγράμματα Excel σε SVG Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑Βήμα)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Πώς να Μετατρέψετε Excel σε PDF/A Χρησιμοποιώντας Aspose.Cells για .NET (Πλήρης Οδηγός)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Οδηγός Βήμα‑Βήμα)](/cells/el/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Πώς να Μετατρέψετε Διαγράμματα Excel σε SVG Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑Βήμα)](/cells/el/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Πώς να Μετατρέψετε Excel σε PDF/A Χρησιμοποιώντας Aspose.Cells για .NET (Πλήρης Οδηγός)](/cells/el/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)

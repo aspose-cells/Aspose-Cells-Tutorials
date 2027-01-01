@@ -233,6 +233,6 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的不同实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/zh/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/zh/java/advanced-excel-charts/trendline-analysis/)
+- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/zh/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

@@ -209,6 +209,6 @@ Workbook workbook = new Workbook(excelPath.toString());
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ  
 
-- [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับ Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [ส่งออกแผนภูมิ Excel ไปยัง PDF ด้วย Aspose.Cells for Java: คู่มือขนาดหน้ากำหนดเอง](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [วิธีส่งออก Worksheet ของ Excel ไปเป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับ Scalable Vector Graphics](/cells/th/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [ส่งออกแผนภูมิ Excel ไปยัง PDF ด้วย Aspose.Cells for Java: คู่มือขนาดหน้ากำหนดเอง](/cells/th/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [วิธีส่งออก Worksheet ของ Excel ไปเป็น PNG ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

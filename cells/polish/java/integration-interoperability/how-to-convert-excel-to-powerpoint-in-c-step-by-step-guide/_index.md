@@ -208,6 +208,6 @@ Jeśli ten tutorial okazał się przydatny, rozważ dodanie gwiazdki do repozyto
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [How to wrap cells and convert Excel to PowerPoint in C#](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
-- [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/pl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [How to wrap cells and convert Excel to PowerPoint in C#](/cells/pl/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
+- [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/pl/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)

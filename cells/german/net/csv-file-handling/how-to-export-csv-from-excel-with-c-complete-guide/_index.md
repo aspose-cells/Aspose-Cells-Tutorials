@@ -272,6 +272,6 @@ Jetzt können Sie dieses Muster in ETL‑Jobs, Reporting‑Pipelines oder jede A
 
 Wenn Ihnen das geholfen hat, schauen Sie sich folgende weiterführende Tutorials an, die eng verwandte Themen behandeln und auf den hier gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Excel zu CSV mit leeren Zeilen exportieren mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Wie man CSV‑Dateien öffnet und bereinigt mit Aspose.Cells für .NET (Daten‑Manipulations‑Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [CSV laden & nach JSON exportieren mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Excel zu CSV mit leeren Zeilen exportieren mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Wie man CSV‑Dateien öffnet und bereinigt mit Aspose.Cells für .NET (Daten‑Manipulations‑Tutorial)](/cells/de/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [CSV laden & nach JSON exportieren mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/de/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

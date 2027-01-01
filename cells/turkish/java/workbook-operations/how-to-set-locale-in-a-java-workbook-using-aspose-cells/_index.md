@@ -241,6 +241,6 @@ If any of these checks fail, double‑check that the `WorkbookSettings` object y
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose Cells Tarih Formatı: Java'da Özel Tarih Formatı Nasıl Ayarlanır](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [Excel Dosyalarında Dil Nasıl Ayarlanır Aspose.Cells .NET ile Çok Dilli Destek İçin](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Aspose.Cells kullanarak C#'ta hücre sayı formatı nasıl ayarlanır ve Japon tarihleri nasıl dönüştürülür](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [Aspose Cells Tarih Formatı: Java'da Özel Tarih Formatı Nasıl Ayarlanır](/cells/tr/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [Excel Dosyalarında Dil Nasıl Ayarlanır Aspose.Cells .NET ile Çok Dilli Destek İçin](/cells/tr/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Aspose.Cells kullanarak C#'ta hücre sayı formatı nasıl ayarlanır ve Japon tarihleri nasıl dönüştürülür](/cells/tr/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

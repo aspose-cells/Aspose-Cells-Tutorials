@@ -263,6 +263,6 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [Aspose Cells Delete Rows – ปกป้องแถวหัวใน Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – ปกป้องแถวหัวใน Excel](/cells/th/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/th/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/th/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

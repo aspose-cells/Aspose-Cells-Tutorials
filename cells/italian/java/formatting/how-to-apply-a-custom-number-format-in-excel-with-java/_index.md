@@ -267,6 +267,6 @@ Next, try:
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Imposta Formato Numerico Excel in Java – Guida Completa](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Applica Formato Numerico Excel in Java – Guida Completa Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Come creare una cartella di lavoro Excel con formato valuta e carattere grassetto in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Imposta Formato Numerico Excel in Java – Guida Completa](/cells/it/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Applica Formato Numerico Excel in Java – Guida Completa Aspose.Cells](/cells/it/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Come creare una cartella di lavoro Excel con formato valuta e carattere grassetto in Java](/cells/it/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

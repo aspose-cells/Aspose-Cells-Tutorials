@@ -246,6 +246,6 @@ Känn dig fri att experimentera med olika teckensnitt, stora arbetsböcker eller
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man bäddar in teckensnitt i HTML från Excel – Komplett guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Hur man bäddar in teckensnitt i HTML från Excel – Fullständig guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Hur man bäddar in teckensnitt i HTML från Excel – Komplett guide](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Hur man bäddar in teckensnitt i HTML från Excel – Fullständig guide](/cells/sv/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

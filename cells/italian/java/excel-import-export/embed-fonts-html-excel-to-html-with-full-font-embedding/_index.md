@@ -256,6 +256,6 @@ Provalo con i tuoi file Excel, sperimenta l'incorporamento selettivo dei font e 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/it/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/it/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/it/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

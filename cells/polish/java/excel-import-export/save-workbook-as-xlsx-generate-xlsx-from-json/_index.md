@@ -231,6 +231,6 @@ Miłego kodowania i niech Twoje arkusze będą zawsze tak czyste, jak Twój JSON
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać pliki XLSX przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak zapisać pliki XLSX przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/pl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Javy](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

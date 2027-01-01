@@ -279,6 +279,6 @@ Worksheets after processing:
 
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
-- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [كيفية تغيير معرفات أوراق Excel في .NET باستخدام Aspose.Cells: دليل شامل](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [كيفية استخدام Aspose.Cells لـ .NET لتجميع الصفوف والأعمدة في Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [كيفية تغيير معرفات أوراق Excel في .NET باستخدام Aspose.Cells: دليل شامل](/cells/ar/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [كيفية استخدام Aspose.Cells لـ .NET لتجميع الصفوف والأعمدة في Excel](/cells/ar/net/data-analysis/excel-grouping-aspose-cells-net/)

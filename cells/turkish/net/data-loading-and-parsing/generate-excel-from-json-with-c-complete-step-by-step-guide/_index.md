@@ -247,6 +247,6 @@ Belirli JSON yapılarıyla ilgili sorularınız veya çıktı formatını özell
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells Java Kullanarak JSON Verisini Excel'e Aktarma: Kapsamlı Rehber](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells Java Kullanarak JSON Verisini Excel'e Aktarma: Kapsamlı Rehber](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)

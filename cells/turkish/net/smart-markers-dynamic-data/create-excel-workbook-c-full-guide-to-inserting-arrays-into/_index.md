@@ -251,6 +251,6 @@ Tarih, formül veya büyük veri setleriyle ilgili sorularınız mı var? Aşağ
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET kullanarak ODS olarak Excel Çalışma Kitabı Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells kullanarak ASP.NET'te Excel Çalışma Kitabını PDF olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET kullanarak ODS olarak Excel Çalışma Kitabı Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells kullanarak ASP.NET'te Excel Çalışma Kitabını PDF olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells .NET ile Excel Çalışma Kitabı Oluşturma ve Kaydetme](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

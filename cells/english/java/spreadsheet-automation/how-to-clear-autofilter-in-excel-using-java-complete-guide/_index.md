@@ -278,6 +278,6 @@ Got questions or a different use‑case? Drop a comment, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/java/data-analysis/filter-blank-cells-excel-aspose-java/)

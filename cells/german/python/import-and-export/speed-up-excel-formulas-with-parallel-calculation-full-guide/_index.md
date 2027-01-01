@@ -240,6 +240,6 @@ Haben Sie Fragen oder möchten Sie Ihre eigenen Beschleunigungs‑Geschichten te
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Formeln und Berechnungsoptionen](/cells/english/net/excel-formulas-and-calculation-options/)
+- [Excel-Formeln und Berechnungsoptionen](/cells/de/net/excel-formulas-and-calculation-options/)
 - [Excel-Formeln und Berechnungsoptionen](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Direkte Berechnungsformeln in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Direkte Berechnungsformeln in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/de/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

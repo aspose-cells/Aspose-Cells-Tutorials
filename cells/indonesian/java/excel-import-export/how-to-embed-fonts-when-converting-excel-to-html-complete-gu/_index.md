@@ -199,6 +199,6 @@ Selamat coding, dan semoga spreadsheet yang dihasilkan di web selalu tampak seha
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Cara Mengatur Preferensi Gambar untuk Konversi HTML File Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/id/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Cara Mengatur Preferensi Gambar untuk Konversi HTML File Excel](/cells/id/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

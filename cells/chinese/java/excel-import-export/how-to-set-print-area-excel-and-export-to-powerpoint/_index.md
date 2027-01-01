@@ -159,6 +159,6 @@ public class ExportEditableShapesToPptx {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域](/cells/zh/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [在 Aspose Cells Net 中设置 Excel 打印区域](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [在 Aspose Cells Net 中设置 Excel 打印区域](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

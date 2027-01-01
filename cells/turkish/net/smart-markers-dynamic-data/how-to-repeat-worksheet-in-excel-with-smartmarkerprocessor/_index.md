@@ -300,6 +300,6 @@ Kodu kendi raporlama senaryolarınıza göre uyarlamaktan çekinmeyin ve Excel �
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Çalışma Sayfalarını Tekrarlama – Excel Otomasyonu için Tam Kılavuz](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Öğe Başına Çalışma Sayfası Oluşturma – C#'ta Çalışma Sayfasını Tekrarlama](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Excel'de diziyi genişletme ve bir şablonu doldurma](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Çalışma Sayfalarını Tekrarlama – Excel Otomasyonu için Tam Kılavuz](/cells/tr/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Öğe Başına Çalışma Sayfası Oluşturma – C#'ta Çalışma Sayfasını Tekrarlama](/cells/tr/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Excel'de diziyi genişletme ve bir şablonu doldurma](/cells/tr/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

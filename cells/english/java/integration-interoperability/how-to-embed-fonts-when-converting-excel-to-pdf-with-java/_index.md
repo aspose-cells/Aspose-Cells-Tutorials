@@ -220,6 +220,6 @@ Feel free to drop a comment if you have questions, or share how you tweaked the 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

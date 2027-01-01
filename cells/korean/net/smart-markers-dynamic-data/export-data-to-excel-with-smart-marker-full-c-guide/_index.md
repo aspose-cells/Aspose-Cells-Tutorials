@@ -200,6 +200,6 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 
 ## 다음에 배울 내용은?
 
-- [Aspose.Cells Java를 사용하여 Excel 데이터를 HTML5로 내보내는 방법](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Aspose.Cells Java를 사용하여 Excel에서 XML 데이터 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel 셀에서 데이터 가져오기: 종합 가이드](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Aspose.Cells Java를 사용하여 Excel 데이터를 HTML5로 내보내는 방법](/cells/ko/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells Java를 사용하여 Excel에서 XML 데이터 내보내기: 단계별 가이드](/cells/ko/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 셀에서 데이터 가져오기: 종합 가이드](/cells/ko/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

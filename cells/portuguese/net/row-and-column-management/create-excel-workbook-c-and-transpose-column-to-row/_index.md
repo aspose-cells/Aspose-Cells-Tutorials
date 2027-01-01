@@ -226,6 +226,6 @@ Feliz codificação, e sinta‑se à vontade para experimentar diferentes interv
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar novo workbook em C# – Adicionar fórmula e salvar arquivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Dominar estilo de linhas e colunas no Excel com Aspose.Cells .NET&#58; Guia abrangente para desenvolvedores](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Criar workbook Excel com gráfico de pizza usando Aspose.Cells .NET - Guia completo](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Criar novo workbook em C# – Adicionar fórmula e salvar arquivo Excel](/cells/pt/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Dominar estilo de linhas e colunas no Excel com Aspose.Cells .NET&#58; Guia abrangente para desenvolvedores](/cells/pt/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Criar workbook Excel com gráfico de pizza usando Aspose.Cells .NET - Guia completo](/cells/pt/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

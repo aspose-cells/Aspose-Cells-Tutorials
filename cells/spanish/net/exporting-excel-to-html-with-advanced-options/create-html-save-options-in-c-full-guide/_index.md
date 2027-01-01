@@ -223,6 +223,6 @@ Ahora sabes exactamente cómo **crear opciones de guardado HTML** en C# que **in
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Prefijar estilos de elementos de tabla con Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Establecer fuente predeterminada en la conversión de Excel a HTML con Aspose.Cells para .NET | Guía de operaciones de libro](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Exportar propiedades de libro y hoja de cálculo a HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Prefijar estilos de elementos de tabla con Html Save Options](/cells/es/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Establecer fuente predeterminada en la conversión de Excel a HTML con Aspose.Cells para .NET | Guía de operaciones de libro](/cells/es/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Exportar propiedades de libro y hoja de cálculo a HTML usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

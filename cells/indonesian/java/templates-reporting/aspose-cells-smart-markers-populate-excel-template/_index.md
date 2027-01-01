@@ -221,6 +221,6 @@ When you need to generate a report with tens of thousands of rows, enable stream
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengotomatiskan Excel Smart Markers dengan Aspose.Cells untuk Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Menguasai Aspose.Cells Java: Implementasi Smart Markers & Formula untuk Otomasi Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Mengisi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Cara Mengotomatiskan Excel Smart Markers dengan Aspose.Cells untuk Java](/cells/id/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Menguasai Aspose.Cells Java: Implementasi Smart Markers & Formula untuk Otomasi Excel](/cells/id/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Mengisi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/id/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

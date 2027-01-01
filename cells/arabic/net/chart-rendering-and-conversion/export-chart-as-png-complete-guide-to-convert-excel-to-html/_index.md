@@ -301,6 +301,6 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تصدير Excel إلى HTML باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [تصدير Excel إلى HTML بدون سكريبتات الإطار باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-- [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [تصدير Excel إلى HTML باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/ar/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [تصدير Excel إلى HTML بدون سكريبتات الإطار باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

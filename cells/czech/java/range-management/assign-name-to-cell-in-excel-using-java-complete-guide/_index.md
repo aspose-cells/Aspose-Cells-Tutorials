@@ -210,6 +210,6 @@ V tomto průvodci jsme
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
 
-- [Jak převést názvy buněk Excelu na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Mistrovství manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: kompletní průvodce automatizací Excelu](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Iterace sešitu a buněk v Excelu s Aspose.Cells Java: průvodce pro vývojáře](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Jak převést názvy buněk Excelu na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Mistrovství manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: kompletní průvodce automatizací Excelu](/cells/cs/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Iterace sešitu a buněk v Excelu s Aspose.Cells Java: průvodce pro vývojáře](/cells/cs/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

@@ -259,6 +259,6 @@ Ada pertanyaan atau menemukan kasus tepi? Tinggalkan komentar di bawah, dan sela
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Buat Simpan Workbook Excel Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Buat Simpan Workbook Excel Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

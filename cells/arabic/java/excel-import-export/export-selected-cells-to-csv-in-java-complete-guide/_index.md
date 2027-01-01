@@ -190,6 +190,6 @@ public class CsvExportExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير Excel إلى CSV مع صفوف فارغة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [تصدير Excel إلى CSV مع صفوف فارغة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [تصدير Excel CSV صفوف فارغة Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

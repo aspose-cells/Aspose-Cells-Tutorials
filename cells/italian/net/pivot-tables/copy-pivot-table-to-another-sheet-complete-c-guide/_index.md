@@ -192,6 +192,6 @@ Sentiti libero di sperimentare con diversi intervalli di origine, o combinare qu
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Modificare i Dati di Origine della Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Padroneggiare la Formattazione delle Tabelle Pivot in .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Accedere alle Fonti Dati Esterne delle Tabelle Pivot in .NET usando Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Come Modificare i Dati di Origine della Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/it/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Padroneggiare la Formattazione delle Tabelle Pivot in .NET Usando Aspose.Cells](/cells/it/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Accedere alle Fonti Dati Esterne delle Tabelle Pivot in .NET usando Aspose.Cells](/cells/it/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

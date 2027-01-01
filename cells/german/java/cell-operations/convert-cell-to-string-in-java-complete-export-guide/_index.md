@@ -258,9 +258,9 @@ Viel Spaß beim Programmieren!
 ## Was sollten Sie als Nächstes lernen?
 Nachdem Sie die Spaltenkonvertierung gemeistert haben, können Sie verwandte Export‑Szenarien erkunden, wie das Rendern von Zellen als Bilder, das Erzeugen von HTML‑Berichten oder das Konvertieren von Arbeitsblättern zu PNG‑Grafiken, die alle auf denselben Kern‑API‑Konzepten aufbauen.
 
-- [Wie exportiert man Excel‑Zellen als Bilder mit Aspose.Cells für Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Wie erstellt und exportiert man Excel nach HTML mit Aspose.Cells Java \| Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Wie exportiert man ein Excel‑Arbeitsblatt nach PNG mit Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Wie exportiert man Excel‑Zellen als Bilder mit Aspose.Cells für Java](/cells/de/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Wie erstellt und exportiert man Excel nach HTML mit Aspose.Cells Java \| Workbook‑Operations‑Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie exportiert man ein Excel‑Arbeitsblatt nach PNG mit Aspose.Cells Java](/cells/de/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

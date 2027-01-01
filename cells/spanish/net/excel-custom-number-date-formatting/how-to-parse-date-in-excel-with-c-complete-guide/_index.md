@@ -255,6 +255,6 @@ Desde aquí puedes **formatear la fecha de una celda de Excel** para informes, a
 
 ## Tutoriales relacionados
 
-- [Formato personalizado de números y fechas en Excel](/cells/english/net/excel-custom-number-date-formatting/)
-- [Dominar la presentación de datos en Excel: Formato de número y fecha personalizada con Aspose.Cells para Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Formato personalizado de números y fechas en Excel](/cells/es/net/excel-custom-number-date-formatting/)
+- [Dominar la presentación de datos en Excel: Formato de número y fecha personalizada con Aspose.Cells para Java](/cells/es/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Formato personalizado de número y fecha en Excel](/cells/german/net/excel-custom-number-date-formatting/)

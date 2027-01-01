@@ -248,6 +248,6 @@ A partir de aquí puedes:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de ajuste](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Crear libro de Excel – Convertir matriz a matriz con WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Crear libro de Excel C# – Guía paso a paso](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Cómo usar WRAPCOLS en C# – Crear libro de Excel con funciones de ajuste](/cells/es/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Crear libro de Excel – Convertir matriz a matriz con WRAPCOLS](/cells/es/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Crear libro de Excel C# – Guía paso a paso](/cells/es/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

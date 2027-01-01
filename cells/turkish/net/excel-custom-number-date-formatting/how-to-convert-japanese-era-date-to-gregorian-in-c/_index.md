@@ -220,6 +220,6 @@ Kodlamaktan keyif alın ve örneği kendi veri işleme iş akışlarınıza uyar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile Aspose.Cells Kullanarak Japon Era Tarihini Ayrıştırma – Tam Kılavuz](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [C# ile Aspose.Cells Kullanarak Japon Era Ayrıştırmayı Etkinleştirme](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [C# ile çalışma kitabı oluşturma ve dizeyi tarihe dönüştürme](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [C# ile Aspose.Cells Kullanarak Japon Era Tarihini Ayrıştırma – Tam Kılavuz](/cells/tr/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [C# ile Aspose.Cells Kullanarak Japon Era Ayrıştırmayı Etkinleştirme](/cells/tr/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [C# ile çalışma kitabı oluşturma ve dizeyi tarihe dönüştürme](/cells/tr/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

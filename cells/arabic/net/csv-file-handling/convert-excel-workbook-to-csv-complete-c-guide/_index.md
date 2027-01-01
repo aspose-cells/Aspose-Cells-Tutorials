@@ -231,6 +231,6 @@ ID,Amount
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل كامل](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [كيفية تحويل ملفات Excel إلى MHTML باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل كامل](/cells/ar/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [كيفية تحويل ملفات Excel إلى MHTML باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/ar/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

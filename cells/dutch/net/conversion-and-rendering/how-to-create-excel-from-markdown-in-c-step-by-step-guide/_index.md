@@ -297,6 +297,6 @@ Experimenteer gerust met aangepaste werkbladen, voorwaardelijke opmaak, of zelfs
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert markdown to Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [How to Load Markdown into Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Convert markdown to Excel – Complete C# Guide](/cells/nl/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Complete C# Guide](/cells/nl/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/nl/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

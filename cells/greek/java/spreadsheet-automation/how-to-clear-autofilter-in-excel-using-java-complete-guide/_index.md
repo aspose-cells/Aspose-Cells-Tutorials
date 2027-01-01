@@ -280,6 +280,6 @@ if (autoFilter != null) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εφαρμόσετε Autofilter στο Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Πώς να Φιλτράρετε Κενά Κελιά στο Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Πώς να Εφαρμόσετε Autofilter στο Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Πώς να Φιλτράρετε Κενά Κελιά στο Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/data-analysis/filter-blank-cells-excel-aspose-java/)

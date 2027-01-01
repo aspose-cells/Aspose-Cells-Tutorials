@@ -219,6 +219,6 @@ foreach (ISlide slide in presentation.Slides)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [วิธีแปลงแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells for .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [วิธีใช้ธีมกับแผนภูมิ Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [วิธีแปลงแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells for .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/th/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [วิธีใช้ธีมกับแผนภูมิ Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

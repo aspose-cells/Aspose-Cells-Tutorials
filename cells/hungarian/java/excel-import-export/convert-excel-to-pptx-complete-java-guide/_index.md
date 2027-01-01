@@ -219,6 +219,6 @@ Nyugodtan kísérletezz különböző `PptxSaveOptions` beállításokkal – l�
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel-t PDF-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Excel konvertálása HTML-re Aspose.Cells Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Excel munkalap konvertálása JPEG-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Hogyan konvertáljunk Excel-t PDF-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Excel konvertálása HTML-re Aspose.Cells Java használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Excel munkalap konvertálása JPEG-re Java-ban az Aspose.Cells használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

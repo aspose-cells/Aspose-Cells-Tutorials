@@ -236,6 +236,6 @@ Vi har precis **anger antal trådar** för ett Python‑drivet Excel‑arbetsfl�
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Optimera Excel‑beräkningar med Aspose.Cells Java: Mästra beräkningskedjor för effektiv arbetsbokshantering](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Hur man laddar en Excel‑arbetsbok & anger skrivare‑storlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Ange Excels första sidnummer](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimera Excel‑beräkningar med Aspose.Cells Java: Mästra beräkningskedjor för effektiv arbetsbokshantering](/cells/sv/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Hur man laddar en Excel‑arbetsbok & anger skrivare‑storlekar med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Ange Excels första sidnummer](/cells/sv/net/excel-page-setup/set-excel-first-page-number/)

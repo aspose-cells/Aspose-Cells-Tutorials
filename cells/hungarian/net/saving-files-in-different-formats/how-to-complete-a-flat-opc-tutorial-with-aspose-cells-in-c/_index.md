@@ -236,6 +236,6 @@ Nyugodtan kísérletezzen különböző forrásfájlokkal, módosítsa a munkala
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és felfedezni alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/hu/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

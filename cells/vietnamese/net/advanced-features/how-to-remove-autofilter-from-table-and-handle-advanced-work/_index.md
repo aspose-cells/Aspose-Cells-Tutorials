@@ -237,6 +237,6 @@ Hãy tự do điều chỉnh các đường dẫn, chỉ mục worksheet và pay
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [How to remove autofilter from table in Excel using Java](/cells/vi/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [How to copy range from Excel and export it to PowerPoint using Java](/cells/vi/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/vi/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

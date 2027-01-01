@@ -249,6 +249,6 @@ Cobalah, ubah rumusnya, dan lihat betapa cepatnya Anda dapat mengotomatisasi alu
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/id/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

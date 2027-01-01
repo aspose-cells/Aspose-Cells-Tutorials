@@ -252,6 +252,6 @@ Daar heb je het—a volledig, uitvoerbaar voorbeeld dat **hoe je Excel kunt gebr
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-cel op naam te benaderen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Hoe randen toe te voegen aan Excel-cellen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Hoe pagina-einden toe te voegen in Excel met Aspose.Cells voor .NET - Een uitgebreide gids](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Hoe een Excel-cel op naam te benaderen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Hoe randen toe te voegen aan Excel-cellen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Hoe pagina-einden toe te voegen in Excel met Aspose.Cells voor .NET - Een uitgebreide gids](/cells/nl/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

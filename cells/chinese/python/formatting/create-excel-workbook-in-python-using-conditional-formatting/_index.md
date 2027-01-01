@@ -242,6 +242,6 @@ print(f"Workbook saved to: {output_path}")
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均包含完整可运行的代码示例和逐步解释。
 
-- [掌握 Aspose.Cells for .NET 的 Excel 单元格格式化与工作簿管理](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 实现 Excel 自动化：创建工作簿并设置外部链接](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围命名](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [掌握 Aspose.Cells for .NET 的 Excel 单元格格式化与工作簿管理](/cells/zh/net/formatting/excel-formatting-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 实现 Excel 自动化：创建工作簿并设置外部链接](/cells/zh/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围命名](/cells/zh/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -257,6 +257,6 @@ class MarkdownExcelConverterTest {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Cells를 사용하여 마크다운을 Excel에 로드하는 방법 – 마크다운 파일 가져오기](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Aspose.Cells for Java를 사용해 Excel을 Markdown으로 로드하고 저장하는 방법](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Java에서 Aspose.Cells로 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells를 사용하여 마크다운을 Excel에 로드하는 방법 – 마크다운 파일 가져오기](/cells/ko/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Aspose.Cells for Java를 사용해 Excel을 Markdown으로 로드하고 저장하는 방법](/cells/ko/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Java에서 Aspose.Cells로 Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)

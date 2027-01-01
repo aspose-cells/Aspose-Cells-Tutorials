@@ -215,6 +215,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于其中展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [在 Excel 中创建单元格命名范围](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [如何在 .NET 中使用 Aspose.Cells 实现 Excel 命名范围公式](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [如何使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围的命名范围](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [在 Excel 中创建单元格命名范围](/cells/zh/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [如何在 .NET 中使用 Aspose.Cells 实现 Excel 命名范围公式](/cells/zh/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [如何使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围的命名范围](/cells/zh/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

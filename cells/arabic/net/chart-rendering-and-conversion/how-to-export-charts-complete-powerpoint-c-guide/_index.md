@@ -221,6 +221,6 @@ foreach (ISlide slide in presentation.Slides)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [كيفية تطبيق السمات على مخططات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/ar/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [كيفية تطبيق السمات على مخططات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

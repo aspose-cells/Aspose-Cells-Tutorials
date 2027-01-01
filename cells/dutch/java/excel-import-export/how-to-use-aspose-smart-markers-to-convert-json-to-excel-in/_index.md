@@ -256,6 +256,6 @@ Voel je vrij om te experimenteren met verschillende JSON‑payloads, celbereiken
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een Excel‑werkmap met Aspose.Cells in Java: Een stapsgewijze handleiding](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Dynamische Excel‑rapporten maken met Aspose.Cells Java en Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Beheers Aspose.Cells Java: Smart Markers & formules implementeren voor Excel‑automatisering](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Maak een Excel‑werkmap met Aspose.Cells in Java: Een stapsgewijze handleiding](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Dynamische Excel‑rapporten maken met Aspose.Cells Java en Smart Markers](/cells/nl/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Beheers Aspose.Cells Java: Smart Markers & formules implementeren voor Excel‑automatisering](/cells/nl/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

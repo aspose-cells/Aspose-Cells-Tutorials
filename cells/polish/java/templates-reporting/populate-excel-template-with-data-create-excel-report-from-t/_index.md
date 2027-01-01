@@ -294,6 +294,6 @@ Spróbuj, dostosuj markery i obserwuj, jak Twój proces raportowania drastycznie
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wypełnij Excel danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Eksportuj dane XML z Excela przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Wypełnij Excel danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Eksportuj dane XML z Excela przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)

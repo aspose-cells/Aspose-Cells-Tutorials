@@ -231,6 +231,6 @@ Probieren Sie die gezeigten Optionen gern aus und passen Sie den Code an die spe
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, die Ihnen helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Arbeitsbuch als CSV speichern – Vollständiger Leitfaden zum Export von Excel nach CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [Wie man ein Excel‑Arbeitsbuch mit Aspose.Cells in C# nach CSV exportiert](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [Wie man ein Arbeitsbuch als CSV mit präziser Formatierung unter Verwendung von Aspose.Cells speichert](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Arbeitsbuch als CSV speichern – Vollständiger Leitfaden zum Export von Excel nach CSV in C#](/cells/de/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [Wie man ein Excel‑Arbeitsbuch mit Aspose.Cells in C# nach CSV exportiert](/cells/de/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Wie man ein Arbeitsbuch als CSV mit präziser Formatierung unter Verwendung von Aspose.Cells speichert](/cells/de/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

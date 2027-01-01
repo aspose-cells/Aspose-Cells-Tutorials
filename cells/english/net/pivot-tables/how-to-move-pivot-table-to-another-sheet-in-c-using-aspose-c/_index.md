@@ -276,6 +276,6 @@ Feel free to experiment with different source files, multiple pivot tables, or c
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/net/pivot-tables/create-pivot-table/)

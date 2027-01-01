@@ -204,6 +204,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera Excel-pie-diagram till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Exportera diagram som PNG – Komplett guide för att konvertera Excel till HTML med Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Exportera Excel-celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Konvertera Excel-pie-diagram till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Exportera diagram som PNG – Komplett guide för att konvertera Excel till HTML med Aspose.Cells](/cells/sv/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Exportera Excel-celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

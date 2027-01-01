@@ -253,6 +253,6 @@ Desde aquí podrías explorar agregar estilos personalizados, proteger hojas o i
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo filtrar datos de manera eficiente al cargar libros de Excel usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cómo filtrar datos de manera eficiente al cargar libros de Excel usando Aspose.Cells en Java](/cells/es/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

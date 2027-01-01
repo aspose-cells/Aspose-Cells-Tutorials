@@ -275,6 +275,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra fler API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
-- [Hur man konverterar text till tal i Excel med Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Hur man konverterar text till tal i Excel med Aspose.Cells for Java](/cells/sv/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells for Java](/cells/sv/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

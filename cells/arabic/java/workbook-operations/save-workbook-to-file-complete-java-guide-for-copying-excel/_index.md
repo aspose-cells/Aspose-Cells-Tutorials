@@ -233,6 +233,6 @@ Happy coding!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/ar/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/ar/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/ar/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

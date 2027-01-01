@@ -181,6 +181,6 @@ Abbiamo percorso un **flat opc tutorial aspose** che dimostra come **load excel 
 
 ## Prossimi Passi & Argomenti Correlati
 
-- [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Come Caricare e Salvare Excel come CSV Usando Aspose.Cells per Java: Guida Completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida Operazioni Cartella di Lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑Passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Come Caricare e Salvare Excel come CSV Usando Aspose.Cells per Java: Guida Completa](/cells/it/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida Operazioni Cartella di Lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)

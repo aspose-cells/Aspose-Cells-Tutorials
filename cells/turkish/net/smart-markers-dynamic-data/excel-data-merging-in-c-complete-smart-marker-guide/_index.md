@@ -268,6 +268,6 @@ Sorularınız mı var ya da zor bir veri yapısıyla mı mücadele ediyorsunuz? 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, projelerinizde ek API özelliklerini ustalaşmanız ve alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java ile İç İçe Veri Kullanarak Excel Doldurma: Kapsamlı Rehber](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Veri Entegrasyonu ve Analizi için Excel Çalışma Kitabı Bağlantılarını Ustalıkla Yönetme](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Aspose.Cells Java’da Workbook Kapsamıyla Adlandırılmış Aralık Uygulaması: Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java ile İç İçe Veri Kullanarak Excel Doldurma: Kapsamlı Rehber](/cells/tr/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Veri Entegrasyonu ve Analizi için Excel Çalışma Kitabı Bağlantılarını Ustalıkla Yönetme](/cells/tr/java/import-export/aspose-cells-java-excel-connections/)
+- [Aspose.Cells Java’da Workbook Kapsamıyla Adlandırılmış Aralık Uygulaması: Gelişmiş Excel Veri Yönetimi](/cells/tr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

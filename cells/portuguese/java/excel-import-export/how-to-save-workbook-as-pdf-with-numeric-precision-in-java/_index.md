@@ -152,6 +152,6 @@ Pronto para explorar mais? Experimente adicionar cabeçalhos/rodapés, incorpora
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar PDF do Excel – Guia Completo para Salvar Pasta de Trabalho como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Como Definir Opções de PDF em C# – Exportar Excel para PDF com Controle Total](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Salvar Pasta de Trabalho como PDF em C# – Exportar Excel para PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Como Exportar PDF do Excel – Guia Completo para Salvar Pasta de Trabalho como PDF](/cells/pt/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Como Definir Opções de PDF em C# – Exportar Excel para PDF com Controle Total](/cells/pt/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Salvar Pasta de Trabalho como PDF em C# – Exportar Excel para PDF/A‑3b](/cells/pt/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

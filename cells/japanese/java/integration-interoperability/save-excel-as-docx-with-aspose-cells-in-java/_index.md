@@ -183,6 +183,6 @@ A: 変換ロジックを `.xlsx` ファイルが格納されたディレクト�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して C# で Excel ファイルを DOCX に変換する方法](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Aspose.Cells を使用して Java で Excel を PDF に変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel からチャートを DOCX にエクスポートする方法](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Aspose.Cells for .NET を使用して C# で Excel ファイルを DOCX に変換する方法](/cells/ja/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Aspose.Cells を使用して Java で Excel を PDF に変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel からチャートを DOCX にエクスポートする方法](/cells/ja/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

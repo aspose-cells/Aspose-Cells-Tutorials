@@ -251,6 +251,6 @@ Nếu bạn muốn khám phá thêm, hãy xem các chủ đề phụ sau (mỗi 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất vùng in Excel sang HTML với Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách tạo biểu đồ Excel với đường xu hướng và xuất sang hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Xuất vùng in Excel sang HTML với Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách tạo biểu đồ Excel với đường xu hướng và xuất sang hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)

@@ -247,6 +247,6 @@ Klidně experimentujte, rozbíjejte věci a pak je opravujte – tak se dosa
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/cs/net/pivot-tables/create-pivot-table/)
+- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/cs/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Create a New Pivot Table Programmatically in .NET](/cells/cs/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

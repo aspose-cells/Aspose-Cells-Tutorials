@@ -269,6 +269,6 @@ var list = new List<DepartmentInfo> { new DepartmentInfo { Dept = "HR" } };
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/ar/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/ar/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/ar/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

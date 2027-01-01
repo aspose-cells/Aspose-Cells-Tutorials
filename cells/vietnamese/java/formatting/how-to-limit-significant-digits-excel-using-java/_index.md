@@ -231,6 +231,6 @@ Khám phá những ý tưởng này sẽ nâng cao khả năng thành thạo **J
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động được kèm theo giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cách thêm Worksheet trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/vi/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cách thêm Worksheet trong Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/vi/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

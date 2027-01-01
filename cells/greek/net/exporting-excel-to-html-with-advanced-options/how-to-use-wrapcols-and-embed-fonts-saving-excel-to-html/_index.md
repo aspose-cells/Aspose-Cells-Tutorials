@@ -140,6 +140,6 @@ class HtmlExportDemo
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία Βιβλίου Εργασίας Excel με Συναρτήσεις Περιτύλιξης](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML – Μετατροπή Excel σε HTML με C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Πώς να Μετατρέψετε Αρχεία Excel σε HTML Χρησιμοποιώντας το Aspose.Cells για .NET: Απόκρυψη Επικάλυψης Περιεχομένου](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία Βιβλίου Εργασίας Excel με Συναρτήσεις Περιτύλιξης](/cells/el/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML – Μετατροπή Excel σε HTML με C#](/cells/el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Πώς να Μετατρέψετε Αρχεία Excel σε HTML Χρησιμοποιώντας το Aspose.Cells για .NET: Απόκρυψη Επικάλυψης Περιεχομένου](/cells/el/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

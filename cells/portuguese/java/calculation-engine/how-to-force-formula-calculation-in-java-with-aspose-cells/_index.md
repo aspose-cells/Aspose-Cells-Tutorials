@@ -172,6 +172,6 @@ Sinta‑se à vontade para adaptar o código a conjuntos de dados maiores, integ
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Domine Aspose Cells Java Interrupção de Cálculo de Fórmula da Pasta de Trabalho](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Forçar Cálculo de Fórmula em C# – Guia Completo de Automação Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementar um Motor de Cálculo Personalizado Usando Aspose.Cells para .NET | Aprimoramento de Fórmula Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Domine Aspose Cells Java Interrupção de Cálculo de Fórmula da Pasta de Trabalho](/cells/pt/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Forçar Cálculo de Fórmula em C# – Guia Completo de Automação Excel](/cells/pt/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementar um Motor de Cálculo Personalizado Usando Aspose.Cells para .NET | Aprimoramento de Fórmula Excel](/cells/pt/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

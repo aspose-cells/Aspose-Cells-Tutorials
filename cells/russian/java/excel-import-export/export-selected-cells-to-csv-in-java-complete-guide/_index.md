@@ -192,6 +192,6 @@ public class CsvExportExample {
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт Excel в CSV с пустыми строками с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Экспорт Excel в CSV с пустыми строками с использованием Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Экспорт Excel CSV пустые строки Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Как экспортировать пользовательские свойства Excel в PDF с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Как экспортировать пользовательские свойства Excel в PDF с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

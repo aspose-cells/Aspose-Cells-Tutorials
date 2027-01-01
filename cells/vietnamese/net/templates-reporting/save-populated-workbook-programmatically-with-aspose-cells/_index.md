@@ -269,6 +269,6 @@ Hãy thử, tùy chỉnh mẫu, và xem việc tự động hoá Excel của b�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và lưu một workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Tạo và lưu workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Lưu workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Cách tạo và lưu một workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tạo và lưu workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Lưu workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

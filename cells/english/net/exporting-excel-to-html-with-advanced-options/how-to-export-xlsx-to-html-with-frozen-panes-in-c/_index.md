@@ -227,6 +227,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

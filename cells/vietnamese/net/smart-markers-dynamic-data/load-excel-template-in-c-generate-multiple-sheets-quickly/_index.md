@@ -225,6 +225,6 @@ Nếu bất kỳ sheet nào xuất hiện trống, hãy kiểm tra lại rằng 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách hợp nhất và đổi tên các sheet Excel bằng Aspose.Cells cho .NET : Hướng dẫn từng bước](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Cách chuyển đổi các sheet Excel thành hình ảnh bằng Aspose.Cells .NET (Hướng dẫn từng bước)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Cách nhập dữ liệu XML vào Excel với Aspose.Cells cho .NET : Hướng dẫn từng bước](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Cách hợp nhất và đổi tên các sheet Excel bằng Aspose.Cells cho .NET : Hướng dẫn từng bước](/cells/vi/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Cách chuyển đổi các sheet Excel thành hình ảnh bằng Aspose.Cells .NET (Hướng dẫn từng bước)](/cells/vi/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Cách nhập dữ liệu XML vào Excel với Aspose.Cells cho .NET : Hướng dẫn từng bước](/cells/vi/net/import-export/import-xml-data-net-aspose-cells-guide/)

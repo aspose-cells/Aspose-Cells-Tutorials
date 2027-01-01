@@ -193,5 +193,5 @@ Feel free to experiment with different source ranges, column counts, and output 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#에서 WRAPCOLS를 사용하여 Excel 배열 및 워크북 저장하기](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [C#에서 WRAPCOLS로 Excel 워크북을 만들고 데이터를 분할하는 방법](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [C#에서 WRAPCOLS를 사용하여 Excel 배열 및 워크북 저장하기](/cells/ko/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [C#에서 WRAPCOLS로 Excel 워크북을 만들고 데이터를 분할하는 방법](/cells/ko/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

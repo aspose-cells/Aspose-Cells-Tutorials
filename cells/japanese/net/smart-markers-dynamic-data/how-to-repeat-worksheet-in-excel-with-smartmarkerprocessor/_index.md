@@ -256,6 +256,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [ワークシートの繰り返し方法 – Excel自動化の完全ガイド](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [アイテムごとにワークシートを作成 – C#でワークシートを繰り返す方法](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Excelで配列を展開しテンプレートに入力する方法](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [ワークシートの繰り返し方法 – Excel自動化の完全ガイド](/cells/ja/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [アイテムごとにワークシートを作成 – C#でワークシートを繰り返す方法](/cells/ja/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Excelで配列を展開しテンプレートに入力する方法](/cells/ja/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

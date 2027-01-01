@@ -191,6 +191,6 @@ Boldog kódolást, és nyugodtan módosítsa a példát, hogy illeszkedjen sajá
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Excel exportálása CSV-be üres sorokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel exportálása CSV-be üres sorokkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel CSV üres sorok exportálása Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

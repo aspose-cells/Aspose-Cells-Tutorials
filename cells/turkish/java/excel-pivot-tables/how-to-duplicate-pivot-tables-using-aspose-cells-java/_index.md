@@ -230,6 +230,6 @@ Aspose.Cells Java’nın `copyRows` yöntemiyle bir Excel çalışma kitabında 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım kod örnekleri içerir.
 
-- [Java’da Aspose.Cells ile pivot tabloyu nasıl kopyalarsınız – adım‑adım kılavuz](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [Java’da Excel çalışma kitapları arasında pivot tabloları nasıl kopyalarsınız](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Aspose.Cells for Java ile Excel’de Pivot Tabloları Nasıl Oluşturulur: Kapsamlı Bir Rehber](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Java’da Aspose.Cells ile pivot tabloyu nasıl kopyalarsınız – adım‑adım kılavuz](/cells/tr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [Java’da Excel çalışma kitapları arasında pivot tabloları nasıl kopyalarsınız](/cells/tr/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Aspose.Cells for Java ile Excel’de Pivot Tabloları Nasıl Oluşturulur: Kapsamlı Bir Rehber](/cells/tr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

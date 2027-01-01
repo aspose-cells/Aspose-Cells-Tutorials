@@ -219,6 +219,6 @@ Ahora sabes **cómo exportar una forma** desde un libro de Excel e incrustarla e
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar forma con ShapeExportOptions en Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Cómo exportar hoja de Excel a PowerPoint con Aspose.Cells en Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Cómo exportar gráficos de Excel a PowerPoint – Guía completa en Java](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Cómo exportar forma con ShapeExportOptions en Java](/cells/es/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Cómo exportar hoja de Excel a PowerPoint con Aspose.Cells en Java](/cells/es/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cómo exportar gráficos de Excel a PowerPoint – Guía completa en Java](/cells/es/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

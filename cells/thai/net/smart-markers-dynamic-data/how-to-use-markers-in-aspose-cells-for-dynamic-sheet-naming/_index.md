@@ -272,6 +272,6 @@ namespace DynamicSheetNamingDemo
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [วิธีการใช้ Aspose.Cells Smart Markers ใน C# สำหรับการรายงาน Excel แบบไดนามิก](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [เชี่ยวชาญ Aspose.Cells .NET: ใช้ Smart Markers และ Custom Labels สำหรับรายงาน Excel แบบไดนามิก](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [วิธีการใช้ Aspose.Cells Smart Markers ใน C# สำหรับการรายงาน Excel แบบไดนามิก](/cells/th/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/th/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [เชี่ยวชาญ Aspose.Cells .NET: ใช้ Smart Markers และ Custom Labels สำหรับรายงาน Excel แบบไดนามิก](/cells/th/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

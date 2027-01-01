@@ -261,5 +261,5 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการดำเนินการทางเลือกในโปรเจกต์ของคุณ
 
-- [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/th/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/th/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

@@ -231,6 +231,6 @@ Et après ? Essayez de remplacer le point de terminaison REST par un wrapper G
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger efficacement des fichiers Excel en utilisant Aspose.Cells en .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Comment charger des fichiers Excel sans graphiques en utilisant Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Comment charger et modifier des fichiers Excel en utilisant Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Comment charger efficacement des fichiers Excel en utilisant Aspose.Cells en .NET](/cells/fr/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Comment charger des fichiers Excel sans graphiques en utilisant Aspose.Cells pour Java : Guide complet](/cells/fr/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Comment charger et modifier des fichiers Excel en utilisant Aspose.Cells pour .NET : Guide complet](/cells/fr/net/workbook-operations/load-modify-excel-aspose-cells-net/)

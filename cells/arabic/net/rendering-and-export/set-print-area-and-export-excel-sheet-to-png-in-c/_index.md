@@ -193,6 +193,6 @@ if (worksheet.Pictures.Count == 0)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير Excel إلى PNG – دليل خطوة بخطوة كامل](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [كيفية تصدير نطاق Excel كصورة باستخدام C# و Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [ورقة Excel إلى PNG – تصدير جدول محوري كـ PNG في C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [كيفية تصدير Excel إلى PNG – دليل خطوة بخطوة كامل](/cells/ar/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [كيفية تصدير نطاق Excel كصورة باستخدام C# و Aspose.Cells](/cells/ar/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [ورقة Excel إلى PNG – تصدير جدول محوري كـ PNG في C#](/cells/ar/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

@@ -197,6 +197,6 @@ Bạn có thể thoải mái thử nghiệm các vùng in khác nhau, hướng t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt vùng in trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cách sao chép Pivot Table trong C# – Chuyển đổi Excel sang PPTX, sao chép phạm vi & tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cách đặt vùng in trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ](/cells/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cách sao chép Pivot Table trong C# – Chuyển đổi Excel sang PPTX, sao chép phạm vi & tạo Textbox](/cells/vi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

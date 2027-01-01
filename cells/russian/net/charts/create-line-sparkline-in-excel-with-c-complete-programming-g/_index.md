@@ -234,6 +234,6 @@ namespace SparklineDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Автоматизация Excel: Создание книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Автоматизация Excel: Создание книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Автоматизация Excel: Создание книги и добавление ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Автоматизация Excel: Создание книги и добавление ListBox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

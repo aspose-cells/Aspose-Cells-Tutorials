@@ -251,6 +251,6 @@ Ahora sabes **cómo cargar perezosamente** datos de Excel en Python, **cómo enl
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar archivos Excel de manera eficiente usando Aspose.Cells en .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Cómo cargar y modificar archivos Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Cómo cargar archivos Excel de manera eficiente usando Aspose.Cells en .NET](/cells/es/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Cómo cargar y modificar archivos Excel usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/load-modify-excel-aspose-cells-net/)

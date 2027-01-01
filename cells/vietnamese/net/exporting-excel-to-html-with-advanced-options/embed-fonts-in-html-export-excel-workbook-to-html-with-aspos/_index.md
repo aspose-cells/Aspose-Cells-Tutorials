@@ -174,6 +174,6 @@ Chúc lập trình vui vẻ, và hy vọng HTML của bạn luôn trông giống
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Đặt phông chữ mặc định trong chuyển đổi Excel sang HTML với Aspose.Cells cho .NET \| Hướng dẫn thao tác Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Cách xuất Excel sang HTML với đường viền lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Đặt phông chữ mặc định trong chuyển đổi Excel sang HTML với Aspose.Cells cho .NET \| Hướng dẫn thao tác Workbook](/cells/vi/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Cách xuất Excel sang HTML với đường viền lưới bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

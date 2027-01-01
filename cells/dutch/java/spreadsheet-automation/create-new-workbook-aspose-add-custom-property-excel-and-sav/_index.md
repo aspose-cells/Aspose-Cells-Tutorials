@@ -221,6 +221,6 @@ Voel je vrij om te experimenteren met verschillende datatypes, meerdere werkblad
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Workbook Excel maken en opslaan met Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Hoe een Excel‑workbook maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel‑workbook maken en labels toevoegen met Aspose.Cells voor Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Workbook Excel maken en opslaan met Aspose Cells Java](/cells/nl/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Hoe een Excel‑workbook maken en opslaan als SVG met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel‑workbook maken en labels toevoegen met Aspose.Cells voor Java](/cells/nl/java/advanced-excel-charts/data-labeling/)

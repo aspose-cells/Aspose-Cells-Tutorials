@@ -236,6 +236,6 @@ Om du föredrar varje objekt på en separat rad, ersätt markören med `&=JSONDa
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa Excel‑arbetsbok från JSON – Komplett Aspose.Cells‑guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Skapa Excel‑arbetsbok C# – Infoga JSON och spara som XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Spara Excel‑arbetsbok från JSON – Komplett guide](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Skapa Excel‑arbetsbok från JSON – Komplett Aspose.Cells‑guide](/cells/sv/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Skapa Excel‑arbetsbok C# – Infoga JSON och spara som XLSX](/cells/sv/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Spara Excel‑arbetsbok från JSON – Komplett guide](/cells/sv/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

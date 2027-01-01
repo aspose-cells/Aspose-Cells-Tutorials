@@ -214,6 +214,6 @@ Open `customOut.xlsb` in Excel, ga naar **Bestand → Info → Eigenschappen →
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/nl/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/nl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/nl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

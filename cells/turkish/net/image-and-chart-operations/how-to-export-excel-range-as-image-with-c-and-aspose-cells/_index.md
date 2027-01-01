@@ -262,6 +262,6 @@ Farklı çözünürlükler, yönlendirmeler ve çıktı dizinleriyle denemeler y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma](/cells/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

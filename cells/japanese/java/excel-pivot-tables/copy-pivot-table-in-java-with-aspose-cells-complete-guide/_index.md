@@ -275,6 +275,6 @@ A: デフォルトでは読み書きモードで開きますが、読み取り�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Optimize Pivot Table Loading in Java using Aspose.Cells: A Comprehensive Guide](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/ja/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Optimize Pivot Table Loading in Java using Aspose.Cells: A Comprehensive Guide](/cells/ja/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/ja/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

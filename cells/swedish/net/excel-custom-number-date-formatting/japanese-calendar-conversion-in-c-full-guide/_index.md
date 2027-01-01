@@ -262,6 +262,6 @@ Har du ett eget knep du vill dela? Lägg en kommentar, och lycka till med kodand
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Behärska 1904-datersystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Excel‑cellreferenskonvertering med Aspose.Cells .NET: En omfattande guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Behärska HTML‑till‑Excel‑konvertering med Aspose.Cells för .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Behärska 1904-datersystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/sv/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Excel‑cellreferenskonvertering med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Behärska HTML‑till‑Excel‑konvertering med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

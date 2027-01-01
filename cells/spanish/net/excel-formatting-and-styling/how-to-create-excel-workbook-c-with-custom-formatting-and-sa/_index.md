@@ -296,6 +296,6 @@ Cada uno de estos temas se basa en los conceptos centrales cubiertos aquí—imp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel en C# – Aplicar formato numérico personalizado](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Crear libro de Excel con formato personalizado – Guía C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Crear libro de Excel C# – Guía paso a paso para escribir fechas y guardar como XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Crear libro de Excel en C# – Aplicar formato numérico personalizado](/cells/es/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Crear libro de Excel con formato personalizado – Guía C#](/cells/es/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Crear libro de Excel C# – Guía paso a paso para escribir fechas y guardar como XLSX](/cells/es/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

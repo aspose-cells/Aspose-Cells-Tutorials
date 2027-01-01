@@ -233,6 +233,6 @@ class WrapColsDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [как использовать wrapcols в C# – Полное руководство с Excel WRAPROWS и пересчётом формул](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Как использовать WRAPCOLS – Полное руководство по автоматизации Excel в C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-- [Как использовать WRAPCOLS в C# – Преобразовать массив в матрицу в Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [как использовать wrapcols в C# – Полное руководство с Excel WRAPROWS и пересчётом формул](/cells/ru/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Как использовать WRAPCOLS – Полное руководство по автоматизации Excel в C#](/cells/ru/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [Как использовать WRAPCOLS в C# – Преобразовать массив в матрицу в Excel](/cells/ru/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)

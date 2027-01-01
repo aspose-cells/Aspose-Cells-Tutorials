@@ -262,6 +262,6 @@ foreach (int rowIdx in rowsToRemove)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل ملف Excel C# – كيفية حذف الصفوف وإزالة صفوف محددة](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [تحميل ملف Excel C# – كيفية حذف الصفوف وإزالة صفوف محددة](/cells/ar/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/ar/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/ar/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

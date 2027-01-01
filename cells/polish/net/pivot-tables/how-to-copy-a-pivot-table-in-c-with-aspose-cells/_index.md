@@ -247,6 +247,6 @@ Teraz wiesz **jak skopiować tabelę przestawną** w C# przy użyciu
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/pl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/pl/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/pl/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

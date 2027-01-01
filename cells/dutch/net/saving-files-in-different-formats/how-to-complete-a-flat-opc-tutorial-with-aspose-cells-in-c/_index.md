@@ -236,6 +236,6 @@ Voel je vrij om te experimenteren met verschillende bronbestanden, de zichtbaarh
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hoe een Excel‑werkmap te maken en op te slaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel‑bestanden laden zonder VBA‑macro's met Aspose.Cells voor .NET | Workbook Operations‑gids](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hoe een Excel‑werkmap te maken en op te slaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel‑bestanden laden zonder VBA‑macro's met Aspose.Cells voor .NET | Workbook Operations‑gids](/cells/nl/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

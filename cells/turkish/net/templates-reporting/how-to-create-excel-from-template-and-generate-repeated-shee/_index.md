@@ -221,6 +221,6 @@ Kodu çalıştırın, şablonu ayarlayın ve otomasyonun sizin için ağır işi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/tr/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/tr/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

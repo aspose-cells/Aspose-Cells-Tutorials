@@ -249,6 +249,6 @@ Bon codage, et que vos PDF affichent toujours les nombres exactement comme vous 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Excel en PDF/A avec Aspose.Cells pour .NET (Guide complet)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Comment exporter les graphiques Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Comment enregistrer des pages spécifiques d’un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Comment convertir Excel en PDF/A avec Aspose.Cells pour .NET (Guide complet)](/cells/fr/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Comment exporter les graphiques Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Comment enregistrer des pages spécifiques d’un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

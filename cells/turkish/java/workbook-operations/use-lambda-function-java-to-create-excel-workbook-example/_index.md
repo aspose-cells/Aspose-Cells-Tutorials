@@ -176,6 +176,6 @@ Tamamen dizi temelli olmasa da, COT
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose Cells Nasıl Kullanılır – Java için Excel Motoru Öğreticileri](/cells/english/java/calculation-engine/)
-- [Aspose.Cells Java ile Excel'de Özel SUM Fonksiyonu&#58; Hesaplamalarınızı Geliştirin](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Aspose.Cells'i Java'da Excel Dilimleyici Otomasyonu için Nasıl Kullanılır](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Aspose Cells Nasıl Kullanılır – Java için Excel Motoru Öğreticileri](/cells/tr/java/calculation-engine/)
+- [Aspose.Cells Java ile Excel'de Özel SUM Fonksiyonu&#58; Hesaplamalarınızı Geliştirin](/cells/tr/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Aspose.Cells'i Java'da Excel Dilimleyici Otomasyonu için Nasıl Kullanılır](/cells/tr/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

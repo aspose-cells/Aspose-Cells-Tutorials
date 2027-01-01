@@ -229,6 +229,6 @@ namespace ExcelSmartMarkerDemo
 
 다음 튜토리얼에서는 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [스마트 마커를 사용하여 Excel 워크북을 프로그래밍 방식으로 만들기](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [JSON에서 Excel 워크북 만들기 – Aspose.Cells 완전 가이드](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [스마트 마커로 워크북 만들기 – Aspose.Cells 가이드](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [스마트 마커를 사용하여 Excel 워크북을 프로그래밍 방식으로 만들기](/cells/ko/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [JSON에서 Excel 워크북 만들기 – Aspose.Cells 완전 가이드](/cells/ko/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [스마트 마커로 워크북 만들기 – Aspose.Cells 가이드](/cells/ko/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

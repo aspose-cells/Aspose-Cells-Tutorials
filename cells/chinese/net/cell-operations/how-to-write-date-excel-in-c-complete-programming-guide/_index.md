@@ -262,6 +262,6 @@ namespace ExcelDateDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的替代实现方式。
 
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/zh/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

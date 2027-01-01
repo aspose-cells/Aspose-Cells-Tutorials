@@ -243,6 +243,6 @@ namespace InsertExcelCommentDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Add Comment Cell in Excel with Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Add Comment to Excel Cell using Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [How to Insert Comment in Excel using Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Add Comment Cell in Excel with Aspose.Cells Smart Marker](/cells/ru/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Add Comment to Excel Cell using Aspose.Cells C#](/cells/ru/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [How to Insert Comment in Excel using Aspose.Cells](/cells/ru/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

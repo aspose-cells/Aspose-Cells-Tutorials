@@ -269,6 +269,6 @@ Formatted cell value: 12345.68
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إتقان عمليات دفتر العمل في Aspose.Cells .NET: تحميل ملفات Excel وتتبع سابقة الخلايا بفعالية](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [إتقان تنسيق خلايا Excel وإدارة دفتر العمل باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [إتقان Aspose.Cells لـ .NET: إدارة متقدمة لدفتر عمل Excel والخلية](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [إتقان عمليات دفتر العمل في Aspose.Cells .NET: تحميل ملفات Excel وتتبع سابقة الخلايا بفعالية](/cells/ar/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [إتقان تنسيق خلايا Excel وإدارة دفتر العمل باستخدام Aspose.Cells لـ .NET](/cells/ar/net/formatting/excel-formatting-aspose-cells-net/)
+- [إتقان Aspose.Cells لـ .NET: إدارة متقدمة لدفتر عمل Excel والخلية](/cells/ar/net/advanced-features/excel-aspose-cells-net-create-manage/)

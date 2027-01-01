@@ -221,6 +221,6 @@ N’hésitez pas à expérimenter les paramètres optionnels présentés ci‑de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter un graphique Excel vers PowerPoint avec C# – guide complet Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [Comment exporter Excel vers PowerPoint avec C# – guide complet](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Comment exporter des formes d’Excel vers PowerPoint – guide complet](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [Exporter un graphique Excel vers PowerPoint avec C# – guide complet Aspose.Cells](/cells/fr/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [Comment exporter Excel vers PowerPoint avec C# – guide complet](/cells/fr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Comment exporter des formes d’Excel vers PowerPoint – guide complet](/cells/fr/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

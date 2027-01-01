@@ -303,6 +303,6 @@ A: 完全に適しています。プレーンテキストなので差分取得�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに高度な API 機能や代替実装アプローチを学ぶための完全なコード例とステップバイステップの解説を提供しています。
 
-- [How to Save .NET Workbooks as Strict Open XML Using Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
-- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [How to Save .NET Workbooks as Strict Open XML Using Aspose.Cells](/cells/ja/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
+- [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/ja/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/ja/net/import-export/import-xml-data-net-aspose-cells-guide/)

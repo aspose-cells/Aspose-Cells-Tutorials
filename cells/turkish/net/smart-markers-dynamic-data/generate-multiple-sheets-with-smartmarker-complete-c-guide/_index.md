@@ -250,6 +250,6 @@ Sorun yaşarsanız, aşağıya yorum bırakın ya da `SmartMarkerOptions` hakkı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells for .NET ile Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Sayfalarını Tek Metin Dosyasında Birleştirme](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Sayfalarını PDF'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/tr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Sayfalarını Tek Metin Dosyasında Birleştirme](/cells/tr/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Sayfalarını PDF'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

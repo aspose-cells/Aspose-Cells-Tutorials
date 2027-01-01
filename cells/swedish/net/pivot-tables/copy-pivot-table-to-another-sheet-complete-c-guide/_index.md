@@ -190,6 +190,6 @@ Känn dig fri att experimentera med olika källintervall, eller kombinera denna 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ändrar pivottabellens källdata med Aspose.Cells för .NET | Dataanalysguide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Behärska pivottabellformatering i .NET med Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Åtkomst till pivottabellens externa datakällor i .NET med Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Hur man ändrar pivottabellens källdata med Aspose.Cells för .NET | Dataanalysguide](/cells/sv/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Behärska pivottabellformatering i .NET med Aspose.Cells](/cells/sv/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Åtkomst till pivottabellens externa datakällor i .NET med Aspose.Cells](/cells/sv/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

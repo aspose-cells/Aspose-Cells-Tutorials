@@ -261,6 +261,6 @@ namespace WorksheetDemo
 
 ## Похожие руководства
 
-- [Как создать и сохранить рабочую книгу Excel в формате ODS с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Создание и сохранение рабочей книги Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Как создать и оформить таблицы Excel с помощью Aspose.Cells for .NET | Пошаговое руководство](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Как создать и сохранить рабочую книгу Excel в формате ODS с помощью Aspose.Cells for .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Создание и сохранение рабочей книги Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Как создать и оформить таблицы Excel с помощью Aspose.Cells for .NET | Пошаговое руководство](/cells/ru/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

@@ -239,6 +239,6 @@ Als je een probleem tegenkomt, laat dan een reactie achter of raadpleeg de Aspos
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java | Gids voor werkboek‑operaties](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java | Gids voor werkboek‑operaties](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)

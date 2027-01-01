@@ -304,6 +304,6 @@ Vi har gått igenom **how to evaluate formulas** i C# med Aspose.Cells, utforska
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man implementerar namngivna område‑formler i .NET med Aspose.Cells för Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hur man skapar och formaterar namngivna områden i Excel med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Hur man implementerar namngivna område‑formler i .NET med Aspose.Cells för Excel‑automatisering](/cells/sv/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hur man skapar och formaterar namngivna områden i Excel med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/sv/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

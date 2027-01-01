@@ -263,6 +263,6 @@ Masz więcej pytań lub trudny skoroszyt, z którym się mierzysz? zostaw koment
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportuj Excel do JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Importuj dane JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Eksportuj Excel do JSON](/cells/pl/java/excel-import-export/export-excel-to-json/)
+- [Importuj dane JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/pl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

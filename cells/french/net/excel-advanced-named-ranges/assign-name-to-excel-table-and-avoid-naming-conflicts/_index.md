@@ -223,6 +223,6 @@ Expérimentez avec différents schémas de nommage, plusieurs feuilles de calcul
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/fr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Convert Table to Range in Excel](/cells/fr/net/tables-and-lists/converting-table-to-range/)
+- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/fr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

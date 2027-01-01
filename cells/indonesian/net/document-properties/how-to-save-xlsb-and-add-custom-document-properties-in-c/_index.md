@@ -200,6 +200,6 @@ Ada variasi yang ingin Anda bagikan? Tinggalkan komentar, bereksperimen, dan bia
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengakses Properti Dokumen Kustom di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Cara Mengekspor Properti Excel Kustom ke PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Menambahkan Properti Tipe Konten Kustom ke Workbook Excel Menggunakan Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Cara Mengakses Properti Dokumen Kustom di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Cara Mengekspor Properti Excel Kustom ke PDF Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Menambahkan Properti Tipe Konten Kustom ke Workbook Excel Menggunakan Aspose.Cells Java](/cells/id/java/tables-structured-references/aspose-cells-java-custom-content-types/)

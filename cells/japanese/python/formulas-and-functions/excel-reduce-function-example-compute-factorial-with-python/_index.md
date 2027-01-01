@@ -148,6 +148,6 @@ print(worksheet.cells["B1"].value)  # → 5040
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Excel IF 関数の使い方](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Excel IF 関数の使い方](/cells/ja/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF 関数の使い方](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF 関数の使い方](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)

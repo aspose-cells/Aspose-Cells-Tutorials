@@ -212,6 +212,6 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 打开 Excel 文件：完整指南](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [如何在不带图表的情况下使用 Aspose.Cells for Java 加载 Excel 文件：综合指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [如何使用 Aspose.Cells 在 Java 中保存 Excel 工作簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [如何使用 Aspose.Cells for Java 打开 Excel 文件：完整指南](/cells/zh/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [如何在不带图表的情况下使用 Aspose.Cells for Java 加载 Excel 文件：综合指南](/cells/zh/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [如何使用 Aspose.Cells 在 Java 中保存 Excel 工作簿](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

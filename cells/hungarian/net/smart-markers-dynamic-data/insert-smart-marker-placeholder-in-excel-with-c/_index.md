@@ -226,6 +226,6 @@ Nyugodtan kísérletezz különböző helyőrző típusokkal, adatstruktúrákka
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [How to insert Excel comment using Aspose.Cells smart markers](/cells/hu/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/hu/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/hu/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

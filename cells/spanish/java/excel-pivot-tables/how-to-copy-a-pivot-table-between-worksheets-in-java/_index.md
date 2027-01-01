@@ -233,6 +233,6 @@ Siéntase libre de experimentar con diferentes direcciones de rango, estructuras
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo copiar rango en Java – Copiar tabla dinámica con Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Cómo copiar tabla dinámica en Java – Guía completa de Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Copiar tabla dinámica Excel – Guía paso a paso usando Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Cómo copiar rango en Java – Copiar tabla dinámica con Aspose.Cells](/cells/es/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Cómo copiar tabla dinámica en Java – Guía completa de Aspose.Cells](/cells/es/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Copiar tabla dinámica Excel – Guía paso a paso usando Java](/cells/es/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

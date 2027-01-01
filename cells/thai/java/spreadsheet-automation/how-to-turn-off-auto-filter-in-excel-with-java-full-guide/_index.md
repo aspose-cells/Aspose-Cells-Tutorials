@@ -213,6 +213,6 @@ table.setShowAutoFilter(true);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีกรองเซลล์ว่างใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือเต็ม](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [วิธีกรองข้อมูลอย่างมีประสิทธิภาพขณะโหลดเวิร์กบุ๊ก Excel ด้วย Aspose.Cells ใน Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [รับดัชนีแถวที่ซ่อนหลังจากรีเฟรช Auto Filter ใน Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [วิธีกรองเซลล์ว่างใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือเต็ม](/cells/th/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [วิธีกรองข้อมูลอย่างมีประสิทธิภาพขณะโหลดเวิร์กบุ๊ก Excel ด้วย Aspose.Cells ใน Java](/cells/th/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [รับดัชนีแถวที่ซ่อนหลังจากรีเฟรช Auto Filter ใน Excel](/cells/th/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

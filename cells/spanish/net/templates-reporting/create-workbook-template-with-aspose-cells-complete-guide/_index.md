@@ -236,6 +236,6 @@ Siéntete libre de experimentar, y si encuentras algún problema, deja un coment
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)

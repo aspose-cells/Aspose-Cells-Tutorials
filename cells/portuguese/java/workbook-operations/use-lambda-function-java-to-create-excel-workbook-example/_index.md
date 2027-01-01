@@ -174,6 +174,6 @@ While not strictly array‑based, the COT
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/english/java/calculation-engine/)
-- [Função SUM Personalizada no Excel usando Aspose.Cells Java&#58; Aprimore Seus Cálculos](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Como Usar Aspose.Cells para Automação de Segmentação Excel em Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/pt/java/calculation-engine/)
+- [Função SUM Personalizada no Excel usando Aspose.Cells Java&#58; Aprimore Seus Cálculos](/cells/pt/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Como Usar Aspose.Cells para Automação de Segmentação Excel em Java](/cells/pt/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

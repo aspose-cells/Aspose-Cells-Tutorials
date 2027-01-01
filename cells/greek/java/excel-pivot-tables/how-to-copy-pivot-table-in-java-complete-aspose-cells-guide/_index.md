@@ -284,6 +284,6 @@ Destination: YOUR_DIRECTORY/copied-with-pivot.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Ενημερώσετε την Πηγή Πίνακα Pivot στο Excel με Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε Πίνακες Pivot στο Excel Χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Πώς να Εφαρμόσετε Slicers σε Πίνακες Pivot Χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Πώς να Ενημερώσετε την Πηγή Πίνακα Pivot στο Excel με Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε Πίνακες Pivot στο Excel Χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Πώς να Εφαρμόσετε Slicers σε Πίνακες Pivot Χρησιμοποιώντας Aspose.Cells για Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

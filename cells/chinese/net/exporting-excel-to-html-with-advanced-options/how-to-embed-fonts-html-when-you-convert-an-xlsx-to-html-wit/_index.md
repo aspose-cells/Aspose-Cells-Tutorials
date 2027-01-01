@@ -240,6 +240,6 @@ namespace ExcelToHtmlWithEmbeddedFonts
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [How to Embed Fonts in HTML from Excel – Full Guide](/cells/zh/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/zh/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

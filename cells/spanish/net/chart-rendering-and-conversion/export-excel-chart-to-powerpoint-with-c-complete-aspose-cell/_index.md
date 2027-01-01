@@ -268,6 +268,6 @@ Desde aquí puede explorar escenarios adicionales de **conversión de Excel a Po
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cómo exportar gráficos de Excel a PDF usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cómo exportar gráficos de Excel a PDF usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/es/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

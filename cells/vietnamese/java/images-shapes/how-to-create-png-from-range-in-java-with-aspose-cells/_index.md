@@ -268,6 +268,6 @@ Bạn có thể tự do điều chỉnh mẫu này cho biểu đồ, bảng ho�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất một worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Chuyển đổi Excel sang PNG bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Tạo Union Range trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Cách xuất một worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Chuyển đổi Excel sang PNG bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Tạo Union Range trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/range-management/create-union-range-excel-aspose-cells-java/)

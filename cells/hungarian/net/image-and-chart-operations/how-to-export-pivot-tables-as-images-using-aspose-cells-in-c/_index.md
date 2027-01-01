@@ -207,6 +207,6 @@ Nyugodtan kísérletezz különböző képtípusokkal, felbontásokkal és autom
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [hogyan exportáljunk pivotot png‑be C#‑ban – Lépésről‑lépésre útmutató](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Pivot tábla exportálása képként C#‑val – Teljes útmutató](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Excel pivot tábla frissítése C#‑ban – Exportálás PNG képként](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [hogyan exportáljunk pivotot png‑be C#‑ban – Lépésről‑lépésre útmutató](/cells/hu/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Pivot tábla exportálása képként C#‑val – Teljes útmutató](/cells/hu/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Excel pivot tábla frissítése C#‑ban – Exportálás PNG képként](/cells/hu/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

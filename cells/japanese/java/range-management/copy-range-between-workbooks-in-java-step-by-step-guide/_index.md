@@ -212,6 +212,6 @@ JSON からレポートを生成する際、Aspose.Cells は配列全体を単�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用した Excel のシート間で画像をコピーする完全ガイド](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Aspose.Cells Java を使用した Excel のワークシート間でページ設定をコピー](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel のブック間でワークシートをコピー](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Aspose.Cells for Java を使用した Excel のシート間で画像をコピーする完全ガイド](/cells/ja/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Aspose.Cells Java を使用した Excel のワークシート間でページ設定をコピー](/cells/ja/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel のブック間でワークシートをコピー](/cells/ja/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

@@ -259,6 +259,6 @@ Nếu bạn thay đổi `rowsDesired` thành `3`, cột sẽ dừng lại sau h�
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chèn Dòng vào Sổ Làm Việc Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Cách Xóa Dòng trong Excel Sử Dụng Aspose.Cells cho Java | Hướng Dẫn & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Cách Lưu Tệp Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Cách Chèn Dòng vào Sổ Làm Việc Excel Sử Dụng Aspose.Cells cho Java](/cells/vi/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Cách Xóa Dòng trong Excel Sử Dụng Aspose.Cells cho Java | Hướng Dẫn & Tutorial](/cells/vi/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Cách Lưu Tệp Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells Java](/cells/vi/java/workbook-operations/save-excel-files-aspose-cells-java/)

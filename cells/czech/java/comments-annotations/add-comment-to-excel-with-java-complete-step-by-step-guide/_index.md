@@ -244,6 +244,6 @@ Neváhejte experimentovat, a pokud narazíte na problém, zanechte komentář n�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání obrázku do komentáře Excelu s Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Přidání obrázku do komentáře Excelu s Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Přidání obrázku do komentáře Excelu Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Přidání obrázku do komentáře Excelu Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

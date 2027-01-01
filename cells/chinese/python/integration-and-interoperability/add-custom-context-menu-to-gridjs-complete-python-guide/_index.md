@@ -283,6 +283,6 @@ def command(name):
 
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/zh/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Add Custom XML Parts with ID to Workbook](/cells/zh/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

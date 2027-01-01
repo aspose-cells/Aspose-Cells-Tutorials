@@ -261,6 +261,6 @@ Az alábbiakban a teljes, másolás‑beillesztésre kész program látható. Fu
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat felfedezni saját projektjeiben.
 
-- [Betűszín beállítása Excel cellákban az Aspose.Cells for .NET használatával](/cells/english/net/formatting/setting-font-color/)
-- [Betűszín beállítása .NET Excelben az Aspose.Cells segítségével](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Excel oszlopszélességek beállítása pixelekben az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Betűszín beállítása Excel cellákban az Aspose.Cells for .NET használatával](/cells/hu/net/formatting/setting-font-color/)
+- [Betűszín beállítása .NET Excelben az Aspose.Cells segítségével](/cells/hu/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Excel oszlopszélességek beállítása pixelekben az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

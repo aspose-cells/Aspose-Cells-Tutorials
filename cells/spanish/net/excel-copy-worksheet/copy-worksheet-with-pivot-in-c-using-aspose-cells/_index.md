@@ -236,6 +236,6 @@ Estas extensiones te permiten crear pipelines de automatización de Excel robust
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Copiar hoja de cálculo de un libro a otro usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Cómo copiar tabla dinámica en C# – Convertir Excel a PPTX, copiar rango y crear cuadro de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/es/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Copiar hoja de cálculo de un libro a otro usando Aspose.Cells](/cells/es/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Cómo copiar tabla dinámica en C# – Convertir Excel a PPTX, copiar rango y crear cuadro de texto](/cells/es/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -225,6 +225,6 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Добавление префикса к стилям элементов таблицы с помощью параметров сохранения HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Установка шрифта по умолчанию при конвертации Excel в HTML с Aspose.Cells для .NET \| Руководство по операциям с книгой](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Экспорт свойств книги и листа Excel в HTML с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Добавление префикса к стилям элементов таблицы с помощью параметров сохранения HTML](/cells/ru/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Установка шрифта по умолчанию при конвертации Excel в HTML с Aspose.Cells для .NET \| Руководство по операциям с книгой](/cells/ru/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Экспорт свойств книги и листа Excel в HTML с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

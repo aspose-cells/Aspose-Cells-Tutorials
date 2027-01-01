@@ -265,6 +265,6 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Πώς να Ανοίξετε και να Καθαρίσετε Αρχεία CSV Χρησιμοποιώντας Aspose.Cells for .NET (Tutorial Επεξεργασίας Δεδομένων)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [Φόρτωση CSV & Εξαγωγή σε JSON Χρησιμοποιώντας Aspose.Cells for .NET: Αναλυτικός Οδηγός](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Πώς να Ανοίξετε και να Καθαρίσετε Αρχεία CSV Χρησιμοποιώντας Aspose.Cells for .NET (Tutorial Επεξεργασίας Δεδομένων)](/cells/el/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [Φόρτωση CSV & Εξαγωγή σε JSON Χρησιμοποιώντας Aspose.Cells for .NET: Αναλυτικός Οδηγός](/cells/el/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

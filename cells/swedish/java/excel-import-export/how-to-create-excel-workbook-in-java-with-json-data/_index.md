@@ -262,6 +262,6 @@ Med dessa byggstenar kan du automatisera vilken rapporteringspipeline som helst 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa Excel från JSON – Fullständig Java‑guide med Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [Hur man använder Aspose smart markers för att konvertera JSON till Excel i Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [Ladda JSON‑fil Java – Fullständig guide för att konvertera JSON till Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [Skapa Excel från JSON – Fullständig Java‑guide med Aspose.Cells](/cells/sv/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [Hur man använder Aspose smart markers för att konvertera JSON till Excel i Java](/cells/sv/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [Ladda JSON‑fil Java – Fullständig guide för att konvertera JSON till Excel](/cells/sv/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

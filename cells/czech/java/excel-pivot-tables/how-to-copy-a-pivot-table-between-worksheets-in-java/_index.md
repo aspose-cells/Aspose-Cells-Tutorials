@@ -233,6 +233,6 @@ Neváhejte experimentovat s různými adresami rozsahů, strukturami sešitů ne
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Copy Pivot Table Excel – Step‑by‑Step Guide Using Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/cs/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/cs/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Copy Pivot Table Excel – Step‑by‑Step Guide Using Java](/cells/cs/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

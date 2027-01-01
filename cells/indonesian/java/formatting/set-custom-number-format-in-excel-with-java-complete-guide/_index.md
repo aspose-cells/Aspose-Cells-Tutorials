@@ -242,6 +242,6 @@ Jika Anda lebih suka satu file tanpa komentar tambahan, berikut versi minimalnya
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Membuat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑demi‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Menguasai Penyajian Data di Excel: Format Angka dan Tanggal Kustom dengan Aspose.Cells untuk Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑demi‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Membuat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑demi‑Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Menguasai Penyajian Data di Excel: Format Angka dan Tanggal Kustom dengan Aspose.Cells untuk Java](/cells/id/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑demi‑Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)

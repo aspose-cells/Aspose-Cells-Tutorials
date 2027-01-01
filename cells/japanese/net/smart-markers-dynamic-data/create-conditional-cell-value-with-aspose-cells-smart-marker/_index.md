@@ -245,6 +245,6 @@ namespace ConditionalCellDemo
 
 ## 関連チュートリアル
 
-- [Aspose.Cells .NET Smart Markers を使用した動的 Excel レポートの生成](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells と Smart Markers を使用したデータで Excel を埋め込む](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells for .NET を使用して名前で Excel セルにアクセスする方法：ステップバイステップガイド](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells .NET Smart Markers を使用した動的 Excel レポートの生成](/cells/ja/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells と Smart Markers を使用したデータで Excel を埋め込む](/cells/ja/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells for .NET を使用して名前で Excel セルにアクセスする方法：ステップバイステップガイド](/cells/ja/net/cell-operations/access-cell-by-name-aspose-cells-net/)

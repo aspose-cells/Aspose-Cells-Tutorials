@@ -311,6 +311,6 @@ Sample Numbers
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Exportovat Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Převést Excel do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Uložit sešit jako CSV v C# – Exportovat Excel do CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Exportovat Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Převést Excel do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Uložit sešit jako CSV v C# – Exportovat Excel do CSV](/cells/cs/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

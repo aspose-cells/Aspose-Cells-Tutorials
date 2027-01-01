@@ -335,6 +335,6 @@ namespace WrapColsDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Aspose.Cells .NET: كيفية إنشاء وتنسيق مصنفات Excel برمجياً](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [كيفية إنشاء وحفظ مصنف Excel بصيغة ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: كيفية إنشاء وتنسيق مصنفات Excel برمجياً](/cells/ar/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [كيفية إنشاء وحفظ مصنف Excel بصيغة ODS باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

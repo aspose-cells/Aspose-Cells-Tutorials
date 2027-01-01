@@ -212,6 +212,6 @@ Har du frågor om licensiering, delmängd eller prestanda? Lämna en kommentar, 
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Exportera Excel till XPS med Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Hur du extraherar teckensnitt från Excel‑filer med Aspose.Cells för .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Rendera Excel till PNG, TIFF, PDF med anpassade teckensnitt i .NET med Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Exportera Excel till XPS med Aspose.Cells .NET](/cells/sv/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Hur du extraherar teckensnitt från Excel‑filer med Aspose.Cells för .NET](/cells/sv/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Rendera Excel till PNG, TIFF, PDF med anpassade teckensnitt i .NET med Aspose.Cells](/cells/sv/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

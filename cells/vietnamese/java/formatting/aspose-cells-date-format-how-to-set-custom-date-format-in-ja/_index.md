@@ -312,6 +312,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại thử nghiệm các locale
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi Excel Sang PDF Hiệu Quả Với Định Dạng Ngày Tùy Chỉnh Sử Dụng Aspose.Cells cho Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Thành Thạo Trình Bày Dữ Liệu Trong Excel: Định Dạng Số và Định Dạng Ngày Tùy Chỉnh Với Aspose.Cells cho Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Cách Tạo & Định Dạng Các Ô Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Chuyển Đổi Excel Sang PDF Hiệu Quả Với Định Dạng Ngày Tùy Chỉnh Sử Dụng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Thành Thạo Trình Bày Dữ Liệu Trong Excel: Định Dạng Số và Định Dạng Ngày Tùy Chỉnh Với Aspose.Cells cho Java](/cells/vi/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Cách Tạo & Định Dạng Các Ô Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/formatting/aspose-cells-java-excel-automation-guide/)

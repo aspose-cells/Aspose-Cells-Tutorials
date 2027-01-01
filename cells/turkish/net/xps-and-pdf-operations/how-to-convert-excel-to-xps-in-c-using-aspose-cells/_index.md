@@ -236,6 +236,6 @@ Yukarıda gösterilen seçeneklerle denemeler yapın ve dönüşüm mantığın�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells Java Kullanarak Excel Sayfalarını XPS Formatına Dönüştürme](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'i XPS Formatına Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'i XPS'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Aspose.Cells Java Kullanarak Excel Sayfalarını XPS Formatına Dönüştürme](/cells/tr/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'i XPS Formatına Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'i XPS'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

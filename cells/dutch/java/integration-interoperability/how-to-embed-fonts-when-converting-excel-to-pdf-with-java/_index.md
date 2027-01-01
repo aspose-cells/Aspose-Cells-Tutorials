@@ -214,6 +214,6 @@ Voel je vrij om een reactie achter te laten als je vragen hebt, of deel hoe je d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Hoe lettertypen te laden en te extraheren uit Excel‑bestanden met Aspose.Cells Java: Een volledige gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel naar geoptimaliseerde PDF converteren met Aspose.Cells Java: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/nl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hoe lettertypen te laden en te extraheren uit Excel‑bestanden met Aspose.Cells Java: Een volledige gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel naar geoptimaliseerde PDF converteren met Aspose.Cells Java: Een stapsgewijze handleiding](/cells/nl/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

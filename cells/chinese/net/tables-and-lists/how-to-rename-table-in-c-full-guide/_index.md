@@ -287,6 +287,6 @@ Document saved successfully.
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [如何使用 Aspose.Cells 在 .NET 中按名称删除 Excel 工作表以实现高效文件管理](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 在 HTML 中自定义单个工作表标签名称](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/zh/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [如何使用 Aspose.Cells 在 .NET 中按名称删除 Excel 工作表以实现高效文件管理](/cells/zh/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 在 HTML 中自定义单个工作表标签名称](/cells/zh/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

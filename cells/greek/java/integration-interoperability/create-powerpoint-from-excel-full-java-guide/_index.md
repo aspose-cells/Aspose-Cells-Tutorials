@@ -279,6 +279,6 @@ public class ExcelToPowerPoint {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε το Excel σε PDF με Java Χρησιμοποιώντας το Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Πώς να Μετατρέψετε Φύλλα Excel σε Μορφή XPS Χρησιμοποιώντας το Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να Μετατρέψετε το Excel σε PDF με Java Χρησιμοποιώντας το Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Πώς να Μετατρέψετε Φύλλα Excel σε Μορφή XPS Χρησιμοποιώντας το Aspose.Cells Java](/cells/el/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

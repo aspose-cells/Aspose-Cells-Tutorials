@@ -252,6 +252,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [تنسيق رقم وتاريخ مخصص في Excel](/cells/english/net/excel-custom-number-date-formatting/)
-- [إتقان عرض البيانات في Excel: تنسيق الأرقام والتواريخ المخصصة باستخدام Aspose.Cells للـ Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [تنسيق رقم وتاريخ مخصص في Excel](/cells/ar/net/excel-custom-number-date-formatting/)
+- [إتقان عرض البيانات في Excel: تنسيق الأرقام والتواريخ المخصصة باستخدام Aspose.Cells للـ Java](/cells/ar/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [تنسيق رقم وتاريخ مخصص في Excel](/cells/german/net/excel-custom-number-date-formatting/)

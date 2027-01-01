@@ -262,5 +262,5 @@ Voel je vrij om met deze technieken te experimenteren in je eigen projecten, en 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een werkmap op te slaan als CSV met precieze opmaak met Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Hoe een Excel‑werkmap te exporteren naar CSV met Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Hoe een werkmap op te slaan als CSV met precieze opmaak met Aspose.Cells](/cells/nl/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Hoe een Excel‑werkmap te exporteren naar CSV met Aspose.Cells in C#](/cells/nl/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

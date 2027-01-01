@@ -247,6 +247,6 @@ Eksperymentuj z różnymi wartościami `SignificantDigits`, zintegrować kod z A
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak załadować HTML do Excela przy użyciu Aspose.Cells for .NET: Przewodnik precyzyjny](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Jak załadować HTML do Excela przy użyciu Aspose.Cells for .NET: Przewodnik precyzyjny](/cells/pl/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells for .NET](/cells/pl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells for .NET](/cells/pl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

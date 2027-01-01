@@ -245,6 +245,6 @@ Farklı renkler, aralıklar ve zaman‑periyodu türleriyle denemeler yapmaktan 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Çalışma Kitabı Yönetimini Öğrenin](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma & Dış Bağlantıları Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells .NET kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Çalışma Kitabı Yönetimini Öğrenin](/cells/tr/net/formatting/excel-formatting-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma & Dış Bağlantıları Ayarlama](/cells/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells .NET kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

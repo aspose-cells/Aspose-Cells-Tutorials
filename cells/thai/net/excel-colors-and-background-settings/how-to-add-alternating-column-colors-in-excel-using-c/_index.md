@@ -246,6 +246,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Set Column Background in Excel with C# – Complete Guide](/cells/th/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Add background color excel – Alternating Row Styles in C#](/cells/th/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/th/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

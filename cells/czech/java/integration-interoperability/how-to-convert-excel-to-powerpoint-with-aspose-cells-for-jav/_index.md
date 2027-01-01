@@ -243,6 +243,6 @@ Neváhejte experimentovat s nastavením DPI, vlastními rozvrženími snímků n
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat list Excelu do PowerPointu pomocí Aspose.Cells v Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Jak převést Excel do PDF v Java pomocí Aspose.Cells: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Jak exportovat graf do docx z Excelu pomocí Aspose.Cells pro Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Jak exportovat list Excelu do PowerPointu pomocí Aspose.Cells v Java](/cells/cs/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Jak převést Excel do PDF v Java pomocí Aspose.Cells: krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak exportovat graf do docx z Excelu pomocí Aspose.Cells pro Java](/cells/cs/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

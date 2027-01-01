@@ -196,6 +196,6 @@ Lycka till med kodandet, och var gärna fri att experimentera med koden för att
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa ny Excel-arbetsbok – Kopiera & duplicera pivottabell](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Effektivt ändra Excel-pivottabellslayouter med Aspose.Cells för .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Skapa ny Excel-arbetsbok – Kopiera & duplicera pivottabell](/cells/sv/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/sv/net/pivot-tables/create-pivot-table/)
+- [Effektivt ändra Excel-pivottabellslayouter med Aspose.Cells för .NET](/cells/sv/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

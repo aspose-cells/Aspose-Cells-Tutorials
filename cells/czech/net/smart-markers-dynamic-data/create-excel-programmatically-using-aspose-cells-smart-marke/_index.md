@@ -214,6 +214,6 @@ Vyzkoušejte to, upravte data, přidejte více značek a sledujte, jak rychle m�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Naplnění Excelu daty pomocí Aspose.Cells a Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické Excel reportování](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Generování dynamických Excel reportů pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Naplnění Excelu daty pomocí Aspose.Cells a Smart Markers](/cells/cs/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické Excel reportování](/cells/cs/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Generování dynamických Excel reportů pomocí Aspose.Cells .NET Smart Markers](/cells/cs/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)

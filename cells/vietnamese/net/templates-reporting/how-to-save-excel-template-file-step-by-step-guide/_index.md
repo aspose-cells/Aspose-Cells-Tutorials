@@ -251,6 +251,6 @@ Có tình huống khó khăn bạn đang gặp phải? Hãy để lại bình lu
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo và Lưu File Excel với Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Cách Lưu File Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells .NET (Hướng Dẫn 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Cách Lưu Workbook Excel trong Java Sử Dụng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cách Tạo và Lưu File Excel với Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Cách Lưu File Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells .NET (Hướng Dẫn 2023)](/cells/vi/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Cách Lưu Workbook Excel trong Java Sử Dụng Aspose.Cells](/cells/vi/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

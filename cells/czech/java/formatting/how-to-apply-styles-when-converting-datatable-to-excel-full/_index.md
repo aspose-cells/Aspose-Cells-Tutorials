@@ -251,6 +251,6 @@ Máte otázky
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak použít styly na buňky v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Sloučit buňky a použít styly v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (Krok za krokem průvodce)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Jak použít styly na buňky v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/cs/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Sloučit buňky a použít styly v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/cs/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (Krok za krokem průvodce)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)

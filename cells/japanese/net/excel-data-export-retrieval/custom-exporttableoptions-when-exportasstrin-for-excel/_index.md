@@ -134,6 +134,6 @@ foreach (DataRow row in dataTable.Rows)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説とともに完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel から DataTable への HTML 文字列エクスポート: ステップバイステップガイド](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel から DataTable への HTML 文字列エクスポート: ステップバイステップガイド](/cells/ja/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Excel のカスタムプロパティを PDF にエクスポート (Aspose Cells .NET)](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java カスタムロードフィルタによる Excel エクスポート](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

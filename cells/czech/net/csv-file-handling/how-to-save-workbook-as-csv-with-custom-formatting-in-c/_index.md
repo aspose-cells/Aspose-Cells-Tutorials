@@ -187,6 +187,6 @@ Nyní víte, jak **uložit sešit jako CSV** s přesným zpracováním desetinn�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit sešit jako CSV – Kompletní průvodce exportem Excel do CSV s kontrolou](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Uložit sešit jako CSV v C# – Export Excel do CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Uložit sešit jako CSV – Kompletní průvodce exportem Excel do CSV s kontrolou](/cells/cs/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Uložit sešit jako CSV v C# – Export Excel do CSV](/cells/cs/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

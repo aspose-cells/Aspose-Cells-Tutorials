@@ -267,6 +267,6 @@ public class PivotRangeToPng {
 
 以下教程涵盖与本指南紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 将 Excel 转换为 PNG 的分步指南](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [使用 Aspose.Cells Java 创建联合范围的完整指南](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 将 Excel 转换为 PNG 的分步指南](/cells/zh/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [使用 Aspose.Cells Java 创建联合范围的完整指南](/cells/zh/java/range-management/create-union-range-excel-aspose-cells-java/)

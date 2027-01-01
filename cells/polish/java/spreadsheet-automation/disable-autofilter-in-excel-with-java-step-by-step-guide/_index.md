@@ -231,6 +231,6 @@ Give it a try, tweak the example for your own files, and let the clean‑looking
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Automatyzuj filtrowanie Excel przy użyciu Aspose.Cells w Javie: Kompletny przewodnik implementacji AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatyzuj filtrowanie Excel przy użyciu Aspose.Cells w Javie: Kompletny przewodnik implementacji AutoFilter](/cells/pl/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)

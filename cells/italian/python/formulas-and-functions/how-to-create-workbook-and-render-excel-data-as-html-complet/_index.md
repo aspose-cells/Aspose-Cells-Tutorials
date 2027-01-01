@@ -255,6 +255,6 @@ Provalo, rompi il codice, e poi miglioralo. È il modo migliore per padroneggiar
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida Operazioni Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Come Esportare Dati Excel in HTML5 Usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Come Filtrare Efficientemente i Dati Durante il Caricamento di Workbook Excel Usando Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida Operazioni Workbook](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Come Esportare Dati Excel in HTML5 Usando Aspose.Cells Java](/cells/it/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Come Filtrare Efficientemente i Dati Durante il Caricamento di Workbook Excel Usando Aspose.Cells in Java](/cells/it/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

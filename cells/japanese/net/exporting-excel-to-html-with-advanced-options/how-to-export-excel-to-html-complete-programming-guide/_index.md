@@ -262,6 +262,6 @@ namespace ExcelToHtmlDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel から HTML へ類似の罫線スタイルをエクスポートする方法](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックとワークシートのプロパティを HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel から HTML へ類似の罫線スタイルをエクスポートする方法](/cells/ja/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックとワークシートのプロパティを HTML にエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

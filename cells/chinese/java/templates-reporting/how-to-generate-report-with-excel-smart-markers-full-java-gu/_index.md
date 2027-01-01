@@ -286,6 +286,6 @@ Smart Markers 会遵循单元格已有的格式。如果模板中 B 列的单元
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 自动化 Excel Smart Markers](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [使用 Aspose.Cells 和 Smart Markers 为 Excel 填充数据](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 自动化 Excel Smart Markers](/cells/zh/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [使用 Aspose.Cells 和 Smart Markers 为 Excel 填充数据](/cells/zh/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：完整指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

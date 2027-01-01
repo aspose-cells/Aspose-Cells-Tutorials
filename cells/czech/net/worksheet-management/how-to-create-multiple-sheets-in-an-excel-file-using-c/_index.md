@@ -236,6 +236,6 @@ Neváhejte experimentovat s různými datovými zdroji (JSON, XML nebo databáze
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit C# – krok za krokem průvodce zápisem dat a uložením jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Vytvořit nový sešit v C# – přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Vytvořit excel sešit a uložit jej do souboru v C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Vytvořit Excel sešit C# – krok za krokem průvodce zápisem dat a uložením jako XLSX](/cells/cs/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Vytvořit nový sešit v C# – přidat vzorec a uložit Excel soubor](/cells/cs/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Vytvořit excel sešit a uložit jej do souboru v C#](/cells/cs/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

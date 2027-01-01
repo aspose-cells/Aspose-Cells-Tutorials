@@ -263,6 +263,6 @@ Vous savez maintenant **comment copier une plage** en Java avec Aspose.Cells, y 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment mettre à jour la source du tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Optimiser le chargement des tableaux croisés dynamiques en Java avec Aspose.Cells – guide complet](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier la plage et créer une zone de texte](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Comment mettre à jour la source du tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Optimiser le chargement des tableaux croisés dynamiques en Java avec Aspose.Cells – guide complet](/cells/fr/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier la plage et créer une zone de texte](/cells/fr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

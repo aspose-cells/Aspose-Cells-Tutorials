@@ -182,6 +182,6 @@ Odtud můžete zkoumat související témata, jako je **how to copy pivot** mezi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nový sešit v Javě – Kompletní průvodce kopírováním kontingenční tabulky](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Kopírovat kontingenční tabulku mezi sešity – Krok za krokem Java průvodce](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Jak zkopírovat rozsah a zachovat kontingenční tabulku v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Vytvořit nový sešit v Javě – Kompletní průvodce kopírováním kontingenční tabulky](/cells/cs/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Kopírovat kontingenční tabulku mezi sešity – Krok za krokem Java průvodce](/cells/cs/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Jak zkopírovat rozsah a zachovat kontingenční tabulku v Javě](/cells/cs/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

@@ -206,6 +206,6 @@ Worksheet แรก (`index 0`) โดยทั่วไปจะเก็บ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีใช้ wrapcols เพื่อแปลงรายการเป็นหลายคอลัมน์ใน Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [วิธีใช้ WRAPCOLS ใน Java – คู่มือเต็มสำหรับสูตรอาร์เรย์ของ Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [วิธีใช้ WRAPCOLS ใน Java – ตัวอย่างเต็มของ Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [วิธีใช้ wrapcols เพื่อแปลงรายการเป็นหลายคอลัมน์ใน Java](/cells/th/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [วิธีใช้ WRAPCOLS ใน Java – คู่มือเต็มสำหรับสูตรอาร์เรย์ของ Excel](/cells/th/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [วิธีใช้ WRAPCOLS ใน Java – ตัวอย่างเต็มของ Excel WRAPCOLS](/cells/th/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

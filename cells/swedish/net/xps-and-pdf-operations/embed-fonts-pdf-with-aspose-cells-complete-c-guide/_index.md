@@ -225,6 +225,6 @@ När vi sätter ihop allt, här är det kompletta programmet som du kan klistra 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hur man exporterar Excel-slicers till PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hur man exporterar Excel-slicers till PDF med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

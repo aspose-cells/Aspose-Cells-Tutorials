@@ -178,6 +178,6 @@ Estas extensiones le permiten construir pipelines de automatización de Excel ro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/es/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [How to Save XLSB and Add Custom Document Properties in C#](/cells/es/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/es/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

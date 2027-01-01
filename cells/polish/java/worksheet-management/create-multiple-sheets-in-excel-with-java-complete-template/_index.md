@@ -274,6 +274,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub zapoznaj się z obszern
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Eksportuj arkusze Excel do obrazów przy użyciu Aspose.Cells for Java – Kompletny przewodnik](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Eksportuj arkusze Excel do obrazów przy użyciu Aspose.Cells for Java – Kompletny przewodnik](/cells/pl/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)

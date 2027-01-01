@@ -196,6 +196,6 @@ Probeer het, pas het rijaantal aan, of experimenteer met kolombevriezingen. De A
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe bevriezingsvensters in Excel gebruiken met Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel naar HTML converteren met Aspose.Cells Java&#58; Een stapsgewijze gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Hoe bevriezingsvensters in Excel gebruiken met Java – Aspose.Cells](/cells/nl/java/advanced-features/)
+- [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel naar HTML converteren met Aspose.Cells Java&#58; Een stapsgewijze gids](/cells/nl/java/workbook-operations/excel-to-html-aspose-cells-java/)

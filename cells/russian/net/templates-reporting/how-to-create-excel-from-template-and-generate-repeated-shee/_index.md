@@ -221,6 +221,6 @@ namespace ExcelTemplateRepeater
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать книгу Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: создание и сохранение книг Excel — пошаговое руководство](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Создание и настройка книг Excel с использованием Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Создать книгу Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: создание и сохранение книг Excel — пошаговое руководство](/cells/ru/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Создание и настройка книг Excel с использованием Aspose.Cells Java: пошаговое руководство](/cells/ru/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

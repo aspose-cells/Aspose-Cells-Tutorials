@@ -275,6 +275,6 @@ Redo för nästa nivå? Prova att mata in en riktig datainsamling i array‑litt
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/sv/java/calculation-engine/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/sv/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/sv/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

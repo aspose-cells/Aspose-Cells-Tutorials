@@ -205,6 +205,6 @@ Genom att behärska **konvertera dataset till Excel**, **fylla i Excel-mallen** 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till kommentar i Excel – Hur man fyller i en Excel-mall med smarta markörer i](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Lägg till kommentar i Excel – Hur man fyller i en Excel-mall med smarta markörer i](/cells/sv/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Hur man laddar mall och skapar Excel-rapport med SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Excel-mallar och rapporteringshandledningar för Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Excel-mallar och rapporteringshandledningar för Aspose.Cells Java](/cells/sv/java/templates-reporting/)

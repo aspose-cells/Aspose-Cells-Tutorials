@@ -230,6 +230,6 @@ Dále můžete rozšířit šablonu o vzorce, stylování nebo více listů �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak uložit soubory XLSX pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak uložit soubory XLSX pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/cs/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/cs/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

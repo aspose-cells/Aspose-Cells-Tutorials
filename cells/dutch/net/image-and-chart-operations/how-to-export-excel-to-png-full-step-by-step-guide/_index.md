@@ -219,6 +219,6 @@ Klaar voor de volgende stap? Ontdek hoe je **de PNG naar een PDF converteert** v
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-werkblad naar PNG te exporteren met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel-werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Hoe Excel-cellen als afbeeldingen te exporteren met Aspose.Cells voor Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Hoe een Excel-werkblad naar PNG te exporteren met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel-werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe Excel-cellen als afbeeldingen te exporteren met Aspose.Cells voor Java](/cells/nl/java/import-export/export-excel-cells-as-image-aspose-cells-java/)

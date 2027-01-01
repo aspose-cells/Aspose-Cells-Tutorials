@@ -236,6 +236,6 @@ Hai una variante nel tuo flusso di lavoro o un ostacolo? Lascia un commento e ri
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta il workbook Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Come aggiornare la fonte della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Come creare un grafico Excel con linea di tendenza ed esportarlo come immagine usando Aspose.Cells per Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Esporta il workbook Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Come aggiornare la fonte della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Come creare un grafico Excel con linea di tendenza ed esportarlo come immagine usando Aspose.Cells per Java](/cells/it/java/advanced-excel-charts/trendline-analysis/)

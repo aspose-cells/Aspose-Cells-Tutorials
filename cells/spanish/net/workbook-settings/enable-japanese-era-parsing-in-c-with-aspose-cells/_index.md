@@ -183,6 +183,6 @@ Acabamos de demostrar cómo **enable japanese era parsing** en C# usando Aspose.
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cargar libros de Excel con fechas específicas de cultura usando Aspose.Cells para .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [Cómo establecer el idioma en archivos Excel usando Aspose.Cells .NET para soporte multilingüe](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Cargar libros de Excel con fechas específicas de cultura usando Aspose.Cells para .NET](/cells/es/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Cómo establecer el idioma en archivos Excel usando Aspose.Cells .NET para soporte multilingüe](/cells/es/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Cargar fechas específicas de cultura del libro de trabajo Aspose Cells .NET](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

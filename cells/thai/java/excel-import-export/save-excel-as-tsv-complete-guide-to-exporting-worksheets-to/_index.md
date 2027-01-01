@@ -242,6 +242,6 @@ public class ExcelToTsv {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [การส่งออกข้อมูลจาก Excel อย่างง่ายดายด้วย Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [วิธีส่งออก Worksheet ของ Excel ไปเป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [วิธีส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java](/cells/th/java/import-export/aspose-cells-java-export-excel-html5/)
+- [การส่งออกข้อมูลจาก Excel อย่างง่ายดายด้วย Aspose.Cells for Java](/cells/th/java/import-export/aspose-cells-java-excel-data-export/)
+- [วิธีส่งออก Worksheet ของ Excel ไปเป็น PNG ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

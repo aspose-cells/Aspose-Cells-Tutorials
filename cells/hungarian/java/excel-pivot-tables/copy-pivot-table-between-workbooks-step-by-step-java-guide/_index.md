@@ -219,6 +219,6 @@ Ha kérdésed van nagy munkafüzetek kezelésével vagy külső adatforrások me
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel Pivot tábla manipuláció Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Hogyan frissítsük az Excel Pivot tábla forrását Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Excel Pivot tábla stílusának és mentésének automatizálása Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Excel Pivot tábla manipuláció Aspose.Cells Java-val: Átfogó útmutató](/cells/hu/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hogyan frissítsük az Excel Pivot tábla forrását Aspose.Cells for Java-val: Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Excel Pivot tábla stílusának és mentésének automatizálása Aspose.Cells for Java-val: Átfogó útmutató](/cells/hu/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)

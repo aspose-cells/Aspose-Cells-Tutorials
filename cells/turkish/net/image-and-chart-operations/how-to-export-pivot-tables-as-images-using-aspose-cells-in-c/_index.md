@@ -206,6 +206,6 @@ Farklı görüntü formatları, çözünürlükler ve otomasyon senaryoları ile
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta pivot'ı PNG olarak dışa aktarma – Adım Adım Kılavuz](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [C# ile Pivot Tablosunu Görüntü Olarak Dışa Aktarma – Tam Kılavuz](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [C#'ta Excel Pivot Tablosunu Yenile – PNG Görüntüsü Olarak Dışa Aktar](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [C#'ta pivot'ı PNG olarak dışa aktarma – Adım Adım Kılavuz](/cells/tr/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [C# ile Pivot Tablosunu Görüntü Olarak Dışa Aktarma – Tam Kılavuz](/cells/tr/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [C#'ta Excel Pivot Tablosunu Yenile – PNG Görüntüsü Olarak Dışa Aktar](/cells/tr/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

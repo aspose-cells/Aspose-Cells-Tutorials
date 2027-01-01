@@ -219,6 +219,6 @@ Ahora sabes cómo **copiar filas de una hoja a otra** manteniendo intactas las t
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo copiar filas en Excel usando Aspose.Cells para .NET: Guía en C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Copiar hoja de cálculo de un libro a otro usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cómo copiar filas en Excel usando Aspose.Cells para .NET: Guía en C#](/cells/es/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Copiar hoja de cálculo de un libro a otro usando Aspose.Cells](/cells/es/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

@@ -205,6 +205,6 @@ Van kérdésed egy konkrét felhasználási esettel kapcsolatban? Írj egy megje
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel automatizálás Aspose.Cells .NET: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Excel automatizálás Aspose.Cells .NET: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/hu/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

@@ -253,6 +253,6 @@ Vous avez un scénario difficile à résoudre ? Laissez un commentaire ci‑de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer et enregistrer des fichiers Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Comment enregistrer des fichiers Excel dans plusieurs formats en utilisant Aspose.Cells .NET (Guide 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Comment enregistrer un classeur Excel en Java en utilisant Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Comment créer et enregistrer des fichiers Excel avec Aspose.Cells pour .NET : Guide complet](/cells/fr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Comment enregistrer des fichiers Excel dans plusieurs formats en utilisant Aspose.Cells .NET (Guide 2023)](/cells/fr/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Comment enregistrer un classeur Excel en Java en utilisant Aspose.Cells](/cells/fr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

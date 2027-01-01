@@ -210,6 +210,6 @@ Har du fler scenarier du är nyfiken på—som att lägga till bilder i kommenta
 
 ## Relaterade handledningar
 
-- [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/sv/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Lägg till bild i Excel‑kommentar Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Lägg till bild i Excel‑kommentar Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

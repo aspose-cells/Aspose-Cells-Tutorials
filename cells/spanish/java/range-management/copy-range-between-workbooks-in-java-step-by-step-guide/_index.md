@@ -217,6 +217,6 @@ Siéntete libre de experimentar con diferentes direcciones de rango, múltiples 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copiar configuración de página entre hojas de cálculo en Excel usando Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Copiar hojas de cálculo entre libros de trabajo en Excel](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copiar configuración de página entre hojas de cálculo en Excel usando Aspose.Cells Java](/cells/es/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Copiar hojas de cálculo entre libros de trabajo en Excel](/cells/es/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

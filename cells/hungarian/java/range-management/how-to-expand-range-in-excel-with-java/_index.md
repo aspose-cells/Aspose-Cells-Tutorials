@@ -174,5 +174,5 @@ Nyugodtan kísérletezzen különböző forrástartományokkal, oszlopszámokkal
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [How to use expand function in Java Excel processing](/cells/hu/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [How to Use Expand in Java – Complete Excel Guide](/cells/hu/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

@@ -182,6 +182,6 @@ Voici le programme complet qui intègre toutes les étapes décrites. Enregistre
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment créer des tableaux croisés dynamiques dans Excel à l'aide d'Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Comment implémenter des segments (slicers) dans les tableaux croisés dynamiques à l'aide d'Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Comment créer des tableaux croisés dynamiques dans Excel à l'aide d'Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Comment implémenter des segments (slicers) dans les tableaux croisés dynamiques à l'aide d'Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

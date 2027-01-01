@@ -218,6 +218,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير Excel إلى HTML – دليل برمجة كامل](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [كيفية تصدير Excel إلى HTML – دليل خطوة بخطوة](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [كيفية تضمين الخطوط عند تحويل Excel إلى PDF – دليل كامل](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [كيفية تصدير Excel إلى HTML – دليل برمجة كامل](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [كيفية تصدير Excel إلى HTML – دليل خطوة بخطوة](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [كيفية تضمين الخطوط عند تحويل Excel إلى PDF – دليل كامل](/cells/ar/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

@@ -180,6 +180,6 @@ N'hésitez pas à expérimenter avec les options présentées, et partagez vos r
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Enregistrer Excel en HTML avec volets figés – Guide complet C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Comment exporter Excel en HTML – Préserver les volets figés en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Exporter Excel en HTML – Préserver les lignes figées en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Enregistrer Excel en HTML avec volets figés – Guide complet C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Comment exporter Excel en HTML – Préserver les volets figés en C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Exporter Excel en HTML – Préserver les lignes figées en C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

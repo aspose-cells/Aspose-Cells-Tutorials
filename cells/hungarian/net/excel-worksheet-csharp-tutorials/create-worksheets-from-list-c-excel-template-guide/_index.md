@@ -270,6 +270,6 @@ Próbáld ki – cseréld le a `Dept` tulajdonságot a saját adataidra, finomí
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
-- [Excel listaobjektumok létrehozása Aspose.Cells .NET‑tel: Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Munkalapok egyesítése Excelben Aspose.Cells for .NET‑tel: Átfogó útmutató](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Excel munkalapok feloldása és védelme Aspose.Cells for .NET‑tel](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Excel listaobjektumok létrehozása Aspose.Cells .NET‑tel: Lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Munkalapok egyesítése Excelben Aspose.Cells for .NET‑tel: Átfogó útmutató](/cells/hu/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Excel munkalapok feloldása és védelme Aspose.Cells for .NET‑tel](/cells/hu/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

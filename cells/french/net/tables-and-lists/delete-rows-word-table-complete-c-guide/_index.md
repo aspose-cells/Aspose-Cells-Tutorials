@@ -226,6 +226,6 @@ Bon codage, et que vos tableaux Word restent bien rangés !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Comment supprimer les lignes vides dans Excel avec Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET&#58; Guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/fr/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Comment supprimer les lignes vides dans Excel avec Aspose.Cells .NET pour le nettoyage de données](/cells/fr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET&#58; Guide complet](/cells/fr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

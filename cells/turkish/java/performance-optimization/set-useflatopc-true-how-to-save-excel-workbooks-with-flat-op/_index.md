@@ -273,6 +273,6 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da flat OPC format�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells Java ile XLSX Dosyaları Oluşturma: Geliştiriciler İçin Tam Kılavuz](/cells/english/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
-- [Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümünde Görüntü Tercihlerini Ayarlama](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Aspose.Cells for Java ile Excel'de Aktif Hücreyi Ayarlama: Tam Kılavuz](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose.Cells Java ile XLSX Dosyaları Oluşturma: Geliştiriciler İçin Tam Kılavuz](/cells/tr/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
+- [Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümünde Görüntü Tercihlerini Ayarlama](/cells/tr/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Aspose.Cells for Java ile Excel'de Aktif Hücreyi Ayarlama: Tam Kılavuz](/cells/tr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

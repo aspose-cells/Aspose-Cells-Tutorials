@@ -241,6 +241,6 @@ Als je de voorkeur geeft aan een snelle visuele hint, stel je dan het volgende d
 
 ## Wat moet je hierna leren?
 
-- [Lettergrootte wijzigen in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Hoe de lettergrootte in Excel-cellen aanpassen met Aspose.Cells .NET | Complete gids](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Hoe letterstijlen instellen in Excel met Aspose.Cells voor .NET (Stapsgewijze gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Lettergrootte wijzigen in Excel](/cells/nl/net/working-with-fonts-in-excel/changing-font-size/)
+- [Hoe de lettergrootte in Excel-cellen aanpassen met Aspose.Cells .NET | Complete gids](/cells/nl/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Hoe letterstijlen instellen in Excel met Aspose.Cells voor .NET (Stapsgewijze gids)](/cells/nl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

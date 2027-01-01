@@ -253,6 +253,6 @@ Acabamos de percorrer um cenário de **criar nova pasta de trabalho** que **copi
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar uma Nova Tabela Dinâmica Programaticamente em .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [Como Alterar os Dados‑Fonte da Tabela Dinâmica Usando Aspose.Cells para .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Como Gerenciar a Compatibilidade de Tabelas Dinâmicas do Excel com Aspose.Cells para .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Criar uma Nova Tabela Dinâmica Programaticamente em .NET](/cells/pt/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Como Alterar os Dados‑Fonte da Tabela Dinâmica Usando Aspose.Cells para .NET | Guia de Análise de Dados](/cells/pt/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Como Gerenciar a Compatibilidade de Tabelas Dinâmicas do Excel com Aspose.Cells para .NET | Guia de Análise de Dados](/cells/pt/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

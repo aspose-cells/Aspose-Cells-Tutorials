@@ -274,6 +274,6 @@ Nästa steg, du kanske vill utforska:
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man laddar Excel-filer effektivt med Aspose.Cells i .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Hur man laddar och ändrar Excel-filer med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Hur man ställer in språk i Excel-filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hur man laddar Excel-filer effektivt med Aspose.Cells i .NET](/cells/sv/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Hur man laddar och ändrar Excel-filer med Aspose.Cells för .NET: En omfattande guide](/cells/sv/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Hur man ställer in språk i Excel-filer med Aspose.Cells .NET för flerspråkigt stöd](/cells/sv/net/formulas-functions/specify-language-excel-aspose-cells-net/)

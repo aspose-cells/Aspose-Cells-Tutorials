@@ -262,9 +262,9 @@ Veel plezier met coderen!
 
 Na het beheersen van kolomconversie kun je gerelateerde exportscenario's verkennen, zoals het renderen van cellen als afbeeldingen, het genereren van HTML‑rapporten, of het converteren van werkbladen naar PNG‑graphics, elk voortbouwend op dezelfde kern‑API‑concepten.
 
-- [Hoe Excel-cellen exporteren als afbeeldingen met Aspose.Cells voor Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hoe Excel-cellen exporteren als afbeeldingen met Aspose.Cells voor Java](/cells/nl/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

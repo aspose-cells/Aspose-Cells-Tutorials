@@ -264,6 +264,6 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Excel para HTML com Linhas de Grade Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Como Exportar Estilos de Borda Similares do Excel para HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Exportar Propriedades da Pasta de Trabalho e da Planilha do Excel para HTML Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Como Exportar Excel para HTML com Linhas de Grade Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Como Exportar Estilos de Borda Similares do Excel para HTML usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Exportar Propriedades da Pasta de Trabalho e da Planilha do Excel para HTML Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

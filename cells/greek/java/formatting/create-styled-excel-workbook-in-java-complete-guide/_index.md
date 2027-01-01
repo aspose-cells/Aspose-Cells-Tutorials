@@ -238,6 +238,6 @@ public class ImportDataTableWithStyle {
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Πώς να δημιουργήσετε βιβλίο εργασίας excel με Aspose.Cells για Java - Προσθήκη Σχήματος Ετικέτας](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Δημιουργία Βιβλίου Εργασίας Excel με Κουμπί χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Πώς να δημιουργήσετε βιβλίο εργασίας excel με Aspose.Cells για Java - Προσθήκη Σχήματος Ετικέτας](/cells/el/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Δημιουργία Βιβλίου Εργασίας Excel με Κουμπί χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

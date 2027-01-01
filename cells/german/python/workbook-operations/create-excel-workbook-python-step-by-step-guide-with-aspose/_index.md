@@ -192,6 +192,6 @@ Probieren Sie es aus – passen Sie die Formeln an, ersetzen Sie sie durch Ihre 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt | Komplett‑Leitfaden](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Wie man Excel‑Blätter mit Aspose.Cells für Java als Bilder rendert (Arbeitsmappen‑Operationen)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt | Komplett‑Leitfaden](/cells/de/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Wie man Excel‑Blätter mit Aspose.Cells für Java als Bilder rendert (Arbeitsmappen‑Operationen)](/cells/de/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

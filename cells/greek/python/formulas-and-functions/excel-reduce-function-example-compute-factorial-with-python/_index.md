@@ -153,6 +153,6 @@ print(worksheet.cells["B1"].value)  # → 5040
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Use Excel IF Function](/cells/el/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)

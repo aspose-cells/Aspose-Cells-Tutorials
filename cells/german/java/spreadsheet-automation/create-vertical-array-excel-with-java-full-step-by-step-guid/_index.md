@@ -228,6 +228,6 @@ Viel Spaß beim Programmieren, und möge Ihre Tabellenkalkulation immer perfekt 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Wie man Excel mit Aspose.Cells Java erstellt und nach HTML exportiert | Leitfaden für Arbeitsmappen‑Operationen](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Wie man eine Excel‑Arbeitsmappe mit Aspose.Cells für Java als SVG erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Wie man Excel mit Aspose.Cells Java erstellt und nach HTML exportiert | Leitfaden für Arbeitsmappen‑Operationen](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man eine Excel‑Arbeitsmappe mit Aspose.Cells für Java als SVG erstellt und speichert](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

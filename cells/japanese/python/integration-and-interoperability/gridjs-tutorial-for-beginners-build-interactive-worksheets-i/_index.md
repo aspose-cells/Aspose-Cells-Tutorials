@@ -236,5 +236,5 @@ if __name__ == "__main__":
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose Cells Java チュートリアル：数式の表示](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Aspose.Cells for Java を使用した Excel の行削除方法 | ガイド＆チュートリアル](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Aspose.Cells for .NET を使用した Excel のチェックボックス作成方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Aspose.Cells for Java を使用した Excel の行削除方法 | ガイド＆チュートリアル](/cells/ja/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用した Excel のチェックボックス作成方法 | データ検証チュートリアル](/cells/ja/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

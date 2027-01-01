@@ -214,6 +214,6 @@ Ahora sabes cómo **create excel workbook**, insertar una matriz JSON, controlar
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

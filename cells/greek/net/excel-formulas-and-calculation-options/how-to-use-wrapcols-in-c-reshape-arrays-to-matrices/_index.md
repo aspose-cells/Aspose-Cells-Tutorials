@@ -204,6 +204,6 @@ workbook.CalculateFormula();
 
 ## Related Tutorials
 
-- [Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET ώστε να εμφανίσετε περιοχές κελιών ως ετικέτες δεδομένων σε γραφήματα](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για ομαδοποίηση γραμμών και στηλών στο Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Πώς να χρησιμοποιήσετε τη λειτουργία IF του Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET ώστε να εμφανίσετε περιοχές κελιών ως ετικέτες δεδομένων σε γραφήματα](/cells/el/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για ομαδοποίηση γραμμών και στηλών στο Excel](/cells/el/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Πώς να χρησιμοποιήσετε τη λειτουργία IF του Excel](/cells/el/java/basic-excel-functions/how-to-use-excel-if-function/)

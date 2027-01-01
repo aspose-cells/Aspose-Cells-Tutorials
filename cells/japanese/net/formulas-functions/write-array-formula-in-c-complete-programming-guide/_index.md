@@ -213,6 +213,6 @@ range.Calculate();
 
 以下のチュートリアルは、本ガイドで学んだテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells Java で Excel 配列数式をマスター：計算と書式設定の最適化](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Aspose.Cells .NET で Excel リストオブジェクトを作成するステップバイステップガイド](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Aspose.Cells Java で Excel 配列数式をマスター：計算と書式設定の最適化](/cells/ja/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Aspose.Cells .NET で Excel リストオブジェクトを作成するステップバイステップガイド](/cells/ja/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Aspose.Cells Java で多次元配列を Excel にインポート](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

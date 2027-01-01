@@ -234,6 +234,6 @@ Excel ファイルの変換、画像埋め込み、パフォーマンス最適�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/ja/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/ja/java/advanced-excel-charts/trendline-analysis/)
+- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/ja/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

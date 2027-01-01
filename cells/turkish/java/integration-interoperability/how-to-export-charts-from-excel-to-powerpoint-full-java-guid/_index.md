@@ -255,6 +255,6 @@ Sorularınız varsa,
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java’da Aspose.Cells ile Grafik Oluşturma ve Dışa Aktarma: Tam Kılavuz](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Aspose.Cells Java ile Excel Grafiklerini SVG Olarak Dışa Aktarma: Ölçeklenebilir Vektör Grafikleri](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Grafiklerini PDF’ye Dışa Aktarma: Özel Sayfa Boyutları Kılavuzu](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Java’da Aspose.Cells ile Grafik Oluşturma ve Dışa Aktarma: Tam Kılavuz](/cells/tr/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Aspose.Cells Java ile Excel Grafiklerini SVG Olarak Dışa Aktarma: Ölçeklenebilir Vektör Grafikleri](/cells/tr/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Grafiklerini PDF’ye Dışa Aktarma: Özel Sayfa Boyutları Kılavuzu](/cells/tr/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

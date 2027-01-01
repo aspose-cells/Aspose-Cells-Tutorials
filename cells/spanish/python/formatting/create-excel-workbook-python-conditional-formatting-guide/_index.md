@@ -259,6 +259,6 @@ Ahora sabes cómo **create Excel workbook Python** usando Aspose.Cells, **set ce
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Domina el Formato de Celdas de Excel y la Gestión de Libros con Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cómo crear rangos con nombre con alcance de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Domina el Formato de Celdas de Excel y la Gestión de Libros con Aspose.Cells para .NET](/cells/es/net/formatting/excel-formatting-aspose-cells-net/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cómo crear rangos con nombre con alcance de libro en Excel usando Aspose.Cells .NET](/cells/es/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

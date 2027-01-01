@@ -234,6 +234,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új munkafüzet létrehozása C#‑ban – képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Hogyan számítsuk ki a kotangenszt Excelben C#‑val – munkafüzet létrehozása, EXPAND használata,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Hogyan mentsünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Új munkafüzet létrehozása C#‑ban – képlet hozzáadása és Excel fájl mentése](/cells/hu/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Hogyan számítsuk ki a kotangenszt Excelben C#‑val – munkafüzet létrehozása, EXPAND használata,](/cells/hu/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Hogyan mentsünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

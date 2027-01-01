@@ -236,6 +236,6 @@ Sinta‑se à vontade para experimentar diferentes arquivos de origem, ajustar a
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como carregar uma pasta de trabalho Excel sem nomes definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Carregar arquivos Excel sem macros VBA usando Aspose.Cells para .NET | Guia de Operações de Pasta de Trabalho](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Como carregar uma pasta de trabalho Excel sem nomes definidos usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Carregar arquivos Excel sem macros VBA usando Aspose.Cells para .NET | Guia de Operações de Pasta de Trabalho](/cells/pt/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

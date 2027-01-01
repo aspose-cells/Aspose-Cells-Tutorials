@@ -243,6 +243,6 @@ A: 能。Aspose.Cells 是跨平台的，只需确保已安装本机依赖（纯 
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose.Cells .NET 创建 Excel 列表对象：一步步指南](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 合并 Excel 工作表：完整指南](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 解锁和保护 Excel 工作表](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [使用 Aspose.Cells .NET 创建 Excel 列表对象：一步步指南](/cells/zh/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 合并 Excel 工作表：完整指南](/cells/zh/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 解锁和保护 Excel 工作表](/cells/zh/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

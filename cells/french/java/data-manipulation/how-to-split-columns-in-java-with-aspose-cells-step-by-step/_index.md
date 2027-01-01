@@ -217,6 +217,6 @@ En maîtrisant ces modèles, vous pourrez créer des flux de travail Excel autom
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [aspose cells java – Split Names into Columns](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Split Names into Columns](/cells/fr/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/fr/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/fr/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

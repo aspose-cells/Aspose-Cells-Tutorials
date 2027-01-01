@@ -263,6 +263,6 @@ namespace MasterDetailDemo
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells를 사용하여 Java로 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java를 이용한 마스터 Excel 파일 조작 | 워크북 작업 가이드](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Aspose.Cells Java로 Excel 자동화: 마스터 워크북 생성 및 열/행 가시성](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Aspose.Cells를 사용하여 Java로 Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java를 이용한 마스터 Excel 파일 조작 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Aspose.Cells Java로 Excel 자동화: 마스터 워크북 생성 및 열/행 가시성](/cells/ko/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

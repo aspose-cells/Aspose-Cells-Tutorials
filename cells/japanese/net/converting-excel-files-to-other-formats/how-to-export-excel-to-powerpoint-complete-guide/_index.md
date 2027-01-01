@@ -210,6 +210,6 @@ These topics are built on the same fundamentals we just covered, so you’re alr
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells .NET を使用して Excel にテキストボックスを追加・アクセスする方法 | ステップバイステップガイド](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Aspose.Cells を使用して .NET で Excel ファイルをエクスポートする方法：包括的ガイド](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells .NET を使用して Excel にテキストボックスを追加・アクセスする方法 | ステップバイステップガイド](/cells/ja/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Aspose.Cells を使用して .NET で Excel ファイルをエクスポートする方法：包括的ガイド](/cells/ja/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

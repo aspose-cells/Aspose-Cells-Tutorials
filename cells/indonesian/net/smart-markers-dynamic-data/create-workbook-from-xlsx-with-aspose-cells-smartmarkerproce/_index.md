@@ -206,6 +206,6 @@ Semua ini dibangun di atas fondasi **Aspose.Cells** yang sama yang baru saja And
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cara Membuat Named Ranges Berskala Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Otomasi Excel: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cara Membuat Named Ranges Berskala Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Otomasi Excel: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

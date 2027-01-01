@@ -260,6 +260,6 @@ Passen Sie den Code gern an Ihre eigenen Berichtsszenarien an und freuen Sie sic
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Arbeitsblätter wiederholt – Komplett‑Leitfaden für Excel‑Automatisierung](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Arbeitsblatt pro Element erstellen – Wie man ein Arbeitsblatt in C# wiederholt](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Wie man ein Array in Excel erweitert und eine Vorlage füllt](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Wie man Arbeitsblätter wiederholt – Komplett‑Leitfaden für Excel‑Automatisierung](/cells/de/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Arbeitsblatt pro Element erstellen – Wie man ein Arbeitsblatt in C# wiederholt](/cells/de/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Wie man ein Array in Excel erweitert und eine Vorlage füllt](/cells/de/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

@@ -213,6 +213,6 @@ Door deze patronen onder de knie te krijgen kun je robuuste, geautomatiseerde Ex
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [aspose cells java – Namen splitsen in kolommen](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Namen splitsen in kolommen](/cells/nl/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/nl/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/nl/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

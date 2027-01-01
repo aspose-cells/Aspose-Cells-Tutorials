@@ -222,6 +222,6 @@ class ExcelToCsvDemo
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить рабочую книгу как CSV в C# – Экспорт Excel в CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Конвертировать Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Конвертировать CSV в Excel с помощью Aspose.Cells для Java – Руководство по операциям с рабочей книгой и ячейками](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Сохранить рабочую книгу как CSV в C# – Экспорт Excel в CSV](/cells/ru/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Конвертировать Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/ru/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Конвертировать CSV в Excel с помощью Aspose.Cells для Java – Руководство по операциям с рабочей книгой и ячейками](/cells/ru/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

@@ -207,6 +207,6 @@ Ada pertanyaan atau menemukan kasus khusus? Tinggalkan komentar di bawah atau pe
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells&#58; Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Cara Mengonversi Lembar Excel ke Format XPS Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells&#58; Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Cara Mengonversi Lembar Excel ke Format XPS Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)

@@ -241,6 +241,6 @@ Następnie przekaż listę obiektów `SheetInfo`. Silne typowanie zapewnia bezpi
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj inteligentne znaczniki do efektywnego przetwarzania danych](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Utwórz szablon Excel z inteligentnymi znacznikami w C# – Kompletny przewodnik](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Jak tworzyć dane dla inteligentnych znaczników i wypełniać szablon Excel danymi](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj inteligentne znaczniki do efektywnego przetwarzania danych](/cells/pl/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Utwórz szablon Excel z inteligentnymi znacznikami w C# – Kompletny przewodnik](/cells/pl/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Jak tworzyć dane dla inteligentnych znaczników i wypełniać szablon Excel danymi](/cells/pl/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

@@ -213,6 +213,6 @@ You now know how to **create Excel workbook C#**, attach a **worksheet custom pr
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Excel 워크북 C# 만들기 – 커스텀 속성 추가 및 XLSB 저장](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Excel 워크북 만들기 – 커스텀 속성 추가 및 XLSB로 저장](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Excel 워크북 C#를 커스텀 서식으로 만들고 XLSX로 저장하는 방법](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Excel 워크북 C# 만들기 – 커스텀 속성 추가 및 XLSB 저장](/cells/ko/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Excel 워크북 만들기 – 커스텀 속성 추가 및 XLSB로 저장](/cells/ko/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Excel 워크북 C#를 커스텀 서식으로 만들고 XLSX로 저장하는 방법](/cells/ko/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

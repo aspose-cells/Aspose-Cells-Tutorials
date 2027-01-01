@@ -187,6 +187,6 @@ Miłego kodowania i ciesz się prostotą przenoszenia obiektów Java bezpośredn
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Importowanie niestandardowych obiektów do scalonych komórek Excela przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Importowanie danych ArrayList do Excela przy użyciu Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Tutoriale dotyczące importu i eksportu danych Excel dla Aspose.Cells Java](/cells/english/java/import-export/)
+- [Importowanie niestandardowych obiektów do scalonych komórek Excela przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Importowanie danych ArrayList do Excela przy użyciu Aspose.Cells for Java](/cells/pl/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Tutoriale dotyczące importu i eksportu danych Excel dla Aspose.Cells Java](/cells/pl/java/import-export/)

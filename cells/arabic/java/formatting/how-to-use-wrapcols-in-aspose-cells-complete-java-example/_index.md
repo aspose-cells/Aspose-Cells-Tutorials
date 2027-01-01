@@ -277,6 +277,6 @@ sheet.getCells().get("A1")
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/english/java/calculation-engine/)
-- [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/ar/java/calculation-engine/)
+- [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/ar/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

@@ -223,6 +223,6 @@ Acabamos de **criar pasta de trabalho excel** do zero, **aplicar formato numéri
 
 ## Tutoriais Relacionados
 
-- [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Criar e salvar pasta de trabalho Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Criar e salvar pasta de trabalho Excel em PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

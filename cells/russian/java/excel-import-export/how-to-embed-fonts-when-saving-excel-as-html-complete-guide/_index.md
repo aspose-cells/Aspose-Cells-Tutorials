@@ -211,6 +211,6 @@ Aspose.Cells может встраивать только те шрифты, к�
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как встраивать шрифты при сохранении Excel в HTML с Aspose.Cells для C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Как использовать wrapcols и встраивать шрифты при сохранении Excel в HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Как встраивать шрифты в HTML при сохранении рабочей книги](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Как встраивать шрифты при сохранении Excel в HTML с Aspose.Cells для C#](/cells/ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Как использовать wrapcols и встраивать шрифты при сохранении Excel в HTML](/cells/ru/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Как встраивать шрифты в HTML при сохранении рабочей книги](/cells/ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

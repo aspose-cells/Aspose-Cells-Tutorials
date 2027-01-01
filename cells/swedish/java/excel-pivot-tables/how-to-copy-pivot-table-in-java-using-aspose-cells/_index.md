@@ -209,6 +209,6 @@ Prova det, justera intervallen så de matchar dina faktiska data, och låt bibli
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Manipulering av Excel‑pivottabeller med Aspose.Cells Java&#58; En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Hur man uppdaterar källan för Excel‑pivottabell med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java&#58; En omfattande guide](/cells/sv/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Manipulering av Excel‑pivottabeller med Aspose.Cells Java&#58; En omfattande guide](/cells/sv/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hur man uppdaterar källan för Excel‑pivottabell med Aspose.Cells för Java&#58; En omfattande guide](/cells/sv/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

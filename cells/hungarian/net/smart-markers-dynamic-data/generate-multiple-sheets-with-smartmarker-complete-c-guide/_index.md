@@ -251,6 +251,6 @@ Ha elakadsz, hagyj megjegyzést alább, vagy nézd meg a hivatalos Aspose.Cells 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan egyesíts és nevezd át az Excel munkalapokat az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hogyan kombinálj Excel munkalapokat egyetlen szövegfájlba az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Excel munkalapok PDF‑vé konvertálása az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Hogyan egyesíts és nevezd át az Excel munkalapokat az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/hu/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hogyan kombinálj Excel munkalapokat egyetlen szövegfájlba az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Excel munkalapok PDF‑vé konvertálása az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

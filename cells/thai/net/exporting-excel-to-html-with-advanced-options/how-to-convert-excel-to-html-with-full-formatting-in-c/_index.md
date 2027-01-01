@@ -190,6 +190,6 @@ namespace ExcelToHtmlDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
 
-- [วิธีส่งออก Excel เป็น HTML – คงแผ่นที่ตรึงใน C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [บันทึก Excel เป็น HTML – คู่มือครบถ้วนสำหรับการส่งออก Excel พร้อมการจัดรูปแบบ](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [ส่งออกคุณสมบัติของเวิร์กบุ๊กและเวิร์กชีต Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [วิธีส่งออก Excel เป็น HTML – คงแผ่นที่ตรึงใน C#](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [บันทึก Excel เป็น HTML – คู่มือครบถ้วนสำหรับการส่งออก Excel พร้อมการจัดรูปแบบ](/cells/th/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [ส่งออกคุณสมบัติของเวิร์กบุ๊กและเวิร์กชีต Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

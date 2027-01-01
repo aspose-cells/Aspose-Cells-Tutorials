@@ -237,6 +237,6 @@ Silakan sesuaikan path, indeks worksheet, dan payload JSON sesuai dengan lingkun
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghapus autofilter dari tabel di Excel menggunakan Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Cara menyalin rentang dari Excel dan mengekspornya ke PowerPoint menggunakan Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Cara Menyimpan PPTX dari Excel – Panduan Lengkap untuk Mengekspor Sheet Excel ke PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Cara menghapus autofilter dari tabel di Excel menggunakan Java](/cells/id/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Cara menyalin rentang dari Excel dan mengekspornya ke PowerPoint menggunakan Java](/cells/id/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Cara Menyimpan PPTX dari Excel – Panduan Lengkap untuk Mengekspor Sheet Excel ke PowerPoint](/cells/id/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

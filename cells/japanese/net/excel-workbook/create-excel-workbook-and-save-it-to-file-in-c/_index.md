@@ -245,6 +245,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成および保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成および保存する方法](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成および保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成および保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成および保存する方法](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成および保存する方法](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

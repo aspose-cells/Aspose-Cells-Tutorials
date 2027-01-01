@@ -243,6 +243,6 @@ Successivamente, esplora argomenti correlati come **aggiornare i valori delle ce
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Creare una tabella Excel in C# – Guida passo‑passo](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Ottenere la prima tabella da una cartella di lavoro Excel in C# – Guida completa](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/it/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Creare una tabella Excel in C# – Guida passo‑passo](/cells/it/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Ottenere la prima tabella da una cartella di lavoro Excel in C# – Guida completa](/cells/it/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

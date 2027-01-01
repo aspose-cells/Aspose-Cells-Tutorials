@@ -279,6 +279,6 @@ Sinta‑se à vontade para experimentar diferentes intervalos, adicionar estilos
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Criar nova pasta de trabalho em C# – Copiar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [Como copiar tabela dinâmica no Excel com C# e Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Copiar tabela dinâmica para nova pasta de trabalho, exportar forma para PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Criar nova pasta de trabalho em C# – Copiar Tabela Dinâmica](/cells/pt/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Como copiar tabela dinâmica no Excel com C# e Aspose.Cells](/cells/pt/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Copiar tabela dinâmica para nova pasta de trabalho, exportar forma para PowerPoint](/cells/pt/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

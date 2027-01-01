@@ -144,6 +144,6 @@ Probrali jsme, jak **create excel workbook c#**, vložit hodnotu, použít vlast
 
 ## Co dál?
 
-- [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Vytvořit Excel sešit s grafy pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Vytvořit Excel sešit s grafy pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/cs/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

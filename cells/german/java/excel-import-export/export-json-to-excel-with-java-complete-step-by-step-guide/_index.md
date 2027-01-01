@@ -220,6 +220,6 @@ Fühlen Sie sich frei zu experimentieren, und falls Sie auf ein Problem stoßen,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Effizient JSON nach Excel importieren mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [JSON‑Daten in Excel importieren mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Effizient JSON nach Excel importieren mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [JSON‑Daten in Excel importieren mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)

@@ -242,6 +242,6 @@ Hãy thoải mái thử nghiệm các cách đặt tên, kiểu dáng, hoặc th
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook C# – Thêm Comment & Lưu dưới dạng XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Tạo Workbook mới trong C# – Thêm công thức và Lưu tệp Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Tạo Excel Workbook C# – Chèn JSON và Lưu dưới dạng XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Tạo Excel Workbook C# – Thêm Comment & Lưu dưới dạng XLSX](/cells/vi/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Tạo Workbook mới trong C# – Thêm công thức và Lưu tệp Excel](/cells/vi/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Tạo Excel Workbook C# – Chèn JSON và Lưu dưới dạng XLSX](/cells/vi/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

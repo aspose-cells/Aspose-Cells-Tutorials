@@ -219,6 +219,6 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#으로 Excel 테이블 이름 바꾸기 – 단계별 가이드](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Excel에서 테이블을 범위로 변환](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [C#에서 피벗 테이블 복사 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [C#으로 Excel 테이블 이름 바꾸기 – 단계별 가이드](/cells/ko/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Excel에서 테이블을 범위로 변환](/cells/ko/net/tables-and-lists/converting-table-to-range/)
+- [C#에서 피벗 테이블 복사 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/ko/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

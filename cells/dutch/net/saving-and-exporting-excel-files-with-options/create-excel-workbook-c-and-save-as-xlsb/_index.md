@@ -215,6 +215,6 @@ Voel je vrij om te experimenteren met verschillende eigenschapsnamen, meerdere w
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/nl/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/nl/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/nl/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

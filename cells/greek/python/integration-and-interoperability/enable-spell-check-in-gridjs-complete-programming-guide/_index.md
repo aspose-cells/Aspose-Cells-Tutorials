@@ -283,6 +283,6 @@ python gridjs_helpers.py
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Ορίσετε τη Γλώσσα σε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells .NET για Πολυγλωσσική Υποστήριξη](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Πώς να Ελέγξετε την Προστασία Κωδικού Φύλλου Εργασίας σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Πώς να Ελέγξετε τα Κλειδώματα Έργου VBA σε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Πώς να Ορίσετε τη Γλώσσα σε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells .NET για Πολυγλωσσική Υποστήριξη](/cells/el/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Πώς να Ελέγξετε την Προστασία Κωδικού Φύλλου Εργασίας σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Πώς να Ελέγξετε τα Κλειδώματα Έργου VBA σε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

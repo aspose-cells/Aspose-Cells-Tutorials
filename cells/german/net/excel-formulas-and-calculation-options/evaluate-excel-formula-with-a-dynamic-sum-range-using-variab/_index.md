@@ -229,6 +229,6 @@ Fühlen Sie sich frei zu experimentieren:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Datei in Java erzeugen – Excel‑SUM‑Formel‑Leitfaden](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [Wie man ein Excel‑Arbeitsbuch in C# mit einer dynamischen Array‑Formel erstellt](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Excel‑Arbeitsbuch mit EXPAND‑Formel erstellen – Vollständiger Leitfaden](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Excel-Datei in Java erzeugen – Excel‑SUM‑Formel‑Leitfaden](/cells/de/java/basic-excel-functions/excel-sum-formula-guide/)
+- [Wie man ein Excel‑Arbeitsbuch in C# mit einer dynamischen Array‑Formel erstellt](/cells/de/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Excel‑Arbeitsbuch mit EXPAND‑Formel erstellen – Vollständiger Leitfaden](/cells/de/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

@@ -206,6 +206,6 @@ Bonne programmation, et profitez de la création d'automatisations Excel flexibl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel programmatique en utilisant les Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Créer un classeur Excel C# – Guide complet pour insérer des tableaux dans les cellules](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Créer un classeur Excel et écrire des données en C# – Guide complet étape par étape](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Créer un classeur Excel programmatique en utilisant les Smart Markers](/cells/fr/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Créer un classeur Excel C# – Guide complet pour insérer des tableaux dans les cellules](/cells/fr/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Créer un classeur Excel et écrire des données en C# – Guide complet étape par étape](/cells/fr/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

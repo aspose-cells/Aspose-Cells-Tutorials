@@ -250,6 +250,6 @@ Vad blir nästa steg? Prova att byta ut REST‑endpointen mot ett GraphQL‑lage
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/sv/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/sv/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/sv/net/workbook-operations/load-modify-excel-aspose-cells-net/)

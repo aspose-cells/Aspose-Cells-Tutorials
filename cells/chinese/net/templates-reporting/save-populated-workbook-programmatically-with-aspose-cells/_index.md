@@ -266,6 +266,6 @@ namespace ExcelReportDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [使用 Aspose.Cells for .NET 通过自定义字体将 Excel 工作簿保存为 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [使用 Aspose.Cells for .NET 通过自定义字体将 Excel 工作簿保存为 PDF](/cells/zh/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

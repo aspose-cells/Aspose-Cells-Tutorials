@@ -228,6 +228,6 @@ Masz pytania lub napotkałeś problem? zostaw komentarz, i powodzenia w kodowani
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/pl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/pl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

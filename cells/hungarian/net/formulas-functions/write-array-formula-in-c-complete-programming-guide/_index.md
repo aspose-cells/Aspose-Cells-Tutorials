@@ -217,6 +217,6 @@ Próbáld ki, módosítsd az oszlopszámot, csatlakoztasd a saját adataidat, é
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel tömbképletek mestersége Aspose.Cells Java-val: számítások és formázás optimalizálása](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Excel listaobjektumok létrehozása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Excel tömbképletek mestersége Aspose.Cells Java-val: számítások és formázás optimalizálása](/cells/hu/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Excel listaobjektumok létrehozása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Többdimenziós tömb importálása Excelbe Aspose Cells Java-val](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

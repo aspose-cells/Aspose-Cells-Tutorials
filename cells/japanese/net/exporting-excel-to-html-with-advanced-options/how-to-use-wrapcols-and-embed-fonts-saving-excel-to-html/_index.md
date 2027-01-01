@@ -134,6 +134,6 @@ class HtmlExportDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [C# で WRAPCOLS を使用する方法 – ラップ関数で Excel ワークブックを作成](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [HTML にフォントを埋め込む方法 – C# で Excel を HTML に変換](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法 – 重なったコンテンツを非表示にする](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [C# で WRAPCOLS を使用する方法 – ラップ関数で Excel ワークブックを作成](/cells/ja/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [HTML にフォントを埋め込む方法 – C# で Excel を HTML に変換](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法 – 重なったコンテンツを非表示にする](/cells/ja/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

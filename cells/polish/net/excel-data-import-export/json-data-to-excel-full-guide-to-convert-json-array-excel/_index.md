@@ -266,6 +266,6 @@ Zgłębianie tych tematów pogłębi Twoją wiedzę zarówno o obsłudze JSON, j
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Importuj dane JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Jak importować dane XML do Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Jak stworzyć listę walidacji danych w Excelu przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Importuj dane JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Jak importować dane XML do Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Jak stworzyć listę walidacji danych w Excelu przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/pl/java/data-validation/excel-data-validation-aspose-cells-java/)

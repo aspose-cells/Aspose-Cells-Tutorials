@@ -240,6 +240,6 @@ public class ExcelToPowerPointDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [วิธีส่งออกแผ่นงาน Excel ไปยัง PowerPoint ด้วย Aspose.Cells ใน Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [วิธีส่งออกแผนภูมิเป็น docx จาก Excel ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [วิธีส่งออกแผ่นงาน Excel ไปยัง PowerPoint ด้วย Aspose.Cells ใน Java](/cells/th/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [วิธีส่งออกแผนภูมิเป็น docx จาก Excel ด้วย Aspose.Cells สำหรับ Java](/cells/th/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

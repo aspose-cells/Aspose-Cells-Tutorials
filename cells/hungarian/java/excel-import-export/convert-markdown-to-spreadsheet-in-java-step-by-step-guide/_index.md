@@ -259,6 +259,6 @@ A munkafolyamat elsajátításával bármely jelentéscsővezetéket egyszerűs�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Hogyan töltsünk be Markdown‑t Excelbe – Markdown fájl importálása Aspose.Cells‑szel](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Hogyan töltsünk be és mentsünk Excel‑t Markdown formátumba Aspose.Cells for Java‑val](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Excel munkafüzet létrehozása Aspose.Cells‑szel Java‑ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hogyan töltsünk be Markdown‑t Excelbe – Markdown fájl importálása Aspose.Cells‑szel](/cells/hu/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Hogyan töltsünk be és mentsünk Excel‑t Markdown formátumba Aspose.Cells for Java‑val](/cells/hu/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Excel munkafüzet létrehozása Aspose.Cells‑szel Java‑ban: lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)

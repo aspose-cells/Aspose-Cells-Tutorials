@@ -281,6 +281,6 @@ Acabamos de demostrar una solución limpia y **programáticamente copiar rango d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Cómo Copiar Múltiples Columnas en Excel Usando Aspose.Cells Java: Guía Completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Copiar Columnas de Excel Eficientemente Usando Aspose.Cells para Java: Guía Exhaustiva](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Copiar Imágenes Entre Hojas en Excel Usando Aspose.Cells para Java: Guía Exhaustiva](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Cómo Copiar Múltiples Columnas en Excel Usando Aspose.Cells Java: Guía Completa](/cells/es/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Copiar Columnas de Excel Eficientemente Usando Aspose.Cells para Java: Guía Exhaustiva](/cells/es/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Copiar Imágenes Entre Hojas en Excel Usando Aspose.Cells para Java: Guía Exhaustiva](/cells/es/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

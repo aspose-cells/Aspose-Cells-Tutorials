@@ -227,6 +227,6 @@ Känn dig fri att experimentera med olika platshållartyper, datastrukturer och 
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [How to insert Excel comment using Aspose.Cells smart markers](/cells/sv/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/sv/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/sv/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

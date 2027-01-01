@@ -187,6 +187,6 @@ Selamat coding, dan semoga matriks Anda selalu tersebar tepat di tempat yang And
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Nama Sel Excel ke Indeks Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Cara Menetapkan Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Cara Mengonversi Nama Sel Excel ke Indeks Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/id/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Cara Menetapkan Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

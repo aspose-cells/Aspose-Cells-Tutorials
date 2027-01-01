@@ -270,6 +270,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET kullanarak özel yazı tipleriyle Excel çalışma kitabını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak özel yazı tipleriyle Excel çalışma kitabını PDF olarak kaydetme](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu](/cells/tr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

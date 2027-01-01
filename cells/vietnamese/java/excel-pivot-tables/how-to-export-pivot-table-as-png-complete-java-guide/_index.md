@@ -217,6 +217,6 @@ Nếu gặp khó khăn, hãy kiểm tra lại đường dẫn file, chắc chắ
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Xuất Worksheet Excel ra PNG Sử dụng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Xuất Workbook Excel dưới dạng Hình Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cách Tạo Pivot Table trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cách Xuất Worksheet Excel ra PNG Sử dụng Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Xuất Workbook Excel dưới dạng Hình Ảnh bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách Tạo Pivot Table trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

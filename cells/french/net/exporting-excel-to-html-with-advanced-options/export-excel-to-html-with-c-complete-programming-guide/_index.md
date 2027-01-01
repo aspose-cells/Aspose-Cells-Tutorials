@@ -252,6 +252,6 @@ Si vous rencontrez des problèmes ou avez des idées d’améliorations, n’hé
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter Excel vers HTML avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Comment exporter Excel vers HTML avec des lignes de grille en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Exporter Excel vers HTML avec Aspose.Cells pour .NET : Guide complet](/cells/fr/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Comment exporter Excel vers HTML avec des lignes de grille en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

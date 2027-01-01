@@ -202,6 +202,6 @@ public class JapaneseEraParse {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步使用这些技巧。每篇资源均提供完整可运行的代码示例以及逐步说明，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to create Excel workbook with Japanese era dates in Java](/cells/zh/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/zh/java/formatting/aspose-cells-java-excel-automation-guide/)

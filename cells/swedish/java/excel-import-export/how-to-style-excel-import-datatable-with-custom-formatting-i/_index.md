@@ -212,6 +212,6 @@ Prova det: justera stil‑arrayen, lägg till fler kolumner, eller anslut en rik
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Hur man formaterar Excel‑celler och lägger till hyperlänkar med Aspose.Cells för Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells för Java: Hur man skapar och formaterar Excel‑arbetsböcker effektivt](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hur man formaterar Excel‑celler och lägger till hyperlänkar med Aspose.Cells för Java](/cells/sv/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells för Java: Hur man skapar och formaterar Excel‑arbetsböcker effektivt](/cells/sv/java/getting-started/aspose-cells-java-workbook-creation-guide/)

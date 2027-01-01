@@ -254,6 +254,6 @@ Siéntete libre de experimentar con diferentes cargas JSON, rangos de celdas y o
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Crear informes dinámicos de Excel usando Aspose.Cells Java y Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Dominar Aspose.Cells Java: Implementar Smart Markers y fórmulas para automatización de Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Crear informes dinámicos de Excel usando Aspose.Cells Java y Smart Markers](/cells/es/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Dominar Aspose.Cells Java: Implementar Smart Markers y fórmulas para automatización de Excel](/cells/es/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

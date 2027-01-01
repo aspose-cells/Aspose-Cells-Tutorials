@@ -208,6 +208,6 @@ Nyugodtan kísérletezz – cseréld le az egyszerű `Name` mezőt egy teljes al
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [JSON adat importálása Excelbe Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Hatékony JSON importálás Excelbe Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Hogyan illesszünk be sorokat Excel munkafüzetekbe Aspose.Cells for Java használatával](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [JSON adat importálása Excelbe Aspose.Cells Java-val: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hatékony JSON importálás Excelbe Aspose.Cells for Java-val: Átfogó útmutató](/cells/hu/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Hogyan illesszünk be sorokat Excel munkafüzetekbe Aspose.Cells for Java használatával](/cells/hu/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

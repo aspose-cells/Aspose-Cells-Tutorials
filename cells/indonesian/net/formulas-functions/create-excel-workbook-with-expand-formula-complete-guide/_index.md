@@ -205,6 +205,6 @@ Ada pertanyaan tentang kasus tepi atau keanehan spesifik pustaka? Tinggalkan kom
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode kerja lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Named Ranges Berjangkauan Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Otomasi Excel dengan Aspose.Cells .NET&#58; Buat Workbook & Atur Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cara Membuat Named Ranges Berjangkauan Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Otomasi Excel dengan Aspose.Cells .NET&#58; Buat Workbook & Atur Tautan Eksternal](/cells/id/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

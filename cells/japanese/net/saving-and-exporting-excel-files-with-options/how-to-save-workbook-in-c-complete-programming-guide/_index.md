@@ -198,6 +198,6 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells .NET を使用して Excel ファイルを複数形式で保存する方法 (2023 ガイド)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Aspose.Cells for .NET を使用して定義名なしで Excel ブックをロードする方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel ファイルを複数形式で保存する方法 (2023 ガイド)](/cells/ja/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Aspose.Cells for .NET を使用して定義名なしで Excel ブックをロードする方法](/cells/ja/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/ja/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

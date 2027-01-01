@@ -266,6 +266,6 @@ Nếu một công thức trỏ tới workbook khác, Aspose.Cells sẽ giữ ngu
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo và Xuất Excel ra HTML bằng Aspose.Cells Java | Hướng Dẫn Thao Tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách Chuyển Đổi Excel sang PDF trong Java Sử Dụng Aspose.Cells&#58; Hướng Dẫn Từng Bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Xuất Workbook Excel dưới dạng Hình Ảnh bằng Aspose.Cells for Java&#58; Hướng Dẫn Từng Bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách Tạo và Xuất Excel ra HTML bằng Aspose.Cells Java | Hướng Dẫn Thao Tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách Chuyển Đổi Excel sang PDF trong Java Sử Dụng Aspose.Cells&#58; Hướng Dẫn Từng Bước](/cells/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Xuất Workbook Excel dưới dạng Hình Ảnh bằng Aspose.Cells for Java&#58; Hướng Dẫn Từng Bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -254,6 +254,6 @@ Haben Sie Fragen zu Randfällen,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Diagramme in Java mit Aspose.Cells erstellt und exportiert : Ein vollständiger Leitfaden](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Wie man Excel‑Diagramme als SVG mit Aspose.Cells Java für skalierbare Vektorgrafiken exportiert](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel‑Diagramme nach PDF exportieren mit Aspose.Cells für Java : Leitfaden für benutzerdefinierte Seitengrößen](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Wie man Diagramme in Java mit Aspose.Cells erstellt und exportiert : Ein vollständiger Leitfaden](/cells/de/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Wie man Excel‑Diagramme als SVG mit Aspose.Cells Java für skalierbare Vektorgrafiken exportiert](/cells/de/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel‑Diagramme nach PDF exportieren mit Aspose.Cells für Java : Leitfaden für benutzerdefinierte Seitengrößen](/cells/de/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

@@ -173,6 +173,6 @@ Další kroky? Zkuste rozšířit zdroj dat na seznam objednávek, automaticky g
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Přidání listu Excel do existujícího sešitu C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | Krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Přidání listu Excel do existujícího sešitu C# Tutorial](/cells/cs/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | Krok za krokem](/cells/cs/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

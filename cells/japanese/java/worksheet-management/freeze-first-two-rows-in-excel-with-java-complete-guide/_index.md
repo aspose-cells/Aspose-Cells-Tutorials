@@ -208,6 +208,6 @@ public class HtmlFreezeTopRows {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [JavaでExcelのペインを固定する方法 – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Aspose.Cells Javaを使用してExcelをHTMLに作成・エクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells JavaでExcelをHTMLに変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [JavaでExcelのペインを固定する方法 – Aspose.Cells](/cells/ja/java/advanced-features/)
+- [Aspose.Cells Javaを使用してExcelをHTMLに作成・エクスポートする方法 | Workbook Operations Guide](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells JavaでExcelをHTMLに変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/excel-to-html-aspose-cells-java/)

@@ -216,6 +216,6 @@ Innen tovább bővítheted a technikát több sor batch‑feldolgozásához, st�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont okos jelölőkkel](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Kép hozzáadása Excel megjegyzéshez az Aspose.Cells for Java-val: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont okos jelölőkkel](/cells/hu/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Kép hozzáadása Excel megjegyzéshez az Aspose.Cells for Java-val: Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Megjegyzés automatizálása az Excel okos jelölőkkel az Aspose.Cells for Java segítségével](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

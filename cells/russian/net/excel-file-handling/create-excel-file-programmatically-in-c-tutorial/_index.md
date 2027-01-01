@@ -197,6 +197,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать и сохранить книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Как сохранить отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Как создать и сохранить книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Как сохранить отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

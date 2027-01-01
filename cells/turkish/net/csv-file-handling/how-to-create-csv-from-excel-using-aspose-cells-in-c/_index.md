@@ -222,6 +222,6 @@ Farklı ayırıcılar, yerel ayarlar ve çalışma sayfası seçimleriyle deneme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktar](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Aspose.Cells .NET ile Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Aspose.Cells for Java ile CSV'yi Excel'e Dönüştür – Çalışma Kitabı ve Hücre İşlemleri Rehberi](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktar](/cells/tr/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Aspose.Cells .NET ile Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Aspose.Cells for Java ile CSV'yi Excel'e Dönüştür – Çalışma Kitabı ve Hücre İşlemleri Rehberi](/cells/tr/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

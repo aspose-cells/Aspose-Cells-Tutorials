@@ -198,6 +198,6 @@ Happy coding, and feel free to experiment with the code to fit your specific Exc
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Создать новую книгу Excel – копировать и дублировать сводную таблицу](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Создать сводную таблицу в Excel с помощью Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Эффективно менять макеты сводных таблиц Excel с помощью Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Создать новую книгу Excel – копировать и дублировать сводную таблицу](/cells/ru/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Создать сводную таблицу в Excel с помощью Aspose.Cells for .NET](/cells/ru/net/pivot-tables/create-pivot-table/)
+- [Эффективно менять макеты сводных таблиц Excel с помощью Aspose.Cells for .NET](/cells/ru/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

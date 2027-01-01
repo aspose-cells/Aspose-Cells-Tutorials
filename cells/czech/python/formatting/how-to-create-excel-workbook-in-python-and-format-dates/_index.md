@@ -234,6 +234,6 @@ Experimentujte s různými rozsahy dat, barvami a podmíněnými pravidly, aby v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit Python s Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Vytvořit Excel sešit Python – krok za krokem s Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Vytvořit Excel sešit Python – kompletní průvodce s Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Vytvořit Excel sešit Python s Aspose.Cells](/cells/cs/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Vytvořit Excel sešit Python – krok za krokem s Aspose.Cells](/cells/cs/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Vytvořit Excel sešit Python – kompletní průvodce s Aspose.Cells](/cells/cs/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

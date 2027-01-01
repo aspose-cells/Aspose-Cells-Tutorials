@@ -206,6 +206,6 @@ public class ExportPivotTableExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء جداول محورية في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [معالجة جداول محورية في Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [كيفية إنشاء جداول محورية في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [معالجة جداول محورية في Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

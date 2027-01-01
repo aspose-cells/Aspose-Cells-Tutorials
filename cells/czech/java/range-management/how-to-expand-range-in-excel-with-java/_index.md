@@ -173,5 +173,5 @@ Neváhejte experimentovat s různými zdrojovými oblastmi, počty sloupců nebo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít funkci expand v Java Excel zpracování](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Jak použít Expand v Javě – Kompletní průvodce Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Jak použít funkci expand v Java Excel zpracování](/cells/cs/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Jak použít Expand v Javě – Kompletní průvodce Excel](/cells/cs/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

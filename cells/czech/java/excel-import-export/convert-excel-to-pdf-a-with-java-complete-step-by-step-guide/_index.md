@@ -203,6 +203,6 @@ Vyzkoušejte tyto nápady a brzy se budete cítit jistě při řešení jakýchk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel na PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Převod Excelu na kompatibilní PDF pomocí Aspose.Cells v Javě: Komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Komplexní průvodce převodem Excel sešitů na PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Jak převést Excel na PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Převod Excelu na kompatibilní PDF pomocí Aspose.Cells v Javě: Komplexní průvodce](/cells/cs/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Komplexní průvodce převodem Excel sešitů na PDF](/cells/cs/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

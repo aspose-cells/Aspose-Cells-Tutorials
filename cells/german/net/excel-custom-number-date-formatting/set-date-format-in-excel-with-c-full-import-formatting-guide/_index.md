@@ -257,6 +257,6 @@ Dann passen Sie den Stil an, um ein benutzerdefiniertes Format anzuzeigen, das �
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Schriftfarbe in Excel‑Zellen mit Aspose.Cells für .NET festlegen](/cells/english/net/formatting/setting-font-color/)
-- [Schriftfarbe in .NET‑Excel mit Aspose.Cells festlegen](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Excel‑Spaltenbreiten in Pixeln mit Aspose.Cells für .NET festlegen | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Schriftfarbe in Excel‑Zellen mit Aspose.Cells für .NET festlegen](/cells/de/net/formatting/setting-font-color/)
+- [Schriftfarbe in .NET‑Excel mit Aspose.Cells festlegen](/cells/de/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Excel‑Spaltenbreiten in Pixeln mit Aspose.Cells für .NET festlegen | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

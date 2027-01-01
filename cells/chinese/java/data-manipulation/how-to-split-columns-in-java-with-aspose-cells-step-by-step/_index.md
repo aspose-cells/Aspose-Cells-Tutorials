@@ -211,6 +211,6 @@ public class SplitColumnsExample {
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都提供完整的可运行代码示例和逐步说明，助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [aspose cells java – 将名称拆分为列](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [使用 Aspose.Cells 在 Java 中自动调整 Excel 列宽](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [如何使用 Aspose.Cells Java 删除空白列：完整指南](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – 将名称拆分为列](/cells/zh/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [使用 Aspose.Cells 在 Java 中自动调整 Excel 列宽](/cells/zh/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [如何使用 Aspose.Cells Java 删除空白列：完整指南](/cells/zh/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

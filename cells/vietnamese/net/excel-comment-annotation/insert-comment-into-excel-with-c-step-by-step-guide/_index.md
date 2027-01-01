@@ -293,6 +293,6 @@ Bạn có thể tự do thử nghiệm với các văn bản bình luận khác 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm bình luận Excel – Cách đổ dữ liệu vào mẫu Excel bằng Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Cách chèn hình ảnh vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Cách chèn hình ảnh liên kết trong Excel bằng Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Thêm bình luận Excel – Cách đổ dữ liệu vào mẫu Excel bằng Smart Markers](/cells/vi/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Cách chèn hình ảnh vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Cách chèn hình ảnh liên kết trong Excel bằng Aspose.Cells .NET](/cells/vi/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

@@ -195,6 +195,6 @@ class Program
 
 以下教程与本指南紧密相关，基于相同技术构建，提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [使用 Aspose.Cells .NET 删除 Excel 中的多行：数据操作完整指南](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [在 Aspose.Cells .NET 中删除多行](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [使用 Aspose.Cells .NET 删除 Excel 中的多行：数据操作完整指南](/cells/zh/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [在 Aspose.Cells .NET 中删除多行](/cells/zh/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

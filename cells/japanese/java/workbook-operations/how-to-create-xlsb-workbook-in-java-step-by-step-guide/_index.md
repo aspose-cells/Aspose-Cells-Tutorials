@@ -179,6 +179,6 @@ Excel で `CustomProps.xlsb` を開くと、**ファイル → 情報 → プロ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/ja/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/ja/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/ja/java/automation-batch-processing/automate-excel-aspose-cells-java/)

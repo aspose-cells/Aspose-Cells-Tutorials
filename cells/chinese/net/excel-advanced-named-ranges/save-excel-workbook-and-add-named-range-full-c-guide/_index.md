@@ -199,6 +199,6 @@ class Program
 
 以下教程与本指南紧密相关，进一步深化您对相关 API 功能的掌握，并提供可直接运行的代码示例和逐步说明，帮助您在项目中探索更多实现方式。
 
-- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/zh/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

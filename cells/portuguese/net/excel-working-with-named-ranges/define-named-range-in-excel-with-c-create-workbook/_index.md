@@ -219,6 +219,6 @@ Em seguida, explore tópicos relacionados como **adicionar gráficos a uma plani
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar intervalo nomeado de células no Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Como implementar fórmulas de intervalo nomeado em .NET usando Aspose.Cells para automação Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Como criar intervalos nomeados com escopo de pasta de trabalho no Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Criar intervalo nomeado de células no Excel](/cells/pt/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Como implementar fórmulas de intervalo nomeado em .NET usando Aspose.Cells para automação Excel](/cells/pt/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Como criar intervalos nomeados com escopo de pasta de trabalho no Excel usando Aspose.Cells .NET](/cells/pt/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

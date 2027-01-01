@@ -229,6 +229,6 @@ Silakan bereksperimen dengan opsi yang ditunjukkan, dan sesuaikan kode agar coco
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Workbook sebagai CSV – Panduan Lengkap untuk Mengekspor Excel ke CSV di C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [Cara mengekspor workbook Excel ke CSV dengan Aspose.Cells di C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [Cara menyimpan workbook sebagai CSV dengan format presisi menggunakan Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Simpan Workbook sebagai CSV – Panduan Lengkap untuk Mengekspor Excel ke CSV di C#](/cells/id/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [Cara mengekspor workbook Excel ke CSV dengan Aspose.Cells di C#](/cells/id/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Cara menyimpan workbook sebagai CSV dengan format presisi menggunakan Aspose.Cells](/cells/id/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

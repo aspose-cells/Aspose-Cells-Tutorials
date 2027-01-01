@@ -196,6 +196,6 @@ Berikut adalah kelas Java lengkap yang dapat Anda kompilasi dan jalankan. Contoh
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java&#58; Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java&#58; Panduan Lengkap](/cells/id/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java&#58; Panduan Langkah‑per‑Langkah](/cells/id/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](/cells/id/java/import-export/aspose-cells-java-export-excel-html5/)

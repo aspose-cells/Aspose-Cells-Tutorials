@@ -261,5 +261,5 @@ Hãy tự do thử nghiệm các kỹ thuật này trong dự án của bạn, v
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu workbook dưới dạng CSV với định dạng chính xác bằng Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Cách xuất workbook Excel sang CSV với Aspose.Cells trong C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Cách lưu workbook dưới dạng CSV với định dạng chính xác bằng Aspose.Cells](/cells/vi/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Cách xuất workbook Excel sang CSV với Aspose.Cells trong C#](/cells/vi/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

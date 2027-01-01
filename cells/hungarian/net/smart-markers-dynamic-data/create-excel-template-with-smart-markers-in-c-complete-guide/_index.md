@@ -233,6 +233,6 @@ Boldog kódolást! 🚀
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

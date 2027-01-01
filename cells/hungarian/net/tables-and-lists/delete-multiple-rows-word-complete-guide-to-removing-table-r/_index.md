@@ -199,6 +199,6 @@ Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább – jó kó
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan szúrjunk be és töröljünk sorokat Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Több sor törlése Excelben az Aspose.Cells .NET használatával: Átfogó útmutató az adatmanipulációhoz](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Több sor törlése az Aspose.Cells .NET-ben](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [Hogyan szúrjunk be és töröljünk sorokat Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/hu/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Több sor törlése Excelben az Aspose.Cells .NET használatával: Átfogó útmutató az adatmanipulációhoz](/cells/hu/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Több sor törlése az Aspose.Cells .NET-ben](/cells/hu/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

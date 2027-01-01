@@ -161,6 +161,6 @@ Ao dominar **set print area excel**, **export excel to pptx**, **convert workshe
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como definir uma área de impressão no Excel usando Aspose.Cells para .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Como definir uma área de impressão no Excel usando Aspose.Cells para .NET](/cells/pt/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Definir área de impressão Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Definir área de impressão Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

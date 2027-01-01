@@ -189,6 +189,6 @@ Probieren Sie es aus, passen Sie die Exportoptionen an, und schon bald automatis
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in SVG konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Wie man Diagramme in Excel mit Aspose.Cells für .NET erstellt: Ein Entwickler‑Leitfaden](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET in SVG konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Wie man Diagramme in Excel mit Aspose.Cells für .NET erstellt: Ein Entwickler‑Leitfaden](/cells/de/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

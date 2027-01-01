@@ -201,6 +201,6 @@ Hãy thử, điều chỉnh tham chiếu, hoặc đưa tên vào pivot table—k
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với hướng dẫn chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo và Lưu Sổ làm việc Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Cách Tạo và Lưu Sổ làm việc Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Tạo và Lưu Sổ làm việc Excel dưới dạng PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Tạo và Lưu Sổ làm việc Excel Aspose Cells .NET](/cells/vi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Cách Tạo và Lưu Sổ làm việc Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tạo và Lưu Sổ làm việc Excel dưới dạng PDF Aspnet Aspose Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -233,6 +233,6 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 
 ## Bạn nên học gì tiếp theo?
 
-- [Xóa Nhiều Hàng trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện về Xử lý Dữ liệu](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Cách chèn và xóa hàng trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Xóa Nhiều Hàng trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện về Xử lý Dữ liệu](/cells/vi/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Cách chèn và xóa hàng trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/vi/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/vi/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

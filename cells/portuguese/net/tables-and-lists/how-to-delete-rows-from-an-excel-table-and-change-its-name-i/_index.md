@@ -244,6 +244,6 @@ Em seguida, explore tópicos relacionados, como **atualizar valores de células 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completo em funcionamento com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como renomear tabela no Excel com C# – Guia passo a passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Criar tabela Excel em C# – Guia passo a passo](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Obter a primeira tabela de uma pasta de trabalho Excel em C# – Guia completo](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Como renomear tabela no Excel com C# – Guia passo a passo](/cells/pt/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Criar tabela Excel em C# – Guia passo a passo](/cells/pt/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Obter a primeira tabela de uma pasta de trabalho Excel em C# – Guia completo](/cells/pt/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

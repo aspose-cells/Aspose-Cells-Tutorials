@@ -291,6 +291,6 @@ Hai altre domande? Lascia un commento, o esplora il nostro prossimo tutorial su 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Unire e Rinomare Fogli Excel Usando Aspose.Cells per .NET: Guida Passo‑Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Come Rimuovere Fogli di Lavoro Excel per Nome Usando Aspose.Cells in .NET per una Gestione Efficiente dei File](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Come Personalizzare il Nome della Scheda di un Singolo Foglio in HTML Usando Aspose.Cells per .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Come Unire e Rinomare Fogli Excel Usando Aspose.Cells per .NET: Guida Passo‑Passo](/cells/it/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Come Rimuovere Fogli di Lavoro Excel per Nome Usando Aspose.Cells in .NET per una Gestione Efficiente dei File](/cells/it/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Come Personalizzare il Nome della Scheda di un Singolo Foglio in HTML Usando Aspose.Cells per .NET](/cells/it/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

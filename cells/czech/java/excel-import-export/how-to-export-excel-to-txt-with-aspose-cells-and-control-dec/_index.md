@@ -177,6 +177,6 @@ Neváhejte experimentovat s různými počty číslic a oddělovači, aby vyhovo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným krok za krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Uložit Excel jako Text – Kompletní C# průvodce exportem Excel do TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi se sešitem](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Uložit Excel jako Text – Kompletní C# průvodce exportem Excel do TXT](/cells/cs/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Exportovat Excel sešit jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

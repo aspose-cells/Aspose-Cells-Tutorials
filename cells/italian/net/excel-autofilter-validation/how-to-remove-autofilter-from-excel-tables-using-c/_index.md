@@ -212,6 +212,6 @@ Sentiti libero di sperimentare con gli approcci alternativi mostrati nella tabel
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [nascondi frecce filtro excel con C# – Guida completa](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [Cancella interfaccia filtro in Excel con C# – Rimuovi pulsante AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Come usare AutoFilter in C# Excel Automation – Guida completa passo‑passo](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [nascondi frecce filtro excel con C# – Guida completa](/cells/it/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [Cancella interfaccia filtro in Excel con C# – Rimuovi pulsante AutoFilter](/cells/it/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Come usare AutoFilter in C# Excel Automation – Guida completa passo‑passo](/cells/it/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

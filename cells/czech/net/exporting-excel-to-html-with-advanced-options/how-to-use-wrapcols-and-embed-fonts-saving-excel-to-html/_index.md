@@ -134,6 +134,6 @@ Když je `EmbedFonts` nastaveno na `true`, Aspose.Cells převádí každé použ
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Jak vložit písma do HTML – Převést Excel do HTML pomocí C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Jak používat WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/cs/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Jak vložit písma do HTML – Převést Excel do HTML pomocí C#](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/cs/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

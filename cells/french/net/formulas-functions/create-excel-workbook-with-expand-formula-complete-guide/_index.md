@@ -225,6 +225,6 @@ Des questions sur les cas limites ou les particularités d’une bibliothèque�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des plages nommées au niveau du classeur dans Excel en utilisant Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Comment charger un classeur Excel et définir les tailles d’imprimante en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Comment créer des plages nommées au niveau du classeur dans Excel en utilisant Aspose.Cells .NET](/cells/fr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/fr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Comment charger un classeur Excel et définir les tailles d’imprimante en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

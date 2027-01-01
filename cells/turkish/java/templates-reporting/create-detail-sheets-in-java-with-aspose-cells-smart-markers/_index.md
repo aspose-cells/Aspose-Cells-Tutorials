@@ -236,6 +236,6 @@ Binlerce satır için, JVM yığın boyutunu (`-Xmx2g`) artırmayı ve tüm sayf
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Cells ile Akıllı İşaretçiler Kullanarak Dinamik Grafikler Oluşturma | Adım Adım Kılavuz](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Excel Sayfaları Oluşturma ve Erişme, Aspose.Cells for Java ile PDF Yer İmleri Ekleme](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitapları Oluşturma ve Birleştirme | Tam Kılavuz](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Java için Aspose.Cells ile Akıllı İşaretçiler Kullanarak Dinamik Grafikler Oluşturma | Adım Adım Kılavuz](/cells/tr/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Excel Sayfaları Oluşturma ve Erişme, Aspose.Cells for Java ile PDF Yer İmleri Ekleme](/cells/tr/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitapları Oluşturma ve Birleştirme | Tam Kılavuz](/cells/tr/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

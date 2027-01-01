@@ -240,6 +240,6 @@ Cobalah—ganti file input, sesuaikan `HtmlSaveOptions`, dan saksikan HTML berub
 
 ## Tutorial Terkait
 
-- [Cara Mengonversi File Excel ke HTML Menggunakan Aspose.Cells untuk .NET&#58; Menyembunyikan Konten Tertindih](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Mengonversi HTML ke Excel Menggunakan Aspose.Cells .NET&#58; Panduan Komprehensif](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Cara Mengonversi File Excel ke HTML Menggunakan Aspose.Cells untuk .NET&#58; Menyembunyikan Konten Tertindih](/cells/id/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah‑per‑Langkah](/cells/id/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Mengonversi HTML ke Excel Menggunakan Aspose.Cells .NET&#58; Panduan Komprehensif](/cells/id/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

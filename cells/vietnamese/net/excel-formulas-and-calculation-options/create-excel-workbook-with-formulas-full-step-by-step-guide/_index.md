@@ -230,6 +230,6 @@ Hãy thoải mái thử nghiệm, phá vỡ, và sau đó quay lại với nhữ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với hướng dẫn từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tự động hoá Excel với Aspose.Cells .NET&#58; Nắm vững Workbook & Công thức tính](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Tự động hoá Excel với Aspose.Cells .NET&#58; Tạo Workbook & Đặt Liên kết Ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Cách Tạo và Lưu Excel Workbook dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tự động hoá Excel với Aspose.Cells .NET&#58; Nắm vững Workbook & Công thức tính](/cells/vi/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Tự động hoá Excel với Aspose.Cells .NET&#58; Tạo Workbook & Đặt Liên kết Ngoài](/cells/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Cách Tạo và Lưu Excel Workbook dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

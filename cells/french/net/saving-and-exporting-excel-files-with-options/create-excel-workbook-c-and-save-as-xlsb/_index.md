@@ -217,6 +217,6 @@ N’hésitez pas à expérimenter avec différents noms de propriétés, plusieu
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel C# – Ajouter une propriété personnalisée & enregistrer en XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Créer un classeur Excel – Ajouter des propriétés personnalisées et enregistrer en XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Comment créer un classeur Excel C# avec un formatage personnalisé et l’enregistrer en XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Créer un classeur Excel C# – Ajouter une propriété personnalisée & enregistrer en XLSB](/cells/fr/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Créer un classeur Excel – Ajouter des propriétés personnalisées et enregistrer en XLSB](/cells/fr/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Comment créer un classeur Excel C# avec un formatage personnalisé et l’enregistrer en XLSX](/cells/fr/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

@@ -243,6 +243,6 @@ A: Используйте перегрузки `CopyRows`/`CopyColumns`, при�
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание новой сводной таблицы программно в .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [Как изменить исходные данные сводной таблицы с помощью Aspose.Cells для .NET | Руководство по анализу данных](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Как управлять совместимостью сводных таблиц Excel с Aspose.Cells для .NET | Руководство по анализу данных](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Создание новой сводной таблицы программно в .NET](/cells/ru/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Как изменить исходные данные сводной таблицы с помощью Aspose.Cells для .NET | Руководство по анализу данных](/cells/ru/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Как управлять совместимостью сводных таблиц Excel с Aspose.Cells для .NET | Руководство по анализу данных](/cells/ru/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

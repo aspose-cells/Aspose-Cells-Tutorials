@@ -295,6 +295,6 @@ Mỗi chủ đề này dựa trên các khái niệm cốt lõi đã đề cập
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel trong C# – Áp dụng Định dạng Số Tùy chỉnh](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Tạo Workbook Excel với Định dạng Tùy chỉnh – Hướng dẫn C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Tạo Workbook Excel C# – Hướng dẫn Từng bước để Ghi ngày & Lưu dưới dạng XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Tạo Workbook Excel trong C# – Áp dụng Định dạng Số Tùy chỉnh](/cells/vi/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Tạo Workbook Excel với Định dạng Tùy chỉnh – Hướng dẫn C#](/cells/vi/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Tạo Workbook Excel C# – Hướng dẫn Từng bước để Ghi ngày & Lưu dưới dạng XLSX](/cells/vi/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

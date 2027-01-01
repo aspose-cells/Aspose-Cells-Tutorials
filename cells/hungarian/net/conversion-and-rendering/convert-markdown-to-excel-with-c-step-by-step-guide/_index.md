@@ -247,6 +247,6 @@ Van egy bonyolult Markdown elrendezés, amivel nem vagy biztos, hogyan kellene k
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Excel konvertálása Markdownbe Aspose.Cells .NET‑tel: Átfogó útmutató](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Hogyan importálj DataTable‑t Excelbe az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Hogyan importálj tömböket Excelbe az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Excel konvertálása Markdownbe Aspose.Cells .NET‑tel: Átfogó útmutató](/cells/hu/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Hogyan importálj DataTable‑t Excelbe az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Hogyan importálj tömböket Excelbe az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/import-export/import-arrays-excel-aspose-cells-net/)

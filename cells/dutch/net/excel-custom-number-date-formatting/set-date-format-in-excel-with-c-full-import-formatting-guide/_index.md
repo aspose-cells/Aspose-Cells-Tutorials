@@ -267,6 +267,6 @@ Pas daarna de stijl aan om een aangepast formaat te tonen dat “N/A” weergeef
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
-- [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/nl/net/formatting/setting-font-color/)
+- [Set Font Color in .NET Excel with Aspose.Cells](/cells/nl/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/nl/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

@@ -197,6 +197,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy đánh dấu sao trên G
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và cấu hình Workbook Excel với Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hướng dẫn Aspose.Cells .NET: Cách tạo và chỉnh sửa Workbook Excel một cách dễ dàng](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [Cách tạo và định dạng Named Ranges trong Excel bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Cách tạo và cấu hình Workbook Excel với Aspose.Cells .NET: Hướng dẫn từng bước](/cells/vi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hướng dẫn Aspose.Cells .NET: Cách tạo và chỉnh sửa Workbook Excel một cách dễ dàng](/cells/vi/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [Cách tạo và định dạng Named Ranges trong Excel bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/vi/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

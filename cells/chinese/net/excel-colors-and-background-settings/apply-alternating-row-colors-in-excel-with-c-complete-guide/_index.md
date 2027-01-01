@@ -291,6 +291,6 @@ Got a twist
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源都提供完整的代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 在 Excel 中应用颜色和背景](/cells/english/net/formatting/colors-and-background/)
-- [使用 Aspose.Cells .NET 自动化 Excel 主题颜色以实现高效格式化](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/zh/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 在 Excel 中应用颜色和背景](/cells/zh/net/formatting/colors-and-background/)
+- [使用 Aspose.Cells .NET 自动化 Excel 主题颜色以实现高效格式化](/cells/zh/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

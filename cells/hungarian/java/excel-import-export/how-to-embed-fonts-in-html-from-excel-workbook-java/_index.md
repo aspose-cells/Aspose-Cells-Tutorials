@@ -193,6 +193,6 @@ Now the **load excel workbook java** step also doubles as a way to guarantee **e
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan töltsünk be és nyerjünk ki betűtípusokat Excel fájlokból az Aspose.Cells Java‑val: Teljes útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel konvertálása HTML‑re az Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Excel adatok exportálása HTML5‑re az Aspose.Cells Java‑val](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Hogyan töltsünk be és nyerjünk ki betűtípusokat Excel fájlokból az Aspose.Cells Java‑val: Teljes útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel konvertálása HTML‑re az Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Excel adatok exportálása HTML5‑re az Aspose.Cells Java‑val](/cells/hu/java/import-export/aspose-cells-java-export-excel-html5/)

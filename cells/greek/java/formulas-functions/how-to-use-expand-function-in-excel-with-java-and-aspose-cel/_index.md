@@ -192,6 +192,6 @@ A1 = 42
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Επέκταση Πίνακα στο Excel με Java – Οδηγός Βήμα‑βήμα](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Δυναμικοί Τύποι Πίνακα σε Java: Δημιουργία Βιβλίου Εργασίας Excel και Υπολογισμός Όλων των Τύπων](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Πώς να Χρησιμοποιήσετε τη SEQUENCE σε Βιβλίο Εργασίας Excel με Java – Οδηγός Βήμα‑βήμα](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Επέκταση Πίνακα στο Excel με Java – Οδηγός Βήμα‑βήμα](/cells/el/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Δυναμικοί Τύποι Πίνακα σε Java: Δημιουργία Βιβλίου Εργασίας Excel και Υπολογισμός Όλων των Τύπων](/cells/el/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Πώς να Χρησιμοποιήσετε τη SEQUENCE σε Βιβλίο Εργασίας Excel με Java – Οδηγός Βήμα‑βήμα](/cells/el/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

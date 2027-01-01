@@ -260,6 +260,6 @@ Klidně experimentujte a pokud narazíte na problém, zanechte komentář. Šťa
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak kopírovat více sloupců v Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Efektivní kopírování sloupců v Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Kopírování obrázků mezi listy v Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Jak kopírovat více sloupců v Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/cs/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Efektivní kopírování sloupců v Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/cs/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Kopírování obrázků mezi listy v Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/cs/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

@@ -207,6 +207,6 @@ Experimente, ajuste o endereço do intervalo e veja quão rápido você pode aut
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Implementar um Intervalo Nomeado com Escopo de Pasta de Trabalho no Aspose.Cells Java para Gerenciamento Avançado de Dados Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Salvar Pasta de Trabalho Excel com Aspose.Cells para Java – Guia Completo](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Salvar Arquivo Excel Java com Aspose.Cells – Dominando a Automação de Pastas de Trabalho](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Como Implementar um Intervalo Nomeado com Escopo de Pasta de Trabalho no Aspose.Cells Java para Gerenciamento Avançado de Dados Excel](/cells/pt/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Salvar Pasta de Trabalho Excel com Aspose.Cells para Java – Guia Completo](/cells/pt/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Salvar Arquivo Excel Java com Aspose.Cells – Dominando a Automação de Pastas de Trabalho](/cells/pt/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

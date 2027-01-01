@@ -185,6 +185,6 @@ A: Ναι. Απλώς αλλάξτε την επέκταση του αρχείο
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εφαρμόσετε Στυλ σε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για Java - Πλήρης Οδηγός](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Συγχώνευση Κελιών & Εφαρμογή Στυλ σε Excel χρησιμοποιώντας Aspose.Cells για Java - Πλήρης Οδηγός](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells for Java&#58; Πώς να Δημιουργήσετε και να Μορφοποιήσετε Excel Workbooks Αποτελεσματικά](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Πώς να Εφαρμόσετε Στυλ σε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για Java - Πλήρης Οδηγός](/cells/el/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Συγχώνευση Κελιών & Εφαρμογή Στυλ σε Excel χρησιμοποιώντας Aspose.Cells για Java - Πλήρης Οδηγός](/cells/el/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; Πώς να Δημιουργήσετε και να Μορφοποιήσετε Excel Workbooks Αποτελεσματικά](/cells/el/java/getting-started/aspose-cells-java-workbook-creation-guide/)

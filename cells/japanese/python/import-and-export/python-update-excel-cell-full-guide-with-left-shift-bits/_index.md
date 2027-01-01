@@ -220,6 +220,6 @@ if os.path.exists(tmp_file):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するテーマを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して名前で Excel セルにアクセスする方法：ステップバイステップガイド](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Aspose.Cells .NET による Excel セル参照変換：包括的ガイド](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Aspose.Cells を使った Java のワークブックセル操作マスターガイド：Excel 自動化の完全解説](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Aspose.Cells for .NET を使用して名前で Excel セルにアクセスする方法：ステップバイステップガイド](/cells/ja/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells .NET による Excel セル参照変換：包括的ガイド](/cells/ja/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Aspose.Cells を使った Java のワークブックセル操作マスターガイド：Excel 自動化の完全解説](/cells/ja/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

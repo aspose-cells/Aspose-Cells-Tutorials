@@ -194,6 +194,6 @@ workbook.save("column_sums.xlsx")
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用したチャート付き Excel ワークブック作成 | ステップバイステップガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Aspose.Cells .NET を使用した円グラフ付き Excel ワークブック作成 - 包括的ガイド](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Aspose.Cells for Java を使用した Excel ワークブックの作成と結合方法 | 完全ガイド](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells .NET を使用したチャート付き Excel ワークブック作成 | ステップバイステップガイド](/cells/ja/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した円グラフ付き Excel ワークブック作成 - 包括的ガイド](/cells/ja/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Aspose.Cells for Java を使用した Excel ワークブックの作成と結合方法 | 完全ガイド](/cells/ja/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

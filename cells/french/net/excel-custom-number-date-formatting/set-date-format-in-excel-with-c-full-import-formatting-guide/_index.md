@@ -263,6 +263,6 @@ Then adjust the style to display a custom format that shows “N/A” for the se
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Définir la couleur de police dans les cellules Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/setting-font-color/)
-- [Définir la couleur de police dans Excel .NET avec Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Définir la largeur des colonnes Excel en pixels avec Aspose.Cells pour .NET | Guide étape par étape](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Définir la couleur de police dans les cellules Excel avec Aspose.Cells pour .NET](/cells/fr/net/formatting/setting-font-color/)
+- [Définir la couleur de police dans Excel .NET avec Aspose.Cells](/cells/fr/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Définir la largeur des colonnes Excel en pixels avec Aspose.Cells pour .NET | Guide étape par étape](/cells/fr/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

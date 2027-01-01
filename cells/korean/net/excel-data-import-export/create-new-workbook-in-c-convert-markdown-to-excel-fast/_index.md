@@ -290,6 +290,6 @@ class MarkdownToExcel
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET으로 Excel을 Markdown으로 변환하기: 포괄적인 가이드](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel에 배열 가져오기: 단계별 가이드](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/ko/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET으로 Excel을 Markdown으로 변환하기: 포괄적인 가이드](/cells/ko/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel에 배열 가져오기: 단계별 가이드](/cells/ko/net/import-export/import-arrays-excel-aspose-cells-net/)

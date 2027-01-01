@@ -233,6 +233,6 @@ Si la bibliothèque refuse de supprimer l’en‑tête, vous verrez le message d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Gestion efficace des lignes dans Excel avec Aspose.Cells pour Java : insertion et suppression de lignes](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Comment supprimer les lignes vides des fichiers Excel avec Aspose.Cells pour Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/fr/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Gestion efficace des lignes dans Excel avec Aspose.Cells pour Java : insertion et suppression de lignes](/cells/fr/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Comment supprimer les lignes vides des fichiers Excel avec Aspose.Cells pour Java](/cells/fr/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

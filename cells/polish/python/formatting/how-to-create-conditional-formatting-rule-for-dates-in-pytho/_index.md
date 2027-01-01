@@ -221,6 +221,6 @@ Następnie możesz zbadać:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Mistrzowskie formatowanie warunkowe w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Jak wyodrębnić kolory formatowania warunkowego przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
-- [Mistrzowskie formatowanie warunkowe z niestandardowymi czcionkami w Excelu przy użyciu Aspose.Cells dla .NET i C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Mistrzowskie formatowanie warunkowe w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Jak wyodrębnić kolory formatowania warunkowego przy użyciu Aspose.Cells dla .NET](/cells/pl/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
+- [Mistrzowskie formatowanie warunkowe z niestandardowymi czcionkami w Excelu przy użyciu Aspose.Cells dla .NET i C#](/cells/pl/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

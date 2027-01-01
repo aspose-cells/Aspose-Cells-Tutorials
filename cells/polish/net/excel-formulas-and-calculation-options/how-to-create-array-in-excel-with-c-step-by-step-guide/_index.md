@@ -223,6 +223,6 @@ Każdy z tych tematów powiązany jest z naszymi drugorzędnymi słowami kluczow
 
 ## Co powinieneś nauczyć się dalej?
 
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/pl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/pl/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/pl/net/range-management/excel-union-range-aspose-cells-net/)

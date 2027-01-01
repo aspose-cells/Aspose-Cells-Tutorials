@@ -208,6 +208,6 @@ Estas extensiones profundizan tu dominio de **cómo usar aspose** para tareas m�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cómo crear un libro de Excel con fechas de era japonesa en Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo crear un libro de Excel con fechas de era japonesa en Java](/cells/es/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
+- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/formatting/aspose-cells-java-excel-automation-guide/)

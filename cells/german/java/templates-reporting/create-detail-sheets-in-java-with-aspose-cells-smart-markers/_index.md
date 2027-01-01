@@ -236,6 +236,6 @@ Bei tausenden Zeilen sollten Sie den JVM‑Heap erhöhen (`-Xmx2g`) und `workboo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Dynamische Diagramme mit Smart Markers in Aspose.Cells für Java erstellen | Schritt‑für‑Schritt‑Anleitung](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt | Komplett‑Leitfaden](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Dynamische Diagramme mit Smart Markers in Aspose.Cells für Java erstellen | Schritt‑für‑Schritt‑Anleitung](/cells/de/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Excel‑Blätter erstellen & darauf zugreifen, PDF‑Lesezeichen hinzufügen mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für Java erstellt und zusammenführt | Komplett‑Leitfaden](/cells/de/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

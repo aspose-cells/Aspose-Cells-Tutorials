@@ -226,6 +226,6 @@ A: ได้—`workbook.Save(stream, SaveFormat.Xlsx);` มีประโย�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
 
-- [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [สร้าง Excel Workbook พร้อม Charts ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/th/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/th/net/range-management/excel-union-range-aspose-cells-net/)
+- [สร้าง Excel Workbook พร้อม Charts ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/th/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

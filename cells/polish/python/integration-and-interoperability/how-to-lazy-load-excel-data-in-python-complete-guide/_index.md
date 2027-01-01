@@ -231,6 +231,6 @@ Co dalej? Spróbuj zamienić endpoint REST na wrapper GraphQL, eksperymentuj z r
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak efektywnie ładować pliki Excel przy użyciu Aspose.Cells w .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Java&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Jak ładować i modyfikować pliki Excel przy użyciu Aspose.Cells dla .NET&#58; Kompletny przewodnik](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Jak efektywnie ładować pliki Excel przy użyciu Aspose.Cells w .NET](/cells/pl/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Java&#58; Kompletny przewodnik](/cells/pl/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Jak ładować i modyfikować pliki Excel przy użyciu Aspose.Cells dla .NET&#58; Kompletny przewodnik](/cells/pl/net/workbook-operations/load-modify-excel-aspose-cells-net/)

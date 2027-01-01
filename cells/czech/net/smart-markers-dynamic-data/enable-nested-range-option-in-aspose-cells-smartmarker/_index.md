@@ -239,6 +239,6 @@ Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Zpracování vnořených objektů pomocí Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Naplnění Excelu vnořenými daty pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Zpracování vnořených objektů pomocí Smart Markers Aspose.Cells](/cells/cs/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Naplnění Excelu vnořenými daty pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/cs/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Naplnění Excelu vnořenými daty Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

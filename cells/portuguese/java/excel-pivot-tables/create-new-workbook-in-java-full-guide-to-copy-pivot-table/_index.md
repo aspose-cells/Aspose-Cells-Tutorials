@@ -240,6 +240,6 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Criar Tabelas Dinâmicas no Excel Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como Criar Tabelas Dinâmicas no Excel Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)

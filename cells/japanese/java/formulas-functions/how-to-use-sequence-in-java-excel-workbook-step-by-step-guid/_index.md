@@ -210,6 +210,6 @@ Javaで生成したExcelファイルにおける **シーケンスの使い方**
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for JavaでExcelワークブックを保存する – 完全ガイド](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Aspose.Cells for Javaを使用してExcelをCSVとしてロード・保存する方法&#58; 包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; XMLマップを追加してXLSXとして保存する方法（2023ガイド）](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Aspose.Cells for JavaでExcelワークブックを保存する – 完全ガイド](/cells/ja/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Aspose.Cells for Javaを使用してExcelをCSVとしてロード・保存する方法&#58; 包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; XMLマップを追加してXLSXとして保存する方法（2023ガイド）](/cells/ja/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

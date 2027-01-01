@@ -212,6 +212,6 @@ Ejecuta el ejemplo, ajusta los parámetros y observa cómo Excel hace el trabajo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar libro de Excel con Aspose.Cells para Java – Guía completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java: Cómo agregar mapas XML y guardar como XLSX (Guía 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Guardar libro de Excel con Aspose.Cells para Java – Guía completa](/cells/es/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java: Cómo agregar mapas XML y guardar como XLSX (Guía 2023)](/cells/es/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

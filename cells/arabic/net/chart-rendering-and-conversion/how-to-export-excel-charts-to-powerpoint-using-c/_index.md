@@ -219,6 +219,6 @@ namespace ExcelToPowerPointDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير مخطط Excel إلى PowerPoint باستخدام C# – دليل كامل لـ Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [كيفية تصدير Excel إلى PowerPoint باستخدام C# – دليل كامل](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [كيفية تصدير الأشكال من Excel إلى PowerPoint – دليل كامل](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [تصدير مخطط Excel إلى PowerPoint باستخدام C# – دليل كامل لـ Aspose.Cells](/cells/ar/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [كيفية تصدير Excel إلى PowerPoint باستخدام C# – دليل كامل](/cells/ar/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [كيفية تصدير الأشكال من Excel إلى PowerPoint – دليل كامل](/cells/ar/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

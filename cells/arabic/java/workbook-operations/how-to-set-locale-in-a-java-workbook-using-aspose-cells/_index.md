@@ -239,6 +239,6 @@ public class FullLocaleExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تنسيق تاريخ Aspose Cells: كيفية تعيين تنسيق تاريخ مخصص في Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [كيفية تعيين اللغة في ملفات Excel باستخدام Aspose.Cells .NET للدعم متعدد اللغات](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [كيفية تعيين تنسيق رقم الخلية وتحويل التواريخ اليابانية في C# باستخدام Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [تنسيق تاريخ Aspose Cells: كيفية تعيين تنسيق تاريخ مخصص في Java](/cells/ar/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [كيفية تعيين اللغة في ملفات Excel باستخدام Aspose.Cells .NET للدعم متعدد اللغات](/cells/ar/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [كيفية تعيين تنسيق رقم الخلية وتحويل التواريخ اليابانية في C# باستخدام Aspose.Cells](/cells/ar/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

@@ -272,6 +272,6 @@ Siéntase libre de experimentar con diferentes límites de dígitos y configurac
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo convertir texto a números en Excel usando Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Cómo convertir texto a números en Excel usando Aspose.Cells for Java](/cells/es/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells for Java](/cells/es/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

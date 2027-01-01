@@ -254,6 +254,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Mastering Aspose.Cells Java&#58; Implement Smart Markers & Formulas for Excel Automation](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers](/cells/ja/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Mastering Aspose.Cells Java&#58; Implement Smart Markers & Formulas for Excel Automation](/cells/ja/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

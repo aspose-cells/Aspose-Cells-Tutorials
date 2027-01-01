@@ -212,6 +212,6 @@ Vyzkoušejte příklad, upravte parametry a nechte Excel udělat těžkou práci
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit Excel Workbook s Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java: Jak přidat XML mapy a uložit jako XLSX (průvodce 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Uložit Excel Workbook s Aspose.Cells pro Java – Kompletní průvodce](/cells/cs/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java: Jak přidat XML mapy a uložit jako XLSX (průvodce 2023)](/cells/cs/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

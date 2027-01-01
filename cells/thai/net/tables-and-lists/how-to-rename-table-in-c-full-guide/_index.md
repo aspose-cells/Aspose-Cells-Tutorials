@@ -289,6 +289,6 @@ Document saved successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [วิธีลบแผ่นงาน Excel ตามชื่อด้วย Aspose.Cells ใน .NET เพื่อการจัดการไฟล์ที่มีประสิทธิภาพ](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [วิธีกำหนดชื่อแท็บแผ่นงานเดียวใน HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [วิธีรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [วิธีลบแผ่นงาน Excel ตามชื่อด้วย Aspose.Cells ใน .NET เพื่อการจัดการไฟล์ที่มีประสิทธิภาพ](/cells/th/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [วิธีกำหนดชื่อแท็บแผ่นงานเดียวใน HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

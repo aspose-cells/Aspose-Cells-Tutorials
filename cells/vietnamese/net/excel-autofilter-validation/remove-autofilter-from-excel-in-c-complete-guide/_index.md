@@ -238,6 +238,6 @@ Hãy tự do thử nghiệm với nhiều bảng, workbook lớn, hoặc các đ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xóa giao diện bộ lọc trong Excel bằng C# – Nút Remove AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Cách triển khai AutoFilter trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn phân tích dữ liệu)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Cách triển khai Excel Autofilter 'EndsWith' bằng Aspose.Cells cho .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Xóa giao diện bộ lọc trong Excel bằng C# – Nút Remove AutoFilter](/cells/vi/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Cách triển khai AutoFilter trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn phân tích dữ liệu)](/cells/vi/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Cách triển khai Excel Autofilter 'EndsWith' bằng Aspose.Cells cho .NET](/cells/vi/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

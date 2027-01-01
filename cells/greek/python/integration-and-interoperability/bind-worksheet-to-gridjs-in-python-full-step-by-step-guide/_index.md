@@ -216,6 +216,6 @@ print(config_json)   # In a real app, you’d send this to your template or API
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel & Να Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel & Να Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

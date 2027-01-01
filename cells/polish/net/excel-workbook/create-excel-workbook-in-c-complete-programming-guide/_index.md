@@ -267,6 +267,6 @@ Masz więcej pytań dotyczących automatyzacji Excel w C#? zostaw komentarz i po
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj operacje na skoroszycie w Aspose.Cells .NET: ładowanie plików Excel i śledzenie precedensów komórek efektywnie](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Opanuj formatowanie komórek Excel i zarządzanie skoroszytem z Aspose.Cells dla .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Opanuj Aspose.Cells dla .NET: zaawansowane zarządzanie skoroszytem Excel i komórkami](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Opanuj operacje na skoroszycie w Aspose.Cells .NET: ładowanie plików Excel i śledzenie precedensów komórek efektywnie](/cells/pl/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Opanuj formatowanie komórek Excel i zarządzanie skoroszytem z Aspose.Cells dla .NET](/cells/pl/net/formatting/excel-formatting-aspose-cells-net/)
+- [Opanuj Aspose.Cells dla .NET: zaawansowane zarządzanie skoroszytem Excel i komórkami](/cells/pl/net/advanced-features/excel-aspose-cells-net-create-manage/)

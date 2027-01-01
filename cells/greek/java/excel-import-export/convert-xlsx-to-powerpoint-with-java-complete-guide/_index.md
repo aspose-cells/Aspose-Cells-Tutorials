@@ -261,6 +261,6 @@ public class ExportToPptx {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα προς βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Μετατροπή Excel σε μορφή XPS χρησιμοποιώντας το Aspose.Cells for Java: Οδηγός βήμα προς βήμα](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Μετατροπή Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java: Οδηγός βήμα προς βήμα](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα προς βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Μετατροπή Excel σε μορφή XPS χρησιμοποιώντας το Aspose.Cells for Java: Οδηγός βήμα προς βήμα](/cells/el/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Μετατροπή Excel σε HTML χρησιμοποιώντας το Aspose.Cells Java: Οδηγός βήμα προς βήμα](/cells/el/java/workbook-operations/excel-to-html-aspose-cells-java/)

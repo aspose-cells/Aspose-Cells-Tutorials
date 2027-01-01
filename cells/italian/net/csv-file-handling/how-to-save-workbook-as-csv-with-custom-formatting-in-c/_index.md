@@ -188,6 +188,6 @@ Buon coding!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/it/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/it/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/it/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

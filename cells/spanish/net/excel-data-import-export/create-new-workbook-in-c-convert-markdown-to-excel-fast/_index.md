@@ -292,6 +292,6 @@ class MarkdownToExcel
 
 ## Tutoriales relacionados
 
-- [Cómo crear y configurar libros de trabajo Excel con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Convertir Excel a Markdown con Aspose.Cells .NET: Guía completa](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Cómo importar matrices a Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Cómo crear y configurar libros de trabajo Excel con Aspose.Cells .NET: Guía paso a paso](/cells/es/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Convertir Excel a Markdown con Aspose.Cells .NET: Guía completa](/cells/es/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Cómo importar matrices a Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/import-export/import-arrays-excel-aspose-cells-net/)

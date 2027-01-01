@@ -289,6 +289,6 @@ Tem mais dúvidas? Deixe um comentário, ou explore nosso próximo tutorial sobr
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Mesclar e Renomear Planilhas do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Como Remover Planilhas do Excel por Nome Usando Aspose.Cells em .NET para Gerenciamento Eficiente de Arquivos](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Como Personalizar o Nome da Aba de uma Única Planilha em HTML Usando Aspose.Cells para .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Como Mesclar e Renomear Planilhas do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Como Remover Planilhas do Excel por Nome Usando Aspose.Cells em .NET para Gerenciamento Eficiente de Arquivos](/cells/pt/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Como Personalizar o Nome da Aba de uma Única Planilha em HTML Usando Aspose.Cells para .NET](/cells/pt/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

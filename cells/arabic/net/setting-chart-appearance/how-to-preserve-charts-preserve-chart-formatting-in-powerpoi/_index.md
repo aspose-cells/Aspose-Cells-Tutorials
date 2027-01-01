@@ -191,6 +191,6 @@ namespace PreserveChartsDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [كيفية إنشاء مخططات في Excel باستخدام Aspose.Cells for .NET: دليل المطور](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/ar/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [كيفية إنشاء مخططات في Excel باستخدام Aspose.Cells for .NET: دليل المطور](/cells/ar/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

@@ -192,6 +192,6 @@ Siéntase libre de experimentar—cambie el recuento de dígitos, cambie delimit
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java&#58; Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cómo exportar datos de Excel a HTML5 usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java&#58; Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cómo exportar datos de Excel a HTML5 usando Aspose.Cells Java](/cells/es/java/import-export/aspose-cells-java-export-excel-html5/)

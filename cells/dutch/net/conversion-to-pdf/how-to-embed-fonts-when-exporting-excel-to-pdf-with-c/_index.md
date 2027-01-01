@@ -183,6 +183,6 @@ Je weet nu **hoe lettertypen in te bedden** wanneer je **Excel naar PDF exportee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Complete gids](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Stapsgewijze gids](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Complete gids](/cells/nl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Stapsgewijze gids](/cells/nl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/nl/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

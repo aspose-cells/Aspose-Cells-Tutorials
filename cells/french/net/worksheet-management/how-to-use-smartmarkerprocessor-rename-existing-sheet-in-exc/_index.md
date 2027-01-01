@@ -285,6 +285,6 @@ Bon codage, et que vos fichiers Excel restent toujours bien organisés !
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : guide pas à pas](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Comment modifier les ID de feuilles Excel en .NET avec Aspose.Cells : guide complet](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Comment utiliser Aspose.Cells pour .NET afin de regrouper des lignes et colonnes dans Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : guide pas à pas](/cells/fr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Comment modifier les ID de feuilles Excel en .NET avec Aspose.Cells : guide complet](/cells/fr/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Comment utiliser Aspose.Cells pour .NET afin de regrouper des lignes et colonnes dans Excel](/cells/fr/net/data-analysis/excel-grouping-aspose-cells-net/)

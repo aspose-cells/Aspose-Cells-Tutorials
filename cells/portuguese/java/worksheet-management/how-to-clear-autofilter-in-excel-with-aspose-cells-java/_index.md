@@ -225,6 +225,6 @@ Sinta‑se à vontade para experimentar diferentes estruturas de arquivos e comp
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Automatizar a filtragem do Excel com Aspose.Cells em Java: Um guia abrangente para implementação de AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Implementar AutoFilter “Começa com” no Excel usando Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Implementar AutoFilter “Termina com” no Excel usando Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Automatizar a filtragem do Excel com Aspose.Cells em Java: Um guia abrangente para implementação de AutoFilter](/cells/pt/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Implementar AutoFilter “Começa com” no Excel usando Aspose.Cells Java](/cells/pt/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Implementar AutoFilter “Termina com” no Excel usando Aspose.Cells para Java: Um guia abrangente](/cells/pt/java/data-analysis/aspose-cells-java-autofilter-ends-with/)

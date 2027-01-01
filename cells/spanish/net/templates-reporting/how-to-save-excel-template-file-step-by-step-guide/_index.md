@@ -253,6 +253,6 @@ Hemos cubierto **cómo guardar un archivo de plantilla de Excel** usando Aspose.
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar archivos de Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Cómo guardar archivos de Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cómo crear y guardar archivos de Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Cómo guardar archivos de Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/es/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/es/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

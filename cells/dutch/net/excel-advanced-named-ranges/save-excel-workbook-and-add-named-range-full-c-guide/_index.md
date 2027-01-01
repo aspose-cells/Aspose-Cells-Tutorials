@@ -201,6 +201,6 @@ Probeer het uit, pas de referentie aan, of gebruik de naam in een draaitabel—j
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Excel-werkmap opslaan Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Maak Excel-werkmap opslaan PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Maak Excel-werkmap opslaan Aspose Cells Dotnet](/cells/nl/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Maak Excel-werkmap opslaan PDF Aspnet Aspose Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

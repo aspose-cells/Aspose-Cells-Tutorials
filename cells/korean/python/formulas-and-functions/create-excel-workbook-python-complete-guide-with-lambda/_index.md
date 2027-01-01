@@ -211,6 +211,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java로 Excel 워크북 만들기 - 완전 가이드](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Aspose.Cells로 Excel 워크북 만들기 및 보고서 자동화](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [.NET용 Aspose.Cells를 사용해 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells Java로 Excel 워크북 만들기 - 완전 가이드](/cells/ko/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Aspose.Cells로 Excel 워크북 만들기 및 보고서 자동화](/cells/ko/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [.NET용 Aspose.Cells를 사용해 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

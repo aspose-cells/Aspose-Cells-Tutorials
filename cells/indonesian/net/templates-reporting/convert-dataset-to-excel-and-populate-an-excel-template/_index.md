@@ -205,6 +205,6 @@ Dengan menguasai **mengonversi dataset ke Excel**, **mengisi templat Excel**, da
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tambahkan Komentar Excel – Cara Mengisi Templat Excel dengan Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Tambahkan Komentar Excel – Cara Mengisi Templat Excel dengan Smart Marker](/cells/id/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Cara Memuat Templat dan Membuat Laporan Excel dengan SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Tutorial Templat Excel dan Pelaporan untuk Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Tutorial Templat Excel dan Pelaporan untuk Aspose.Cells Java](/cells/id/java/templates-reporting/)

@@ -244,6 +244,6 @@ Feel free to experiment, and don’t hesitate to drop a comment if you hit a sna
 
 ## What Should You Learn Next?
 
-- [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/net/automation-batch-processing/excel-automation-aspose-cells-net/)

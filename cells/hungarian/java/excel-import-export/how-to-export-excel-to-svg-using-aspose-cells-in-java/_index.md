@@ -213,6 +213,6 @@ Kísérletezzen bátran a beállításokkal, és engedje, hogy az Aspose.Cells r
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportáljunk Excel diagramokat SVG-be az Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Hogyan hozzunk létre és mentsünk el egy Excel munkafüzetet SVG-ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hogyan exportáljunk Excel-t SVG-be – lépésről‑lépésre Java útmutató](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
+- [Hogyan exportáljunk Excel diagramokat SVG-be az Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/hu/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és mentsünk el egy Excel munkafüzetet SVG-ként az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan exportáljunk Excel-t SVG-be – lépésről‑lépésre Java útmutató](/cells/hu/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)

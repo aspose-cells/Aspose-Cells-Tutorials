@@ -263,6 +263,6 @@ Selamat coding, semoga konversi Anda selalu menghasilkan tampilan yang sempurna!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Mengonversi HTML ke Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Mengonversi HTML ke Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/id/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

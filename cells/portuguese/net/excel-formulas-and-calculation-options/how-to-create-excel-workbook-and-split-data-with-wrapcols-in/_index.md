@@ -249,6 +249,6 @@ Experimente diferentes fontes de array, contagens de colunas e fórmulas adicion
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções de wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Criar pasta de trabalho Excel – Converter array em matriz com WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Criar pasta de trabalho Excel C# – Guia passo a passo](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções de wrap](/cells/pt/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Criar pasta de trabalho Excel – Converter array em matriz com WRAPCOLS](/cells/pt/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Criar pasta de trabalho Excel C# – Guia passo a passo](/cells/pt/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

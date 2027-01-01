@@ -250,6 +250,6 @@ Miłego kodowania! 🚀
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz i zapisz plik Excel Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Jak zapisać wybrane strony pliku Excel jako PDF używając Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS używając Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Utwórz i zapisz plik Excel Aspose Cells Dotnet](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Jak zapisać wybrane strony pliku Excel jako PDF używając Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS używając Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

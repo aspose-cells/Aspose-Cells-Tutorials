@@ -227,6 +227,6 @@ Selanjutnya, jelajahi topik terkait seperti **otomatisasi Excel C# dengan rumus*
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat workbook Excel secara programatis menggunakan Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Buat Excel Workbook dari JSON – Panduan Lengkap Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Cara Membuat Workbook dengan Smart Markers – Panduan Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Buat workbook Excel secara programatis menggunakan Smart Markers](/cells/id/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Buat Excel Workbook dari JSON – Panduan Lengkap Aspose.Cells](/cells/id/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Cara Membuat Workbook dengan Smart Markers – Panduan Aspose.Cells](/cells/id/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

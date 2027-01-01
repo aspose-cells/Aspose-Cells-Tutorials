@@ -136,6 +136,6 @@ Quando `EmbedFonts` está `true`, Aspose.Cells converte cada fonte TrueType/Open
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções de wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Como incorporar fontes em HTML – Converter Excel para HTML com C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Como converter arquivos Excel para HTML usando Aspose.Cells para .NET: Ocultando conteúdo sobreposto](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções de wrap](/cells/pt/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Como incorporar fontes em HTML – Converter Excel para HTML com C#](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Como converter arquivos Excel para HTML usando Aspose.Cells para .NET: Ocultando conteúdo sobreposto](/cells/pt/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

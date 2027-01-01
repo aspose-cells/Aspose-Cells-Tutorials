@@ -253,6 +253,6 @@ Buon coding, e sentiti libero di sperimentare con intervalli più grandi, più p
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Come copiare più colonne in Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Copiare immagini tra fogli in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Come copiare più colonne in Excel usando Aspose.Cells Java: Guida completa](/cells/it/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Copiare immagini tra fogli in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

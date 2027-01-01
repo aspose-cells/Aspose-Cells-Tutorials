@@ -235,6 +235,6 @@ Hãy thoải mái thử nghiệm với các tệp nguồn khác nhau, điều ch
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/vi/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

@@ -237,6 +237,6 @@ Bạn có thể tự do điều chỉnh mã cho các nguồn dữ liệu của m
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách tạo và lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -250,6 +250,6 @@ Smart Markers มากกว่าตัวแทนแบบง่าย. พ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [Aspose Cells Smart Markers: โหลดเทมเพลต Excel และสร้าง Excel จากเทมเพลต](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
-- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose Cells Smart Markers: สร้าง Excel จาก Model ใน C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Aspose Cells Smart Markers: โหลดเทมเพลต Excel และสร้าง Excel จากเทมเพลต](/cells/th/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
+- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/th/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose Cells Smart Markers: สร้าง Excel จาก Model ใน C#](/cells/th/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

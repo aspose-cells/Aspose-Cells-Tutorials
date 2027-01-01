@@ -223,6 +223,6 @@ Chúng ta vừa **create excel workbook** từ đầu, **apply custom number for
 
 ## Các Tutorial Liên Quan
 
-- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells for .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và Lưu Workbook Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Tạo và Lưu Workbook Excel PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

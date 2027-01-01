@@ -179,6 +179,6 @@ Neváhejte experimentovat s ukázanými možnostmi a sdílet své výsledky v ko
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Uložit Excel jako HTML se zmrazenými panely – Kompletní průvodce C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Jak exportovat Excel do HTML – Zachovat zmrazené panely v C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Exportovat Excel do HTML – Zachovat zmrazené řádky v C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Uložit Excel jako HTML se zmrazenými panely – Kompletní průvodce C#](/cells/cs/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Jak exportovat Excel do HTML – Zachovat zmrazené panely v C#](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Exportovat Excel do HTML – Zachovat zmrazené řádky v C#](/cells/cs/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

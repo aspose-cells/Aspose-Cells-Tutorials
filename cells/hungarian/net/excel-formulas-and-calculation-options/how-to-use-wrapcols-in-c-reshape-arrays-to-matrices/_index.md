@@ -201,6 +201,6 @@ Most már **converted 1d to 2d** bármilyen hosszra, és ugyanazt a tiszta mátr
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan használjuk az Aspose.Cells for .NET-et, hogy a cellatartományokat adatcímkeként jelenítsük meg diagramokban](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Hogyan használjuk az Aspose.Cells for .NET-et sorok és oszlopok csoportosításához Excelben](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Hogyan használjuk az Excel IF függvényt](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Hogyan használjuk az Aspose.Cells for .NET-et, hogy a cellatartományokat adatcímkeként jelenítsük meg diagramokban](/cells/hu/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Hogyan használjuk az Aspose.Cells for .NET-et sorok és oszlopok csoportosításához Excelben](/cells/hu/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hogyan használjuk az Excel IF függvényt](/cells/hu/java/basic-excel-functions/how-to-use-excel-if-function/)

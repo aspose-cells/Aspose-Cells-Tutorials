@@ -200,6 +200,6 @@ Pokud se vám tento průvodce líbil, dejte mu hvězdičku, sdílejte ho se svý
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (2023 průvodce)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (2023 průvodce)](/cells/cs/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

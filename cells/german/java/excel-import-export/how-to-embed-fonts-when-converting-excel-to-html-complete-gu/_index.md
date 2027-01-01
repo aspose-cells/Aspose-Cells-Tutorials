@@ -198,6 +198,6 @@ Viel Spaß beim Coden, und mögen Ihre web‑generierten Tabellen immer so profe
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java lädt und extrahiert: Ein vollständiger Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel nach HTML konvertieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Wie man Bildpräferenzen für die HTML‑Konvertierung von Excel‑Dateien festlegt](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java lädt und extrahiert: Ein vollständiger Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel nach HTML konvertieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Wie man Bildpräferenzen für die HTML‑Konvertierung von Excel‑Dateien festlegt](/cells/de/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

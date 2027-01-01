@@ -224,6 +224,6 @@ Có câu hỏi về các trường hợp đặc biệt hoặc quirks của thư 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Phạm Vi Đặt Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Tự Động Hóa Excel với Aspose.Cells .NET: Tạo Workbook & Đặt Liên Kết Ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cách Tạo Phạm Vi Đặt Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Tự Động Hóa Excel với Aspose.Cells .NET: Tạo Workbook & Đặt Liên Kết Ngoài](/cells/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

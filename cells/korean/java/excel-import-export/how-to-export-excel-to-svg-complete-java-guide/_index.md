@@ -271,6 +271,6 @@ A: 매우 큰 워크북의 경우 `SaveOptions`를 사용해 행/열을 제한�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
 
-- [Aspose.Cells Java를 사용하여 Excel 차트를 SVG로 내보내는 방법 (확장 가능한 벡터 그래픽)](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells를 사용하여 Java에서 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 차트를 SVG로 내보내는 방법 (확장 가능한 벡터 그래픽)](/cells/ko/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells를 사용하여 Java에서 Excel 차트를 SVG로 변환하는 방법](/cells/ko/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

@@ -245,6 +245,6 @@ Si prefieres una pista visual rápida, imagina el siguiente diagrama:
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Changing Font Size in Excel](/cells/es/net/working-with-fonts-in-excel/changing-font-size/)
+- [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/es/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/es/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

@@ -246,6 +246,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 한 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 추가로 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/ko/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/ko/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/ko/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

@@ -232,6 +232,6 @@ Selamat coding! 🚀
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Excel Automation: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel Automation: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/id/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

@@ -194,6 +194,6 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Манипуляция сводными таблицами Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Создание новой рабочей книги Excel – копирование и дублирование сводной таблицы](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Создание новой рабочей книги Excel – копирование и дублирование сводной таблицы](/cells/ru/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

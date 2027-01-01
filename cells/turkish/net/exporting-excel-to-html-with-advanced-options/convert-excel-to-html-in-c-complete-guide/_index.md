@@ -241,6 +241,6 @@ Deneyin—giriş dosyasını değiştirin, `HtmlSaveOptions`’ı ayarlayın ve 
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells for .NET&#58; Üst Üste Gelen İçeriği Gizleyerek Excel Dosyalarını HTML'e Dönüştürme](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Aspose.Cells for .NET&#58; Araç İpuçlarıyla Excel'i HTML'e Dönüştürme – Adım Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Aspose.Cells .NET&#58; HTML'i Excel'e Dönüştürme – Kapsamlı Kılavuz](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET&#58; Üst Üste Gelen İçeriği Gizleyerek Excel Dosyalarını HTML'e Dönüştürme](/cells/tr/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Aspose.Cells for .NET&#58; Araç İpuçlarıyla Excel'i HTML'e Dönüştürme – Adım Adım Kılavuz](/cells/tr/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells .NET&#58; HTML'i Excel'e Dönüştürme – Kapsamlı Kılavuz](/cells/tr/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

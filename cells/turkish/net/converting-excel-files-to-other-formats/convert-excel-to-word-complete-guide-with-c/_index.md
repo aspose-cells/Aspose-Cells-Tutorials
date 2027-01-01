@@ -225,6 +225,6 @@ Aşağıda **convert excel to word**, **export excel data to word document**, **
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells for .NET kullanarak Excel Dosyalarını C#'ta DOCX'e Dönüştürme](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Aspose.Cells for .NET kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET kullanarak Excel Dosyalarını C#'ta DOCX'e Dönüştürme](/cells/tr/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Aspose.Cells for .NET kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/tr/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

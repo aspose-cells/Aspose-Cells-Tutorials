@@ -221,6 +221,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать книгу Excel C# – Добавить комментарий и сохранить как XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Создать новую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Создать книгу Excel – Перенос столбцов и сохранить как XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Создать книгу Excel C# – Добавить комментарий и сохранить как XLSX](/cells/ru/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Создать новую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/ru/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Создать книгу Excel – Перенос столбцов и сохранить как XLSX](/cells/ru/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

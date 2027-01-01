@@ -212,6 +212,6 @@ namespace CsvExportDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [حفظ المصنف إلى تنسيق CSV نصي](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [اقتطاع وحفظ ملفات Excel كملف CSV باستخدام Aspose.Cells في Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [حفظ المصنف إلى تنسيق CSV نصي](/cells/ar/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [اقتطاع وحفظ ملفات Excel كملف CSV باستخدام Aspose.Cells في Java](/cells/ar/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

@@ -218,6 +218,6 @@ Dále prozkoumejte související témata, jako je **přidávání grafů do list
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit pojmenovaný rozsah buněk v Excelu](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Jak implementovat vzorce s pojmenovanými rozsahy v .NET pomocí Aspose.Cells pro automatizaci Excelu](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Vytvořit pojmenovaný rozsah buněk v Excelu](/cells/cs/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Jak implementovat vzorce s pojmenovanými rozsahy v .NET pomocí Aspose.Cells pro automatizaci Excelu](/cells/cs/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/cs/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

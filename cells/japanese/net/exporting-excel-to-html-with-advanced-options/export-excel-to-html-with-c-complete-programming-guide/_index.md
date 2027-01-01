@@ -248,6 +248,6 @@ HTML には `excel_` プレフィックスが付いた CSS クラスが含まれ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel の HTML エクスポート：完全ガイド](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用したグリッドライン付き Excel の HTML エクスポート方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel ワークブックおよびワークシートプロパティの HTML エクスポート](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel の HTML エクスポート：完全ガイド](/cells/ja/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用したグリッドライン付き Excel の HTML エクスポート方法](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel ワークブックおよびワークシートプロパティの HTML エクスポート](/cells/ja/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

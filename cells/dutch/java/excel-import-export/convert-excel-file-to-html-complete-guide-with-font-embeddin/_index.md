@@ -260,6 +260,6 @@ Heb je een lastig Excel‑bestand waar je tegenaan loopt? Laat een reactie achte
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel naar HTML converteren met Aspose.Cells Java: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Commentaren exporteren bij het opslaan van een Excel‑bestand als HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Excel naar HTML converteren met Aspose.Cells Java: Een stapsgewijze gids](/cells/nl/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Commentaren exporteren bij het opslaan van een Excel‑bestand als HTML](/cells/nl/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

@@ -223,6 +223,6 @@ Experiment with different date ranges, colors, and conditional rules to fit your
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Create Excel Workbook Python with Aspose.Cells](/cells/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

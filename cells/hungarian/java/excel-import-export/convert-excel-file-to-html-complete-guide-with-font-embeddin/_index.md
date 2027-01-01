@@ -261,6 +261,6 @@ Van egy nehéz Excel fájlod, amivel küzdesz? Írj egy megjegyzést alább, és
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Exporting Comments while Saving Excel File to HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/hu/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/hu/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Exporting Comments while Saving Excel File to HTML](/cells/hu/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

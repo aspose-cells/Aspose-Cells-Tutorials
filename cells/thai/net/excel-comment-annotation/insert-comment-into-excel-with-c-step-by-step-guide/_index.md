@@ -293,6 +293,6 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [เพิ่มคอมเมนต์ใน Excel – วิธีเติมเทมเพลต Excel ด้วย Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [วิธีแทรกรูปภาพลงใน Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [วิธีแทรกรูปภาพเชื่อมโยงใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [เพิ่มคอมเมนต์ใน Excel – วิธีเติมเทมเพลต Excel ด้วย Smart Markers](/cells/th/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [วิธีแทรกรูปภาพลงใน Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [วิธีแทรกรูปภาพเชื่อมโยงใน Excel ด้วย Aspose.Cells .NET](/cells/th/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

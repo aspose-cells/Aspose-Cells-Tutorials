@@ -266,6 +266,6 @@ A: Yes. Aspose.Cells is cross‑platform; just ensure the native dependencies ar
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ  
 
-- [สร้างวัตถุ List Excel ด้วย Aspose.Cells .NET: คู่มือทีละขั้นตอน](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [วิธีรวม Worksheets ใน Excel ด้วย Aspose.Cells for .NET: คู่มือครบถ้วน](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [วิธีปลดล็อกและปกป้อง Worksheets ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [สร้างวัตถุ List Excel ด้วย Aspose.Cells .NET: คู่มือทีละขั้นตอน](/cells/th/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [วิธีรวม Worksheets ใน Excel ด้วย Aspose.Cells for .NET: คู่มือครบถ้วน](/cells/th/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [วิธีปลดล็อกและปกป้อง Worksheets ใน Excel ด้วย Aspose.Cells for .NET](/cells/th/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

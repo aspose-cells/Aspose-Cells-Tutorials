@@ -264,6 +264,6 @@ Další kroky? Zkuste kombinovat tyto techniky s podmíněnou logikou—mazat ř
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Efektivní správa řádků v Excelu pomocí Aspose.Cells for Java: Vkládání a mazání řádků](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Jak odstranit prázdné řádky z Excel souborů pomocí Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Jak smazat řádky v Excelu pomocí Aspose.Cells for Java | Průvodce a tutoriál](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Efektivní správa řádků v Excelu pomocí Aspose.Cells for Java: Vkládání a mazání řádků](/cells/cs/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Jak odstranit prázdné řádky z Excel souborů pomocí Aspose.Cells for Java](/cells/cs/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Jak smazat řádky v Excelu pomocí Aspose.Cells for Java | Průvodce a tutoriál](/cells/cs/java/worksheet-management/delete-row-excel-aspose-cells-java/)

@@ -250,6 +250,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南密切相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [如何在加载 Excel 工作簿时高效过滤数据（使用 Aspose.Cells Java）](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/zh/java/import-export/aspose-cells-java-export-excel-html5/)
+- [如何在加载 Excel 工作簿时高效过滤数据（使用 Aspose.Cells Java）](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

@@ -221,6 +221,6 @@ Happy coding, and feel free to drop a comment if anything feels fuzzy—you’ve
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げたものです。各リソースには完全な動作コードとステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/ja/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/ja/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/ja/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

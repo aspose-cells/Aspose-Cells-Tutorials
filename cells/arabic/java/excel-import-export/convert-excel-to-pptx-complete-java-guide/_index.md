@@ -221,6 +221,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [تحويل ورقة عمل Excel إلى JPEG في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [تحويل ورقة عمل Excel إلى JPEG في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

@@ -192,6 +192,6 @@ Teste, ajuste o intervalo e veja como essa técnica simplifica seus pipelines de
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Copiar Planilha de Uma Pasta de Trabalho para Outra usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Copiar Planilhas Dentro da Mesma Pasta de Trabalho Usando Aspose.Cells para .NET - Guia Passo a Passo](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copiar Dados Dentro da Pasta de Trabalho usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Copiar Planilha de Uma Pasta de Trabalho para Outra usando Aspose.Cells](/cells/pt/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Copiar Planilhas Dentro da Mesma Pasta de Trabalho Usando Aspose.Cells para .NET - Guia Passo a Passo](/cells/pt/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copiar Dados Dentro da Pasta de Trabalho usando Aspose.Cells](/cells/pt/net/worksheet-value-operations/copy-data-within-workbook/)

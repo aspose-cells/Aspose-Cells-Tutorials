@@ -277,6 +277,6 @@ Ahora sabes **cómo usar WRAPCOLS** (y su hermano **WRAPROWS**) con Aspose.Cells
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar Aspose Cells – Tutoriales del motor Excel para Java](/cells/english/java/calculation-engine/)
-- [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cómo usar Aspose Cells – Tutoriales del motor Excel para Java](/cells/es/java/calculation-engine/)
+- [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/es/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

@@ -264,6 +264,6 @@ Fühlen Sie sich frei, mit verschiedenen Zeilenbereichen, Tabellennamen und bedi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Datei in C# laden – Zeilen löschen und bestimmte Zeilen entfernen](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Einfügen und Löschen von Zeilen in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löschen](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Excel‑Datei in C# laden – Zeilen löschen und bestimmte Zeilen entfernen](/cells/de/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Einfügen und Löschen von Zeilen in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/de/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löschen](/cells/de/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

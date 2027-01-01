@@ -234,6 +234,6 @@ Bạn có thể tự do thử nghiệm với các địa chỉ phạm vi khác n
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sao chép phạm vi trong Java – Sao chép Pivot Table với Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Cách sao chép Pivot Table trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Sao chép Pivot Table Excel – Hướng dẫn từng bước bằng Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Cách sao chép phạm vi trong Java – Sao chép Pivot Table với Aspose.Cells](/cells/vi/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Cách sao chép Pivot Table trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/vi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Sao chép Pivot Table Excel – Hướng dẫn từng bước bằng Java](/cells/vi/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

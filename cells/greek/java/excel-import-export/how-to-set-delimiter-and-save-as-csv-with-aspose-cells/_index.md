@@ -300,6 +300,6 @@ public class AsposeCsvFullDemo {
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Πώς να φορτώσετε ένα αρχείο CSV χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
-- [Πώς να φορτώσετε αρχεία CSV χρησιμοποιώντας προσαρμοσμένους αναλυτές σε Java με το Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
+- [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Πώς να φορτώσετε ένα αρχείο CSV χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
+- [Πώς να φορτώσετε αρχεία CSV χρησιμοποιώντας προσαρμοσμένους αναλυτές σε Java με το Aspose.Cells](/cells/el/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)

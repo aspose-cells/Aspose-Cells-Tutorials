@@ -214,6 +214,6 @@ Ready for the next challenge? Try chaining multiple MAP calls to handle multi‑
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Как загрузить Excel Workbook без определённых имён с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Как загрузить Excel Workbook и установить размеры печати с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Как загрузить Excel Workbook без определённых имён с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Как загрузить Excel Workbook и установить размеры печати с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

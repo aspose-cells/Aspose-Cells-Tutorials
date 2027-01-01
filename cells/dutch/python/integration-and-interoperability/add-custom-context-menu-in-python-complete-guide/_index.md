@@ -256,6 +256,6 @@ if __name__ == "__main__":
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/nl/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Behoud Enkel Aanhalingsteken Prefix van Celwaarde of Bereik in Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

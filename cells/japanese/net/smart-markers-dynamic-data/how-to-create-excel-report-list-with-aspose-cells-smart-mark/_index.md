@@ -279,6 +279,6 @@ class Item
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel リストオブジェクトの作成：ステップバイステップガイド](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel テーブルの作成とスタイル設定方法 | ステップバイステップガイド](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Aspose.Cells for .NET を使用した表示行のエクスポート方法：ステップバイステップガイド](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells .NET を使用した Excel リストオブジェクトの作成：ステップバイステップガイド](/cells/ja/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel テーブルの作成とスタイル設定方法 | ステップバイステップガイド](/cells/ja/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells for .NET を使用した表示行のエクスポート方法：ステップバイステップガイド](/cells/ja/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

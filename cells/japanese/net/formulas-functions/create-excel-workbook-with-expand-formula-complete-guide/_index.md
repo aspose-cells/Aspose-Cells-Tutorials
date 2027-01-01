@@ -220,6 +220,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel のブックスコープ 名前付き範囲の作成方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET による Excel 自動化：ブック作成と外部リンク設定](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel ブックの読み込みと印刷サイズ設定方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells .NET を使用した Excel のブックスコープ 名前付き範囲の作成方法](/cells/ja/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET による Excel 自動化：ブック作成と外部リンク設定](/cells/ja/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel ブックの読み込みと印刷サイズ設定方法](/cells/ja/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

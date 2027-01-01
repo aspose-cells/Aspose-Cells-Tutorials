@@ -229,6 +229,6 @@ Hieronder vind je een minimale console‑applicatie die alle vier scenario’s i
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen in SVG insluiten bij het converteren van Excel‑bestanden naar SVG en PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Lettertypen insluiten in HTML – Werkmap exporteren naar HTML met Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Hoe lettertypen in SVG insluiten bij het converteren van Excel‑bestanden naar SVG en PowerPoint](/cells/nl/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Lettertypen insluiten in HTML – Werkmap exporteren naar HTML met Aspose.Cells](/cells/nl/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

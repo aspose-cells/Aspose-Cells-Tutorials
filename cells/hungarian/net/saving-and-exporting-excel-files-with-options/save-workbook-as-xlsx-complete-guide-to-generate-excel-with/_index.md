@@ -188,6 +188,6 @@ További kérdések? Hagyj egy megjegyzést, vagy böngészd a hivatalos Aspose.
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerekkel](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel munkafüzetek automatizálása Aspose.Cells .NET‑tel: Smart Markerek használata hatékony adatfeldolgozáshoz](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerekkel](/cells/hu/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel munkafüzetek automatizálása Aspose.Cells .NET‑tel: Smart Markerek használata hatékony adatfeldolgozáshoz](/cells/hu/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

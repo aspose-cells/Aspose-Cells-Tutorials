@@ -214,6 +214,6 @@ namespace ExcelAutomation
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/ar/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/ar/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/ar/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

@@ -198,6 +198,6 @@ Row5     5    10    15    20    25
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Διαμορφώσετε Βιβλία Εργασίας Excel με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Tutorial Aspose.Cells .NET: Πώς να Δημιουργήσετε και να Τροποποιήσετε Βιβλία Εργασίας Excel Εύκολα](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [Πώς να Δημιουργήσετε και να Στυλιζάτε Ονομαστικές Περιοχές στο Excel Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε και να Διαμορφώσετε Βιβλία Εργασίας Excel με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Tutorial Aspose.Cells .NET: Πώς να Δημιουργήσετε και να Τροποποιήσετε Βιβλία Εργασίας Excel Εύκολα](/cells/el/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [Πώς να Δημιουργήσετε και να Στυλιζάτε Ονομαστικές Περιοχές στο Excel Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα‑Βήμα](/cells/el/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

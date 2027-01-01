@@ -189,6 +189,6 @@ Sonra, **birden fazla tarih sütununu biçimlendirme**, **diğer kültürel takv
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [C#'ta Excel Çalışma Kitabı Oluştur – Özel Sayı Formatı Uygula](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Özel Formatlı Excel Çalışma Kitabı Oluştur – C# Kılavuzu](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluştur & Dış Bağlantıları Ayarla](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [C#'ta Excel Çalışma Kitabı Oluştur – Özel Sayı Formatı Uygula](/cells/tr/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Özel Formatlı Excel Çalışma Kitabı Oluştur – C# Kılavuzu](/cells/tr/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluştur & Dış Bağlantıları Ayarla](/cells/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/)

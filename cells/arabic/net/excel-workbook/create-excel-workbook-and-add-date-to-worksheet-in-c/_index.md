@@ -230,6 +230,6 @@ From here you can
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [إنشاء مصنف إكسل C# – إضافة تعليق وحفظ كـ XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف إكسل](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [إنشاء مصنف إكسل – لف الأعمدة وحفظ كـ XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [إنشاء مصنف إكسل C# – إضافة تعليق وحفظ كـ XLSX](/cells/ar/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف إكسل](/cells/ar/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [إنشاء مصنف إكسل – لف الأعمدة وحفظ كـ XLSX](/cells/ar/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

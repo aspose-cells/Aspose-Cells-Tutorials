@@ -202,6 +202,6 @@ Chúc lập trình vui vẻ, và hãy tự do thử nghiệm các màu sắc, ph
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoạt động đầy đủ kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel workbook Python định dạng có điều kiện ngày](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [Cách áp dụng định dạng có điều kiện thời gian trong Excel bằng Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ về Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Tạo Excel workbook Python định dạng có điều kiện ngày](/cells/vi/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [Cách áp dụng định dạng có điều kiện thời gian trong Excel bằng Python](/cells/vi/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- [Tạo Excel Workbook Python – Hướng dẫn đầy đủ về Styling & Conditional Formatting](/cells/vi/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)

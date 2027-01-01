@@ -284,6 +284,6 @@ Farklı işaretçi düzenleriyle deney yapın, ve Aspose.Cells ile Excel otomasy
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells .NET ile Excel Liste Nesneleri Oluşturma: Adım Adım Kılavuz](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme: Adım Adım Kılavuz](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel Liste Nesneleri Oluşturma: Adım Adım Kılavuz](/cells/tr/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme: Adım Adım Kılavuz](/cells/tr/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

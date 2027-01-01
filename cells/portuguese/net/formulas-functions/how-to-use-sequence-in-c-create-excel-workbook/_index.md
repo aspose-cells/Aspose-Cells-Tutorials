@@ -249,6 +249,6 @@ Tem uma variação que gostaria de compartilhar? Deixe um comentário abaixo, ou
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar e configurar pastas de trabalho Excel com Aspose.Cells .NET: Um guia passo a passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Como criar e salvar arquivos Excel com Aspose.Cells para .NET: Um guia completo](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Como criar e estilizar pastas de trabalho Excel usando Aspose.Cells para .NET (Guia 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Como criar e configurar pastas de trabalho Excel com Aspose.Cells .NET: Um guia passo a passo](/cells/pt/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Como criar e salvar arquivos Excel com Aspose.Cells para .NET: Um guia completo](/cells/pt/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Como criar e estilizar pastas de trabalho Excel usando Aspose.Cells para .NET (Guia 2023)](/cells/pt/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

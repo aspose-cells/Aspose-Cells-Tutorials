@@ -238,6 +238,6 @@ Veel programmeerplezier, en moge je spreadsheets er altijd precies zo uitzien al
 
 ## Gerelateerde tutorials
 
-- [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/nl/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/nl/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/nl/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

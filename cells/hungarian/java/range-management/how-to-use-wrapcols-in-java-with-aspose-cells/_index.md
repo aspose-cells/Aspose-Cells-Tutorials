@@ -208,6 +208,6 @@ Kísérletezz különböző oszlopszámokkal, dinamikus tartományokkal vagy az 
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk a wrapcols-t egy lista több oszlopba konvertálásához Java-ban](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes útmutató az Excel tömbképletekhez](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes Excel WRAPCOLS példa](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Hogyan használjuk a wrapcols-t egy lista több oszlopba konvertálásához Java-ban](/cells/hu/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes útmutató az Excel tömbképletekhez](/cells/hu/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Hogyan használjuk a WRAPCOLS-t Java-ban – Teljes Excel WRAPCOLS példa](/cells/hu/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

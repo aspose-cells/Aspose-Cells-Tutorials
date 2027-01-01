@@ -213,6 +213,6 @@ Se encontrar algum problema, verifique novamente os caminhos dos arquivos, asseg
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Como Criar Tabelas Dinâmicas no Excel Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/pt/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Como Criar Tabelas Dinâmicas no Excel Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

@@ -220,6 +220,6 @@ A continuación, explora temas relacionados como **agregar gráficos a una hoja 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear rango con nombre de celdas en Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Cómo implementar fórmulas de rango con nombre en .NET usando Aspose.Cells para automatización de Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Cómo crear rangos con nombre con alcance de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Crear rango con nombre de celdas en Excel](/cells/es/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Cómo implementar fórmulas de rango con nombre en .NET usando Aspose.Cells para automatización de Excel](/cells/es/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Cómo crear rangos con nombre con alcance de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/es/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

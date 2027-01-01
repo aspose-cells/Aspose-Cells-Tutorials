@@ -265,6 +265,6 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 
 ## دروس ذات صلة
 
-- [كيفية تعيين عرض عمود Excel بالبكسل باستخدام Aspose.Cells .NET | دليل للمطورين](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [كيفية تعيين عرض العمود في Excel باستخدام Aspose.Cells لـ .NET - دليل كامل](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET | دليل خطوة بخطوة](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [كيفية تعيين عرض عمود Excel بالبكسل باستخدام Aspose.Cells .NET | دليل للمطورين](/cells/ar/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [كيفية تعيين عرض العمود في Excel باستخدام Aspose.Cells لـ .NET - دليل كامل](/cells/ar/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET | دليل خطوة بخطوة](/cells/ar/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

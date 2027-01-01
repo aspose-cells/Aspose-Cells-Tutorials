@@ -244,6 +244,6 @@ Känn dig fri att experimentera med olika färger, områden och tidsperiodtyper 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Behärska Excel-cellformatering och arbetsbokshantering med Aspose.Cells för .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel‑automatisering med Aspose.Cells .NET&#58; Skapa arbetsbok och ange externa länkar](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hur man skapar arbetsboks‑specifika namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Behärska Excel-cellformatering och arbetsbokshantering med Aspose.Cells för .NET](/cells/sv/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel‑automatisering med Aspose.Cells .NET&#58; Skapa arbetsbok och ange externa länkar](/cells/sv/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hur man skapar arbetsboks‑specifika namngivna områden i Excel med Aspose.Cells .NET](/cells/sv/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -235,6 +235,6 @@ A: 影响很小。Aspose.Cells 高效处理字符串，但如果处理数百万�
 
 ## 接下来你可以学习什么？
 
-- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步步指南](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

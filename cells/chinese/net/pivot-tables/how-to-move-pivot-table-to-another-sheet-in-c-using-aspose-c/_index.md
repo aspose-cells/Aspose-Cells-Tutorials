@@ -275,6 +275,6 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索替代实现方案：
 
-- [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/zh/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/zh/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/zh/net/pivot-tables/create-pivot-table/)

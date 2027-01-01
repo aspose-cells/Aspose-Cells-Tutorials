@@ -259,6 +259,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak powielać arkusze – Kompletny przewodnik po automatyzacji Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Utwórz arkusz na element – Jak powielać arkusz w C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Jak rozwinąć tablicę w Excelu i wypełnić szablon](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Jak powielać arkusze – Kompletny przewodnik po automatyzacji Excel](/cells/pl/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Utwórz arkusz na element – Jak powielać arkusz w C#](/cells/pl/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Jak rozwinąć tablicę w Excelu i wypełnić szablon](/cells/pl/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

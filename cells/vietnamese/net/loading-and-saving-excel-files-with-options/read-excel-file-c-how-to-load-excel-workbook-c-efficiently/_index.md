@@ -275,6 +275,6 @@ Có câu hỏi hoặc muốn chia sẻ cách bạn tùy biến quy trình? Để
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tải Workbook Excel Không Có Defined Names Bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Xử Lý Tệp Excel Hiệu Quả: Tải Tệp Không Có Biểu Đồ Bằng Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cách Tải Workbook Excel Không Có Defined Names Bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Xử Lý Tệp Excel Hiệu Quả: Tải Tệp Không Có Biểu Đồ Bằng Aspose.Cells .NET](/cells/vi/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

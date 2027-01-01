@@ -202,6 +202,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar içeren tam çalışan kod örnekleri sunar; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells .NET Kullanarak Excel Pasta Grafiğini Görüntüye Dönüştürme: Adım Adım Kılavuz](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Grafiği PNG Olarak Dışa Aktar – Aspose.Cells ile Excel'i HTML'ye Dönüştürme Tam Kılavuzu](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görüntüye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells .NET Kullanarak Excel Pasta Grafiğini Görüntüye Dönüştürme: Adım Adım Kılavuz](/cells/tr/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Grafiği PNG Olarak Dışa Aktar – Aspose.Cells ile Excel'i HTML'ye Dönüştürme Tam Kılavuzu](/cells/tr/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görüntüye Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

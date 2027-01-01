@@ -215,6 +215,6 @@ N’hésitez pas à expérimenter avec différentes adresses de plage, plusieurs
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Copier des images entre feuilles dans Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copier les paramètres de mise en page entre feuilles de calcul dans Excel avec Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Copier des feuilles de calcul Excel entre classeurs](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copier des images entre feuilles dans Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copier les paramètres de mise en page entre feuilles de calcul dans Excel avec Aspose.Cells Java](/cells/fr/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Copier des feuilles de calcul Excel entre classeurs](/cells/fr/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

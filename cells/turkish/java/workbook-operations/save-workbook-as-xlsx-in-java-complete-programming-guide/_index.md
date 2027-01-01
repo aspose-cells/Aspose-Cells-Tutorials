@@ -250,6 +250,6 @@ Daha fazla fikriniz mi var? Bir yorum bırakın, ya da kodu GitHub’ta çatalla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java’da Aspose.Cells Kullanarak Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Java’da Aspose.Cells Kullanarak Excel Çalışma Kitabını Kaydetme](/cells/tr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells Java](/cells/tr/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

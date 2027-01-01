@@ -248,6 +248,6 @@ Har du frågor eller vill dela dina egna justeringar? Lägg en kommentar nedan�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Hur man kopierar flera kolumner i Excel med Aspose.Cells Java: En komplett guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/sv/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Hur man kopierar flera kolumner i Excel med Aspose.Cells Java: En komplett guide](/cells/sv/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Kopiera områdesdata](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

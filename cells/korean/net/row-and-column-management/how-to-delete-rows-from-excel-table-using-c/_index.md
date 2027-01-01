@@ -262,6 +262,6 @@ foreach (int rowIdx in rowsToRemove)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Excel 파일 로드 C# – 행 삭제 및 특정 행 제거 방법](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제 방법: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제 방법 – 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Excel 파일 로드 C# – 행 삭제 및 특정 행 제거 방법](/cells/ko/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제 방법: 종합 가이드](/cells/ko/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제 방법 – 데이터 정리](/cells/ko/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

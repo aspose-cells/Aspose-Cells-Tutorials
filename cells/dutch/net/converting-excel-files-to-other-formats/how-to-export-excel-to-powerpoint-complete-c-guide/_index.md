@@ -268,6 +268,6 @@ Heb je vragen of een cool use‑case? Laat een reactie achter hieronder, en happ
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET&#58; Een volledige gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hoe Excel exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET&#58; Een volledige gids](/cells/nl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stap‑voor‑stap gids](/cells/nl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hoe Excel exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

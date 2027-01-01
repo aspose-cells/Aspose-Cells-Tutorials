@@ -218,6 +218,6 @@ public class NewFunctionsDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/english/java/calculation-engine/)
-- [كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells للـ Java: كيفية إنشاء وتنسيق دفاتر عمل Excel بفعالية](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/ar/java/calculation-engine/)
+- [كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java](/cells/ar/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells للـ Java: كيفية إنشاء وتنسيق دفاتر عمل Excel بفعالية](/cells/ar/java/getting-started/aspose-cells-java-workbook-creation-guide/)

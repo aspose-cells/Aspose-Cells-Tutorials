@@ -234,6 +234,6 @@ if __name__ == "__main__":
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.Cells Java 优化 Excel 计算：掌握计算链以实现高效工作簿处理](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [使用 Aspose.Cells for .NET 加载 Excel 工作簿并设置打印尺寸](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [设置 Excel 首页页码](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [使用 Aspose.Cells Java 优化 Excel 计算：掌握计算链以实现高效工作簿处理](/cells/zh/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [使用 Aspose.Cells for .NET 加载 Excel 工作簿并设置打印尺寸](/cells/zh/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [设置 Excel 首页页码](/cells/zh/net/excel-page-setup/set-excel-first-page-number/)

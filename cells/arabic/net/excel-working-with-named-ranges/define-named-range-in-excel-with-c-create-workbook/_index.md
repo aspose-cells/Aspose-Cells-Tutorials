@@ -217,6 +217,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء نطاق مسمى للخلايا في Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [كيفية تنفيذ صيغ النطاق المسمى في .NET باستخدام Aspose.Cells لأتمتة Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [إنشاء نطاق مسمى للخلايا في Excel](/cells/ar/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [كيفية تنفيذ صيغ النطاق المسمى في .NET باستخدام Aspose.Cells لأتمتة Excel](/cells/ar/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

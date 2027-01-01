@@ -248,6 +248,6 @@ Smart Markers 不仅是简单的占位符，它们还支持：
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在实际项目中进一步掌握 API 功能并探索替代实现方式。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [Aspose Cells Smart Markers：加载 Excel 模板并从模板生成 Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
-- [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose Cells Smart Markers：在 C# 中从模型生成 Excel](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Aspose Cells Smart Markers：加载 Excel 模板并从模板生成 Excel](/cells/zh/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
+- [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/zh/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose Cells Smart Markers：在 C# 中从模型生成 Excel](/cells/zh/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

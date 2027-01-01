@@ -221,6 +221,6 @@ Níže je kompletní, připravená ke spuštění konzolová aplikace, která de
 
 ## Co byste se měli naučit dál?
 
-- [Jak převést soubory Excel do DOCX pomocí Aspose.Cells pro .NET v C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak převést soubory Excel do DOCX pomocí Aspose.Cells pro .NET v C#](/cells/cs/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/cs/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

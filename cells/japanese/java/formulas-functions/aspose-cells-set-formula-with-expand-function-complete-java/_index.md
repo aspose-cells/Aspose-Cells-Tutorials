@@ -222,6 +222,6 @@ public class ExpandFunctionDemo {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/ja/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/ja/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/ja/java/workbook-operations/set-excel-version-aspose-cells-java/)

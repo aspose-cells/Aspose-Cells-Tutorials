@@ -246,6 +246,6 @@ PPTX를 열어 도형을 편집하려고 하면 PowerPoint에서 새로 도형�
 
 다음 튜토리얼들은 이번 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells를 사용한 Java에서 SmartArt를 그룹 도형으로 변환하기: 종합 가이드](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Aspose.Cells Java를 사용하여 Excel에 도형 추가 및 스타일링하는 방법](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells를 사용한 Java에서 SmartArt를 그룹 도형으로 변환하기: 종합 가이드](/cells/ko/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Aspose.Cells Java를 사용하여 Excel에 도형 추가 및 스타일링하는 방법](/cells/ko/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

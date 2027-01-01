@@ -249,6 +249,6 @@ Aspose.Cells와 C#을 사용해 **save workbook as XPS** 하는 전체 과정을
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Export Excel to XPS with Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Export Excel to XPS with Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/ko/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)

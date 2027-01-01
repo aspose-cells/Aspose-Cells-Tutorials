@@ -289,6 +289,6 @@ class MarkdownToExcel
 
 ## 相关教程
 
-- [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：一步步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 将 Excel 转换为 Markdown：完整指南](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将数组导入 Excel：一步步指南](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿：一步步指南](/cells/zh/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 将 Excel 转换为 Markdown：完整指南](/cells/zh/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将数组导入 Excel：一步步指南](/cells/zh/net/import-export/import-arrays-excel-aspose-cells-net/)

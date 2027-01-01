@@ -234,6 +234,6 @@ Nyugodtan kísérletezz, és ha bármilyen problémába ütközöl, hagyj egy me
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töltsünk be egy Excel munkafüzetet meghatározott nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hogyan töltsünk be egy Excel munkafüzetet meghatározott nevek nélkül az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)

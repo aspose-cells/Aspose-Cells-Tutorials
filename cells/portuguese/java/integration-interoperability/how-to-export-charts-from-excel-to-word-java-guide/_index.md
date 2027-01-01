@@ -211,6 +211,6 @@ Tem perguntas ou um cenário de gráfico complicado? Deixe um comentário abaixo
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Gráficos do Excel como SVG Usando Aspose.Cells Java para Gráficos Vetoriais Escaláveis](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Exportar Gráficos do Excel para PDF Usando Aspose.Cells para Java: Guia de Tamanhos de Página Personalizados](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Como Exportar Gráficos do Excel como SVG Usando Aspose.Cells Java para Gráficos Vetoriais Escaláveis](/cells/pt/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Exportar Gráficos do Excel para PDF Usando Aspose.Cells para Java: Guia de Tamanhos de Página Personalizados](/cells/pt/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

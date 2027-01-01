@@ -245,6 +245,6 @@ Kodlamaktan keyif alın, ve PDF'leriniz her zaman sayılarını istediğiniz gib
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel'i PDF/A'ya Dönüştürme (Kapsamlı Kılavuz)](/cells/tr/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

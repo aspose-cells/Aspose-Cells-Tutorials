@@ -257,6 +257,6 @@ Prozkoumání těchto témat prohloubí vaše pochopení jak práce s JSON, tak 
 
 ## Co byste se měli naučit dál?
 
-- [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Jak importovat XML data do Excelu s Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Jak vytvořit seznam pro ověření dat v Excelu s Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Jak importovat XML data do Excelu s Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Jak vytvořit seznam pro ověření dat v Excelu s Aspose.Cells pro Java: Průvodce krok za krokem](/cells/cs/java/data-validation/excel-data-validation-aspose-cells-java/)

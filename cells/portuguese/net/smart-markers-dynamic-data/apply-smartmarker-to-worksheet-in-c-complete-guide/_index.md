@@ -233,6 +233,6 @@ Sinta‑se à vontade para experimentar o código, substituir a fonte de dados p
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Automação Excel em .NET: Usando Aspose.Cells para Criação de FileStream e Proteção de Planilha](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Como Dividir Painéis de Planilha no Excel Usando Aspose.Cells .NET para Análise de Dados Aprimorada](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Gerar Miniaturas de Planilhas Excel Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Automação Excel em .NET: Usando Aspose.Cells para Criação de FileStream e Proteção de Planilha](/cells/pt/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Como Dividir Painéis de Planilha no Excel Usando Aspose.Cells .NET para Análise de Dados Aprimorada](/cells/pt/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Gerar Miniaturas de Planilhas Excel Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/pt/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

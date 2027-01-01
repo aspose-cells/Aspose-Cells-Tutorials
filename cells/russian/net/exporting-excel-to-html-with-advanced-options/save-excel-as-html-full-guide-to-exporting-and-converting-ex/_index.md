@@ -239,6 +239,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт Excel в HTML с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Как экспортировать Excel в HTML с линиями сетки с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Конвертация Excel в HTML с подсказками с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Экспорт Excel в HTML с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Как экспортировать Excel в HTML с линиями сетки с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Конвертация Excel в HTML с подсказками с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

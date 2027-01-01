@@ -237,6 +237,6 @@ Ezután fedezd fel a kapcsolódó témákat, például **using other array funct
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan nyissunk meg egy Excel fájlt az Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Hogyan hozzunk létre és egyesítsünk Excel munkafüzeteket az Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Hogyan rendereljünk Excel lapokat képekként az Aspose.Cells for Java használatával (Munkafüzet műveletek)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Hogyan nyissunk meg egy Excel fájlt az Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Hogyan hozzunk létre és egyesítsünk Excel munkafüzeteket az Aspose.Cells for Java használatával | Teljes útmutató](/cells/hu/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Hogyan rendereljünk Excel lapokat képekként az Aspose.Cells for Java használatával (Munkafüzet műveletek)](/cells/hu/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

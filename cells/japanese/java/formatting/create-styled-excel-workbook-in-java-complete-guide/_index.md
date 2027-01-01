@@ -247,6 +247,6 @@ Aspose.Cells は数百万行を効率的に処理できますが、JVM ヒープ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells を使用した Java での Excel ワークブック作成：ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java で Excel ワークブックを作成する方法 - ラベルシェイプの追加](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Aspose.Cells for Java を使用したボタン付き Excel ワークブックの作成：包括的ガイド](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Aspose.Cells を使用した Java での Excel ワークブック作成：ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java で Excel ワークブックを作成する方法 - ラベルシェイプの追加](/cells/ja/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Aspose.Cells for Java を使用したボタン付き Excel ワークブックの作成：包括的ガイド](/cells/ja/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

@@ -238,6 +238,6 @@ Nyugodtan kísérletezz több táblával, nagy munkafüzetekkel vagy különböz
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szűrő felület törlése Excelben C#-al – AutoFilter gomb eltávolítása](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Hogyan valósítsuk meg az AutoFiltert Excelben az Aspose.Cells for .NET használatával (Adat-elemzési útmutató)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Hogyan valósítsuk meg az Excel Autofilter 'EndsWith' funkciót az Aspose.Cells for .NET használatával](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Szűrő felület törlése Excelben C#-al – AutoFilter gomb eltávolítása](/cells/hu/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Hogyan valósítsuk meg az AutoFiltert Excelben az Aspose.Cells for .NET használatával (Adat-elemzési útmutató)](/cells/hu/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Hogyan valósítsuk meg az Excel Autofilter 'EndsWith' funkciót az Aspose.Cells for .NET használatával](/cells/hu/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

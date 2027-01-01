@@ -218,6 +218,6 @@ Az **betűkészletek beágyazása SVG‑be**, **excel exportálása SVG‑be**, 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Hogyan állíts be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

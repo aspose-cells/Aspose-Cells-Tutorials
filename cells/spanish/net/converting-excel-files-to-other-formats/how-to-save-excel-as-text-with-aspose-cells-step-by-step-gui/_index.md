@@ -264,6 +264,6 @@ Siéntete libre de experimentar con las opciones—cambiando el separador, la pr
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar Excel como archivo de texto con separador personalizado usando Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Guardar Excel como txt – Guía completa en C# para exportar números con dígitos significativos](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Cómo guardar archivos Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Guardar Excel como archivo de texto con separador personalizado usando Aspose.Cells](/cells/es/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Guardar Excel como txt – Guía completa en C# para exportar números con dígitos significativos](/cells/es/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Cómo guardar archivos Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/es/net/workbook-operations/aspose-cells-net-save-excel-formats/)

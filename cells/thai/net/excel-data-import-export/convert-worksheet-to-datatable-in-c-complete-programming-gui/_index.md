@@ -225,6 +225,6 @@ foreach (Worksheet ws in workbook.Worksheets)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจคของคุณ
 
-- [วิธีนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน) ](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [ส่งออกข้อมูล Excel ไปยัง DataTable ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [ส่งออก HTML Strings จาก Excel ไปยัง DataTable ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [วิธีนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน) ](/cells/th/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [ส่งออกข้อมูล Excel ไปยัง DataTable ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [ส่งออก HTML Strings จาก Excel ไปยัง DataTable ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/th/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

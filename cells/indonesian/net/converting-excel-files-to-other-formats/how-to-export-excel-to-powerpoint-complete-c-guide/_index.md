@@ -268,6 +268,6 @@ Punya pertanyaan atau contoh penggunaan menarik? Tinggalkan komentar di bawah, d
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cara Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cara Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Cara Mengekspor Excel ke HTML dengan Garis Kisi Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

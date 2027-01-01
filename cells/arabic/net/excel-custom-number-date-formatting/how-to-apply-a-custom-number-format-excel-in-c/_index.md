@@ -197,6 +197,6 @@ ws.Cells["E1"].SetStyle(negStyle);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تنسيق رقم مخصص في Excel باستخدام C# – دليل كامل](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [إنشاء مصنف Excel C# – تحديد حد للأرقام ذات الدلالة في Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [كيفية تطبيق تنسيق رقم Excel باستخدام Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [تنسيق رقم مخصص في Excel باستخدام C# – دليل كامل](/cells/ar/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [إنشاء مصنف Excel C# – تحديد حد للأرقام ذات الدلالة في Excel](/cells/ar/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [كيفية تطبيق تنسيق رقم Excel باستخدام Aspose.Cells](/cells/ar/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

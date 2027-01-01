@@ -196,6 +196,6 @@ The concepts of **master‑
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah-demi-Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Kuasi Manipulasi File Excel Menggunakan Aspose.Cells untuk Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah-demi-Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Kuasi Manipulasi File Excel Menggunakan Aspose.Cells untuk Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)

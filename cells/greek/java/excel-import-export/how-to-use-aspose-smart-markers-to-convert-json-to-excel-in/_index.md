@@ -255,6 +255,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java&#58; Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Δημιουργία δυναμικών αναφορών Excel χρησιμοποιώντας Aspose.Cells Java και Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Κατάκτηση Aspose.Cells Java&#58; Υλοποίηση Smart Markers & Τύπων για αυτοματοποίηση Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java&#58; Οδηγός βήμα‑βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Δημιουργία δυναμικών αναφορών Excel χρησιμοποιώντας Aspose.Cells Java και Smart Markers](/cells/el/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Κατάκτηση Aspose.Cells Java&#58; Υλοποίηση Smart Markers & Τύπων για αυτοματοποίηση Excel](/cells/el/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

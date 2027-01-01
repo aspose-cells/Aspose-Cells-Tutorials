@@ -237,6 +237,6 @@ Hãy tự do thử nghiệm các tùy chọn ở trên, và biến logic chuyể
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi các sheet Excel sang định dạng XPS bằng Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Chuyển đổi Excel sang định dạng XPS bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Chuyển đổi Excel sang XPS bằng Aspose.Cells cho Java: Hướng dẫn chi tiết](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Cách chuyển đổi các sheet Excel sang định dạng XPS bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Chuyển đổi Excel sang định dạng XPS bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Chuyển đổi Excel sang XPS bằng Aspose.Cells cho Java: Hướng dẫn chi tiết](/cells/vi/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

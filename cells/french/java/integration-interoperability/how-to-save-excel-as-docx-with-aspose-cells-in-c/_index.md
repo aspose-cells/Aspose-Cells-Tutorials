@@ -242,6 +242,6 @@ class Program
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir des fichiers Excel en DOCX en utilisant Aspose.Cells pour .NET en C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Comment créer et enregistrer un classeur Excel au format ODS en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Comment convertir des fichiers Excel en DOCX en utilisant Aspose.Cells pour .NET en C#](/cells/fr/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/fr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Comment créer et enregistrer un classeur Excel au format ODS en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

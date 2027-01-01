@@ -226,6 +226,6 @@ Spojením všeho dohromady je zde kompletní program, který můžete vložit do
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Jak exportovat řezače (slicers) z Excelu do PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Jak exportovat řezače (slicers) z Excelu do PDF pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

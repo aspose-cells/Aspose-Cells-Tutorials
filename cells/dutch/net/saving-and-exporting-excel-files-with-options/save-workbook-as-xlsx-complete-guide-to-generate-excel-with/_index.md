@@ -181,6 +181,6 @@ Heb je meer vragen? Laat een reactie achter, of bekijk de officiële Aspose.Cell
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Dynamische Excel‑rapporten genereren met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel‑werkboeken automatiseren met Aspose.Cells .NET: Smart Markers gebruiken voor efficiënte gegevensverwerking](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Dynamische Excel‑rapporten genereren met Aspose.Cells .NET Smart Markers](/cells/nl/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel‑werkboeken automatiseren met Aspose.Cells .NET: Smart Markers gebruiken voor efficiënte gegevensverwerking](/cells/nl/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -231,6 +231,6 @@ foreach (var sheetInfo in data.Sheets)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تقسيم أجزاء ورقة العمل في Excel باستخدام Aspose.Cells .NET لتحليل البيانات المتقدم](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [كيفية إنشاء وتنسيق ملفات Excel باستخدام Aspose.Cells for .NET (دليل 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [إنشاء صور مصغرة لأوراق Excel باستخدام Aspose.Cells for .NET | دليل خطوة بخطوة](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [كيفية تقسيم أجزاء ورقة العمل في Excel باستخدام Aspose.Cells .NET لتحليل البيانات المتقدم](/cells/ar/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [كيفية إنشاء وتنسيق ملفات Excel باستخدام Aspose.Cells for .NET (دليل 2023)](/cells/ar/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [إنشاء صور مصغرة لأوراق Excel باستخدام Aspose.Cells for .NET | دليل خطوة بخطوة](/cells/ar/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

@@ -236,6 +236,6 @@ Masz pytanie lub ciekawy przypadek użycia? zostaw komentarz poniżej i powodzen
 
 ## Co warto nauczyć się dalej?
 
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Eksportuj skoroszyt Excel jako obraz przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Eksportuj skoroszyt Excel jako obraz przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/pl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

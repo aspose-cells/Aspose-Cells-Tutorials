@@ -230,6 +230,6 @@ Aspose.Words เคารพแฟล็กการให้สิทธิ์�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง Excel เป็น HTML อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [แปลง Excel เป็น HTML พร้อมการนำเสนอที่ดียิ่งขึ้นด้วย Aspose.Cells ใน .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [แปลง Excel เป็น HTML อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/th/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [แปลง Excel เป็น HTML พร้อมการนำเสนอที่ดียิ่งขึ้นด้วย Aspose.Cells ใน .NET](/cells/th/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/java/workbook-operations/convert-excel-html-aspose-cells-java/)

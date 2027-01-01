@@ -241,6 +241,6 @@ Workbook successfully converted to HTML at: YOUR_DIRECTORY\output.html
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [วิธีแปลงไฟล์ Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET: ซ่อนเนื้อหาที่ซ้อนทับ](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [แปลง HTML เป็น Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [วิธีแปลงไฟล์ Excel เป็น HTML ด้วย Aspose.Cells สำหรับ .NET: ซ่อนเนื้อหาที่ซ้อนทับ](/cells/th/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [แปลง HTML เป็น Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

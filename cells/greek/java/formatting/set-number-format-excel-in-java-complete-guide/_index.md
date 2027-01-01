@@ -264,6 +264,6 @@ public class ExcelNumberFormatDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ορίσετε ένα Ενεργό Κελί στο Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Πώς να Ορίσετε ένα Ενεργό Κελί στο Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Ορισμός Ενεργού Κελιού Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Ορισμός Ενεργού Κελιού Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

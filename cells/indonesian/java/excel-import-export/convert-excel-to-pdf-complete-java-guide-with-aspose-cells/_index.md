@@ -282,6 +282,6 @@ Semua ekstensi ini dibangun di atas fondasi **Aspose Cells PDF conversion** yang
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Convert Excel to Compliant PDF using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/id/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Convert Excel to Compliant PDF using Aspose.Cells in Java: A Comprehensive Guide](/cells/id/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/id/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

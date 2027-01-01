@@ -201,6 +201,6 @@ class PivotExportDemo
 
 以下教程涵盖了与本指南密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供了完整的可运行代码示例和逐步说明。
 
-- [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/zh/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Export Pivot Table as Image with C# – Complete Guide](/cells/zh/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/zh/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

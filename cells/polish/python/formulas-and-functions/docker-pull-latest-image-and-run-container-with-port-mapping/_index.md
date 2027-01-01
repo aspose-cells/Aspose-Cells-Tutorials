@@ -184,6 +184,6 @@ Co dalej? Spróbuj zamienić obraz Aspose.Cells Grid.js na inną aplikację webo
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Add an Image to a Chart with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Excel to Image Conversion in Java&#58; A Step-by-Step Guide Using Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [How to Add an Image to a Chart with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/pl/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Excel to Image Conversion in Java&#58; A Step-by-Step Guide Using Aspose.Cells](/cells/pl/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/pl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

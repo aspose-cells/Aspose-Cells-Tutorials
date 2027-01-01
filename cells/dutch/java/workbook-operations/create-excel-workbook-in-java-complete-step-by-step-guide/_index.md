@@ -224,6 +224,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als iet
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-werkmap maken met Aspose.Cells Java - Complete gids](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Hoe een actieve cel instellen in Excel met Aspose.Cells voor Java: Een complete gids](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Hoe een benoemd bereik implementeren met werkmap‑scope in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Excel-werkmap maken met Aspose.Cells Java - Complete gids](/cells/nl/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Hoe een actieve cel instellen in Excel met Aspose.Cells voor Java: Een complete gids](/cells/nl/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Hoe een benoemd bereik implementeren met werkmap‑scope in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/nl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

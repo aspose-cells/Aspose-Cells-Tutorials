@@ -219,6 +219,6 @@ Farklı yazı tipleri, çalışma kitabı boyutları ve tarayıcı ortamlarıyla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Excel'i HTML'ye Dışa Aktarma – Tam Programlama Rehberi](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Excel'i HTML'ye Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Gömme – Tam Rehber](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Excel'i HTML'ye Dışa Aktarma – Tam Programlama Rehberi](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Excel'i HTML'ye Dışa Aktarma – Adım Adım Kılavuz](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Gömme – Tam Rehber](/cells/tr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

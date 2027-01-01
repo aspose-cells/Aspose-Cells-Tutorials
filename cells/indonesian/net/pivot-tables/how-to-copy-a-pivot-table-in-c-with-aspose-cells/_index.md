@@ -247,6 +247,6 @@ Anda kini tahu **cara menyalin tabel pivot** di C# menggunakan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Buku Kerja Baru – Cara Menyalin Lembar Kerja dengan Tabel Pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Salin Tabel Pivot di C# – Panduan Lengkap Langkah‑per‑Langkah](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Cara menyalin rentang dengan tabel pivot di C# – Panduan Lengkap](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Buat Buku Kerja Baru – Cara Menyalin Lembar Kerja dengan Tabel Pivot](/cells/id/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Salin Tabel Pivot di C# – Panduan Lengkap Langkah‑per‑Langkah](/cells/id/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Cara menyalin rentang dengan tabel pivot di C# – Panduan Lengkap](/cells/id/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

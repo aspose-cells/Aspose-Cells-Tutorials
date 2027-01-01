@@ -276,6 +276,6 @@ class ExcelExportDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법 (단계별 가이드)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법 (단계별 가이드)](/cells/ko/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Excel 차트를 SVG로 변환 Aspose Cells .NET](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Excel 차트를 SVG로 변환 Aspose Cells .NET](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

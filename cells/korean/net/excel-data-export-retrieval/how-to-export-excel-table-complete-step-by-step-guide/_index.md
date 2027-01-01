@@ -226,6 +226,6 @@ Got questions or run into a snag? Drop a comment, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells를 사용한 .NET에서 Excel 파일 내보내기: 종합 가이드](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Aspose.Cells for .NET를 사용한 표시된 Excel 행 내보내기: 단계별 가이드](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET를 사용하여 Excel 시트를 단일 텍스트 파일로 결합하기](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells를 사용한 .NET에서 Excel 파일 내보내기: 종합 가이드](/cells/ko/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET를 사용한 표시된 Excel 행 내보내기: 단계별 가이드](/cells/ko/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 Excel 시트를 단일 텍스트 파일로 결합하기](/cells/ko/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

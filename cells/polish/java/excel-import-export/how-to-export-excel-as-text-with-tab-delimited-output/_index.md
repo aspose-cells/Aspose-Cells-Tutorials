@@ -197,6 +197,6 @@ Po uruchomieniu programu:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [jak wyeksportować excel – Przewodnik po tekście tabulowanym](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Zapisz Excel jako plik tekstowy z niestandardowym separatorem przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Jak zapisać Excel jako tekst przy użyciu Aspose.Cells – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [jak wyeksportować excel – Przewodnik po tekście tabulowanym](/cells/pl/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Zapisz Excel jako plik tekstowy z niestandardowym separatorem przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Jak zapisać Excel jako tekst przy użyciu Aspose.Cells – przewodnik krok po kroku](/cells/pl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

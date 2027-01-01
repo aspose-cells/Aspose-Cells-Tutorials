@@ -205,6 +205,6 @@ Selamat coding, dan nikmati membangun otomasi Excel yang fleksibel dengan Aspose
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat workbook Excel secara programatis menggunakan Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Buat Excel Workbook C# – Panduan Lengkap Menyisipkan Array ke Sel](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Buat Excel Workbook dan Tulis Data di C# – Panduan Lengkap Langkah‑per‑Langkah](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Buat workbook Excel secara programatis menggunakan Smart Markers](/cells/id/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Buat Excel Workbook C# – Panduan Lengkap Menyisipkan Array ke Sel](/cells/id/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Buat Excel Workbook dan Tulis Data di C# – Panduan Lengkap Langkah‑per‑Langkah](/cells/id/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

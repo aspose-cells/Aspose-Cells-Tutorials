@@ -282,6 +282,6 @@ class Program
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image en utilisant Aspose.Cells pour Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Exporter un classeur Excel en image en utilisant Aspose.Cells pour Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image en utilisant Aspose.Cells pour Java](/cells/fr/java/advanced-excel-charts/trendline-analysis/)
+- [Exporter un classeur Excel en image en utilisant Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Exporter un classeur Excel en image en utilisant Aspose Cells pour Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

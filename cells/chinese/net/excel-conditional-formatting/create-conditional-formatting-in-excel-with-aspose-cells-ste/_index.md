@@ -238,6 +238,6 @@ Aspose.Cells 默认保存为现代的 `.xlsx` 格式，兼容 Excel 2007 及�
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Cells for Java 自动化 Excel 条件格式化：完整指南](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 创建并格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [使用 Aspose.Cells for Java 创建 Excel Workbook：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 自动化 Excel 条件格式化：完整指南](/cells/zh/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 创建并格式化 Excel 单元格：一步步指南](/cells/zh/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [使用 Aspose.Cells for Java 创建 Excel Workbook：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)

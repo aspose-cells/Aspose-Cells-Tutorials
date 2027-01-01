@@ -221,6 +221,6 @@ Klaar voor de volgende stap? Probeer een werkmap te exporteren die grafieken bev
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Voorvoegen van tabel‑element‑stijlen met Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Standaardlettertype instellen in Excel‑naar‑HTML conversie met Aspose.Cells voor .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Excel‑werkmap en werkblad‑eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Voorvoegen van tabel‑element‑stijlen met Html Save Options](/cells/nl/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Standaardlettertype instellen in Excel‑naar‑HTML conversie met Aspose.Cells voor .NET \| Workbook Operations Guide](/cells/nl/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Excel‑werkmap en werkblad‑eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

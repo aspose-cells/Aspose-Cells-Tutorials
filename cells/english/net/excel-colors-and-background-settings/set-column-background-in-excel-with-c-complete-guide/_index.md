@@ -268,6 +268,6 @@ Feel free to tweak the colors, expand the style array, or plug in your own data 
 
 ## Related Tutorials
 
-- [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

@@ -202,6 +202,6 @@ Hassasiyetin hâlâ sorun yarattığı karmaşık bir durum mu var? Aşağıya y
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/tr/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/tr/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/tr/java/headers-footers/master-excel-page-margins-aspose-cells-java/)

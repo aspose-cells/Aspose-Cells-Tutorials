@@ -229,6 +229,6 @@ Experimentieren Sie mit diesen Variationen, um das Muster an Ihre spezifische Re
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Bereich kopiert und eine Pivot‑Tabelle in Java beibehält](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Neue Arbeitsmappe in Java erstellen – Vollständiger Leitfaden zum Kopieren von Pivot‑Tabellen](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Pivot‑Tabelle zwischen Arbeitsmappen kopieren – Schritt‑für‑Schritt‑Java‑Leitfaden](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Wie man Bereich kopiert und eine Pivot‑Tabelle in Java beibehält](/cells/de/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Neue Arbeitsmappe in Java erstellen – Vollständiger Leitfaden zum Kopieren von Pivot‑Tabellen](/cells/de/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Pivot‑Tabelle zwischen Arbeitsmappen kopieren – Schritt‑für‑Schritt‑Java‑Leitfaden](/cells/de/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

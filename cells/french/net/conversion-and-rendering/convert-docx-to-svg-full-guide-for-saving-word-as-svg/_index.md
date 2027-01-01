@@ -260,6 +260,6 @@ Vous avez d’autres questions sur **how to embed fonts in SVG** ou besoin d’a
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Comment convertir des graphiques Excel en SVG avec Aspose.Cells en Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Comment exporter des graphiques Excel en SVG avec Aspose.Cells Java pour les graphiques vectoriels évolutifs](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Comment convertir des graphiques Excel en SVG avec Aspose.Cells en Java](/cells/fr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Comment exporter des graphiques Excel en SVG avec Aspose.Cells Java pour les graphiques vectoriels évolutifs](/cells/fr/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

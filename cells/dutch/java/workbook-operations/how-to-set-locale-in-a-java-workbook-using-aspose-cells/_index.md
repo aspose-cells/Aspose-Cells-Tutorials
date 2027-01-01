@@ -239,6 +239,6 @@ Als een van deze controles faalt, controleer dan dubbel dat het `WorkbookSetting
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aspose Cells datumformaat: hoe aangepaste datumopmaak instellen in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [Hoe taal instellen in Excel‑bestanden met Aspose.Cells .NET voor meertalige ondersteuning](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Hoe celnummeropmaak instellen en Japanse datums converteren in C# met Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [Aspose Cells datumformaat: hoe aangepaste datumopmaak instellen in Java](/cells/nl/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [Hoe taal instellen in Excel‑bestanden met Aspose.Cells .NET voor meertalige ondersteuning](/cells/nl/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hoe celnummeropmaak instellen en Japanse datums converteren in C# met Aspose.Cells](/cells/nl/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

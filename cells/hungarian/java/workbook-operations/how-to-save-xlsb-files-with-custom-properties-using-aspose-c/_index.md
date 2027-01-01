@@ -264,6 +264,6 @@ Ezután érdemes lehet felfedezni:
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan mentse el az Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Hogyan mentse el az Excel munkafüzetet Java-ban az Aspose.Cells segítségével](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Hogyan mentse el az XLSB-t egy egyedi tulajdonsággal – Lépésről‑lépésre C# útmutató](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Hogyan mentse el az Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hogyan mentse el az Excel munkafüzetet Java-ban az Aspose.Cells segítségével](/cells/hu/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hogyan mentse el az XLSB-t egy egyedi tulajdonsággal – Lépésről‑lépésre C# útmutató](/cells/hu/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

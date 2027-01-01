@@ -221,6 +221,6 @@ Des questions ou des cas particuliers ? Laissez un commentaire ci‑dessous, e
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Rendre l'image de la feuille de calcul Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Rendre l'image de la feuille de calcul Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)

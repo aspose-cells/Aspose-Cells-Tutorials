@@ -264,6 +264,6 @@ foreach (int rowIdx in rowsToRemove)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [โหลดไฟล์ Excel C# – วิธีลบแถวและลบแถวเฉพาะ](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [โหลดไฟล์ Excel C# – วิธีลบแถวและลบแถวเฉพาะ](/cells/th/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/th/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

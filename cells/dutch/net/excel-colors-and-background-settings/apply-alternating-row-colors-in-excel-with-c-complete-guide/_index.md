@@ -294,6 +294,6 @@ Heb je een twist
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
-- [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/nl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/nl/net/formatting/colors-and-background/)
+- [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/nl/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

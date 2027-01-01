@@ -251,6 +251,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源均包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [使用 Aspose.Cells Java 和 Smart Markers 创建动态 Excel 报告](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [精通 Aspose.Cells Java：实现 Smart Markers 与公式进行 Excel 自动化](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [使用 Aspose.Cells Java 和 Smart Markers 创建动态 Excel 报告](/cells/zh/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [精通 Aspose.Cells Java：实现 Smart Markers 与公式进行 Excel 自动化](/cells/zh/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

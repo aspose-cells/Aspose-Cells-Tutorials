@@ -206,6 +206,6 @@ public class WrapColsExample {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام wrapcols لتحويل قائمة إلى عدة أعمدة في Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [كيفية استخدام WRAPCOLS في Java – دليل كامل لصيغ مصفوفات Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [كيفية استخدام WRAPCOLS في Java – مثال كامل على WRAPCOLS في Excel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [كيفية استخدام wrapcols لتحويل قائمة إلى عدة أعمدة في Java](/cells/ar/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [كيفية استخدام WRAPCOLS في Java – دليل كامل لصيغ مصفوفات Excel](/cells/ar/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [كيفية استخدام WRAPCOLS في Java – مثال كامل على WRAPCOLS في Excel](/cells/ar/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

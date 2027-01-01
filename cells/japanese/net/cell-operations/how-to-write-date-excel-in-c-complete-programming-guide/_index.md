@@ -261,6 +261,6 @@ C# から **Excel に日付を書き込む** 方法をエンドツーエンド�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells for .NET で Excel ワークブックを読み込み、印刷サイズを設定する方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET で Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET でワークブック操作をマスターする: Excel ファイルの読み込みとセル参照元の追跡](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Aspose.Cells for .NET で Excel ワークブックを読み込み、印刷サイズを設定する方法](/cells/ja/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET で Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET でワークブック操作をマスターする: Excel ファイルの読み込みとセル参照元の追跡](/cells/ja/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

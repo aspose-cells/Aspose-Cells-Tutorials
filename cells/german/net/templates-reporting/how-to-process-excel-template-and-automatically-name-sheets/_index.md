@@ -294,6 +294,6 @@ Viel Spaß beim Programmieren und genießen Sie die vereinfachte Excel‑Automat
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel aus Vorlage erstellen – Schritt‑für‑Schritt‑Anleitung für .NET‑Entwickler](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [Excel‑Sheets zusammenführen und umbenennen mit Aspose.Cells für .NET: Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Sheets in Excel mit SmartMarker verknüpfen – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [Excel aus Vorlage erstellen – Schritt‑für‑Schritt‑Anleitung für .NET‑Entwickler](/cells/de/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [Excel‑Sheets zusammenführen und umbenennen mit Aspose.Cells für .NET: Schritt‑für‑Schritt‑Anleitung](/cells/de/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Sheets in Excel mit SmartMarker verknüpfen – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

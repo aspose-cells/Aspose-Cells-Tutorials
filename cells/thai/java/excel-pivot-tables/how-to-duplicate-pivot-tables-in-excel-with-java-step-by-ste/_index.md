@@ -269,6 +269,6 @@ public class DuplicatePivot {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานสมบูรณ์พร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโครงการของคุณ.
 
-- [วิธีคัดลอกตาราง Pivot ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [วิธีสร้างตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [วิธีอัปเดตแหล่งข้อมูลตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [วิธีคัดลอกตาราง Pivot ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/th/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [วิธีสร้างตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/th/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [วิธีอัปเดตแหล่งข้อมูลตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

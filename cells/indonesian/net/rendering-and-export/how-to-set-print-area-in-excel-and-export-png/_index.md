@@ -187,6 +187,6 @@ Silakan bereksperimen dengan rentang yang berbeda, pengaturan DPI, atau format g
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengatur Area Cetak di Excel dan Mengekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Mengekspor Area Cetak Excel ke HTML dengan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Mengatur Area Cetak di Excel dan Mengekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/id/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Mengekspor Area Cetak Excel ke HTML dengan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)

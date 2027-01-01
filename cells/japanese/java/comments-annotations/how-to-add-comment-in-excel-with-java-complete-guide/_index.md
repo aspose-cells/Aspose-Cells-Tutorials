@@ -245,6 +245,6 @@ Java で Excel ワークブックに **コメントを追加** するために�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells for Java で Excel コメントに画像を追加する完全ガイド](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Java と Aspose.Cells を使用して Excel に画像の署名ラインを追加する方法](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Aspose.Cells for Java で Excel に HTML リッチテキストを追加する完全ガイド](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Aspose.Cells for Java で Excel コメントに画像を追加する完全ガイド](/cells/ja/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Java と Aspose.Cells を使用して Excel に画像の署名ラインを追加する方法](/cells/ja/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Aspose.Cells for Java で Excel に HTML リッチテキストを追加する完全ガイド](/cells/ja/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

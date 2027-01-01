@@ -211,6 +211,6 @@ Bu bilgiyle aynı zamanda **export excel to csv**, **export workbook to csv** ve
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/tr/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/tr/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

@@ -195,6 +195,6 @@ Kodu kendi proje yapınıza uyarlamaktan, farklı aralık boyutlarıyla denemele
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Tablo Manipülasyonu Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablo Kopyala & Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablo Kopyala & Çoğalt](/cells/tr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

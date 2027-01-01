@@ -249,6 +249,6 @@ Generated sheets:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [كيفية دمج أوراق Excel في ملف نصي واحد باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [تحويل أوراق Excel إلى ملفات PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [كيفية دمج أوراق Excel في ملف نصي واحد باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [تحويل أوراق Excel إلى ملفات PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

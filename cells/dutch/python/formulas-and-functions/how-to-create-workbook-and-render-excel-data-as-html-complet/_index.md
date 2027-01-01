@@ -254,6 +254,6 @@ Probeer het, breek het, en verbeter het vervolgens. Dat is de beste manier om Ex
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel naar HTML te maken en exporteren met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hoe Excel-gegevens te exporteren naar HTML5 met Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Hoe data efficiënt te filteren tijdens het laden van Excel-werkmappen met Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Hoe een Excel naar HTML te maken en exporteren met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe Excel-gegevens te exporteren naar HTML5 met Aspose.Cells Java](/cells/nl/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Hoe data efficiënt te filteren tijdens het laden van Excel-werkmappen met Aspose.Cells in Java](/cells/nl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

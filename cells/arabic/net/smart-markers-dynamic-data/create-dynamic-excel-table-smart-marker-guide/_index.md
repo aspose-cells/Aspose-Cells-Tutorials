@@ -199,6 +199,6 @@ namespace DynamicExcelDemo
 
 ## دروس ذات صلة
 
-- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [إنشاء مخططات خطية ديناميكية في Excel باستخدام Aspose.Cells for .NET&#58; دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells for .NET | درس التحقق من البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells for .NET](/cells/ar/net/pivot-tables/create-pivot-table/)
+- [إنشاء مخططات خطية ديناميكية في Excel باستخدام Aspose.Cells for .NET&#58; دليل خطوة بخطوة](/cells/ar/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells for .NET | درس التحقق من البيانات](/cells/ar/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

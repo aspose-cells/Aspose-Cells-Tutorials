@@ -221,6 +221,6 @@ Formülü denemekten, ayarlamaktan veya bu kod parçacığını daha büyük bir
 
 ## Sonraki Öğrenmeniz Gerekenler?
 
-- [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Nasıl Oluşturulur](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel'de Adlandırılmış Aralıklar Nasıl Oluşturulur ve Biçimlendirilir | Adım Adım Kılavuz](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel'de Birleşik Aralıklar Nasıl Oluşturulur ve Kullanılır (C# Rehberi)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Nasıl Oluşturulur](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'de Adlandırılmış Aralıklar Nasıl Oluşturulur ve Biçimlendirilir | Adım Adım Kılavuz](/cells/tr/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'de Birleşik Aralıklar Nasıl Oluşturulur ve Kullanılır (C# Rehberi)](/cells/tr/net/range-management/excel-union-range-aspose-cells-net/)

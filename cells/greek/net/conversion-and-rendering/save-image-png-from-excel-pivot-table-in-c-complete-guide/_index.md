@@ -238,6 +238,6 @@ namespace PivotToPngDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Διαχειριστείτε τη Συμβατότητα Πίνακα Pivot του Excel με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Μετατροπή Excel σε PNG Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Πώς να Διαχειριστείτε τη Συμβατότητα Πίνακα Pivot του Excel με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/el/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Πώς να Αποθηκεύσετε Συγκεκριμένες Σελίδες ενός Αρχείου Excel ως PDF Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Μετατροπή Excel σε PNG Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

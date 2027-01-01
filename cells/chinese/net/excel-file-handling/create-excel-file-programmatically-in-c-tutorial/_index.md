@@ -195,6 +195,6 @@ When you run the program:
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/zh/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

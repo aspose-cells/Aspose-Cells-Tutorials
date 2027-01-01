@@ -197,6 +197,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for .NET를 사용하여 Excel에서 사용자 정의 문서 속성에 접근하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Aspose.Cells for Java를 사용하여 사용자 정의 Excel 속성을 PDF로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel 워크북에 사용자 정의 콘텐츠 유형 속성 추가](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Aspose.Cells for .NET를 사용하여 Excel에서 사용자 정의 문서 속성에 접근하는 방법](/cells/ko/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Aspose.Cells for Java를 사용하여 사용자 정의 Excel 속성을 PDF로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 워크북에 사용자 정의 콘텐츠 유형 속성 추가](/cells/ko/java/tables-structured-references/aspose-cells-java-custom-content-types/)

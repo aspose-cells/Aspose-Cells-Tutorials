@@ -195,6 +195,6 @@ Du vet nu hur du **set print area** och exporterar ett Excel
 
 Följande handledningar täcker närliggande ämnen som bygger på de tekniker som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel till PNG – fullständig steg‑för‑steg‑guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Hur man exporterar Excel‑område som bild med C# och Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel‑blad till png – Exportera en pivottabell som PNG i C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Hur man exporterar Excel till PNG – fullständig steg‑för‑steg‑guide](/cells/sv/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Hur man exporterar Excel‑område som bild med C# och Aspose.Cells](/cells/sv/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel‑blad till png – Exportera en pivottabell som PNG i C#](/cells/sv/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

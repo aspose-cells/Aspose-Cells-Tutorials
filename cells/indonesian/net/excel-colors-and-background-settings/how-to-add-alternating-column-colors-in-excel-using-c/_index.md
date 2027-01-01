@@ -248,6 +248,6 @@ Silakan sesuaikan warna, format file, atau sumber data agar sesuai dengan kebutu
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Set Kolom Latar Belakang di Excel dengan C# – Panduan Lengkap](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Tambah warna latar belakang excel – Gaya Baris Bergantian di C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Buat Workbook C# – Impor DataTable ke Excel dengan Gaya](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Set Kolom Latar Belakang di Excel dengan C# – Panduan Lengkap](/cells/id/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Tambah warna latar belakang excel – Gaya Baris Bergantian di C#](/cells/id/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Buat Workbook C# – Impor DataTable ke Excel dengan Gaya](/cells/id/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

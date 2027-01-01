@@ -261,6 +261,6 @@ excelComment.IsVisible = false; // hide by default
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [使用 Aspose.Cells 与智能标记填充 Excel 数据](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [使用 Aspose.Cells for Java 自动化 Excel 智能标记](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [在 C# 中实现 Aspose.Cells 智能标记进行动态 Excel 报表](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [使用 Aspose.Cells 与智能标记填充 Excel 数据](/cells/zh/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [使用 Aspose.Cells for Java 自动化 Excel 智能标记](/cells/zh/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [在 C# 中实现 Aspose.Cells 智能标记进行动态 Excel 报表](/cells/zh/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

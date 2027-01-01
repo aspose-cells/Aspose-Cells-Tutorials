@@ -98,6 +98,6 @@ Com a pasta de trabalho na memória, a próxima etapa lógica é **adicionar dad
 
 ## Tutoriais Relacionados
 
-- [Como Inserir Imagens no Excel usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Criar Pasta de Trabalho Excel com Gráficos Usando Aspose.Cells .NET | Guia Passo a Passo](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Como Inserir Imagens no Excel usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Criar Pasta de Trabalho Excel com Gráficos Usando Aspose.Cells .NET | Guia Passo a Passo](/cells/pt/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/pt/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -197,6 +197,6 @@ Silakan bereksperimen dengan area cetak yang berbeda, orientasi halaman, dan ops
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cara Menyalin Pivot Table di C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cara Menyalin Pivot Table di C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/id/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

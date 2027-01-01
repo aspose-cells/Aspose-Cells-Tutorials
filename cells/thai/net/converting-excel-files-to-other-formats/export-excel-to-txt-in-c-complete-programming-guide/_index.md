@@ -234,6 +234,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells&#58; คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [วิธีส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้น](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้น](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [วิธีส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells&#58; คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [วิธีส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้น](/cells/th/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้น](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

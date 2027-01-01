@@ -216,6 +216,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man filtrerar tomma celler i Excel med Aspose.Cells för Java: En komplett guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Hur man effektivt filtrerar data vid inläsning av Excel‑arbetsböcker med Aspose.Cells i Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Hämta dolda radindex efter uppdatering av Auto Filter i Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Hur man filtrerar tomma celler i Excel med Aspose.Cells för Java: En komplett guide](/cells/sv/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Hur man effektivt filtrerar data vid inläsning av Excel‑arbetsböcker med Aspose.Cells i Java](/cells/sv/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Hämta dolda radindex efter uppdatering av Auto Filter i Excel](/cells/sv/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

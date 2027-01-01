@@ -218,6 +218,6 @@ Voel je vrij om te experimenteren met verschillende bereik‑adressen, meerdere 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeeldingen tussen werkbladen kopiëren in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Pagina‑instellingen kopiëren tussen werkbladen in Excel met Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel‑werkbladen kopiëren tussen werkboeken](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Afbeeldingen tussen werkbladen kopiëren in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Pagina‑instellingen kopiëren tussen werkbladen in Excel met Aspose.Cells Java](/cells/nl/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel‑werkbladen kopiëren tussen werkboeken](/cells/nl/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

@@ -140,6 +140,6 @@ Eğer nihai hedefiniz düz metin bir dosya ise, `DataTable`'ı kolayca CSV'ye se
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose.Cells for .NET kullanarak Excel'ten DataTable'a HTML String'leri Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Excel'ten DataTable'a HTML String'leri Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Excel PDF Özel Özelliklerini Dışa Aktarma – Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Özel Yükleme Filtreleri ile Excel Dışa Aktarma](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

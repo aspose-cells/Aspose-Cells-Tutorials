@@ -249,6 +249,6 @@ Heb je vragen of wil je je eigen aanpassingen delen? Laat een reactie achter—h
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Hoe meerdere kolommen te kopiëren in Excel met Aspose.Cells Java: Een complete gids](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/nl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Hoe meerdere kolommen te kopiëren in Excel met Aspose.Cells Java: Een complete gids](/cells/nl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Kopieer bereikgegevens](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

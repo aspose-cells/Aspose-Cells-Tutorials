@@ -254,6 +254,6 @@ Filter successfully removed.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 C# 清除 Excel 中的过滤 UI – 删除 AutoFilter 按钮](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [从 Excel 中删除 AutoFilter – 完整 C# 指南](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [使用 C# 向 Excel 添加表格 – 清除 AutoFilter 并保存文件](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [使用 C# 清除 Excel 中的过滤 UI – 删除 AutoFilter 按钮](/cells/zh/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [从 Excel 中删除 AutoFilter – 完整 C# 指南](/cells/zh/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [使用 C# 向 Excel 添加表格 – 清除 AutoFilter 并保存文件](/cells/zh/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

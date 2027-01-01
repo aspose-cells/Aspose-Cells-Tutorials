@@ -223,6 +223,6 @@ Nous venons de **create excel workbook** à partir de zéro, **apply custom numb
 
 ## Tutoriels associés
 
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells for .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel avec Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Créer et enregistrer un classeur Excel en PDF avec Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

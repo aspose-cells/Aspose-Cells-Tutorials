@@ -251,6 +251,6 @@ Van kérdésed nagyobb munkafüzetek kezelése vagy a Spring Boot integrálása 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [Hogyan frissítsük az Excel Pivot Tábla forrását az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Excel Pivot Tábla Stílusának és Mentésének automatizálása az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Excel Pivot Tábla Manipuláció az Aspose.Cells Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hogyan frissítsük az Excel Pivot Tábla forrását az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Excel Pivot Tábla Stílusának és Mentésének automatizálása az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Excel Pivot Tábla Manipuláció az Aspose.Cells Java‑val: Átfogó útmutató](/cells/hu/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

@@ -308,6 +308,6 @@ Ja. Verwenden Sie einen **grouping**‑Smart‑Marker wie `&=Orders[Customer].Or
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Wie man Kontrollkästchen in Excel mit Aspose.Cells für .NET erstellt | Data Validation Tutorial](/cells/de/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Excel‑Daten befüllen](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Wie man Excel mit Aspose.Cells Java nach HTML erstellt und exportiert | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man Excel mit Aspose.Cells Java nach HTML erstellt und exportiert | Workbook Operations Guide](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)

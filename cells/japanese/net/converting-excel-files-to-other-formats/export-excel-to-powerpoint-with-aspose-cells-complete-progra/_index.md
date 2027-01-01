@@ -217,6 +217,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel データエクスポートの自動化&#58; ステップバイステップガイド](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel チャートの PDF へのエクスポート&#58; ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells .NET を使用した Excel セルの画像へのエクスポート&#58; ステップバイステップガイド](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel データエクスポートの自動化&#58; ステップバイステップガイド](/cells/ja/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel チャートの PDF へのエクスポート&#58; ステップバイステップガイド](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した Excel セルの画像へのエクスポート&#58; ステップバイステップガイド](/cells/ja/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

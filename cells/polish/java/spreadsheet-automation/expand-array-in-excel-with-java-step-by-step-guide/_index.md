@@ -273,6 +273,6 @@ Masz pytania lub chcesz podzielić się ciekawym przypadkiem użycia? Napisz
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wstawiać wiersze do skoroszytów Excel przy użyciu Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Jak wstawiać kolumnę w Excel przy użyciu Aspose.Cells for Java – Kompletny przewodnik](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Jak wybierać zakresy komórek w Excel przy użyciu Aspose.Cells for Java (przewodnik 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Jak wstawiać wiersze do skoroszytów Excel przy użyciu Aspose.Cells for Java](/cells/pl/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Jak wstawiać kolumnę w Excel przy użyciu Aspose.Cells for Java – Kompletny przewodnik](/cells/pl/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Jak wybierać zakresy komórek w Excel przy użyciu Aspose.Cells for Java (przewodnik 2023)](/cells/pl/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

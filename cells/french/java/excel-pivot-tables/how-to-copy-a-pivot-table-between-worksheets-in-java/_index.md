@@ -234,6 +234,6 @@ N’hésitez pas à expérimenter avec différentes adresses de plage, structure
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment copier une plage en Java – Copier un tableau croisé dynamique avec Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Comment copier un tableau croisé dynamique en Java – Guide complet Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Copier un tableau croisé dynamique Excel – Guide étape par étape avec Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Comment copier une plage en Java – Copier un tableau croisé dynamique avec Aspose.Cells](/cells/fr/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Comment copier un tableau croisé dynamique en Java – Guide complet Aspose.Cells](/cells/fr/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Copier un tableau croisé dynamique Excel – Guide étape par étape avec Java](/cells/fr/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

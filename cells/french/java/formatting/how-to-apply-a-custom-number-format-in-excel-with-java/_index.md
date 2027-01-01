@@ -267,6 +267,6 @@ Ensuite, essayez :
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Définir le format de nombre Excel en Java – Guide complet](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Appliquer le format de nombre Excel en Java – Guide complet Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Comment créer un classeur Excel avec un format de devise et une police en gras en Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Définir le format de nombre Excel en Java – Guide complet](/cells/fr/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Appliquer le format de nombre Excel en Java – Guide complet Aspose.Cells](/cells/fr/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Comment créer un classeur Excel avec un format de devise et une police en gras en Java](/cells/fr/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

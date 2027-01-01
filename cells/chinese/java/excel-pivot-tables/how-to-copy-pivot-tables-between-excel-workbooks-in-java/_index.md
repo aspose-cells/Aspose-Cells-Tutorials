@@ -248,6 +248,6 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.Cells for Java 在 Excel 中创建透视表：综合指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 在 Excel 中复制多列：完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 在 Excel 中跨工作表复制图像：综合指南](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中创建透视表：综合指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 在 Excel 中复制多列：完整指南](/cells/zh/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中跨工作表复制图像：综合指南](/cells/zh/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

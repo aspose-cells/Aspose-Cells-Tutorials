@@ -292,6 +292,6 @@ class MarkdownToExcel
 
 ## Relaterade handledningar
 
-- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Konvertera Excel till Markdown med Aspose.Cells .NET: En omfattande guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Hur man importerar arrayer till Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Konvertera Excel till Markdown med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Hur man importerar arrayer till Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/import-export/import-arrays-excel-aspose-cells-net/)

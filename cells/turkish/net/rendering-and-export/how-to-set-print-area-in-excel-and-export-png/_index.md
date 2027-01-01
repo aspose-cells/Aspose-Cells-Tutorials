@@ -189,6 +189,6 @@ Farklı aralıklar, DPI ayarları veya görüntü formatlarıyla denemeler yapma
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Excel'de Yazdırma Alanını Ayarlayın ve PowerPoint'e Dışa Aktarın – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Aspose.Cells Java ile Excel Yazdırma Alanını HTML'e Dışa Aktarın](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excel'de Yazdırma Alanını Ayarlayın ve PowerPoint'e Dışa Aktarın – Adım Adım Kılavuz](/cells/tr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Aspose.Cells Java ile Excel Yazdırma Alanını HTML'e Dışa Aktarın](/cells/tr/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)

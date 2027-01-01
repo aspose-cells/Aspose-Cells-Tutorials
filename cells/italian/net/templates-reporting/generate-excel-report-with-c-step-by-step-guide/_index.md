@@ -321,6 +321,6 @@ Sì. Usa uno Smart Marker di **raggruppamento** come `&=Orders[Customer].OrderId
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial convalida dati](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Come creare caselle di controllo in Excel usando Aspose.Cells per .NET | Tutorial convalida dati](/cells/it/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Popola Dati Excel](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida operazioni cartella di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida operazioni cartella di lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)

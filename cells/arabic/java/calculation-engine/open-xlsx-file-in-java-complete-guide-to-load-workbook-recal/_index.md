@@ -230,6 +230,6 @@ public class ExcelFormulaRecalc {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان معالجة ملفات Excel باستخدام Aspose.Cells للـ Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [إتقان عمليات ملفات Excel في Java باستخدام Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [إتقان إدارة ملفات Excel XLSB في Java مع Aspose.Cells: تحميل وتعديل اتصالات قاعدة البيانات](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [إتقان معالجة ملفات Excel باستخدام Aspose.Cells للـ Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [إتقان عمليات ملفات Excel في Java باستخدام Aspose.Cells](/cells/ar/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [إتقان إدارة ملفات Excel XLSB في Java مع Aspose.Cells: تحميل وتعديل اتصالات قاعدة البيانات](/cells/ar/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

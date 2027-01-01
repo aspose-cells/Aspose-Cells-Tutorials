@@ -220,6 +220,6 @@ If you ran into any hiccups—perhaps an “invalid sheet name” error or a dup
 
 ## Related Tutorials
 
-- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

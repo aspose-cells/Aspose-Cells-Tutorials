@@ -184,6 +184,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować pliki Excel do DOCX przy użyciu Aspose.Cells dla .NET w C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells: przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Jak wyeksportować wykres do docx z Excela przy użyciu Aspose.Cells dla Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Jak konwertować pliki Excel do DOCX przy użyciu Aspose.Cells dla .NET w C#](/cells/pl/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells: przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak wyeksportować wykres do docx z Excela przy użyciu Aspose.Cells dla Java](/cells/pl/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

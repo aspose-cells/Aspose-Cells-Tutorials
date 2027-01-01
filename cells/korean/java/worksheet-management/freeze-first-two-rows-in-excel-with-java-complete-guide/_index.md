@@ -212,6 +212,6 @@ public class HtmlFreezeTopRows {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java를 사용한 Excel에서 창 고정 방법 – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Aspose.Cells Java를 사용해 Excel을 HTML로 생성 및 내보내기 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java를 사용해 Excel을 HTML로 변환: 단계별 가이드](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Java를 사용한 Excel에서 창 고정 방법 – Aspose.Cells](/cells/ko/java/advanced-features/)
+- [Aspose.Cells Java를 사용해 Excel을 HTML로 생성 및 내보내기 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java를 사용해 Excel을 HTML로 변환: 단계별 가이드](/cells/ko/java/workbook-operations/excel-to-html-aspose-cells-java/)

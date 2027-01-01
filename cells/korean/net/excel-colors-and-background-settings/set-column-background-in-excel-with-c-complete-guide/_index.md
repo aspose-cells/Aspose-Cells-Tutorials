@@ -267,6 +267,6 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 
 ## Related Tutorials
 
-- [Aspose.Cells .NET을 사용하여 Excel 열 너비를 픽셀 단위로 설정하는 방법 | 개발자를 위한 가이드](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 열 너비를 설정하는 방법 - 완전 가이드](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel 열 너비를 픽셀 단위로 설정하기 | 단계별 가이드](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel 열 너비를 픽셀 단위로 설정하는 방법 | 개발자를 위한 가이드](/cells/ko/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 열 너비를 설정하는 방법 - 완전 가이드](/cells/ko/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 열 너비를 픽셀 단위로 설정하기 | 단계별 가이드](/cells/ko/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

@@ -228,6 +228,6 @@ Otwórz wygenerowany plik w Excelu – komórki `I19:K20` będą miały różowe
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik krok po kroku](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik z Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik](/cells/pl/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik krok po kroku](/cells/pl/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Utwórz skoroszyt Excel w Pythonie – Kompletny przewodnik z Lambda](/cells/pl/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

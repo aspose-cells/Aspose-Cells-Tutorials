@@ -239,6 +239,6 @@ Hepsi bu! Artık **otomatik filtreyi kapatma**, **excel otomatik filtreyi kaldı
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir, böylece API özelliklerini daha iyi öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/tr/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/tr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/tr/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

@@ -243,6 +243,6 @@ Har du en knepig locale eller ett oväntat parsningsfel? Lämna en kommentar ned
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mästra datavisualisering i Excel: nummer- och anpassad datumformatering med Aspose.Cells för Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Mästra 1904-datumsystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Mästra datavisualisering i Excel: nummer- och anpassad datumformatering med Aspose.Cells för Java](/cells/sv/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/sv/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Mästra 1904-datumsystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/sv/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

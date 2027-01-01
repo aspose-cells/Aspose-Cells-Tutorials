@@ -201,6 +201,6 @@ Kolejne kroki? Spróbuj dodać wykresy odwołujące się do dynamicznych tabel l
 
 ## Powiązane samouczki
 
-- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Utwórz dynamiczne wykresy liniowe w Excelu przy użyciu Aspose.Cells for .NET: przewodnik krok po kroku](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells for .NET | Samouczek walidacji danych](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells for .NET](/cells/pl/net/pivot-tables/create-pivot-table/)
+- [Utwórz dynamiczne wykresy liniowe w Excelu przy użyciu Aspose.Cells for .NET: przewodnik krok po kroku](/cells/pl/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells for .NET | Samouczek walidacji danych](/cells/pl/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

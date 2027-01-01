@@ -213,6 +213,6 @@ public class CopyRangeDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لجافا: دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [نسخ إعدادات تخطيط الصفحة بين أوراق العمل في Excel باستخدام Aspose.Cells جافا](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [نسخ أوراق العمل في Excel بين دفاتر العمل](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لجافا: دليل شامل](/cells/ar/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [نسخ إعدادات تخطيط الصفحة بين أوراق العمل في Excel باستخدام Aspose.Cells جافا](/cells/ar/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [نسخ أوراق العمل في Excel بين دفاتر العمل](/cells/ar/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

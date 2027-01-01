@@ -203,6 +203,6 @@ namespace ExcelToPowerPointDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีบันทึก Excel เป็น PowerPoint ด้วย C# และ Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [วิธีบันทึก PPTX จาก Excel – คู่มือเต็มสำหรับการส่งออกแผ่นงาน Excel ไปเป็น PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [แปลง Excel เป็น PowerPoint – คู่มือเต็มขั้นตอน](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [วิธีบันทึก Excel เป็น PowerPoint ด้วย C# และ Aspose.Cells](/cells/th/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [วิธีบันทึก PPTX จาก Excel – คู่มือเต็มสำหรับการส่งออกแผ่นงาน Excel ไปเป็น PowerPoint](/cells/th/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [แปลง Excel เป็น PowerPoint – คู่มือเต็มขั้นตอน](/cells/th/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

@@ -163,6 +163,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Werkboek maken – Hoe een werkblad met een draaitabel te kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Nieuw Excel-werkboek maken – Kopiëren & dupliceren van draaitabel](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Hoe bereik met draaitabellen te kopiëren in C# – Complete gids](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Nieuw Werkboek maken – Hoe een werkblad met een draaitabel te kopiëren](/cells/nl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Nieuw Excel-werkboek maken – Kopiëren & dupliceren van draaitabel](/cells/nl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Hoe bereik met draaitabellen te kopiëren in C# – Complete gids](/cells/nl/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

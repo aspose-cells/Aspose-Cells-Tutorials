@@ -225,6 +225,6 @@ public class ExpandFunctionDemo {
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Освоение Aspose.Cells Java: Как прервать вычисление формул в Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Как установить версию документа Excel с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Освоение Aspose.Cells Java: Как прервать вычисление формул в Excel](/cells/ru/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells Java: пошаговое руководство](/cells/ru/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Как установить версию документа Excel с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/set-excel-version-aspose-cells-java/)

@@ -202,6 +202,6 @@ Ahora sabes cómo **exportar datos a Excel** usando Aspose.Cells Smart Marker, c
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo exportar datos de Excel a HTML5 usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Exportar datos XML de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Cómo recuperar datos de celdas de Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Cómo exportar datos de Excel a HTML5 usando Aspose.Cells Java](/cells/es/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Exportar datos XML de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Cómo recuperar datos de celdas de Excel usando Aspose.Cells Java: Guía completa](/cells/es/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

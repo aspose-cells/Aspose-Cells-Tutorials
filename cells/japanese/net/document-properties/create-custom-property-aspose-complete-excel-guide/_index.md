@@ -231,6 +231,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel ワークブック カスタム プロパティ管理](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Aspose.Cells を使用してカスタム区切り文字で Excel をテキストファイルとして保存](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した Excel ワークブック カスタム プロパティ管理](/cells/ja/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Aspose.Cells を使用してカスタム区切り文字で Excel をテキストファイルとして保存](/cells/ja/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Aspose Cells .NET の Excel ワークブック プロパティ管理](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

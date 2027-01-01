@@ -250,6 +250,6 @@ Parsed Gregorian date: 2021-05-10
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ανάλυση Ημερομηνιών Ιαπωνικής Εποχής σε Excel – Πλήρης Οδηγός για Προγραμματιστές C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Πώς να Αναλύσετε Ιαπωνικές Ημερομηνίες σε C# – Πλήρης Οδηγός](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [Πώς να Εφαρμόσετε Επικύρωση Ημερομηνίας σε .NET Χρησιμοποιώντας το Aspose.Cells: Ένας Εκτενής Οδηγός](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Ανάλυση Ημερομηνιών Ιαπωνικής Εποχής σε Excel – Πλήρης Οδηγός για Προγραμματιστές C#](/cells/el/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Πώς να Αναλύσετε Ιαπωνικές Ημερομηνίες σε C# – Πλήρης Οδηγός](/cells/el/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [Πώς να Εφαρμόσετε Επικύρωση Ημερομηνίας σε .NET Χρησιμοποιώντας το Aspose.Cells: Ένας Εκτενής Οδηγός](/cells/el/net/data-validation/implement-date-validation-net-aspose-cells/)

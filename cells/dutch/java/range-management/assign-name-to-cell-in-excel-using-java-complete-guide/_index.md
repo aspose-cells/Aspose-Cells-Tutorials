@@ -210,6 +210,6 @@ In deze gids hebben we
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel-celnamen om te zetten naar indices met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Beheers werkboekcelmanipulatie met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Excel-werkboek en celiteratie met Aspose.Cells Java: Een ontwikkelaarsgids](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Hoe Excel-celnamen om te zetten naar indices met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/nl/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Beheers werkboekcelmanipulatie met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/nl/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Excel-werkboek en celiteratie met Aspose.Cells Java: Een ontwikkelaarsgids](/cells/nl/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

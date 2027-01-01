@@ -312,6 +312,6 @@ Sample Numbers
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Converteer Excel naar CSV met Aspose.Cells .NET: Een volledige gids](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Sla werkmap op als CSV in C# – Export Excel naar CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Converteer Excel naar CSV met Aspose.Cells .NET: Een volledige gids](/cells/nl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Sla werkmap op als CSV in C# – Export Excel naar CSV](/cells/nl/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

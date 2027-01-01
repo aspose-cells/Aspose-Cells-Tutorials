@@ -261,6 +261,6 @@ Je weet nu **hoe een bereik te kopiëren** in Java met Aspose.Cells, inclusief h
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑draaitabelbron bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Draaitabel‑laden optimaliseren in Java met Aspose.Cells – Een uitgebreide gids](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Hoe draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Hoe Excel‑draaitabelbron bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Draaitabel‑laden optimaliseren in Java met Aspose.Cells – Een uitgebreide gids](/cells/nl/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Hoe draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/nl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

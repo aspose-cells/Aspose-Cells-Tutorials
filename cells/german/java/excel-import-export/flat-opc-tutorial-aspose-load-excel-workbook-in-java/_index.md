@@ -182,6 +182,6 @@ Wir haben ein **flat opc tutorial aspose** durchgearbeitet, das zeigt, wie man *
 
 ## Nächste Schritte & verwandte Themen
 
-- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Wie man Excel mit Aspose.Cells Java nach HTML erstellt und exportiert | Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Wie man Excel mit Aspose.Cells Java nach HTML erstellt und exportiert | Workbook‑Operations‑Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)

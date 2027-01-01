@@ -259,9 +259,9 @@ A: Ano, platná licence Aspose.Cells odstraňuje omezení evaluace a umožňuje 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Ovládněte datumový systém 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Efektivně převést Excel do PDF s vlastním formátem data pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Ovládněte datumový systém 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/cs/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Efektivně převést Excel do PDF s vlastním formátem data pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/cs/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

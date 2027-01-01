@@ -343,6 +343,6 @@ class ConditionalFormatting:
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Otomasi Excel dengan Aspose.Cells .NET: Membuat Workbook & Menetapkan Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Otomasi Excel: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Otomasi Excel dengan Aspose.Cells .NET: Membuat Workbook & Menetapkan Tautan Eksternal](/cells/id/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/id/net/formatting/excel-formatting-aspose-cells-net/)
+- [Otomasi Excel: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

@@ -245,6 +245,6 @@ Next steps you might explore:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للـ Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/ar/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للـ Java](/cells/ar/java/advanced-excel-charts/trendline-analysis/)
+- [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

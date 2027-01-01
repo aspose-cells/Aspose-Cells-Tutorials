@@ -241,6 +241,6 @@ Cùng một cách tiếp cận...
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to generate dynamic sheet names in Excel with Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [How to create Excel from template and generate repeated sheets](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [How to generate dynamic sheet names in Excel with Java](/cells/vi/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [How to create Excel from template and generate repeated sheets](/cells/vi/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/vi/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

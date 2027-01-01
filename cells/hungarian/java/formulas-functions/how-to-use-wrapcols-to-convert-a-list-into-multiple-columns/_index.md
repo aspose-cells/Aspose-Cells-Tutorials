@@ -218,6 +218,6 @@ Kísérletezzen ezekkel a variációkkal, hogy egyszerűsítse az Excel‑automa
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan használjuk a WRAPCOLS‑t Java‑ban – Teljes útmutató az Excel tömbképletekhez](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Hogyan használjuk a WRAPCOLS‑t Java‑ban – Teljes Excel WRAPCOLS példa](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Hogyan használjuk a Reduce‑t Excelben Java‑val – Lambda képlet útmutató](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Hogyan használjuk a WRAPCOLS‑t Java‑ban – Teljes útmutató az Excel tömbképletekhez](/cells/hu/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Hogyan használjuk a WRAPCOLS‑t Java‑ban – Teljes Excel WRAPCOLS példa](/cells/hu/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Hogyan használjuk a Reduce‑t Excelben Java‑val – Lambda képlet útmutató](/cells/hu/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

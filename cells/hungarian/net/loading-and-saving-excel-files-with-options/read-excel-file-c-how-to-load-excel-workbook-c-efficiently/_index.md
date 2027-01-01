@@ -277,6 +277,6 @@ Van kérdésed, vagy szeretnéd megosztani, hogyan testre szabtad a munkafolyama
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy a saját projektjeidben is elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket.
 
-- [Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hatékony Excel fájlkezelés: fájlok betöltése diagramok nélkül az Aspose.Cells .NET használatával](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET segítségével](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hatékony Excel fájlkezelés: fájlok betöltése diagramok nélkül az Aspose.Cells .NET használatával](/cells/hu/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET segítségével](/cells/hu/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

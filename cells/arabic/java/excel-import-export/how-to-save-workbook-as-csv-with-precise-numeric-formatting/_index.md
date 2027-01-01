@@ -209,6 +209,6 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ المصنف كملف CSV – دليل Java كامل لتصدير Excel إلى CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [حفظ المصنف كملف CSV باستخدام Aspose.Cells for Java – دليل خطوة بخطوة](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [حفظ المصنف كملف CSV – دليل Java كامل لتصدير Excel إلى CSV](/cells/ar/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [حفظ المصنف كملف CSV باستخدام Aspose.Cells for Java – دليل خطوة بخطوة](/cells/ar/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

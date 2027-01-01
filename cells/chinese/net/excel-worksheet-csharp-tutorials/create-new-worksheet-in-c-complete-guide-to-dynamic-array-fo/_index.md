@@ -257,6 +257,6 @@ namespace WorksheetDemo
 
 ## 相关教程
 
-- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [如何使用 Aspose.Cells for .NET 创建并样式化 Excel 表格 | 步骤指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 创建并样式化 Excel 表格 | 步骤指南](/cells/zh/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

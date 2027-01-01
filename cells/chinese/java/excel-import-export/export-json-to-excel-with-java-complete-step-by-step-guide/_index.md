@@ -220,6 +220,6 @@ Aspose.Cells 将自动为每个对象创建行，并填充与属性名称匹配�
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [高效使用 Aspose.Cells for Java 将 JSON 导入 Excel：完整指南](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [高效使用 Aspose.Cells for Java 将 JSON 导入 Excel：完整指南](/cells/zh/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/zh/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)

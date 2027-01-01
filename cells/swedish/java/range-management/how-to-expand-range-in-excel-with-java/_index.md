@@ -173,5 +173,5 @@ Känn dig fri att experimentera med olika källområden, kolumnantal eller till 
 
 De följande tutorialerna behandlar närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder expand-funktionen i Java Excel‑behandling](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Hur man använder Expand i Java – Komplett Excel‑guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Hur man använder expand-funktionen i Java Excel‑behandling](/cells/sv/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Hur man använder Expand i Java – Komplett Excel‑guide](/cells/sv/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

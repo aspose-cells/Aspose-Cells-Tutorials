@@ -274,6 +274,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java Kullanarak Excel'de Metni Sayıya Dönüştürme](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel'i HTML'ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells for Java Kullanarak Özel Excel Özelliklerini PDF'ye Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'de Metni Sayıya Dönüştürme](/cells/tr/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel'i HTML'ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for Java Kullanarak Özel Excel Özelliklerini PDF'ye Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

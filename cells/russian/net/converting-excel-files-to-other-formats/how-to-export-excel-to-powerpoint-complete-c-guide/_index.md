@@ -266,6 +266,6 @@ presentation.SlideSize.Size = SlideSizeType.Widescreen;
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET&#58; Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Как экспортировать графики Excel в PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Как экспортировать Excel в HTML с сеткой ячеек с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET&#58; Полное руководство](/cells/ru/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Как экспортировать графики Excel в PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Как экспортировать Excel в HTML с сеткой ячеек с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

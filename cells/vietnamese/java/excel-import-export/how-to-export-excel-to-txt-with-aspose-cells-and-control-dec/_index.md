@@ -177,6 +177,6 @@ Hãy thoải mái thử nghiệm với các số chữ số và dấu phân các
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Lưu Excel dưới dạng Text – Hướng dẫn C# đầy đủ để xuất Excel sang TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Xuất Workbook Excel dưới dạng Image bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Lưu Excel dưới dạng Text – Hướng dẫn C# đầy đủ để xuất Excel sang TXT](/cells/vi/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Xuất Workbook Excel dưới dạng Image bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

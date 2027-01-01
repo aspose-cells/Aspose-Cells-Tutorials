@@ -217,6 +217,6 @@ Eksperymentuj z tymi wariantami, aby usprawnić zadania automatyzacji Excela. Je
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Jak używać WRAPCOLS w Javie – Kompletny przykład Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Jak używać Reduce w Excelu z Javą – Przewodnik po formułach Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych Excel](/cells/pl/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Jak używać WRAPCOLS w Javie – Kompletny przykład Excel WRAPCOLS](/cells/pl/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Jak używać Reduce w Excelu z Javą – Przewodnik po formułach Lambda](/cells/pl/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

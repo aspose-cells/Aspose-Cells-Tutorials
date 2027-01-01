@@ -218,6 +218,6 @@ Bước tiếp theo? Hãy thử thêm biểu đồ tham chiếu các bảng đ�
 
 ## Hướng Dẫn Liên Quan
 
-- [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Tạo Biểu Đồ Đường Động trong Excel bằng Aspose.Cells cho .NET&#58; Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Cách Tạo Checkbox trong Excel sử dụng Aspose.Cells cho .NET | Hướng Dẫn Xác Thực Dữ Liệu](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/pivot-tables/create-pivot-table/)
+- [Tạo Biểu Đồ Đường Động trong Excel bằng Aspose.Cells cho .NET&#58; Hướng Dẫn Từng Bước](/cells/vi/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Cách Tạo Checkbox trong Excel sử dụng Aspose.Cells cho .NET | Hướng Dẫn Xác Thực Dữ Liệu](/cells/vi/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

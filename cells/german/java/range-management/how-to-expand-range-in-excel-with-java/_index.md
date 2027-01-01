@@ -173,5 +173,5 @@ Fühlen Sie sich frei, mit verschiedenen Quellbereichen, Spaltenzahlen oder soga
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Expand‑Funktion in der Java‑Excel‑Verarbeitung verwendet](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Wie man Expand in Java verwendet – Vollständiger Excel‑Leitfaden](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Wie man die Expand‑Funktion in der Java‑Excel‑Verarbeitung verwendet](/cells/de/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Wie man Expand in Java verwendet – Vollständiger Excel‑Leitfaden](/cells/de/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

@@ -278,6 +278,6 @@ Sinta‑se à vontade para experimentar diferentes strings de formato, contagens
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar Pasta de Trabalho Excel C# – Aplicar Formato de Moeda e Importar DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Criar Pasta de Trabalho Excel C# – Guia Passo a Passo com Formatação Condicional](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Criar Pasta de Trabalho Excel C# – Adicionar Comentário e Salvar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Criar Pasta de Trabalho Excel C# – Aplicar Formato de Moeda e Importar DataTable](/cells/pt/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Criar Pasta de Trabalho Excel C# – Guia Passo a Passo com Formatação Condicional](/cells/pt/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Criar Pasta de Trabalho Excel C# – Adicionar Comentário e Salvar como XLSX](/cells/pt/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

@@ -212,6 +212,6 @@ for (Worksheet ws : workbook.getWorksheets()) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية أتمتة العلامات الذكية في Excel باستخدام Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [كيفية أتمتة العلامات الذكية في Excel باستخدام Aspose.Cells for Java](/cells/ar/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/ar/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

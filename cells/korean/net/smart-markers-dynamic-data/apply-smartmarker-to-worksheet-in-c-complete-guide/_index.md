@@ -229,6 +229,6 @@ smartMarkerOptions.PostProcess = (processor, sheet) =>
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 프로젝트에 적용할 수 있는 다양한 API 기능과 구현 방법을 단계별 예제와 함께 제공합니다.
 
-- [Excel 자동화 in .NET: Aspose.Cells를 사용한 FileStream 생성 및 워크시트 보호](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Aspose.Cells .NET를 사용하여 Excel 워크시트 창 나누기 – 데이터 분석 향상](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET를 사용한 Excel 워크시트 썸네일 생성 | 단계별 가이드](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel 자동화 in .NET: Aspose.Cells를 사용한 FileStream 생성 및 워크시트 보호](/cells/ko/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Aspose.Cells .NET를 사용하여 Excel 워크시트 창 나누기 – 데이터 분석 향상](/cells/ko/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용한 Excel 워크시트 썸네일 생성 | 단계별 가이드](/cells/ko/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

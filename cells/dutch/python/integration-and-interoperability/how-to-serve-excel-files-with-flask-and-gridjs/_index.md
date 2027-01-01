@@ -266,5 +266,5 @@ Veel programmeerplezier, en geniet van het omzetten van statische Excel‑bestan
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden te laden en te wijzigen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe Excel‑bestanden te laden en te wijzigen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Hoe Excel te maken en te exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)

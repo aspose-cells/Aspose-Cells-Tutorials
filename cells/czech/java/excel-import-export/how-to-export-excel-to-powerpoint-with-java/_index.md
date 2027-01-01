@@ -184,6 +184,6 @@ Od tady můžete zkoumat související témata, jako je **manipulace s grafy v A
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit a konfigurovat textová pole v Excelu pomocí Aspose.Cells Java pro vylepšenou prezentaci dat](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Jak exportovat grafy Excelu jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak vytvořit a konfigurovat textová pole v Excelu pomocí Aspose.Cells Java pro vylepšenou prezentaci dat](/cells/cs/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Jak exportovat grafy Excelu jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/cs/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

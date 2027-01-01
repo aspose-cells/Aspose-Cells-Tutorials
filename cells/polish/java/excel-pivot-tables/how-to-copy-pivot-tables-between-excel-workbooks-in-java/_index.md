@@ -253,6 +253,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z większymi zakresami, wiel
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak kopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Kopiowanie obrazów między arkuszami w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak kopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Kopiowanie obrazów między arkuszami w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

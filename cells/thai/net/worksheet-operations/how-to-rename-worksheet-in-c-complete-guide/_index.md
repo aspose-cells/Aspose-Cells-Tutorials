@@ -220,6 +220,6 @@ namespace WorksheetDemo
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีแยกแผ่นงานใน Excel ด้วย Aspose.Cells .NET เพื่อการวิเคราะห์ข้อมูลที่ดีขึ้น](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [ตั้งค่าสีแท็บแผ่นงานใน Excel ด้วย Aspose.Cells .NET - คู่มือครบวงจร](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [วิธีตรวจสอบการป้องกันด้วยรหัสผ่านของแผ่นงานใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [วิธีแยกแผ่นงานใน Excel ด้วย Aspose.Cells .NET เพื่อการวิเคราะห์ข้อมูลที่ดีขึ้น](/cells/th/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [ตั้งค่าสีแท็บแผ่นงานใน Excel ด้วย Aspose.Cells .NET - คู่มือครบวงจร](/cells/th/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [วิธีตรวจสอบการป้องกันด้วยรหัสผ่านของแผ่นงานใน Excel ด้วย Aspose.Cells for .NET](/cells/th/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

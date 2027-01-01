@@ -230,6 +230,6 @@ Smart Marker сканирует шаблон в поиске заполните�
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как встраивать шрифты в SVG при конвертации файлов Excel в SVG и PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Сохранить книгу Excel в PDF с пользовательскими шрифтами с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Встраивание шрифтов в HTML – экспорт книги Excel в HTML с Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Как встраивать шрифты в SVG при конвертации файлов Excel в SVG и PowerPoint](/cells/ru/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Сохранить книгу Excel в PDF с пользовательскими шрифтами с помощью Aspose.Cells for .NET](/cells/ru/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Встраивание шрифтов в HTML – экспорт книги Excel в HTML с Aspose.Cells](/cells/ru/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

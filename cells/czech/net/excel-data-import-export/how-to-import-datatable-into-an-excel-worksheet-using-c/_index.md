@@ -232,6 +232,6 @@ Jste připraveni automatizovat svůj reportingový workflow? Zkuste nahradit uk�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET&#58; průvodce krok za krokem](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-- [Jak importovat XML data do Excelu s Aspose.Cells pro .NET&#58; průvodce krok za krokem](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [Jak importovat HTML‑formátované DataTables do Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
+- [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET&#58; průvodce krok za krokem](/cells/cs/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Jak importovat XML data do Excelu s Aspose.Cells pro .NET&#58; průvodce krok za krokem](/cells/cs/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Jak importovat HTML‑formátované DataTables do Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/import-export/aspose-cells-net-data-table-import-html-formatting/)

@@ -210,6 +210,6 @@ namespace CsvExportDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [将工作簿保存为文本 CSV 格式](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV 的完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 为 CSV](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [将工作簿保存为文本 CSV 格式](/cells/zh/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV 的完整指南](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 为 CSV](/cells/zh/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

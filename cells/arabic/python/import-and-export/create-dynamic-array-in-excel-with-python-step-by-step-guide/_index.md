@@ -206,6 +206,6 @@ Matrix values:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [معالجة البيانات باستخدام دالة المصفوفة في Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-- [إنشاء مخططات خطية ديناميكية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
+- [معالجة البيانات باستخدام دالة المصفوفة في Excel](/cells/ar/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [إنشاء مخططات خطية ديناميكية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/ar/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)

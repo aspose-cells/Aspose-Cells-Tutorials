@@ -267,6 +267,6 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose Cells Delete Rows – Προστασία της Γραμμής Κεφαλίδας στο Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Πώς να Εισάγετε και να Διαγράψετε Γραμμές στο Excel με Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Πώς να Διαγράψετε Κενές Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Προστασία της Γραμμής Κεφαλίδας στο Excel](/cells/el/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Πώς να Εισάγετε και να Διαγράψετε Γραμμές στο Excel με Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/el/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Πώς να Διαγράψετε Κενές Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/el/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

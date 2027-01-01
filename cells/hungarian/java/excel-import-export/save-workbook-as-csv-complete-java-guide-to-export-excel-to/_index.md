@@ -266,6 +266,6 @@ Próbáld ki ezeket, és hamarosan a csapatod legmegbízhatóbb személyévé v�
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy a saját projektjeidben is könnyedén alkalmazhasd az API további funkcióit és alternatív megvalósítási megközelítéseket.
 
-- [Hogyan töltsünk be és mentsünk Excel‑t CSV‑be az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hogyan töltsünk be és mentsünk Excel‑t CSV‑be az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Munkafüzet mentése szöveges CSV formátumba](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

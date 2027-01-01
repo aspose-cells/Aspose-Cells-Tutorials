@@ -264,6 +264,6 @@ namespace ExcelDataMergingDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用したネストされたデータで Excel を埋め込む：包括的ガイド](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java：データ統合と分析のための Excel ワークブック接続のマスタリング](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Aspose.Cells Java でワークブック スコープの名前付き範囲を実装して Excel データ管理を強化する方法](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java を使用したネストされたデータで Excel を埋め込む：包括的ガイド](/cells/ja/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java：データ統合と分析のための Excel ワークブック接続のマスタリング](/cells/ja/java/import-export/aspose-cells-java-excel-connections/)
+- [Aspose.Cells Java でワークブック スコープの名前付き範囲を実装して Excel データ管理を強化する方法](/cells/ja/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

@@ -240,6 +240,6 @@ Voel je vrij om te experimenteren met verschillende gegevensbronnen (JSON, XML o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Excel‑werkmap C# – Stapsgewijze handleiding om datums te schrijven & op te slaan als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Maak nieuw workbook in C# – Voeg formule toe en sla Excel‑bestand op](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Maak Excel‑werkmap en sla deze op als bestand in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Maak Excel‑werkmap C# – Stapsgewijze handleiding om datums te schrijven & op te slaan als XLSX](/cells/nl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Maak nieuw workbook in C# – Voeg formule toe en sla Excel‑bestand op](/cells/nl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Maak Excel‑werkmap en sla deze op als bestand in C#](/cells/nl/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

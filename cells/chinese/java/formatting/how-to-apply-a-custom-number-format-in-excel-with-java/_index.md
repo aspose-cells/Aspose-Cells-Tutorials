@@ -262,6 +262,6 @@ Next, try:
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [在 Java 中设置 Excel 数字格式 – 完整指南](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [在 Java 中应用 Excel 数字格式 – 完整 Aspose.Cells 指南](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [如何在 Java 中创建带货币格式和粗体字体的 Excel 工作簿](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [在 Java 中设置 Excel 数字格式 – 完整指南](/cells/zh/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [在 Java 中应用 Excel 数字格式 – 完整 Aspose.Cells 指南](/cells/zh/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [如何在 Java 中创建带货币格式和粗体字体的 Excel 工作簿](/cells/zh/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

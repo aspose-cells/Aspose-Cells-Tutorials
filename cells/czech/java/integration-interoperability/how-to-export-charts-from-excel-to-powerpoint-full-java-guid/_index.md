@@ -254,6 +254,6 @@ Máte otázky ohledně okrajových případů,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit a exportovat grafy v Javě pomocí Aspose.Cells : Kompletní průvodce](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Jak exportovat Excel grafy jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Export Excel grafů do PDF pomocí Aspose.Cells pro Java : Průvodce vlastními velikostmi stránek](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Jak vytvořit a exportovat grafy v Javě pomocí Aspose.Cells : Kompletní průvodce](/cells/cs/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Jak exportovat Excel grafy jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/cs/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Export Excel grafů do PDF pomocí Aspose.Cells pro Java : Průvodce vlastními velikostmi stránek](/cells/cs/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

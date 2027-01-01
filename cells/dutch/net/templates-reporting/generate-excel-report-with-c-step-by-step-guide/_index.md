@@ -318,6 +318,6 @@ Ja. Gebruik een **grouping** Smart Marker zoals `&=Orders[Customer].OrderId`. De
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je selectievakjes maakt in Excel met Aspose.Cells voor .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Hoe je selectievakjes maakt in Excel met Aspose.Cells voor .NET | Data Validation Tutorial](/cells/nl/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Excel‑gegevens invullen](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Hoe je Excel maakt en exporteert naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe je Excel maakt en exporteert naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -179,6 +179,6 @@ Po usunięciu możesz chcieć wyeksportować pozostałe dane do `DataTable`. Uż
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak chronić wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak chronić wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/pl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

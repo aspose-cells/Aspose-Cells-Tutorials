@@ -216,6 +216,6 @@ A: POI ปัจจุบันยังไม่ประเมินสูต�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Excel Workbook อย่างมีประสิทธิภาพ](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอน](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [วิธีใช้สไตล์กับเซลล์ Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Excel Workbook อย่างมีประสิทธิภาพ](/cells/th/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอน](/cells/th/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [วิธีใช้สไตล์กับเซลล์ Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/th/java/formatting/apply-styles-excel-aspose-cells-java/)

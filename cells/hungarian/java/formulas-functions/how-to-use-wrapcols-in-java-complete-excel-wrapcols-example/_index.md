@@ -239,6 +239,6 @@ Ha elakadsz, hagyj egy megjegyzést alább, vagy böngészd át az Aspose kiterj
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra építenek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan válasszunk cellatartományokat Excelben Aspose.Cells for Java használatával (2023 útmutató)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Hogyan állítsunk be aktív cellát Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Hogyan szúrjunk be sorokat Excel munkafüzetekbe Aspose.Cells for Java használatával](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Hogyan válasszunk cellatartományokat Excelben Aspose.Cells for Java használatával (2023 útmutató)](/cells/hu/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Hogyan állítsunk be aktív cellát Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Hogyan szúrjunk be sorokat Excel munkafüzetekbe Aspose.Cells for Java használatával](/cells/hu/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

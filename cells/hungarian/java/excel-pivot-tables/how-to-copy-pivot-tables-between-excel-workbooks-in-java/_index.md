@@ -254,6 +254,6 @@ Boldog kódolást, és nyugodtan kísérletezzen nagyobb tartományokkal, több 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hogyan másoljunk több oszlopot Excelben az Aspose.Cells Java használatával: Teljes útmutató](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hogyan másoljunk több oszlopot Excelben az Aspose.Cells Java használatával: Teljes útmutató](/cells/hu/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

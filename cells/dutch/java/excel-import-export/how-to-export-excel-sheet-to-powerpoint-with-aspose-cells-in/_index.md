@@ -189,6 +189,6 @@ Voel je vrij om met de code te experimenteren, de bestandspaden aan te passen, e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel naar PowerPoint exporteren – Stapsgewijze gids](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hoe Excel naar PowerPoint exporteren – Stapsgewijze gids](/cells/nl/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Hoe Excel naar PDF converteren in Java met Aspose.Cells: Een stapsgewijze gids](/cells/nl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

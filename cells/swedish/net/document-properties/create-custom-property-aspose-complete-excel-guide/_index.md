@@ -187,6 +187,6 @@ Ge det ett försök i ditt nästa rapporteringsprojekt—ditt framtida jag komme
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Excel‑arbetsbok anpassad egenskapsadministration med Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel‑arbetsbok anpassad egenskapsadministration med Aspose.Cells .NET](/cells/sv/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/sv/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel‑arbetsbok egenskapsadministration Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

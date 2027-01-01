@@ -189,6 +189,6 @@ class DataFactory {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Освоение Aspose.Cells Java&#58; Реализация Smart Markers & формул для автоматизации Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Как автоматизировать Smart Markers в Excel с помощью Aspose.Cells для Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Создание динамических Excel‑отчётов с использованием Aspose.Cells Java и Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Освоение Aspose.Cells Java&#58; Реализация Smart Markers & формул для автоматизации Excel](/cells/ru/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Как автоматизировать Smart Markers в Excel с помощью Aspose.Cells для Java](/cells/ru/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Создание динамических Excel‑отчётов с использованием Aspose.Cells Java и Smart Markers](/cells/ru/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)

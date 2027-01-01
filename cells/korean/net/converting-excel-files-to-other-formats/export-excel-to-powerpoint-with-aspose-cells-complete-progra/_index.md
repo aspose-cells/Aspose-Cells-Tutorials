@@ -217,6 +217,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Cells for .NET을 사용한 Excel 데이터 자동 내보내기: 단계별 가이드](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용한 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용한 Excel 셀을 이미지로 내보내기: 단계별 가이드](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for .NET을 사용한 Excel 데이터 자동 내보내기: 단계별 가이드](/cells/ko/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용한 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/ko/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용한 Excel 셀을 이미지로 내보내기: 단계별 가이드](/cells/ko/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

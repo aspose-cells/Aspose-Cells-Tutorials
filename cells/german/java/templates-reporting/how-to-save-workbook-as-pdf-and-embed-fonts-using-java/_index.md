@@ -239,6 +239,6 @@ Passen Sie den Code gerne an Ihre eigenen Projekte an, ersetzen Sie die Beispiel
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Schriftarten in PDF einbettet – Arbeitsbuch als PDF speichern in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [wie man Schriftarten beim Konvertieren von Excel zu PDF mit Java einbettet](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Wie man PDF aus Excel exportiert – Vollständiger Leitfaden zum Speichern des Arbeitsbuchs als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Wie man Schriftarten in PDF einbettet – Arbeitsbuch als PDF speichern in C#](/cells/de/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [wie man Schriftarten beim Konvertieren von Excel zu PDF mit Java einbettet](/cells/de/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Wie man PDF aus Excel exportiert – Vollständiger Leitfaden zum Speichern des Arbeitsbuchs als PDF](/cells/de/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

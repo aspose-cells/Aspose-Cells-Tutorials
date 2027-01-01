@@ -191,6 +191,6 @@ Prova det, justera området, och se hur denna teknik förenklar dina Excel‑aut
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Kopiera blad inom en arbetsbok med Aspose.Cells för .NET – Steg‑för‑steg‑guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Kopiera data inom en arbetsbok med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/sv/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Kopiera blad inom en arbetsbok med Aspose.Cells för .NET – Steg‑för‑steg‑guide](/cells/sv/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Kopiera data inom en arbetsbok med Aspose.Cells](/cells/sv/net/worksheet-value-operations/copy-data-within-workbook/)

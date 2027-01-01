@@ -226,6 +226,6 @@ ws.AutoFitColumns(0, ws.Cells.MaxColumn);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء نطاقات مسماة محلية للدفتر في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [كيفية إنشاء واستخدام نطاقات الاتحاد في Excel مع Aspose.Cells .NET (دليل C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [إنشاء دفتر عمل Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [كيفية إنشاء نطاقات مسماة محلية للدفتر في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [كيفية إنشاء واستخدام نطاقات الاتحاد في Excel مع Aspose.Cells .NET (دليل C#)](/cells/ar/net/range-management/excel-union-range-aspose-cells-net/)
+- [إنشاء دفتر عمل Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/ar/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

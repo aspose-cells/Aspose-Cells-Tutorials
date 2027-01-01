@@ -202,6 +202,6 @@ Har du frågor om edge cases, licensiering eller prestandaoptimering? Lämna en 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Anpassa pivottabellens globalisering & PDF‑export i Java med Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [Hur du hanterar Excel‑pivottabellens kompatibilitet med Aspose.Cells för .NET | Data‑analysguide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Anpassa pivottabellens globalisering & PDF‑export i Java med Aspose.Cells](/cells/sv/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [Hur du hanterar Excel‑pivottabellens kompatibilitet med Aspose.Cells för .NET | Data‑analysguide](/cells/sv/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

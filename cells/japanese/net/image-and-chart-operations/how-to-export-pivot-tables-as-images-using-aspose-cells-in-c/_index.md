@@ -202,6 +202,6 @@ Running the program produces the PNG file shown above, completing the **save piv
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# でピボットを PNG にエクスポートする方法 – ステップバイステップガイド](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [C# でピボットテーブルを画像としてエクスポート – 完全ガイド](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [C# で Excel ピボットテーブルをリフレッシュ – PNG 画像としてエクスポート](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [C# でピボットを PNG にエクスポートする方法 – ステップバイステップガイド](/cells/ja/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [C# でピボットテーブルを画像としてエクスポート – 完全ガイド](/cells/ja/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [C# で Excel ピボットテーブルをリフレッシュ – PNG 画像としてエクスポート](/cells/ja/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

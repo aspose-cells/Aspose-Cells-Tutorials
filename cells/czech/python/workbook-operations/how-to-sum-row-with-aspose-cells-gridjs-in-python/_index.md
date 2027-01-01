@@ -275,6 +275,6 @@ Máte nápad, který byste chtěli vyzkoušet? Třeba sčítání jen viditelný
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak smazat řádek v Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Jak skrýt záhlaví řádků a sloupců v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Jak odskupovat řádky a sloupce v Excelu pomocí Aspose.Cells Java: krok za krokem](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Jak smazat řádek v Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/cs/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Jak skrýt záhlaví řádků a sloupců v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Jak odskupovat řádky a sloupce v Excelu pomocí Aspose.Cells Java: krok za krokem](/cells/cs/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

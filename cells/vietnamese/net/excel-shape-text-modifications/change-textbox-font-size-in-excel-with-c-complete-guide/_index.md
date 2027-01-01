@@ -245,6 +245,6 @@ If you prefer a quick visual cue, imagine the following diagram:
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Thay đổi kích thước phông chữ trong Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Cách tùy chỉnh kích thước phông chữ trong ô Excel bằng Aspose.Cells .NET | Hướng dẫn đầy đủ](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Cách đặt kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Thay đổi kích thước phông chữ trong Excel](/cells/vi/net/working-with-fonts-in-excel/changing-font-size/)
+- [Cách tùy chỉnh kích thước phông chữ trong ô Excel bằng Aspose.Cells .NET | Hướng dẫn đầy đủ](/cells/vi/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Cách đặt kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/vi/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

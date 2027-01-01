@@ -247,6 +247,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [json data to excel – Volledige gids om JSON‑array naar Excel te converteren](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [JSON naar Excel converteren met C# – Stapsgewijze gids](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Excel‑werkboek maken C# – JSON invoegen en opslaan als XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data to excel – Volledige gids om JSON‑array naar Excel te converteren](/cells/nl/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [JSON naar Excel converteren met C# – Stapsgewijze gids](/cells/nl/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Excel‑werkboek maken C# – JSON invoegen en opslaan als XLSX](/cells/nl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

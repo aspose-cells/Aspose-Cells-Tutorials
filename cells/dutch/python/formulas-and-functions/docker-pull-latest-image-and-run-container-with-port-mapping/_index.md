@@ -184,6 +184,6 @@ Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of dee
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een afbeelding toe te voegen aan een grafiek met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Excel naar afbeelding conversie in Java: Een stapsgewijze handleiding met Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe een afbeelding toe te voegen aan een grafiek met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/nl/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Excel naar afbeelding conversie in Java: Een stapsgewijze handleiding met Aspose.Cells](/cells/nl/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Export Excel-werkmap als afbeelding met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

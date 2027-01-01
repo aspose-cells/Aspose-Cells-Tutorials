@@ -236,6 +236,6 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [JavaでExcelの動的シート名を生成する方法](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [テンプレートからExcelを作成し、繰り返しシートを生成する方法](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Excel Smart Markersでレポートを生成する方法 – 完全な Java ガイド](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [JavaでExcelの動的シート名を生成する方法](/cells/ja/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [テンプレートからExcelを作成し、繰り返しシートを生成する方法](/cells/ja/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Excel Smart Markersでレポートを生成する方法 – 完全な Java ガイド](/cells/ja/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

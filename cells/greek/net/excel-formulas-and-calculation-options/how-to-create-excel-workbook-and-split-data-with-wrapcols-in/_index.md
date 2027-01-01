@@ -250,6 +250,6 @@ class ExcelWrapColsDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία βιβλίου εργασίας Excel με συναρτήσεις περιτύλιξης](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Δημιουργία βιβλίου εργασίας Excel – Μετατροπή πίνακα σε μήτρα με WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Δημιουργία βιβλίου εργασίας Excel C# – Οδηγός βήμα‑βήμα](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία βιβλίου εργασίας Excel με συναρτήσεις περιτύλιξης](/cells/el/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Δημιουργία βιβλίου εργασίας Excel – Μετατροπή πίνακα σε μήτρα με WRAPCOLS](/cells/el/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Δημιουργία βιβλίου εργασίας Excel C# – Οδηγός βήμα‑βήμα](/cells/el/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

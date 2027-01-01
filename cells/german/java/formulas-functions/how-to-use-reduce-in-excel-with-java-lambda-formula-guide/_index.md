@@ -244,6 +244,6 @@ If you target Excel 2019 or earlier, the engine will return `#NAME?`. In such 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose.Cells Java meistern: Wie man die Formelauswertung in Excel‑Arbeitsmappen unterbricht](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Wie man Excel‑Zellnamen in Indizes umwandelt mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Wie man Excel‑Zellen erstellt und formatiert mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells Java meistern: Wie man die Formelauswertung in Excel‑Arbeitsmappen unterbricht](/cells/de/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Wie man Excel‑Zellnamen in Indizes umwandelt mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Wie man Excel‑Zellen erstellt und formatiert mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -178,6 +178,6 @@ class ExcelRowDeletion
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [كيفية حماية الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/ar/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [كيفية حماية الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/ar/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/ar/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

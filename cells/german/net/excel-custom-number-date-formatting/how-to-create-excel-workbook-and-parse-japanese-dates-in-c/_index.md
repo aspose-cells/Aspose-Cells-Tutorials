@@ -191,6 +191,6 @@ Als Nächstes erkunden Sie verwandte Themen wie **formatting multiple date colum
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Create Excel Workbook in C# – Apply Custom Number Format](/cells/de/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Create Excel Workbook with Custom Format – C# Guide](/cells/de/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/de/net/automation-batch-processing/excel-automation-aspose-cells-net/)

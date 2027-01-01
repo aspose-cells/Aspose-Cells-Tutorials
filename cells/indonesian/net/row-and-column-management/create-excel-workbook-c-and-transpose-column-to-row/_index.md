@@ -225,6 +225,6 @@ Selamat coding, dan silakan bereksperimen dengan rentang dan pengaturan workbook
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Baru di C# – Tambahkan Formula dan Simpan File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Menguasai Styling Baris dan Kolom di Excel dengan Aspose.Cells .NET&#58; Panduan Komprehensif untuk Pengembang](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Buat Workbook Excel dengan Diagram Pie Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Buat Workbook Baru di C# – Tambahkan Formula dan Simpan File Excel](/cells/id/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Menguasai Styling Baris dan Kolom di Excel dengan Aspose.Cells .NET&#58; Panduan Komprehensif untuk Pengembang](/cells/id/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Buat Workbook Excel dengan Diagram Pie Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/id/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

@@ -181,6 +181,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Anzeige‑Version – Gemeinsames Arbeitsbuch erstellen](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Ein Excel‑Arbeitsbuch mit einem Button mithilfe von Aspose.Cells für Java erstellen: Ein umfassender Leitfaden](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Anzeige‑Version – Gemeinsames Arbeitsbuch erstellen](/cells/de/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Ein Excel‑Arbeitsbuch mit einem Button mithilfe von Aspose.Cells für Java erstellen: Ein umfassender Leitfaden](/cells/de/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

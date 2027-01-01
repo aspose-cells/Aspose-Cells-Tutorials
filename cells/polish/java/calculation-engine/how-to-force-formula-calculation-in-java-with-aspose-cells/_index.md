@@ -172,6 +172,6 @@ Ten tutorial pokazał, jak **wymusić obliczanie formuł** w Javie przy użyciu 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/pl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/pl/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/pl/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

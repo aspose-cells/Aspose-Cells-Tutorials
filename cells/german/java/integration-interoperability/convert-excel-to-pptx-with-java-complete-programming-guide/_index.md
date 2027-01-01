@@ -197,6 +197,6 @@ Und die Datei `presentation.pptx` erscheint im Zielordner, bereit zum Teilen.
 
 Jetzt, wo Sie den **convert excel to pptx**‑Workflow gemeistert haben, sollten Sie diese weiterführenden Erkundungen in Betracht ziehen:
 
-- [Wie man Excel‑Diagramme mit Aspose.Cells in Java in SVG konvertiert](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Wie man Textfelder in Excel mit Aspose.Cells Java erstellt und konfiguriert für verbesserte Datenpräsentation](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Wie man eine Excel‑Arbeitsmappe mit Aspose.Cells für Java als SVG erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Wie man Excel‑Diagramme mit Aspose.Cells in Java in SVG konvertiert](/cells/de/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Wie man Textfelder in Excel mit Aspose.Cells Java erstellt und konfiguriert für verbesserte Datenpräsentation](/cells/de/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Wie man eine Excel‑Arbeitsmappe mit Aspose.Cells für Java als SVG erstellt und speichert](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

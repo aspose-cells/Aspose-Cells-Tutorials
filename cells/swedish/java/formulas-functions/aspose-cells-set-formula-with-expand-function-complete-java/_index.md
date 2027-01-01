@@ -224,6 +224,6 @@ Känn dig fri att experimentera med olika startceller, variabla storlekar eller 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mästra Aspose.Cells Java: Hur man avbryter formelberäkning i Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Konvertera Excel‑tabeller till områden med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [Hur man ställer in Excel‑dokumentversion med Aspose.Cells för Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Mästra Aspose.Cells Java: Hur man avbryter formelberäkning i Excel](/cells/sv/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Konvertera Excel‑tabeller till områden med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/sv/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [Hur man ställer in Excel‑dokumentversion med Aspose.Cells för Java](/cells/sv/java/workbook-operations/set-excel-version-aspose-cells-java/)

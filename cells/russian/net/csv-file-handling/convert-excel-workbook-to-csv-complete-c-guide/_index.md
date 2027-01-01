@@ -231,6 +231,6 @@ ID,Amount
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертация Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Как конвертировать файлы Excel в MHTML с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [Как конвертировать листы Excel в изображения с помощью Aspose.Cells .NET (Пошаговое руководство)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Конвертация Excel в CSV с помощью Aspose.Cells .NET: Полное руководство](/cells/ru/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Как конвертировать файлы Excel в MHTML с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Как конвертировать листы Excel в изображения с помощью Aspose.Cells .NET (Пошаговое руководство)](/cells/ru/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

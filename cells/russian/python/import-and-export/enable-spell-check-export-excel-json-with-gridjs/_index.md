@@ -263,6 +263,6 @@ GridJs автоматически перебирает каждый лист, п
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы реализации в ваших проектах.
 
-- [Экспортировать Excel в JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Импортировать JSON‑данные в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Как эффективно фильтровать данные при загрузке Excel‑рабочих книг с помощью Aspose.Cells в Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Экспортировать Excel в JSON](/cells/ru/java/excel-import-export/export-excel-to-json/)
+- [Импортировать JSON‑данные в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Как эффективно фильтровать данные при загрузке Excel‑рабочих книг с помощью Aspose.Cells в Java](/cells/ru/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

@@ -256,6 +256,6 @@ Hãy tự do thử nghiệm với các payload JSON khác nhau, phạm vi ô, v�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo một Excel Workbook bằng Aspose.Cells trong Java&#58; Hướng dẫn chi tiết](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Tạo báo cáo Excel động bằng Aspose.Cells Java và Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Thành thạo Aspose.Cells Java&#58; Triển khai Smart Markers & Formulas cho tự động hóa Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Tạo một Excel Workbook bằng Aspose.Cells trong Java&#58; Hướng dẫn chi tiết](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Tạo báo cáo Excel động bằng Aspose.Cells Java và Smart Markers](/cells/vi/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Thành thạo Aspose.Cells Java&#58; Triển khai Smart Markers & Formulas cho tự động hóa Excel](/cells/vi/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

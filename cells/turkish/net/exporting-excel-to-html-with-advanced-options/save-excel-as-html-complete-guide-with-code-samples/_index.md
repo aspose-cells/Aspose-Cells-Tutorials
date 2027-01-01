@@ -261,6 +261,6 @@ Artık dondurulmuş satırları, özel stilleri ve çoklu sayfa senaryolarını 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells for .NET ile Excel'i HTML Olarak Dışa Aktarma: Tam Kılavuz](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Çizgili Grid Lines Kullanarak Excel'i HTML Olarak Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'den HTML'e Benzer Kenar Stillerini Dışa Aktarma](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Aspose.Cells for .NET ile Excel'i HTML Olarak Dışa Aktarma: Tam Kılavuz](/cells/tr/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Çizgili Grid Lines Kullanarak Excel'i HTML Olarak Dışa Aktarma](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'den HTML'e Benzer Kenar Stillerini Dışa Aktarma](/cells/tr/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

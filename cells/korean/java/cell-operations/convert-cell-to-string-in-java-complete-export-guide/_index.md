@@ -260,9 +260,9 @@ A: 물론입니다. 내보내기 전에 조건부 서식을 적용하면 워크�
 
 열 변환을 마스터한 후에는 셀을 이미지로 렌더링하거나 HTML 보고서를 생성하거나 워크시트를 PNG 그래픽으로 변환하는 등 관련 내보내기 시나리오를 탐색할 수 있습니다. 모두 동일한 핵심 API 개념을 기반으로 합니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel 셀을 이미지로 내보내는 방법](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel 셀을 이미지로 내보내는 방법](/cells/ko/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

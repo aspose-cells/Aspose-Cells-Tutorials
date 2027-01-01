@@ -197,6 +197,6 @@ Miłego kodowania i niech Twoje generowane w sieci arkusze zawsze wyglądają ta
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ładować i wyodrębniać czcionki z plików Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Konwertuj Excel do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Jak ustawić preferencje obrazów przy konwersji Excel do HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Jak ładować i wyodrębniać czcionki z plików Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Konwertuj Excel do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Jak ustawić preferencje obrazów przy konwersji Excel do HTML](/cells/pl/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

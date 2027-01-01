@@ -319,6 +319,6 @@ namespace WrapColsDemo
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Aspose.Cells .NET: Πώς να Δημιουργήσετε & Στυλιζάρετε Excel Workbooks Προγραμματιστικά](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε Named Ranges περιορισμένα στο Workbook σε Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: Πώς να Δημιουργήσετε & Στυλιζάρετε Excel Workbooks Προγραμματιστικά](/cells/el/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε Named Ranges περιορισμένα στο Workbook σε Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/el/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

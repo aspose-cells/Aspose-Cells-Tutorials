@@ -218,6 +218,6 @@ Neváhejte experimentovat s různými rozsahy, prozkoumat další funkce Office�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Automatizace exportu dat z Excelu pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Jak exportovat grafy Excelu do PDF pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Export buněk Excelu do obrázku pomocí Aspose.Cells .NET&#58; Průvodce krok za krokem](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Automatizace exportu dat z Excelu pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/cs/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Jak exportovat grafy Excelu do PDF pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/cs/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Export buněk Excelu do obrázku pomocí Aspose.Cells .NET&#58; Průvodce krok za krokem](/cells/cs/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

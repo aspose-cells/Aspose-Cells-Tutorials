@@ -232,6 +232,6 @@ Ejecuta el programa y luego inspecciona los archivos generados en `YOUR_DIRECTOR
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar Aspose.Cells ImportFromMarkdown para crear Excel a partir de Markdown en C# – guía paso a paso](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
-- [Convertir Markdown a Excel – Guía completa usando Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
-- [Cómo cargar Markdown y convertirlo a Excel – Guía paso a paso](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
+- [Cómo usar Aspose.Cells ImportFromMarkdown para crear Excel a partir de Markdown en C# – guía paso a paso](/cells/es/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
+- [Convertir Markdown a Excel – Guía completa usando Aspose.Cells](/cells/es/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
+- [Cómo cargar Markdown y convertirlo a Excel – Guía paso a paso](/cells/es/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)

@@ -205,6 +205,6 @@ Kodlamanın tadını çıkarın ve Aspose.Cells ile esnek Excel otomasyonu oluş
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen teknikler üzerine inşa edilen yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Akıllı İşaretçiler Kullanarak Programlı Olarak Excel Çalışma Kitabı Oluşturma](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Excel Çalışma Kitabı C# – Hücrelere Dizi Ekleme İçin Tam Kılavuz](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Excel Çalışma Kitabı Oluşturma ve C#'ta Veri Yazma – Tam Adım‑Adım Kılavuz](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Akıllı İşaretçiler Kullanarak Programlı Olarak Excel Çalışma Kitabı Oluşturma](/cells/tr/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Excel Çalışma Kitabı C# – Hücrelere Dizi Ekleme İçin Tam Kılavuz](/cells/tr/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Excel Çalışma Kitabı Oluşturma ve C#'ta Veri Yazma – Tam Adım‑Adım Kılavuz](/cells/tr/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

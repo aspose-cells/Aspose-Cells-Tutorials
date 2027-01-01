@@ -215,6 +215,6 @@ Desde aquí puedes:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar WRAPCOLS en Java – Guía completa de fórmulas de matriz de Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Cómo usar WRAPCOLS en Java – Ejemplo completo de WRAPCOLS en Excel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Cómo usar Reduce en Excel con Java – Guía de fórmulas Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Cómo usar WRAPCOLS en Java – Guía completa de fórmulas de matriz de Excel](/cells/es/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Cómo usar WRAPCOLS en Java – Ejemplo completo de WRAPCOLS en Excel](/cells/es/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Cómo usar Reduce en Excel con Java – Guía de fórmulas Lambda](/cells/es/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

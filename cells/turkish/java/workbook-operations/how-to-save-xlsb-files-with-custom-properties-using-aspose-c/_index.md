@@ -263,6 +263,6 @@ Next, you might explore:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan, yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Formatlarda Kaydetme](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Aspose.Cells Kullanarak Java'da Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [XLSB'yi Özel Özellik ile Kaydetme – Adım Adım C# Kılavuzu](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Formatlarda Kaydetme](/cells/tr/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Aspose.Cells Kullanarak Java'da Excel Çalışma Kitabını Kaydetme](/cells/tr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [XLSB'yi Özel Özellik ile Kaydetme – Adım Adım C# Kılavuzu](/cells/tr/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

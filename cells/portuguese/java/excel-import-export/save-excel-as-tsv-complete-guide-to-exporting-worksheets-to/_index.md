@@ -260,6 +260,6 @@ Tem perguntas ou encontrou um caso de borda estranho? Deixe um comentário abaix
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Exportação de Dados do Excel sem Esforço usando Aspose.Cells para Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/pt/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Exportação de Dados do Excel sem Esforço usando Aspose.Cells para Java](/cells/pt/java/import-export/aspose-cells-java-excel-data-export/)
+- [Como Exportar uma Planilha Excel para PNG Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

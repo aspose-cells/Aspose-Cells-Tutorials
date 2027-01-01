@@ -232,6 +232,6 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コードとステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [How to remove autofilter from table in Excel using Java](/cells/ja/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [How to copy range from Excel and export it to PowerPoint using Java](/cells/ja/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/ja/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

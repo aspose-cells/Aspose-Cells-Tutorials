@@ -235,6 +235,6 @@ Siéntete libre de experimentar con otras funciones matemáticas (`SIN`, `COS`, 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo calcular la cotangente en Excel con C# – Guía paso a paso](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Cómo evaluar fórmulas en C# – Guía completa de Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Cómo expandir una matriz en C# con Aspose.Cells – Guía paso a paso](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Cómo calcular la cotangente en Excel con C# – Guía paso a paso](/cells/es/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Cómo evaluar fórmulas en C# – Guía completa de Aspose.Cells](/cells/es/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Cómo expandir una matriz en C# con Aspose.Cells – Guía paso a paso](/cells/es/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

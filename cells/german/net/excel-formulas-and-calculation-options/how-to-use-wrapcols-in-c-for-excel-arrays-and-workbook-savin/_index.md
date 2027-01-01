@@ -236,6 +236,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Arbeitsbuch in C# erstellen – Formel hinzufügen und Excel‑Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsbuch erstellen, EXPAND verwenden](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Wie man bestimmte Seiten einer Excel‑Datei als PDF mit Aspose.Cells für .NET speichert](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Neues Arbeitsbuch in C# erstellen – Formel hinzufügen und Excel‑Datei speichern](/cells/de/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsbuch erstellen, EXPAND verwenden](/cells/de/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Wie man bestimmte Seiten einer Excel‑Datei als PDF mit Aspose.Cells für .NET speichert](/cells/de/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

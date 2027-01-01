@@ -265,6 +265,6 @@ Om du stöter på problem, lämna en kommentar nedan eller utforska Aspose.Cells
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man laddar en Excel-arbetsbok & ställer in skrivaregenskaper med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Mästra arbetsboksoperationer i Aspose.Cells .NET: Ladda Excel-filer och spåra cellprecedenser effektivt](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Hur man laddar en Excel-arbetsbok & ställer in skrivaregenskaper med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Mästra arbetsboksoperationer i Aspose.Cells .NET: Ladda Excel-filer och spåra cellprecedenser effektivt](/cells/sv/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

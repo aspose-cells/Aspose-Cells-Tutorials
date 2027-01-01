@@ -145,6 +145,6 @@ Ezután érdemes megtekinteni a kapcsolódó témákat, például **hogyan rejts
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
-- [Autofilter eltávolítása Excelből Java‑val – Teljes útmutató](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [AutoFilter törlése Excelben Java‑val – Teljes útmutató](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [AutoFilter kikapcsolása Excelben Java‑val – Teljes útmutató](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Autofilter eltávolítása Excelből Java‑val – Teljes útmutató](/cells/hu/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [AutoFilter törlése Excelben Java‑val – Teljes útmutató](/cells/hu/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [AutoFilter kikapcsolása Excelben Java‑val – Teljes útmutató](/cells/hu/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

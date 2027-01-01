@@ -247,6 +247,6 @@ Kör
 
 ## Relaterade handledningar
 
-- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Populera Excel med data med Aspose.Cells och Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hur man får åtkomst till en Excel‑cell med namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/sv/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Populera Excel med data med Aspose.Cells och Smart Markers](/cells/sv/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hur man får åtkomst till en Excel‑cell med namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -194,6 +194,6 @@ Próbáld ki, módosítsd a sorok számát, vagy kísérletezz oszlop rögzíté
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan rögzítsünk ablaktáblákat Excelben Java‑val – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑re az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel konvertálása HTML‑re az Aspose.Cells Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Hogyan rögzítsünk ablaktáblákat Excelben Java‑val – Aspose.Cells](/cells/hu/java/advanced-features/)
+- [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑re az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel konvertálása HTML‑re az Aspose.Cells Java használatával: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/excel-to-html-aspose-cells-java/)

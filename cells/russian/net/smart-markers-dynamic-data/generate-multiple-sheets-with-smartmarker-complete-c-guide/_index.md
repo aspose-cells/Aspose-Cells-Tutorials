@@ -249,6 +249,6 @@ Generated sheets:
 
 В следующих руководствах рассматриваются темы, тесно связанные с техниками, продемонстрированными в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как объединить и переименовать листы Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Как объединить листы Excel в один текстовый файл с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Конвертация листов Excel в PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Как объединить и переименовать листы Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/ru/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Как объединить листы Excel в один текстовый файл с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Конвертация листов Excel в PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/ru/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

@@ -262,6 +262,6 @@ class AddChartToWord
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ DOCX من Excel – دليل كامل لتصدير المخططات إلى Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [إنشاء مصنف Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [إنشاء مخطط فقاعة في Excel باستخدام Aspose.Cells .NET&#58; دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [كيفية حفظ DOCX من Excel – دليل كامل لتصدير المخططات إلى Word](/cells/ar/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [إنشاء مصنف Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/ar/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [إنشاء مخطط فقاعة في Excel باستخدام Aspose.Cells .NET&#58; دليل خطوة بخطوة](/cells/ar/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

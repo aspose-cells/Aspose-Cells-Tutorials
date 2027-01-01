@@ -224,6 +224,6 @@ Di seguito trovi un'app console completa, pronta per l'esecuzione, che dimostra 
 
 ## Cosa dovresti imparare dopo?
 
-- [Come convertire file Excel in DOCX usando Aspose.Cells per .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Come convertire Excel in PDF/A usando Aspose.Cells per .NET (Guida completa)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Come convertire file Excel in DOCX usando Aspose.Cells per .NET in C#](/cells/it/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Come convertire Excel in PDF/A usando Aspose.Cells per .NET (Guida completa)](/cells/it/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

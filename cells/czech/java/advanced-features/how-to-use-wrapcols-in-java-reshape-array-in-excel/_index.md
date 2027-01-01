@@ -235,6 +235,6 @@ Dále prozkoumejte související témata, jako je **using other array functions*
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak otevřít Excel soubor pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells pro Java | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Jak renderovat listy Excelu jako obrázky pomocí Aspose.Cells pro Java (Operace sešitu)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Jak otevřít Excel soubor pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells pro Java | Kompletní průvodce](/cells/cs/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Jak renderovat listy Excelu jako obrázky pomocí Aspose.Cells pro Java (Operace sešitu)](/cells/cs/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

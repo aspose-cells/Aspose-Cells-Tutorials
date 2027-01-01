@@ -246,6 +246,6 @@ Boldog kódolást!
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [json adat Excel-be – Teljes útmutató a JSON tömb Excel-be konvertálásához](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [JSON konvertálása Excel-be C#‑val – Lépésről‑lépésre útmutató](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Excel munkafüzet létrehozása C#‑ban – JSON beszúrása és mentése XLSX‑ként](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json adat Excel-be – Teljes útmutató a JSON tömb Excel-be konvertálásához](/cells/hu/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [JSON konvertálása Excel-be C#‑val – Lépésről‑lépésre útmutató](/cells/hu/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Excel munkafüzet létrehozása C#‑ban – JSON beszúrása és mentése XLSX‑ként](/cells/hu/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

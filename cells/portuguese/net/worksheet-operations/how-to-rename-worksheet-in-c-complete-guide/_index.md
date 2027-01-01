@@ -222,6 +222,6 @@ Se você encontrou algum problema — talvez um erro de “invalid sheet name”
 
 ## Tutoriais Relacionados
 
-- [Como Dividir Painéis da Worksheet no Excel Usando Aspose.Cells .NET para Análise de Dados Aprimorada](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Definir Cores das Abas da Worksheet no Excel Usando Aspose.Cells .NET - Um Guia Abrangente](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Como Verificar a Proteção por Senha da Worksheet no Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Como Dividir Painéis da Worksheet no Excel Usando Aspose.Cells .NET para Análise de Dados Aprimorada](/cells/pt/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Definir Cores das Abas da Worksheet no Excel Usando Aspose.Cells .NET - Um Guia Abrangente](/cells/pt/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Como Verificar a Proteção por Senha da Worksheet no Excel usando Aspose.Cells para .NET](/cells/pt/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

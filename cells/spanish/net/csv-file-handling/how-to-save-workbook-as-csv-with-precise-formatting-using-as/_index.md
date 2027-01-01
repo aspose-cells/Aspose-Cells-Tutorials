@@ -213,6 +213,6 @@ Desde aquí puede:
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Guardar libro de trabajo en formato CSV de texto](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Recortar y guardar archivos Excel como CSV usando Aspose.Cells en Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Guardar libro de trabajo en formato CSV de texto](/cells/es/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Recortar y guardar archivos Excel como CSV usando Aspose.Cells en Java](/cells/es/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

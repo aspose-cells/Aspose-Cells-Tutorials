@@ -220,6 +220,6 @@ Nyní víte **jak použít WRAPCOLS** k rozdělení vertikální oblasti do víc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným vysvětlením krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [jak použít wrapcols v C# – Kompletní průvodce s Excel WRAPROWS a přepočítáním vzorců](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Jak použít WRAPCOLS v C# – Přetvořit pole na matici v Excelu](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-- [Jak použít WRAPCOLS – Kompletní průvodce pro automatizaci Excelu v C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [jak použít wrapcols v C# – Kompletní průvodce s Excel WRAPROWS a přepočítáním vzorců](/cells/cs/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Jak použít WRAPCOLS v C# – Přetvořit pole na matici v Excelu](/cells/cs/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [Jak použít WRAPCOLS – Kompletní průvodce pro automatizaci Excelu v C#](/cells/cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)

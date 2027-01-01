@@ -196,6 +196,6 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как реализовать именованный диапазон с областью рабочей книги в Aspose.Cells Java для улучшенного управления данными Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Как установить комментарии к объектам списка Excel с помощью Aspose.Cells for Java | Пошаговое руководство](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как реализовать именованный диапазон с областью рабочей книги в Aspose.Cells Java для улучшенного управления данными Excel](/cells/ru/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Как установить комментарии к объектам списка Excel с помощью Aspose.Cells for Java | Пошаговое руководство](/cells/ru/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

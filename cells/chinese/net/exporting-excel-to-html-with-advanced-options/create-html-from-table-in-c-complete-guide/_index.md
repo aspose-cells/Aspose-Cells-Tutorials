@@ -217,6 +217,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每篇资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 导出的相似边框样式转换为 HTML](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏叠加内容](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 导出的相似边框样式转换为 HTML](/cells/zh/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏叠加内容](/cells/zh/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

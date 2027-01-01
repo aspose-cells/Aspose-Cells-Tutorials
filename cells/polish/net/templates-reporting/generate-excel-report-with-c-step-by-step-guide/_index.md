@@ -307,6 +307,6 @@ Tak. Użyj **grouping** Smart Marker, takiego jak `&=Orders[Customer].OrderId`. 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET | Samouczek walidacji danych](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET | Samouczek walidacji danych](/cells/pl/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Wypełnianie danych w Excelu](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -260,6 +260,6 @@ excelComment.IsVisible = false; // hide by default
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [ملء Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [كيفية أتمتة العلامات الذكية في Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [كيفية تنفيذ العلامات الذكية لـ Aspose.Cells في C# لتقارير Excel الديناميكية](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [ملء Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/ar/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [كيفية أتمتة العلامات الذكية في Excel باستخدام Aspose.Cells للـ Java](/cells/ar/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [كيفية تنفيذ العلامات الذكية لـ Aspose.Cells في C# لتقارير Excel الديناميكية](/cells/ar/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

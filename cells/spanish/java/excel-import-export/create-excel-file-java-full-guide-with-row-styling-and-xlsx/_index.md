@@ -244,6 +244,6 @@ Cada uno de esos temas se basa en la misma base que presentamos aquí—así que
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cómo establecer la altura de filas de Excel usando Aspose.Cells para Java - Guía completa](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [Cómo crear archivo Excel Java y estilizarlo con Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo establecer la altura de filas de Excel usando Aspose.Cells para Java - Guía completa](/cells/es/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [Cómo crear archivo Excel Java y estilizarlo con Aspose.Cells](/cells/es/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

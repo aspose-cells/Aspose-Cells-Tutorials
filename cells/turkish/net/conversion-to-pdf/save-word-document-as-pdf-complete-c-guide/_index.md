@@ -316,6 +316,6 @@ Deneyin, seçenekleri ayarlayın ve kütüphanenin ağır işi yapmasına izin v
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET kullanarak Excel çalışma kitabını özel fontlarla PDF olarak kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose.Cells kullanarak ASP.NET içinde Excel çalışma kitabını oluşturma ve PDF olarak kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Excel çalışma kitabını özel fontlarla PDF olarak kaydetme](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells kullanarak ASP.NET içinde Excel çalışma kitabını oluşturma ve PDF olarak kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

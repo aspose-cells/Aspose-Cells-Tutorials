@@ -268,6 +268,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [วิธีบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [บันทึกเวิร์กบุ๊ก Excel เป็น PDF ด้วยฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [วิธีส่งออก PDF จาก Excel – คู่มือครบวงจรสำหรับบันทึกเวิร์กบุ๊กเป็น PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [วิธีบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [บันทึกเวิร์กบุ๊ก Excel เป็น PDF ด้วยฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [วิธีส่งออก PDF จาก Excel – คู่มือครบวงจรสำหรับบันทึกเวิร์กบุ๊กเป็น PDF](/cells/th/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

@@ -267,6 +267,6 @@ Nächste Schritte? Kombinieren Sie diese Techniken mit bedingter Logik – lösc
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Effizientes Zeilen‑Management in Excel mit Aspose.Cells for Java: Zeilen einfügen und löschen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Wie man leere Zeilen aus Excel‑Dateien mit Aspose.Cells for Java entfernt](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Wie man Zeilen in Excel mit Aspose.Cells for Java löscht | Anleitung & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Effizientes Zeilen‑Management in Excel mit Aspose.Cells for Java: Zeilen einfügen und löschen](/cells/de/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Wie man leere Zeilen aus Excel‑Dateien mit Aspose.Cells for Java entfernt](/cells/de/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Wie man Zeilen in Excel mit Aspose.Cells for Java löscht | Anleitung & Tutorial](/cells/de/java/worksheet-management/delete-row-excel-aspose-cells-java/)

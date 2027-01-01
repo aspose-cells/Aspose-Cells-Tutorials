@@ -287,6 +287,6 @@ Tiếp theo gì? Hãy thử thêm hình ảnh, áp dụng kiểu ô, hoặc tạ
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo một Excel Workbook bằng Aspose.Cells trong Java&#58; Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Tạo và Tùy chỉnh Excel Workbooks bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Ẩn các Worksheet trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Tạo một Excel Workbook bằng Aspose.Cells trong Java&#58; Hướng dẫn từng bước](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Tạo và Tùy chỉnh Excel Workbooks bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/vi/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Ẩn các Worksheet trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/vi/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

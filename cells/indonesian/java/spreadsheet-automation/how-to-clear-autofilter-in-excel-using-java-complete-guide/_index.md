@@ -280,6 +280,6 @@ Ada pertanyaan atau kasus penggunaan lain? Tinggalkan komentar, dan selamat codi
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menerapkan Autofilter di Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [Cara Efisien Menyaring Data Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Cara Menyaring Sel Kosong di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Cara Menerapkan Autofilter di Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [Cara Efisien Menyaring Data Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/id/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Cara Menyaring Sel Kosong di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/data-analysis/filter-blank-cells-excel-aspose-java/)

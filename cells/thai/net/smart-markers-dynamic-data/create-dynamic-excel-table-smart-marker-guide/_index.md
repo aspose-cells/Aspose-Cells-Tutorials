@@ -217,6 +217,6 @@ namespace DynamicExcelDemo
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [สร้าง Dynamic Line Charts ใน Excel ด้วย Aspose.Cells for .NET&#58; คู่มือขั้นตอน](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [วิธีสร้าง Checkboxes ใน Excel ด้วย Aspose.Cells for .NET | บทแนะนำ Data Validation](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/th/net/pivot-tables/create-pivot-table/)
+- [สร้าง Dynamic Line Charts ใน Excel ด้วย Aspose.Cells for .NET&#58; คู่มือขั้นตอน](/cells/th/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [วิธีสร้าง Checkboxes ใน Excel ด้วย Aspose.Cells for .NET | บทแนะนำ Data Validation](/cells/th/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

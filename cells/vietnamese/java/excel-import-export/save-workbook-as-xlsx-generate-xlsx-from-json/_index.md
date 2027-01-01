@@ -234,6 +234,6 @@ Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn sạch
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu tệp XLSX bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Cách lưu Workbook Excel trong Java bằng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách lưu tệp XLSX bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Cách lưu Workbook Excel trong Java bằng Aspose.Cells](/cells/vi/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

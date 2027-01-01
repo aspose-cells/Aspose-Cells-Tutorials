@@ -201,6 +201,6 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれ、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java でさまざまな形式に Excel ファイルを保存する方法](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel の CSV へのロードと保存：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java でさまざまな形式に Excel ファイルを保存する方法](/cells/ja/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel の CSV へのロードと保存：包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

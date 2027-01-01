@@ -319,6 +319,6 @@ Yes. Use a **grouping** Smart Marker like `&=Orders[Customer].OrderId`. The proc
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณเอง
 
-- [วิธีสร้างกล่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells สำหรับ .NET | การสอนการตรวจสอบข้อมูล](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [วิธีสร้างกล่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells สำหรับ .NET | การสอนการตรวจสอบข้อมูล](/cells/th/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet เติมข้อมูล Excel](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)

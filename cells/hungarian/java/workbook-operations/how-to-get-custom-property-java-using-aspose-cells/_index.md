@@ -227,6 +227,6 @@ Most már tudod, hogyan **get custom property java**-t használj az Aspose.Cells
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljuk az egyedi Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Excel munkafüzet egyedi property kezelése az Aspose.Cells .NET használatával](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Hogyan exportáljuk az egyedi Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Excel munkafüzet egyedi property kezelése az Aspose.Cells .NET használatával](/cells/hu/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/hu/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

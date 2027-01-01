@@ -187,6 +187,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Workbook sebagai CSV – Panduan Lengkap untuk Export Excel ke CSV dengan Kontrol](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Simpan workbook sebagai CSV di C# – Export Excel ke CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Buat dan Simpan Excel Workbook sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Simpan Workbook sebagai CSV – Panduan Lengkap untuk Export Excel ke CSV dengan Kontrol](/cells/id/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Simpan workbook sebagai CSV di C# – Export Excel ke CSV](/cells/id/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Buat dan Simpan Excel Workbook sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

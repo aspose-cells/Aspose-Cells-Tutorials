@@ -234,6 +234,6 @@ Farklı özellik adları, birden fazla çalışma sayfası ve XLSX veya CSV gibi
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java ile Excel Çalışma Kitabı Oluşturma ve Etiket Ekleme](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Aspose.Cells Java Kullanarak Excel’i HTML’ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells for Java ile Excel’e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabı Oluşturma ve Etiket Ekleme](/cells/tr/java/advanced-excel-charts/data-labeling/)
+- [Aspose.Cells Java Kullanarak Excel’i HTML’ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for Java ile Excel’e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/tr/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

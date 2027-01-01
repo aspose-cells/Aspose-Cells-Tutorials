@@ -268,6 +268,6 @@ Neváhejte tento vzor přizpůsobit grafům, tabulkám nebo dokonce celým list�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Převod Excelu na PNG pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Vytvoření sjednoceného rozsahu v Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Převod Excelu na PNG pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/cs/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Vytvoření sjednoceného rozsahu v Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/cs/java/range-management/create-union-range-excel-aspose-cells-java/)

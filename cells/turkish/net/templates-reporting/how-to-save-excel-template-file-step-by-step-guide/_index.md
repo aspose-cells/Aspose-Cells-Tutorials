@@ -253,6 +253,6 @@ Zor bir senaryoyla mı karşı karşıyasınız? Aşağıya yorum bırakın, bir
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells .NET Kullanarak Excel Dosyalarını Çoklu Formatlarda Kaydetme (2023 Kılavuzu)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Aspose.Cells Kullanarak Java’da Excel Çalışma Kitabı Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells .NET Kullanarak Excel Dosyalarını Çoklu Formatlarda Kaydetme (2023 Kılavuzu)](/cells/tr/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Aspose.Cells Kullanarak Java’da Excel Çalışma Kitabı Kaydetme](/cells/tr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

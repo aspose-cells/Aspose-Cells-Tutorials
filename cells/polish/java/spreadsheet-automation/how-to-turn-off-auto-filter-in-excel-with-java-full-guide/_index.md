@@ -221,6 +221,6 @@ To wszystko! Teraz wiesz **jak wyłączyć filtr automatyczny** w Excelu, jak **
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak filtrować puste komórki w Excelu przy użyciu Aspose.Cells for Java: kompletny przewodnik](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Uzyskaj indeksy ukrytych wierszy po odświeżeniu filtru automatycznego w Excelu](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Jak filtrować puste komórki w Excelu przy użyciu Aspose.Cells for Java: kompletny przewodnik](/cells/pl/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/pl/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Uzyskaj indeksy ukrytych wierszy po odświeżeniu filtru automatycznego w Excelu](/cells/pl/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

@@ -219,6 +219,6 @@ Silakan bereksperimen dengan pengaturan opsional yang ditunjukkan di atas, dan i
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengekspor diagram Excel ke PowerPoint dengan C# – panduan lengkap Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [Cara Mengekspor Excel ke PowerPoint dengan C# – Panduan Lengkap](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Cara Mengekspor Bentuk dari Excel ke PowerPoint – Panduan Lengkap](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [Mengekspor diagram Excel ke PowerPoint dengan C# – panduan lengkap Aspose.Cells](/cells/id/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [Cara Mengekspor Excel ke PowerPoint dengan C# – Panduan Lengkap](/cells/id/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Cara Mengekspor Bentuk dari Excel ke PowerPoint – Panduan Lengkap](/cells/id/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

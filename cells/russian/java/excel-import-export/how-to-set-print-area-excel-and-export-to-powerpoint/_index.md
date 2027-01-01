@@ -162,6 +162,6 @@ public class ExportEditableShapesToPptx {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как установить область печати в Excel с помощью Aspose.Cells для .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Как установить область печати в Excel с помощью Aspose.Cells для .NET](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Установить область печати Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Установить область печати Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

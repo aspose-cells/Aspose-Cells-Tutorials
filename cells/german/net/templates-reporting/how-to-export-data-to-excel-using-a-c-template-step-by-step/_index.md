@@ -275,6 +275,6 @@ Durch das Beherrschen von **export data to Excel** mit einer wiederverwendbaren 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Daten nach Excel exportieren: Vorlage aus einem Array in C# füllen](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Daten nach Excel exportieren – Vollständige Anleitung zum Befüllen einer Excel‑Vorlage mit Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [Wie man eine Vorlage lädt und einen Excel‑Bericht mit SmartMarker erstellt](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [Daten nach Excel exportieren: Vorlage aus einem Array in C# füllen](/cells/de/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Daten nach Excel exportieren – Vollständige Anleitung zum Befüllen einer Excel‑Vorlage mit Smart](/cells/de/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [Wie man eine Vorlage lädt und einen Excel‑Bericht mit SmartMarker erstellt](/cells/de/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

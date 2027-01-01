@@ -253,6 +253,6 @@ Van egy makacs dátumformátum, amit nem tudsz feltörni? Írj kommentet, és eg
 
 ## Kapcsolódó tutorialok
 
-- [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
-- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Excel Custom Number and Date Formatting](/cells/hu/net/excel-custom-number-date-formatting/)
+- [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/hu/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)

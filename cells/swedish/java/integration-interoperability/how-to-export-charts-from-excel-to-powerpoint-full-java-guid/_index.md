@@ -252,6 +252,6 @@ Har du frågor om kantfall,
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och exporterar diagram i Java med Aspose.Cells: En komplett guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Exportera Excel‑diagram till PDF med Aspose.Cells för Java: Guide för anpassade sidstorlekar](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Hur man skapar och exporterar diagram i Java med Aspose.Cells: En komplett guide](/cells/sv/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/sv/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Exportera Excel‑diagram till PDF med Aspose.Cells för Java: Guide för anpassade sidstorlekar](/cells/sv/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

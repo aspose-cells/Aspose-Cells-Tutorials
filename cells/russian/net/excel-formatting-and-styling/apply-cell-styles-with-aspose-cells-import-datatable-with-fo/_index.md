@@ -249,6 +249,6 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Как задать стили шрифтов в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Как применить текстовую тень в Excel с помощью Aspose.Cells .NET: Пошаговое руководство](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/ru/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Как задать стили шрифтов в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/ru/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Как применить текстовую тень в Excel с помощью Aspose.Cells .NET: Пошаговое руководство](/cells/ru/net/formatting/apply-text-shadow-aspose-cells-net/)

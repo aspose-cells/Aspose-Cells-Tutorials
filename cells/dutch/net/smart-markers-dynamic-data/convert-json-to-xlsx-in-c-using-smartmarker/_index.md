@@ -204,6 +204,6 @@ Voel je vrij om te experimenteren met complexere JSON‑structuren, formules toe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [JSON naar Excel converteren met C# – Stapsgewijze gids](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Hoe JSON in Excel‑sjabloon in te voegen – Stapsgewijs](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [Excel‑werkmap maken C# – JSON invoegen en opslaan als XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [JSON naar Excel converteren met C# – Stapsgewijze gids](/cells/nl/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Hoe JSON in Excel‑sjabloon in te voegen – Stapsgewijs](/cells/nl/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [Excel‑werkmap maken C# – JSON invoegen en opslaan als XLSX](/cells/nl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

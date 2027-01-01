@@ -190,6 +190,6 @@ Fühlen Sie sich frei, mit verschiedenen Berechnungsoptionen zu experimentieren 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man die Formelb berechnung in Java mit Aspose.Cells erzwingt](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [Wie man eine Excel‑Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Wie man die Formelb berechnung erzwingt und Lambda in Excel mit C# verwendet](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Wie man die Formelb berechnung in Java mit Aspose.Cells erzwingt](/cells/de/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [Wie man eine Excel‑Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/de/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Wie man die Formelb berechnung erzwingt und Lambda in Excel mit C# verwendet](/cells/de/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

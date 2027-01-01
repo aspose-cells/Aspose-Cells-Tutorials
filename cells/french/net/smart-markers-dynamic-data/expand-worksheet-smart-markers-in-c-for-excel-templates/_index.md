@@ -254,6 +254,6 @@ Puis passez une liste d'objets `SheetInfo`. La typage fort offre une sécurité 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement de données efficace](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Créer un modèle Excel avec des Smart Markers en C# – Guide complet](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Comment créer des données de smart marker et remplir un modèle Excel](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Automatiser les classeurs Excel avec Aspose.Cells .NET : Utiliser les Smart Markers pour un traitement de données efficace](/cells/fr/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Créer un modèle Excel avec des Smart Markers en C# – Guide complet](/cells/fr/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Comment créer des données de smart marker et remplir un modèle Excel](/cells/fr/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

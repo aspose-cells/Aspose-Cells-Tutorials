@@ -275,6 +275,6 @@ Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiy
 
 Aşağıdaki tutoriallar, bu rehberde gösterilen tekniklere dayalı olarak yakın konuları kapsar ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/tr/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/tr/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/tr/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

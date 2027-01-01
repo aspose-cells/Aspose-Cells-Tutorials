@@ -233,6 +233,6 @@ Wypróbuj te pomysły, a wkrótce będziesz automatyzować ciężkie przepływy 
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Mistrzowska manipulacja plikami Excel przy użyciu Aspose.Cells dla Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Mistrzowskie operacje na plikach Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Mistrzowskie zarządzanie plikami Excel XLSB w Javie z Aspose.Cells: Ładowanie i modyfikacja połączeń DB](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Mistrzowska manipulacja plikami Excel przy użyciu Aspose.Cells dla Java | Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Mistrzowskie operacje na plikach Excel w Javie przy użyciu Aspose.Cells](/cells/pl/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Mistrzowskie zarządzanie plikami Excel XLSB w Javie z Aspose.Cells: Ładowanie i modyfikacja połączeń DB](/cells/pl/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

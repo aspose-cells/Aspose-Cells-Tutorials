@@ -255,6 +255,6 @@ Har du ett knepigt scenario du kämpar med? Lämna en kommentar nedan så felsö
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och sparar Excel‑filer med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Hur man sparar Excel‑arbetsbok i Java med Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hur man skapar och sparar Excel‑filer med Aspose.Cells för .NET: En komplett guide](/cells/sv/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/sv/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hur man sparar Excel‑arbetsbok i Java med Aspose.Cells](/cells/sv/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

@@ -244,6 +244,6 @@ När vi sätter ihop allt, här är en enda fil som du kan kopiera‑klistra in 
 
 ## Vad bör du lära dig härnäst?
 
-- [Ändra teckenstorlek i Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Hur man anpassar teckenstorlek i Excel‑celler med Aspose.Cells .NET \| Komplett guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Hur man ställer in teckensnittsstilar i Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Ändra teckenstorlek i Excel](/cells/sv/net/working-with-fonts-in-excel/changing-font-size/)
+- [Hur man anpassar teckenstorlek i Excel‑celler med Aspose.Cells .NET \| Komplett guide](/cells/sv/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Hur man ställer in teckensnittsstilar i Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/sv/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

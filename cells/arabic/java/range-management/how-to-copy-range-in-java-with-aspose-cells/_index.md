@@ -264,6 +264,6 @@ public class CopyRangeDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحديث مصدر جدول Excel المحوري باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [تحسين تحميل الجداول المحورية في Java باستخدام Aspose.Cells – دليل شامل](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [كيفية نسخ الجدول المحوري في C# – تحويل Excel إلى PPTX، نسخ النطاق وإنشاء مربع نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [كيفية تحديث مصدر جدول Excel المحوري باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [تحسين تحميل الجداول المحورية في Java باستخدام Aspose.Cells – دليل شامل](/cells/ar/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [كيفية نسخ الجدول المحوري في C# – تحويل Excel إلى PPTX، نسخ النطاق وإنشاء مربع نص](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

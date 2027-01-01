@@ -232,6 +232,6 @@ Vanaf hier kun je
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-werkmap maken C# – Opmerking toevoegen & opslaan als XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Nieuwe werkmap maken in C# – Formule toevoegen en Excel‑bestand opslaan](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel-werkmap maken – Kolommen omsluiten en opslaan als XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Excel-werkmap maken C# – Opmerking toevoegen & opslaan als XLSX](/cells/nl/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Nieuwe werkmap maken in C# – Formule toevoegen en Excel‑bestand opslaan](/cells/nl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel-werkmap maken – Kolommen omsluiten en opslaan als XLSX](/cells/nl/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

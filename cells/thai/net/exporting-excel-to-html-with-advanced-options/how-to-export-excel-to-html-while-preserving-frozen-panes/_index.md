@@ -178,6 +178,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานได้ครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [บันทึก Excel เป็น HTML พร้อมแผ่นที่ตรึง – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [วิธีส่งออก Excel เป็น HTML – คงแผ่นที่ตรึงใน C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [ส่งออก Excel เป็น HTML – คงแถวที่ตรึงใน C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [บันทึก Excel เป็น HTML พร้อมแผ่นที่ตรึง – คู่มือ C# ฉบับสมบูรณ์](/cells/th/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [วิธีส่งออก Excel เป็น HTML – คงแผ่นที่ตรึงใน C#](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [ส่งออก Excel เป็น HTML – คงแถวที่ตรึงใน C#](/cells/th/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

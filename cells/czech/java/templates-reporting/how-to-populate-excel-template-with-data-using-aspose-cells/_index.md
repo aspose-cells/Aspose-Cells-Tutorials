@@ -247,6 +247,6 @@ Nyní víte, jak **naplnit šablonu Excelu daty** pomocí Aspose.Cells Smart Mar
 
 Další kroky, které můžete prozkoumat:
 
-- [Vazba dat šablony v Excelu: Naplnit šablony pomocí C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Export dat do Excelu: Naplnit šablonu z pole v C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [opakovat data v Excelu – Naplnit šablonu pomocí SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Vazba dat šablony v Excelu: Naplnit šablony pomocí C#](/cells/cs/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Export dat do Excelu: Naplnit šablonu z pole v C#](/cells/cs/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [opakovat data v Excelu – Naplnit šablonu pomocí SmartMarker](/cells/cs/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

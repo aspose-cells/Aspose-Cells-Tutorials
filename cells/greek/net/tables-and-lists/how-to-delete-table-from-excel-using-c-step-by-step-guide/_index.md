@@ -234,6 +234,6 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Διαβάστε αρχείο Excel C# – Πώς να φορτώσετε βιβλίο εργασίας Excel C# αποδοτικά](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Πώς να διαγράψετε γραμμές από έναν πίνακα Excel και να αλλάξετε το όνομά του σε C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Πώς να μετονομάσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Διαβάστε αρχείο Excel C# – Πώς να φορτώσετε βιβλίο εργασίας Excel C# αποδοτικά](/cells/el/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Πώς να διαγράψετε γραμμές από έναν πίνακα Excel και να αλλάξετε το όνομά του σε C#](/cells/el/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Πώς να μετονομάσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/el/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

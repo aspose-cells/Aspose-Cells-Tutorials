@@ -285,6 +285,6 @@ Nyugodtan módosítsd a példát, adj hozzá formázást, vagy integráld egy na
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk az Aspose.Cells for .NET-et sorok és oszlopok csoportosításához Excelben](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Hogyan rejtsünk el sorokat és oszlopokat Excelben az Aspose.Cells .NET használatával: Átfogó útmutató](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hogyan használjuk az Aspose.Cells for .NET-et sorok és oszlopok csoportosításához Excelben](/cells/hu/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hogyan rejtsünk el sorokat és oszlopokat Excelben az Aspose.Cells .NET használatával: Átfogó útmutató](/cells/hu/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

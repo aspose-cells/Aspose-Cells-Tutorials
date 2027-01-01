@@ -225,6 +225,6 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Создание новой рабочей книги в Java – Полное руководство по копированию сводной таблицы](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Копирование сводной таблицы между рабочими книгами – Пошаговое руководство Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Создание новой рабочей книги в Java – Полное руководство по копированию сводной таблицы](/cells/ru/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Копирование сводной таблицы между рабочими книгами – Пошаговое руководство Java](/cells/ru/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

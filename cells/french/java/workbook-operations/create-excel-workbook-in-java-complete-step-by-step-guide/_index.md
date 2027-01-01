@@ -223,6 +223,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si quelque chose vous 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec Aspose.Cells Java - Guide complet](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Comment définir une cellule active dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Comment implémenter une plage nommée avec portée du classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Créer un classeur Excel avec Aspose.Cells Java - Guide complet](/cells/fr/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Comment définir une cellule active dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Comment implémenter une plage nommée avec portée du classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/fr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

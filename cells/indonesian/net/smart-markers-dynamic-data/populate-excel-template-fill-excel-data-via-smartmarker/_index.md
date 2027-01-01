@@ -217,6 +217,6 @@ Berikut adalah program lengkap yang berdiri sendiri yang dapat Anda salin‑temp
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Cara Mengisi Sel Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Otomatisasi Ekspor Data Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/id/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Cara Mengisi Sel Excel dengan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Otomatisasi Ekspor Data Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

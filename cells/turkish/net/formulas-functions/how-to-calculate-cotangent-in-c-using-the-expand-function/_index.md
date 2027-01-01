@@ -235,6 +235,6 @@ Diğer matematiksel işlevleri (`SIN`, `COS`, `TAN`, `COT`) deneyin ve `EXPAND` 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri sunar, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Excel'de C# ile Kotanjant Nasıl Hesaplanır – Adım‑Adım Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [C#'ta Formülleri Değerlendirme – Tam Aspose.Cells Rehberi](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [C# ile Aspose.Cells'ta Dizi Genişletme – Adım‑Adım Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Excel'de C# ile Kotanjant Nasıl Hesaplanır – Adım‑Adım Kılavuz](/cells/tr/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [C#'ta Formülleri Değerlendirme – Tam Aspose.Cells Rehberi](/cells/tr/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [C# ile Aspose.Cells'ta Dizi Genişletme – Adım‑Adım Kılavuz](/cells/tr/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

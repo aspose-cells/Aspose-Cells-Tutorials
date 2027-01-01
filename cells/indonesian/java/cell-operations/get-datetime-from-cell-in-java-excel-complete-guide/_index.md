@@ -246,9 +246,9 @@ Punya format tanggal rumit yang tidak dapat Anda pecahkan? Tinggalkan komentar d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Sistem Tanggal 1904 di Excel Menggunakan Aspose.Cells Java untuk Operasi Sel Efektif](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Cara Menerapkan Perhitungan Sel Rekursif di Aspose.Cells Java untuk Otomasi Excel yang Ditingkatkan](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Cara Mengonversi Nama Sel Excel ke Indeks Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Menguasai Sistem Tanggal 1904 di Excel Menggunakan Aspose.Cells Java untuk Operasi Sel Efektif](/cells/id/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Cara Menerapkan Perhitungan Sel Rekursif di Aspose.Cells Java untuk Otomasi Excel yang Ditingkatkan](/cells/id/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Cara Mengonversi Nama Sel Excel ke Indeks Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

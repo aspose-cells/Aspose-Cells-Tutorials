@@ -179,6 +179,6 @@ Lycka till med kodandet, och må dina kalkylblad alltid beräkna exakt när du b
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mästra Aspose.Cells Java: Hur man avbryter formelberäkning i Excel‑arbetsböcker](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Hur man skapar och använder union‑områden i Excel med Aspose.Cells .NET (C#‑guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Mästra Aspose.Cells Java: Hur man avbryter formelberäkning i Excel‑arbetsböcker](/cells/sv/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hur man skapar och använder union‑områden i Excel med Aspose.Cells .NET (C#‑guide)](/cells/sv/net/range-management/excel-union-range-aspose-cells-net/)

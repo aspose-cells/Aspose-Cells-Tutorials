@@ -200,6 +200,6 @@ print(results)   # -> [6, 15, 24]
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [สร้าง Excel Workbook ด้วย Aspose.Cells Java - คู่มือฉบับสมบูรณ์](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [สร้าง Excel Workbook & อัตโนมัติรายงานด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [สร้าง Excel Workbook ด้วย Aspose.Cells Java - คู่มือฉบับสมบูรณ์](/cells/th/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [สร้าง Excel Workbook & อัตโนมัติรายงานด้วย Aspose.Cells](/cells/th/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -270,6 +270,6 @@ Experimenteer met verschillende gegevenstypen, combineer aangepaste eigenschappe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/nl/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/nl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/nl/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

@@ -246,6 +246,6 @@ Ensuite, explorez des sujets connexes tels que **mettre à jour les valeurs des 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment renommer un tableau dans Excel avec C# – Guide étape par étape](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Créer un tableau Excel en C# – Guide étape par étape](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Obtenir le premier tableau d'un classeur Excel en C# – Guide complet](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Comment renommer un tableau dans Excel avec C# – Guide étape par étape](/cells/fr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Créer un tableau Excel en C# – Guide étape par étape](/cells/fr/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Obtenir le premier tableau d'un classeur Excel en C# – Guide complet](/cells/fr/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

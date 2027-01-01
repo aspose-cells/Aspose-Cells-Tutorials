@@ -207,6 +207,6 @@ Boldog kódolást, és élvezze a JSON‑t kifinomult Excel munkafüzetekké ala
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [JSON adatok importálása Excelbe Aspose.Cells Java segítségével: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose Cells GridJs bemutató – Excel adatok exportálása JSON-be lazy loadinggal](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
+- [JSON adatok importálása Excelbe Aspose.Cells Java segítségével: Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose Cells GridJs bemutató – Excel adatok exportálása JSON-be lazy loadinggal](/cells/hu/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [Excel létrehozása JSON-ből Aspose.Cells Smart Markerrel](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

@@ -245,6 +245,6 @@ processor.ApplyJson(flatJson);
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [ASP.NET에서 Aspose.Cells를 이용해 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells Java를 사용해 JSON 데이터를 Excel로 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [ASP.NET에서 Aspose.Cells를 이용해 Excel 워크북을 PDF로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells Java를 사용해 JSON 데이터를 Excel로 가져오기: 종합 가이드](/cells/ko/java/import-export/import-json-data-excel-aspose-cells-java/)

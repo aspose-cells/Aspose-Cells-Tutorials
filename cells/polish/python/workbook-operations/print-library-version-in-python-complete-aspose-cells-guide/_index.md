@@ -204,6 +204,6 @@ Masz więcej pytań dotyczących obsługi wersji lub innych możliwości Aspose.
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak pobrać wersję Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [Jak zaimplementować sprawdzacz wersji dla Aspose.Cells w C# – przewodnik optymalizacji wydajności](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Jak pobrać wersję Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [Jak zaimplementować sprawdzacz wersji dla Aspose.Cells w C# – przewodnik optymalizacji wydajności](/cells/pl/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Javy](/cells/pl/java/workbook-operations/set-excel-version-aspose-cells-java/)

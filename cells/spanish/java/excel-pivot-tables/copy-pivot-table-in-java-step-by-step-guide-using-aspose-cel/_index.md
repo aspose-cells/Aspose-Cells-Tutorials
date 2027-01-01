@@ -195,6 +195,6 @@ Si abres `FullCopy.xlsx`, verás una réplica completa de la hoja original, incl
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulación de tablas dinámicas de Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Crear nuevo libro de Excel – Copiar y duplicar tabla dinámica](/cells/es/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

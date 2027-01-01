@@ -188,6 +188,6 @@ Silakan bereksperimen dengan berbagai array sumber, nama penanda, dan tata letak
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Cara membuat array di Excel dengan C# – Panduan Langkah demi Langkah](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Memproses Data Menggunakan Fungsi Array di Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/id/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Cara membuat array di Excel dengan C# – Panduan Langkah demi Langkah](/cells/id/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Memproses Data Menggunakan Fungsi Array di Excel](/cells/id/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

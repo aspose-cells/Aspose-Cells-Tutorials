@@ -231,6 +231,6 @@ Voel je vrij om te experimenteren, dingen kapot te maken, en daarna met je eigen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-automatisering met Aspose.Cells .NET: Werkboeken en formuleberekeningen](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Excel-automatisering met Aspose.Cells .NET: Werkboek maken & externe koppelingen instellen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel-automatisering met Aspose.Cells .NET: Werkboeken en formuleberekeningen](/cells/nl/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Excel-automatisering met Aspose.Cells .NET: Werkboek maken & externe koppelingen instellen](/cells/nl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

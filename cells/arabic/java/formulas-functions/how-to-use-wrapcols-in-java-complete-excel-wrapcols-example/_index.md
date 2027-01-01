@@ -235,6 +235,6 @@ public class WrapColsDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحديد نطاقات الخلايا في Excel باستخدام Aspose.Cells للـ Java (دليل 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [كيفية إدراج صفوف في مصنفات Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [كيفية تحديد نطاقات الخلايا في Excel باستخدام Aspose.Cells للـ Java (دليل 2023)](/cells/ar/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/ar/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [كيفية إدراج صفوف في مصنفات Excel باستخدام Aspose.Cells للـ Java](/cells/ar/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

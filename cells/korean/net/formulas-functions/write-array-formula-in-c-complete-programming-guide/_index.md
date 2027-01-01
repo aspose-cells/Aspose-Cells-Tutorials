@@ -217,6 +217,6 @@ range.Calculate();
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 프로젝트에 적용할 수 있는 추가 API 기능과 대체 구현 방법을 단계별 예제와 함께 제공합니다.
 
-- [Aspose.Cells Java 로 Excel 배열 수식 마스터하기: 계산 및 서식 최적화](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Aspose.Cells .NET 로 Excel 리스트 객체 만들기: 단계별 가이드](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Aspose.Cells Java 로 Excel 배열 수식 마스터하기: 계산 및 서식 최적화](/cells/ko/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Aspose.Cells .NET 로 Excel 리스트 객체 만들기: 단계별 가이드](/cells/ko/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Aspose.Cells Java 로 다차원 배열 Excel 가져오기](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

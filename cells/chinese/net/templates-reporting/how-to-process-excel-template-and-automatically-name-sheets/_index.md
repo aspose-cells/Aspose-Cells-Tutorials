@@ -288,6 +288,6 @@ class ExcelTemplateProcessor
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [从模板创建 Excel – .NET 开发者分步指南](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：分步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [使用 SmartMarker 在 Excel 中链接工作表 – 分步指南](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [从模板创建 Excel – .NET 开发者分步指南](/cells/zh/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：分步指南](/cells/zh/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [使用 SmartMarker 在 Excel 中链接工作表 – 分步指南](/cells/zh/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

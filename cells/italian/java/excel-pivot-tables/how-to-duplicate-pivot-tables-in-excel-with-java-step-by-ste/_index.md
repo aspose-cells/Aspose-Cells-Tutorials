@@ -227,6 +227,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come copiare una tabella pivot in Java – Guida completa Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Come copiare una tabella pivot in Java – Guida completa Aspose.Cells](/cells/it/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

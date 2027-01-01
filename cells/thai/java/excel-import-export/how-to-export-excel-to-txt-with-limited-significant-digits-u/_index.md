@@ -272,6 +272,6 @@ Happy coding!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจคของคุณ
 
-- [วิธีแปลงข้อความเป็นตัวเลขใน Excel ด้วย Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [วิธีส่งออกคุณสมบัติเฉพาะของ Excel ไปเป็น PDF ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [วิธีแปลงข้อความเป็นตัวเลขใน Excel ด้วย Aspose.Cells for Java](/cells/th/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [วิธีส่งออกคุณสมบัติเฉพาะของ Excel ไปเป็น PDF ด้วย Aspose.Cells for Java](/cells/th/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

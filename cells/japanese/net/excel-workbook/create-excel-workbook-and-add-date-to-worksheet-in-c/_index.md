@@ -217,6 +217,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel ワークブックを作成 – コメントを追加して XLSX として保存](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [C# で新しいワークブックを作成 – 数式を追加して Excel ファイルを保存](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel ワークブックを作成 – 列を折り返して XLSX として保存](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [C# で Excel ワークブックを作成 – コメントを追加して XLSX として保存](/cells/ja/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [C# で新しいワークブックを作成 – 数式を追加して Excel ファイルを保存](/cells/ja/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel ワークブックを作成 – 列を折り返して XLSX として保存](/cells/ja/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

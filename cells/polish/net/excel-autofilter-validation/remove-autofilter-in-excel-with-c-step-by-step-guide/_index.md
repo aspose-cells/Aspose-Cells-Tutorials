@@ -256,6 +256,6 @@ Teraz wiesz, jak **usunąć AutoFilter w Excelu** przy użyciu C#. Tutorial obej
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyczyść interfejs filtru w Excelu przy użyciu C# – Usuń przycisk AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Usuń AutoFilter z Excela – Kompletny przewodnik C#](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Dodaj tabelę do Excela przy użyciu C# – Wyczyść Autofilter i zapisz plik](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Wyczyść interfejs filtru w Excelu przy użyciu C# – Usuń przycisk AutoFilter](/cells/pl/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Usuń AutoFilter z Excela – Kompletny przewodnik C#](/cells/pl/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Dodaj tabelę do Excela przy użyciu C# – Wyczyść Autofilter i zapisz plik](/cells/pl/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

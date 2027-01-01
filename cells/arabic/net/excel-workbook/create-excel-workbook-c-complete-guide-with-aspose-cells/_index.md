@@ -243,6 +243,6 @@ namespace ExcelAutomationDemo
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [عرض الصيغ في Excel باستخدام Aspose.Cells .NET: دليل شامل لإدارة دفاتر العمل بفعالية](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [كيفية إنشاء نطاقات مسماة على مستوى دفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء دفتر عمل وإضافة روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [عرض الصيغ في Excel باستخدام Aspose.Cells .NET: دليل شامل لإدارة دفاتر العمل بفعالية](/cells/ar/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [كيفية إنشاء نطاقات مسماة على مستوى دفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء دفتر عمل وإضافة روابط خارجية](/cells/ar/net/automation-batch-processing/excel-automation-aspose-cells-net/)

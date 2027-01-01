@@ -186,6 +186,6 @@ Kodlamanın tadını çıkarın ve Java nesnelerini doğrudan stillendirilmiş b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells for Java ile Birleştirilmiş Excel Hücrelerine Özel Nesneleri İçe Aktarma: Kapsamlı Rehber](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Aspose.Cells for Java ile ArrayList Verilerini Excel'e İçe Aktarma](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java için Excel Veri İçe/Dışa Aktarım Öğreticileri](/cells/english/java/import-export/)
+- [Aspose.Cells for Java ile Birleştirilmiş Excel Hücrelerine Özel Nesneleri İçe Aktarma: Kapsamlı Rehber](/cells/tr/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Aspose.Cells for Java ile ArrayList Verilerini Excel'e İçe Aktarma](/cells/tr/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java için Excel Veri İçe/Dışa Aktarım Öğreticileri](/cells/tr/java/import-export/)

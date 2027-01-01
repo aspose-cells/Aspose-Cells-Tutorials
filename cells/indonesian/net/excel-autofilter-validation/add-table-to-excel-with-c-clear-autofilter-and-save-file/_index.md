@@ -255,6 +255,6 @@ Jika Anda mengalami kendala—misalnya filter tidak terhapus atau file tidak dap
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menerapkan AutoFilter di Excel menggunakan Aspose.Cells untuk .NET (Panduan Analisis Data)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Cara Menambahkan Slicer ke Tabel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [Cara Menambahkan Garis Batas ke Sel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Cara Menerapkan AutoFilter di Excel menggunakan Aspose.Cells untuk .NET (Panduan Analisis Data)](/cells/id/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Cara Menambahkan Slicer ke Tabel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [Cara Menambahkan Garis Batas ke Sel Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

@@ -237,6 +237,6 @@ namespace FlatOpcDemo
 
 Οι παρακάτω οδηγοί καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel χωρίς ορισμένα ονόματα χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Φόρτωση αρχείων Excel χωρίς μακροεντολές VBA χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel χωρίς ορισμένα ονόματα χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Φόρτωση αρχείων Excel χωρίς μακροεντολές VBA χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/el/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

@@ -198,6 +198,6 @@ A continuación, explora **cómo exportar Excel a PPTX** para múltiples hojas d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo copiar una tabla dinámica en C# – Convertir Excel a PPTX, copiar rango y crear cuadro de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Crear nuevo libro – Cómo copiar una hoja de cálculo con una tabla dinámica](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Cómo crear y guardar archivos Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Cómo copiar una tabla dinámica en C# – Convertir Excel a PPTX, copiar rango y crear cuadro de texto](/cells/es/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Crear nuevo libro – Cómo copiar una hoja de cálculo con una tabla dinámica](/cells/es/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Cómo crear y guardar archivos Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

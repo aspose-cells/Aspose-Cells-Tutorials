@@ -183,6 +183,6 @@ A: ใช่. เพียงเปลี่ยนส่วนขยายไฟ
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีการใช้สไตล์กับเซลล์ Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [รวมเซลล์และใช้สไตล์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells for Java&#58; วิธีสร้างและจัดรูปแบบ Excel Workbooks อย่างมีประสิทธิภาพ](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [วิธีการใช้สไตล์กับเซลล์ Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/th/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [รวมเซลล์และใช้สไตล์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/th/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; วิธีสร้างและจัดรูปแบบ Excel Workbooks อย่างมีประสิทธิภาพ](/cells/th/java/getting-started/aspose-cells-java-workbook-creation-guide/)

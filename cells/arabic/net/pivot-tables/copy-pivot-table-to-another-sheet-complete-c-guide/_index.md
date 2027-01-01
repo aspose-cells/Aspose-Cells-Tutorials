@@ -189,6 +189,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [إتقان تنسيق الجداول المحورية في .NET باستخدام Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [الوصول إلى مصادر البيانات الخارجية للجداول المحورية في .NET باستخدام Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/ar/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [إتقان تنسيق الجداول المحورية في .NET باستخدام Aspose.Cells](/cells/ar/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [الوصول إلى مصادر البيانات الخارجية للجداول المحورية في .NET باستخدام Aspose.Cells](/cells/ar/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

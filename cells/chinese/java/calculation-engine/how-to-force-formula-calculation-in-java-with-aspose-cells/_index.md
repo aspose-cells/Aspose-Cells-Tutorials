@@ -171,6 +171,6 @@ Aspose.Cells 为了提升大工作簿的性能，会惰性计算公式。然而�
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/zh/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/zh/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/zh/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

@@ -183,6 +183,6 @@ Export completed successfully. Check output.pptx.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีสร้างและกำหนดค่ากล่องข้อความใน Excel ด้วย Aspose.Cells Java เพื่อการนำเสนอข้อมูลที่ดียิ่งขึ้น](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ที่ปรับขนาดได้](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [วิธีส่งออกเวิร์กชีต Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [วิธีสร้างและกำหนดค่ากล่องข้อความใน Excel ด้วย Aspose.Cells Java เพื่อการนำเสนอข้อมูลที่ดียิ่งขึ้น](/cells/th/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ที่ปรับขนาดได้](/cells/th/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [วิธีส่งออกเวิร์กชีต Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

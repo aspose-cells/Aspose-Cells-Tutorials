@@ -236,6 +236,6 @@ Sinta-se à vontade para experimentar múltiplas tabelas, diferentes planilhas o
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Ler Arquivo Excel C# – Como Carregar Pasta de Trabalho Excel C# de Forma Eficiente](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Como excluir linhas de uma tabela Excel e mudar seu nome em C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Como Renomear Tabela no Excel com C# – Guia Passo a Passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Ler Arquivo Excel C# – Como Carregar Pasta de Trabalho Excel C# de Forma Eficiente](/cells/pt/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Como excluir linhas de uma tabela Excel e mudar seu nome em C#](/cells/pt/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Como Renomear Tabela no Excel com C# – Guia Passo a Passo](/cells/pt/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

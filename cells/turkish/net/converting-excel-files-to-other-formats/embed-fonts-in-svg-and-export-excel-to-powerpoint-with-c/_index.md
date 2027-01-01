@@ -229,6 +229,6 @@ Aşağıda, dört senaryoyu tek bir çalıştırılabilir dosyada gösteren mini
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Excel dosyalarını SVG ve PowerPoint'e dönüştürürken SVG'ye yazı tipi gömme](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [HTML'de Yazı Tipi Gömme – Aspose.Cells ile Excel Çalışma Kitabını HTML'e Aktarma](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Excel dosyalarını SVG ve PowerPoint'e dönüştürürken SVG'ye yazı tipi gömme](/cells/tr/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [HTML'de Yazı Tipi Gömme – Aspose.Cells ile Excel Çalışma Kitabını HTML'e Aktarma](/cells/tr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

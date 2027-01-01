@@ -268,6 +268,6 @@ Tem perguntas ou um formato de dados complicado com o qual está lutando? Deixe 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Preencher Excel com Dados Aninhados Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Dominando Conexões de Pasta de Trabalho Excel para Integração e Análise de Dados](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Como Implementar um Intervalo Nomeado com Escopo de Pasta de Trabalho no Aspose.Cells Java para Gerenciamento Aprimorado de Dados Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Preencher Excel com Dados Aninhados Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Dominando Conexões de Pasta de Trabalho Excel para Integração e Análise de Dados](/cells/pt/java/import-export/aspose-cells-java-excel-connections/)
+- [Como Implementar um Intervalo Nomeado com Escopo de Pasta de Trabalho no Aspose.Cells Java para Gerenciamento Aprimorado de Dados Excel](/cells/pt/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

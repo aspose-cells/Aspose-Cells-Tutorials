@@ -175,6 +175,6 @@ class ExcelRowDeletion
 
 ## 다음에 배워야 할 내용은?
 
-- [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells for .NET를 사용한 Excel 행 보호: 완전 가이드](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제: 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제: 종합 가이드](/cells/ko/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells for .NET를 사용한 Excel 행 보호: 완전 가이드](/cells/ko/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제: 데이터 정리](/cells/ko/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

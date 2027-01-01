@@ -180,6 +180,6 @@ Vi har gått igenom en **flat opc tutorial aspose** som visar hur man **load exc
 
 ## Nästa steg & relaterade ämnen
 
-- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Guide för arbetsboksoperationer](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Guide för arbetsboksoperationer](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)

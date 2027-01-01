@@ -277,6 +277,6 @@ Vous avez une variante à essayer ? Peut‑être additionner uniquement les li
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/fr/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/fr/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/fr/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

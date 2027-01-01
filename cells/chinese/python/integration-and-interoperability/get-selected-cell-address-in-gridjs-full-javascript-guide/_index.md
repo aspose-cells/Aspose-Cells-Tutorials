@@ -287,6 +287,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/zh/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [获取整个 Excel 范围的地址、单元格计数和偏移量](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

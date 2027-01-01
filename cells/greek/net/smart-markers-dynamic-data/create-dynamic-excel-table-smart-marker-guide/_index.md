@@ -219,6 +219,6 @@ namespace DynamicExcelDemo
 
 ## Σχετικά Tutorials
 
-- [Δημιουργία Πίνακα Pivot στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Δημιουργία Δυναμικών Γραμμικών Διαγραμμάτων στο Excel χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Πώς να Δημιουργήσετε Πλαίσια Ελέγχου στο Excel χρησιμοποιώντας Aspose.Cells για .NET | Tutorial Επικύρωσης Δεδομένων](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Δημιουργία Πίνακα Pivot στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/pivot-tables/create-pivot-table/)
+- [Δημιουργία Δυναμικών Γραμμικών Διαγραμμάτων στο Excel χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός βήμα‑βήμα](/cells/el/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Πώς να Δημιουργήσετε Πλαίσια Ελέγχου στο Excel χρησιμοποιώντας Aspose.Cells για .NET | Tutorial Επικύρωσης Δεδομένων](/cells/el/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

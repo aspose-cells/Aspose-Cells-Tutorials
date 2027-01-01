@@ -217,6 +217,6 @@ namespace ExcelToPowerPointDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel チャートを PowerPoint にエクスポート – 完全な Aspose.Cells ガイド](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [C# で Excel を PowerPoint にエクスポートする方法 – 完全ガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Excel から PowerPoint へシェイプをエクスポートする方法 – 完全ガイド](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [C# で Excel チャートを PowerPoint にエクスポート – 完全な Aspose.Cells ガイド](/cells/ja/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [C# で Excel を PowerPoint にエクスポートする方法 – 完全ガイド](/cells/ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Excel から PowerPoint へシェイプをエクスポートする方法 – 完全ガイド](/cells/ja/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

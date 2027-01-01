@@ -273,6 +273,6 @@ Pokud narazíte na problémy, zanechte komentář níže nebo prozkoumejte rozs�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření a přístup k listům Excel, přidání PDF záložek pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Export listů Excel do obrázků pomocí Aspose.Cells pro Java – komplexní průvodce](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Vytvoření a přístup k listům Excel, přidání PDF záložek pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Export listů Excel do obrázků pomocí Aspose.Cells pro Java – komplexní průvodce](/cells/cs/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)

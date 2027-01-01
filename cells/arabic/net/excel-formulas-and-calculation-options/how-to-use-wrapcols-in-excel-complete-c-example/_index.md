@@ -177,6 +177,6 @@ C2 = 6
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في مصنفات Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [كيفية إنشاء واستخدام نطاقات الاتحاد في Excel مع Aspose.Cells .NET (دليل C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في مصنفات Excel](/cells/ar/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [كيفية إنشاء واستخدام نطاقات الاتحاد في Excel مع Aspose.Cells .NET (دليل C#)](/cells/ar/net/range-management/excel-union-range-aspose-cells-net/)

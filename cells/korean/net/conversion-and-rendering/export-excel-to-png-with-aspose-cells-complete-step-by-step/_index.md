@@ -250,6 +250,6 @@ rangeRenderer.ToImage(0, @"C:\Data\range.png");
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용한 Excel to PNG 변환: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용한 Excel to PNG 변환: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Aspose Cells Java로 Excel을 PNG로 내보내기](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -219,6 +219,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Μετατροπή Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Μετατροπή Φύλλου Excel σε JPEG σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Μετατροπή Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Μετατροπή Φύλλου Excel σε JPEG σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

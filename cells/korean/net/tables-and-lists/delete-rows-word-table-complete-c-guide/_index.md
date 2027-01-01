@@ -226,6 +226,6 @@ Happy coding, and may your Word tables stay tidy!
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 관련 API 기능을 마스터하며, 프로젝트에 적용할 수 있는 다양한 구현 방법을 제공합니다.
 
-- [Aspose.Cells for Java를 사용한 Excel 행 삭제 방법 | 가이드 및 튜토리얼](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Aspose.Cells .NET을 사용한 Excel 빈 행 삭제 – 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Aspose.Cells for .NET으로 Excel 행 삽입 및 삭제: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells for Java를 사용한 Excel 행 삭제 방법 | 가이드 및 튜토리얼](/cells/ko/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Aspose.Cells .NET을 사용한 Excel 빈 행 삭제 – 데이터 정리](/cells/ko/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET으로 Excel 행 삽입 및 삭제: 종합 가이드](/cells/ko/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

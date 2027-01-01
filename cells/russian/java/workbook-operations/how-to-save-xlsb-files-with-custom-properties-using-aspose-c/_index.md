@@ -265,6 +265,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранять файлы Excel в различных форматах с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Как сохранить книгу Excel в Java с использованием Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Как сохранить XLSB с пользовательским свойством – пошаговое руководство C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Как сохранять файлы Excel в различных форматах с помощью Aspose.Cells Java](/cells/ru/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Как сохранить книгу Excel в Java с использованием Aspose.Cells](/cells/ru/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Как сохранить XLSB с пользовательским свойством – пошаговое руководство C#](/cells/ru/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

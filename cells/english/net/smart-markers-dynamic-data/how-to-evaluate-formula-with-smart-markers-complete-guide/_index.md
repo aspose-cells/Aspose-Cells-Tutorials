@@ -196,6 +196,6 @@ Happy coding, and may your spreadsheets always calculate correctly!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

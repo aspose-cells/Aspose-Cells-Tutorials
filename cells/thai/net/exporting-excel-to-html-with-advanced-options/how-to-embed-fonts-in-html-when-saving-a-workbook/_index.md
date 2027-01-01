@@ -283,6 +283,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ.
 
-- [วิธีฝังฟอนต์ใน HTML – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [วิธีส่งออก Excel เป็น HTML – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [วิธีฝังฟอนต์ใน PDF – บันทึกเวิร์กบุ๊กเป็น PDF ใน C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [วิธีฝังฟอนต์ใน HTML – คู่มือ C# ฉบับสมบูรณ์](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [วิธีส่งออก Excel เป็น HTML – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [วิธีฝังฟอนต์ใน PDF – บันทึกเวิร์กบุ๊กเป็น PDF ใน C#](/cells/th/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

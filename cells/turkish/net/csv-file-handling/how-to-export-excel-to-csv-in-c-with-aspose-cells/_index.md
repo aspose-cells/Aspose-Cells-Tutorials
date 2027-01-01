@@ -246,6 +246,6 @@ Daha büyük aralıklarla, farklı ayırıcılarla deney yapmaktan veya kodu dah
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Boş Satırlarla Excel'i CSV'ye Dışa Aktarma Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Excel'i CSV Olarak Kaydetme C# – Xlsx'i CSV'ye Dışa Aktarma İçin Tam Kılavuz](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Aspose.Cells .NET ile Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Boş Satırlarla Excel'i CSV'ye Dışa Aktarma Aspose.Cells for .NET Kullanarak](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Excel'i CSV Olarak Kaydetme C# – Xlsx'i CSV'ye Dışa Aktarma İçin Tam Kılavuz](/cells/tr/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Aspose.Cells .NET ile Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

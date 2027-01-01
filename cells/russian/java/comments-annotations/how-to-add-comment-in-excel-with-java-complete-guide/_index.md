@@ -248,6 +248,6 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [How to Add a Signature Line to an Image in Excel Using Java and Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [How to Add HTML‑Rich Text in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/ru/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [How to Add a Signature Line to an Image in Excel Using Java and Aspose.Cells](/cells/ru/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [How to Add HTML‑Rich Text in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/ru/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

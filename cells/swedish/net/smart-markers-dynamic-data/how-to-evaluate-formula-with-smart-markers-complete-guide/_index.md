@@ -195,6 +195,6 @@ Lycka till med kodandet, och må dina kalkylblad alltid beräkna korrekt!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man implementerar Aspose.Cells smarta markörer i C# för dynamisk Excel-rapportering](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Använd dynamiska formler i smarta markörer Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Utvärdera IsBlank med smarta markörer i Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Hur man implementerar Aspose.Cells smarta markörer i C# för dynamisk Excel-rapportering](/cells/sv/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Använd dynamiska formler i smarta markörer Aspose.Cells](/cells/sv/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Utvärdera IsBlank med smarta markörer i Aspose.Cells](/cells/sv/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

@@ -241,6 +241,6 @@ using (Workbook wb = new Workbook(inputPath))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [إنشاء جدول Excel في C# – دليل خطوة بخطوة](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [الحصول على أول جدول من مصنف Excel في C# – دليل كامل](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](/cells/ar/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [إنشاء جدول Excel في C# – دليل خطوة بخطوة](/cells/ar/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [الحصول على أول جدول من مصنف Excel في C# – دليل كامل](/cells/ar/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

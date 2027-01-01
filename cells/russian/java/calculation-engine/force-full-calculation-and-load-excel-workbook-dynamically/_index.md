@@ -190,6 +190,6 @@ A1 after calculation: 42
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как принудительно вычислять формулы в Java с Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [Как загрузить книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Как принудительно вычислять формулы и использовать lambda в Excel с C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Как принудительно вычислять формулы в Java с Aspose.Cells](/cells/ru/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [Как загрузить книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Как принудительно вычислять формулы и использовать lambda в Excel с C#](/cells/ru/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

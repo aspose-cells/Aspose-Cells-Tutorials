@@ -248,6 +248,6 @@ Kodlamanın tadını çıkarın ve koşullu biçimlendirmenin Excel otomasyonunu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET Kullanarak Excel'de Koşullu Biçimlendirmeyi Ustalıkla Öğrenin: Kapsamlı Bir Rehber](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Aspose.Cells .NET Ustalığı: Excel'de Alternatif Satırlara Koşullu Biçimlendirme Uygulama](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Aspose.Cells for .NET ve C# Kullanarak Excel'de Özel Yazı Tipleriyle Koşullu Biçimlendirmeyi Ustalıkla Öğrenin](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Aspose.Cells .NET Kullanarak Excel'de Koşullu Biçimlendirmeyi Ustalıkla Öğrenin: Kapsamlı Bir Rehber](/cells/tr/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Aspose.Cells .NET Ustalığı: Excel'de Alternatif Satırlara Koşullu Biçimlendirme Uygulama](/cells/tr/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Aspose.Cells for .NET ve C# Kullanarak Excel'de Özel Yazı Tipleriyle Koşullu Biçimlendirmeyi Ustalıkla Öğrenin](/cells/tr/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

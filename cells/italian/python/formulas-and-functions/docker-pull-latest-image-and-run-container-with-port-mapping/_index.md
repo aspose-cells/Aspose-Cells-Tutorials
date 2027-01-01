@@ -186,6 +186,6 @@ Sentiti libero di lasciare un commento se incontri difficoltà, o di condividere
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Aggiungere un'Immagine a un Grafico con Aspose.Cells per .NET: Guida Passo‑Passo](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Conversione da Excel a Immagine in Java: Guida Passo‑Passo Utilizzando Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Esporta Cartella di Lavoro Excel come Immagine con Aspose.Cells per Java: Guida Passo‑Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Come Aggiungere un'Immagine a un Grafico con Aspose.Cells per .NET: Guida Passo‑Passo](/cells/it/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Conversione da Excel a Immagine in Java: Guida Passo‑Passo Utilizzando Aspose.Cells](/cells/it/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Esporta Cartella di Lavoro Excel come Immagine con Aspose.Cells per Java: Guida Passo‑Passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

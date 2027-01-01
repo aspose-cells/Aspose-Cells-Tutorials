@@ -269,6 +269,6 @@ Silakan sesuaikan pola ini untuk diagram, tabel, atau bahkan seluruh lembar kerj
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Konversi Excel ke PNG Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Buat Union Range di Excel menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Konversi Excel ke PNG Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Buat Union Range di Excel menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/range-management/create-union-range-excel-aspose-cells-java/)

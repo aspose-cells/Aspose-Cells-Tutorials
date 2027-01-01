@@ -153,6 +153,6 @@ import com.aspose.cells.PdfSaveOptions;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير PDF من Excel – دليل كامل لحفظ المصنف كملف PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [كيفية ضبط خيارات PDF في C# – تصدير Excel إلى PDF مع تحكم كامل](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [حفظ المصنف كملف PDF في C# – تصدير Excel إلى PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [كيفية تصدير PDF من Excel – دليل كامل لحفظ المصنف كملف PDF](/cells/ar/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [كيفية ضبط خيارات PDF في C# – تصدير Excel إلى PDF مع تحكم كامل](/cells/ar/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [حفظ المصنف كملف PDF في C# – تصدير Excel إلى PDF/A‑3b](/cells/ar/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

@@ -236,6 +236,6 @@ Tem mais perguntas sobre converter arquivos Excel, incorporar imagens ou otimiza
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter Gráfico Excel para Imagem com Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [Como Criar Gráfico Excel com Linha de Tendência e Exportar para Imagem usando Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Converter Gráfico de Pizza Excel para Imagem Usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Converter Gráfico Excel para Imagem com Aspose.Cells .NET](/cells/pt/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [Como Criar Gráfico Excel com Linha de Tendência e Exportar para Imagem usando Aspose.Cells para Java](/cells/pt/java/advanced-excel-charts/trendline-analysis/)
+- [Converter Gráfico de Pizza Excel para Imagem Usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/pt/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

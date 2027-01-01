@@ -246,6 +246,6 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 
 ## 다음에 배울 내용은?
 
-- [Excel에서 글꼴 크기 변경](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Aspose.Cells .NET을 사용하여 Excel 셀의 글꼴 크기 사용자 지정 방법 | 완전 가이드](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일 설정 방법 (단계별 가이드)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Excel에서 글꼴 크기 변경](/cells/ko/net/working-with-fonts-in-excel/changing-font-size/)
+- [Aspose.Cells .NET을 사용하여 Excel 셀의 글꼴 크기 사용자 지정 방법 | 완전 가이드](/cells/ko/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일 설정 방법 (단계별 가이드)](/cells/ko/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

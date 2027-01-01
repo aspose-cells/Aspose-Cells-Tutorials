@@ -143,6 +143,6 @@ Excel 테이블은 각 워크시트에 연결된 컬렉션에 저장됩니다. �
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Remove Autofilter from Excel with Java – Complete Guide](/cells/ko/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/ko/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/ko/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

@@ -311,6 +311,6 @@ Happy coding, en experimenteer gerust met andere locales – je gebruikers z
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Efficiënt Excel naar PDF converteren met aangepaste datumformaten met Aspose.Cells voor Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Meesterschap in gegevenspresentatie in Excel: getal‑ en aangepaste datumformattering met Aspose.Cells voor Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Hoe Excel‑cellen maken & formatteren met Aspose.Cells voor Java: een stap‑voor‑stap gids](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Efficiënt Excel naar PDF converteren met aangepaste datumformaten met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Meesterschap in gegevenspresentatie in Excel: getal‑ en aangepaste datumformattering met Aspose.Cells voor Java](/cells/nl/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Hoe Excel‑cellen maken & formatteren met Aspose.Cells voor Java: een stap‑voor‑stap gids](/cells/nl/java/formatting/aspose-cells-java-excel-automation-guide/)

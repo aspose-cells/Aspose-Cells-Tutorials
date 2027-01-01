@@ -271,6 +271,6 @@ Jste připraveni automatizovat svůj reportingový workflow? Vyzkoušejte výmě
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: Krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Export buněk z Excelu do obrázku pomocí Aspose.Cells .NET: Krok za krokem](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: Krok za krokem](/cells/cs/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Export buněk z Excelu do obrázku pomocí Aspose.Cells .NET: Krok za krokem](/cells/cs/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

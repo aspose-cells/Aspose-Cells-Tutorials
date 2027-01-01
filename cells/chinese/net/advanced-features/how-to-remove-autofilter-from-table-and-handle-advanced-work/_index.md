@@ -232,6 +232,6 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Java 从 Excel 中删除表格的自动筛选](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [如何使用 Java 将 Excel 范围复制并导出到 PowerPoint](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [如何从 Excel 保存 PPTX – 完整的 Excel 工作表导出到 PowerPoint 指南](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [如何使用 Java 从 Excel 中删除表格的自动筛选](/cells/zh/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [如何使用 Java 将 Excel 范围复制并导出到 PowerPoint](/cells/zh/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [如何从 Excel 保存 PPTX – 完整的 Excel 工作表导出到 PowerPoint 指南](/cells/zh/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

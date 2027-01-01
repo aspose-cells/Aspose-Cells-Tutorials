@@ -280,6 +280,6 @@ class Item
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء كائنات قائمة Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [كيفية إنشاء وتنسيق جداول Excel باستخدام Aspose.Cells for .NET | دليل خطوة بخطوة](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [إنشاء كائنات قائمة Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [كيفية إنشاء وتنسيق جداول Excel باستخدام Aspose.Cells for .NET | دليل خطوة بخطوة](/cells/ar/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

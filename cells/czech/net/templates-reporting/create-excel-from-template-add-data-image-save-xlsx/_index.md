@@ -95,6 +95,6 @@ S načteným sešitem v paměti je dalším logickým krokem **přidat data do E
 
 ## Související tutoriály
 
-- [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Jak vložit obrázky do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/cs/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

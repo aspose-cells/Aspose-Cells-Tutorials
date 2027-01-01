@@ -260,5 +260,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells を使用した正確なフォーマットでワークブックを CSV として保存する方法](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Aspose.Cells を使用して C# で Excel ワークブックを CSV にエクスポートする方法](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Aspose.Cells を使用した正確なフォーマットでワークブックを CSV として保存する方法](/cells/ja/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Aspose.Cells を使用して C# で Excel ワークブックを CSV にエクスポートする方法](/cells/ja/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

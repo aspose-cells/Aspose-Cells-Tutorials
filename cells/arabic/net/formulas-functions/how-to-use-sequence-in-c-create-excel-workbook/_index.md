@@ -247,6 +247,6 @@ for (int i = 0; i < 5; i++)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وتكوين مصنفات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [كيفية إنشاء وتنسيق مصنفات Excel باستخدام Aspose.Cells for .NET (دليل 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [كيفية إنشاء وتكوين مصنفات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/ar/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [كيفية إنشاء وتنسيق مصنفات Excel باستخدام Aspose.Cells for .NET (دليل 2023)](/cells/ar/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

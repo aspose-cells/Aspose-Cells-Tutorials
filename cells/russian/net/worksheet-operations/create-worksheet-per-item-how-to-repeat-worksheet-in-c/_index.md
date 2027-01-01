@@ -236,6 +236,6 @@ Experiment with those ideas, and you’ll quickly become the go‑to person for 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как разделить области листа в Excel с помощью Aspose.Cells .NET для улучшенного анализа данных](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Как создавать и стилизовать рабочие книги Excel с помощью Aspose.Cells для .NET (руководство 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Генерация миниатюр листов Excel с помощью Aspose.Cells для .NET | Пошаговое руководство](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Как разделить области листа в Excel с помощью Aspose.Cells .NET для улучшенного анализа данных](/cells/ru/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Как создавать и стилизовать рабочие книги Excel с помощью Aspose.Cells для .NET (руководство 2023)](/cells/ru/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Генерация миниатюр листов Excel с помощью Aspose.Cells для .NET | Пошаговое руководство](/cells/ru/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

@@ -196,6 +196,6 @@ You now know **how to export Excel** into a fully editable PowerPoint deck using
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for .NET を使用した Excel の印刷領域設定方法](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Aspose.Cells for .NET を使用した Excel の印刷領域設定方法](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換：完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/ja/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

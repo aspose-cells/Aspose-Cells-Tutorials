@@ -247,6 +247,6 @@ Haben Sie Fragen zum Umgang mit speziellen JSON‑Strukturen oder zur Anpassung 
 
 ## Verwandte Tutorials
 
-- [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [JSON‑Daten mit Aspose.Cells Java in Excel importieren: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [JSON‑Daten mit Aspose.Cells Java in Excel importieren: Ein umfassender Leitfaden](/cells/de/java/import-export/import-json-data-excel-aspose-cells-java/)

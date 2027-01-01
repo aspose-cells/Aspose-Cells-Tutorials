@@ -170,5 +170,5 @@ Javaで `EXPAND` 関数を使用し、ワークブックを読み込み、再計
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java Excel処理でexpand関数を使用する方法](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [JavaでExpandを使用する – 完全なExcelガイド](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Java Excel処理でexpand関数を使用する方法](/cells/ja/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [JavaでExpandを使用する – 完全なExcelガイド](/cells/ja/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

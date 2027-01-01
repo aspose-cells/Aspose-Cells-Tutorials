@@ -219,6 +219,6 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как копировать строки в Excel с помощью Aspose.Cells для .NET: руководство на C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Копирование листа из одной книги в другую с использованием Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Как копировать строки в Excel с помощью Aspose.Cells для .NET: руководство на C#](/cells/ru/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Копирование листа из одной книги в другую с использованием Aspose.Cells](/cells/ru/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

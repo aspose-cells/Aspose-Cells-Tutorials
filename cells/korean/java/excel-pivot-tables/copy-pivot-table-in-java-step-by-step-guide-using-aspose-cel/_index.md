@@ -193,6 +193,6 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 관련된 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Java용 Aspose.Cells로 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Java용 Aspose.Cells로 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel 피벗 테이블 조작 Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/ko/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

@@ -221,6 +221,6 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Html Save Options로 테이블 요소 스타일 접두사 지정](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Aspose.Cells for .NET를 사용한 Excel‑to‑HTML 변환에서 기본 글꼴 설정 | 워크북 작업 가이드](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Aspose.Cells for .NET를 사용해 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Html Save Options로 테이블 요소 스타일 접두사 지정](/cells/ko/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Aspose.Cells for .NET를 사용한 Excel‑to‑HTML 변환에서 기본 글꼴 설정 | 워크북 작업 가이드](/cells/ko/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용해 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/ko/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

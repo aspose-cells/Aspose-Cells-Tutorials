@@ -150,6 +150,6 @@ Sorularınız mı var ya da kendi varyasyonlarınızı paylaşmak mı istiyorsun
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/tr/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)

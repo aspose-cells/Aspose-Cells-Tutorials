@@ -202,6 +202,6 @@ Sau khi chạy chương trình:
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật được trình bày trong bài này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [cách xuất excel – Hướng dẫn văn bản phân tách bằng Tab](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [cách xuất excel – Hướng dẫn văn bản phân tách bằng Tab](/cells/vi/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/vi/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/vi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

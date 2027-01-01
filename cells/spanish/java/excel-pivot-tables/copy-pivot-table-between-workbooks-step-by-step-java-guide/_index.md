@@ -220,6 +220,6 @@ Si tienes preguntas sobre el manejo de libros grandes o la preservación de fuen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Manipulación de tablas dinámicas de Excel con Aspose.Cells Java&#58; Guía completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatizar el estilo y guardado de tablas dinámicas de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipulación de tablas dinámicas de Excel con Aspose.Cells Java&#58; Guía completa](/cells/es/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatizar el estilo y guardado de tablas dinámicas de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/es/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)

@@ -207,6 +207,6 @@ Experimente, ajuste os intervalos para combinar com seus dados reais e deixe a b
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar tabelas dinâmicas no Excel usando Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Manipulação de Tabelas Dinâmicas no Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Como criar tabelas dinâmicas no Excel usando Aspose.Cells for Java: Um Guia Abrangente](/cells/pt/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Manipulação de Tabelas Dinâmicas no Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells for Java: Um Guia Abrangente](/cells/pt/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

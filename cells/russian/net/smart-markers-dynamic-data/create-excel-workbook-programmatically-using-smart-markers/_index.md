@@ -242,6 +242,6 @@ namespace ExcelSmartMarkerDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать рабочую книгу Excel C# – Добавить комментарий и сохранить как XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Создать новую рабочую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Создать рабочую книгу Excel C# – Вставить JSON и сохранить как XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Создать рабочую книгу Excel C# – Добавить комментарий и сохранить как XLSX](/cells/ru/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Создать новую рабочую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/ru/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Создать рабочую книгу Excel C# – Вставить JSON и сохранить как XLSX](/cells/ru/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

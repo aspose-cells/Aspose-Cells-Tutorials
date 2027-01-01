@@ -248,6 +248,6 @@ Paylaşmak istediğiniz bir varyasyon var mı? Aşağıya yorum bırakın ya da 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitaplarını Oluşturma ve Stil Verme (2023 Rehberi)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel Çalışma Kitapları Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/cells/tr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitaplarını Oluşturma ve Stil Verme (2023 Rehberi)](/cells/tr/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

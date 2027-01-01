@@ -195,6 +195,6 @@ Sentiti libero di adattare il codice alla struttura del tuo progetto, sperimenta
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come aggiornare la fonte di una tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Come aggiornare la fonte di una tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipolazione di tabelle pivot Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Creare un nuovo workbook Excel – Copia & Duplica tabella pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Creare un nuovo workbook Excel – Copia & Duplica tabella pivot](/cells/it/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

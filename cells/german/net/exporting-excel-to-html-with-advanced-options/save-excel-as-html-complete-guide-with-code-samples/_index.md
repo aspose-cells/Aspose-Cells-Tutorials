@@ -279,6 +279,6 @@ Viel Spaß beim Coden und teilen Sie gern Ihre eigenen Varianten in den Kommenta
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel nach HTML exportieren mit Aspose.Cells für .NET: Eine vollständige Anleitung](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Wie man Excel mit Gitternetzlinien nach HTML exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Wie man ähnliche Rahmenstile von Excel nach HTML exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Excel nach HTML exportieren mit Aspose.Cells für .NET: Eine vollständige Anleitung](/cells/de/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Wie man Excel mit Gitternetzlinien nach HTML exportiert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Wie man ähnliche Rahmenstile von Excel nach HTML exportiert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

@@ -257,6 +257,6 @@ Silakan bereksperimen dengan ekspresi marker yang berbeda, set data yang lebih b
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Pengikatan Data Template di Excel: Isi Template dengan C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [ulang data di excel – Isi template dengan SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Pengikatan Data Template di Excel: Isi Template dengan C#](/cells/id/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/id/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [ulang data di excel – Isi template dengan SmartMarker](/cells/id/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

@@ -234,6 +234,6 @@ Sentiti libero di sperimentare con più tabelle, fogli diversi o librerie altern
 
 I seguenti tutorial trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Leggi file Excel C# – Come caricare efficientemente una cartella di lavoro Excel C#](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Come eliminare righe da una tabella Excel e cambiarne il nome in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Leggi file Excel C# – Come caricare efficientemente una cartella di lavoro Excel C#](/cells/it/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Come eliminare righe da una tabella Excel e cambiarne il nome in C#](/cells/it/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/it/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

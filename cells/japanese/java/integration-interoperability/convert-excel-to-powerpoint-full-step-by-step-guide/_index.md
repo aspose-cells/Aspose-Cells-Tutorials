@@ -243,6 +243,6 @@ public class ExcelToPowerPointDemo {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel を HTML に作成およびエクスポートする方法 | Workbook Operations ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells を使用して Java で Excel チャートを SVG に変換する方法](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel チャートを PDF にエクスポートする方法：カスタムページサイズガイド](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel を HTML に作成およびエクスポートする方法 | Workbook Operations ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells を使用して Java で Excel チャートを SVG に変換する方法](/cells/ja/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel チャートを PDF にエクスポートする方法：カスタムページサイズガイド](/cells/ja/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

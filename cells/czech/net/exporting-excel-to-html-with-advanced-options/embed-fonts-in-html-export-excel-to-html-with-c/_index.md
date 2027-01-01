@@ -220,6 +220,6 @@ Jste připraveni na další výzvu? Zkuste přidat **interaktivní grafy** do HT
 
 ## Související tutoriály
 
-- [Převod Excel do HTML v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Export Excel do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Převod Excel do HTML s tooltipy pomocí Aspose.Cells Java: Komplexní průvodce](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Převod Excel do HTML v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Export Excel do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/cs/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Převod Excel do HTML s tooltipy pomocí Aspose.Cells Java: Komplexní průvodce](/cells/cs/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

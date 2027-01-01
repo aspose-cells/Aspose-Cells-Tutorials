@@ -196,6 +196,6 @@ Dále prozkoumejte související témata, jako **převod Excelu do PowerPointu s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak zkopírovat kontingenční tabulku v C# – Převod Excelu do PPTX, kopírování rozsahu a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Jak uložit soubory Excel v různých formátech pomocí Aspose.Cells .NET (průvodce 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak zkopírovat kontingenční tabulku v C# – Převod Excelu do PPTX, kopírování rozsahu a vytvoření textového pole](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Jak uložit soubory Excel v různých formátech pomocí Aspose.Cells .NET (průvodce 2023)](/cells/cs/net/workbook-operations/aspose-cells-net-save-excel-formats/)

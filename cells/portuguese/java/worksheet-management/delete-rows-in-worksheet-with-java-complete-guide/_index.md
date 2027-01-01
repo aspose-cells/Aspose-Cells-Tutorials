@@ -266,6 +266,6 @@ Próximos passos? Tente combinar essas técnicas com lógica condicional — exc
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Gerenciamento Eficiente de Linhas no Excel usando Aspose.Cells for Java: Inserir e Excluir Linhas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Como Remover Linhas em Branco de Arquivos Excel usando Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Como Excluir Linhas no Excel Usando Aspose.Cells for Java | Guia & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Gerenciamento Eficiente de Linhas no Excel usando Aspose.Cells for Java: Inserir e Excluir Linhas](/cells/pt/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Como Remover Linhas em Branco de Arquivos Excel usando Aspose.Cells for Java](/cells/pt/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Como Excluir Linhas no Excel Usando Aspose.Cells for Java | Guia & Tutorial](/cells/pt/java/worksheet-management/delete-row-excel-aspose-cells-java/)

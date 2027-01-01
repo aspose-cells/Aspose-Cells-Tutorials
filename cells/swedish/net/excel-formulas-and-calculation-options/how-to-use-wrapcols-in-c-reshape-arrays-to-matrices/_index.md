@@ -201,6 +201,6 @@ Nu har du **converted 1d to 2d** för vilken längd som helst, och du får fortf
 
 ## Relaterade handledningar
 
-- [Hur man använder Aspose.Cells för .NET för att visa cellområden som datamärkningar i diagram](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Hur man använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Hur man använder Excel IF‑funktionen](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Hur man använder Aspose.Cells för .NET för att visa cellområden som datamärkningar i diagram](/cells/sv/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Hur man använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/sv/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hur man använder Excel IF‑funktionen](/cells/sv/java/basic-excel-functions/how-to-use-excel-if-function/)

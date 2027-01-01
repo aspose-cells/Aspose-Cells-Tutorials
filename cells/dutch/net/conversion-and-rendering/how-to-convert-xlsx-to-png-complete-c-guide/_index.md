@@ -253,6 +253,6 @@ Heb je vragen, laat een reactie achter—happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bladen naar afbeeldingen te converteren met Aspose.Cells .NET (Stap‑voor‑stap gids)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Hoe Excel‑grafieken naar SVG te converteren met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Hoe Excel naar PDF/A te converteren met Aspose.Cells voor .NET (Uitgebreide gids)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Hoe Excel‑bladen naar afbeeldingen te converteren met Aspose.Cells .NET (Stap‑voor‑stap gids)](/cells/nl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hoe Excel‑grafieken naar SVG te converteren met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Hoe Excel naar PDF/A te converteren met Aspose.Cells voor .NET (Uitgebreide gids)](/cells/nl/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)

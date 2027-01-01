@@ -188,6 +188,6 @@ Deneyin, dışa aktarma seçeneklerini ayarlayın ve yakında grafik verilerini 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'de Grafik Oluşturma: Geliştirici Kılavuzu](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Kılavuz)](/cells/tr/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'de Grafik Oluşturma: Geliştirici Kılavuzu](/cells/tr/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

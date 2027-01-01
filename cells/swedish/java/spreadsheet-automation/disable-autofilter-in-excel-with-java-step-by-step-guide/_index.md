@@ -231,6 +231,6 @@ Ge det ett försök, justera exemplet för dina egna filer, och låt de rena kal
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Automatisera Excel‑filtrering med Aspose.Cells i Java: En omfattande guide till AutoFilter‑implementering](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Hur du laddar Excel‑filer utan diagram med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatisera Excel‑filtrering med Aspose.Cells i Java: En omfattande guide till AutoFilter‑implementering](/cells/sv/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Hur du laddar Excel‑filer utan diagram med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)

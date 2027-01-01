@@ -264,6 +264,6 @@ N'hésitez pas à expérimenter avec différentes plages de lignes, noms de tabl
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Charger un fichier Excel C# – Comment supprimer des lignes et enlever des lignes spécifiques](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage des données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Charger un fichier Excel C# – Comment supprimer des lignes et enlever des lignes spécifiques](/cells/fr/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : Guide complet](/cells/fr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage des données](/cells/fr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

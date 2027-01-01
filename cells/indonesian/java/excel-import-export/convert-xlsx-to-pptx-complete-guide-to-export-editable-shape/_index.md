@@ -251,6 +251,6 @@ Jika Anda menemui kendala, periksa dokumentasi Aspose untuk properti `ImageOrPri
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Mengonversi SmartArt ke Bentuk Grup di Java menggunakan Aspose.Cells: Panduan Komprehensif](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Cara Menambahkan dan Menata Bentuk di Excel Menggunakan Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Mengonversi SmartArt ke Bentuk Grup di Java menggunakan Aspose.Cells: Panduan Komprehensif](/cells/id/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Cara Menambahkan dan Menata Bentuk di Excel Menggunakan Aspose.Cells Java](/cells/id/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

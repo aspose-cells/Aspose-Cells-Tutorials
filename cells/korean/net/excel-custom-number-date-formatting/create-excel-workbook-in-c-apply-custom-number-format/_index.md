@@ -221,6 +221,6 @@ class Program
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose Cells Dotnet으로 Excel 워크북 생성 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Aspnet Aspose Cells로 Excel 워크북을 PDF로 생성 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

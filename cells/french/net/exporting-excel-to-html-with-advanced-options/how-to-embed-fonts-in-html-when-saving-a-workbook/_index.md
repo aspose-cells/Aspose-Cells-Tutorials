@@ -286,6 +286,6 @@ Vous savez maintenant **comment intégrer des polices dans le HTML** lorsque vou
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment intégrer des polices dans le HTML – Guide complet C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Comment exporter Excel en HTML – Guide étape par étape](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Comment intégrer des polices dans le PDF – Enregistrer le classeur au format PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Comment intégrer des polices dans le HTML – Guide complet C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Comment exporter Excel en HTML – Guide étape par étape](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Comment intégrer des polices dans le PDF – Enregistrer le classeur au format PDF en C#](/cells/fr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

@@ -206,6 +206,6 @@ Próbáld ki a következő jelentés- vagy számlázási projektedben – miutá
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Aspose.Cells Java mesterfokon: Smart Markerek és képletek implementálása Excel automatizáláshoz](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Hogyan automatizáljuk az Excel smart markereket az Aspose.Cells for Java segítségével](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Dinamikus Excel jelentések létrehozása Aspose.Cells Java és Smart Markerek használatával](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Aspose.Cells Java mesterfokon: Smart Markerek és képletek implementálása Excel automatizáláshoz](/cells/hu/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Hogyan automatizáljuk az Excel smart markereket az Aspose.Cells for Java segítségével](/cells/hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Dinamikus Excel jelentések létrehozása Aspose.Cells Java és Smart Markerek használatával](/cells/hu/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)

@@ -238,6 +238,6 @@ Viel Spaß beim Coden, und möge Ihre Kalkulationstabelle stets genau so aussehe
 
 ## Verwandte Tutorials
 
-- [Excel nach HTML in Java mit Aspose.Cells konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Excel nach HTML exportieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Excel nach HTML mit Tooltips konvertieren mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Excel nach HTML in Java mit Aspose.Cells konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Excel nach HTML exportieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Excel nach HTML mit Tooltips konvertieren mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/de/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

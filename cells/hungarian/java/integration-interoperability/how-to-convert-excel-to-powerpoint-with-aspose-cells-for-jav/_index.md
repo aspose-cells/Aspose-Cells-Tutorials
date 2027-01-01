@@ -244,6 +244,6 @@ Nyugodtan kísérletezzen DPI beállításokkal, egyedi diakiosztásokkal, vagy 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan exportáljunk Excel munkalapot PowerPoint-ba az Aspose.Cells for Java segítségével](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Hogyan konvertáljunk Excel-t PDF-be Java-ban az Aspose.Cells használatával: lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Hogyan exportáljunk diagramot docx-be Excel-ből az Aspose.Cells for Java használatával](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Hogyan exportáljunk Excel munkalapot PowerPoint-ba az Aspose.Cells for Java segítségével](/cells/hu/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hogyan konvertáljunk Excel-t PDF-be Java-ban az Aspose.Cells használatával: lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hogyan exportáljunk diagramot docx-be Excel-ből az Aspose.Cells for Java használatával](/cells/hu/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

@@ -270,6 +270,6 @@ Provalo—sostituisci la proprietà `Dept` con i tuoi dati, modifica il layout d
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Crea oggetti elenco Excel usando Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Come unire fogli di lavoro in Excel usando Aspose.Cells per .NET: Guida completa](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Come sbloccare e proteggere i fogli di lavoro Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Crea oggetti elenco Excel usando Aspose.Cells .NET: Guida passo‑passo](/cells/it/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Come unire fogli di lavoro in Excel usando Aspose.Cells per .NET: Guida completa](/cells/it/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Come sbloccare e proteggere i fogli di lavoro Excel usando Aspose.Cells per .NET](/cells/it/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

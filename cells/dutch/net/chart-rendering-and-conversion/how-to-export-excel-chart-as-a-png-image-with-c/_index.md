@@ -204,6 +204,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel‑taartdiagram converteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Grafiek exporteren als PNG – Complete gids om Excel naar HTML te converteren met Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Excel‑taartdiagram converteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/nl/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Grafiek exporteren als PNG – Complete gids om Excel naar HTML te converteren met Aspose.Cells](/cells/nl/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/nl/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

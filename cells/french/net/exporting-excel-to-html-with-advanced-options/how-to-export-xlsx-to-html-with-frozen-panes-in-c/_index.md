@@ -227,6 +227,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment exporter Excel en HTML – Conserver les volets figés en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Comment exporter Excel en HTML avec des lignes de grille en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exporter Excel en HTML avec Aspose.Cells for .NET : Guide complet](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Comment exporter Excel en HTML – Conserver les volets figés en C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Comment exporter Excel en HTML avec des lignes de grille en utilisant Aspose.Cells for .NET](/cells/fr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exporter Excel en HTML avec Aspose.Cells for .NET : Guide complet](/cells/fr/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

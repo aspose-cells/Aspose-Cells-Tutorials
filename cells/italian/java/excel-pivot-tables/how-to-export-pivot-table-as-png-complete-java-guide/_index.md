@@ -195,6 +195,6 @@ Se incontri un problema, ricontrolla i percorsi dei file, assicurati di usare l'
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Esportare una cartella di lavoro Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/it/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Esportare una cartella di lavoro Excel come immagine usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

@@ -194,5 +194,5 @@ Silakan bereksperimen dengan rentang sumber, jumlah kolom, dan format output yan
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menggunakan WRAPCOLS di C# untuk array Excel dan penyimpanan workbook](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Cara membuat workbook Excel dan membagi data dengan WRAPCOLS di C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Cara menggunakan WRAPCOLS di C# untuk array Excel dan penyimpanan workbook](/cells/id/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Cara membuat workbook Excel dan membagi data dengan WRAPCOLS di C#](/cells/id/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

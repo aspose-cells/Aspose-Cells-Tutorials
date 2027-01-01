@@ -212,6 +212,6 @@ Com esse conhecimento você pode implementar com confiança a funcionalidade de 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Excluir uma Linha Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Proteger a Linha de Cabeçalho no Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Gerenciamento Eficiente de Linhas no Excel usando Aspose.Cells para Java: Inserir e Excluir Linhas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Como Excluir uma Linha Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/pt/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Proteger a Linha de Cabeçalho no Excel](/cells/pt/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Gerenciamento Eficiente de Linhas no Excel usando Aspose.Cells para Java: Inserir e Excluir Linhas](/cells/pt/java/worksheet-management/aspose-cells-java-row-operations-excel/)

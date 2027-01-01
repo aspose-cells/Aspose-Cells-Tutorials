@@ -289,6 +289,6 @@ Deneyin, hatalar yapın ve ardından düzeltin—
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells for .NET kullanarak Excel'de AutoFilter Nasıl Uygulanır (Veri Analizi Kılavuzu)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Aspose.Cells .NET ile Excel Veri Analizinde Autofilter Not Contains Nasıl Kullanılır](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [Aspose.Cells for .NET kullanarak Excel Autofilter 'EndsWith' Nasıl Uygulanır](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET kullanarak Excel'de AutoFilter Nasıl Uygulanır (Veri Analizi Kılavuzu)](/cells/tr/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel Veri Analizinde Autofilter Not Contains Nasıl Kullanılır](/cells/tr/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Excel Autofilter 'EndsWith' Nasıl Uygulanır](/cells/tr/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

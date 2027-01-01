@@ -280,6 +280,6 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用したブランク行付き Excel から CSV へのエクスポート](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Aspose.Cells for .NET で CSV ファイルを開きクリーンアップする方法（データ操作チュートリアル）](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使って CSV を読み込み JSON にエクスポートする包括的ガイド](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用したブランク行付き Excel から CSV へのエクスポート](/cells/ja/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET で CSV ファイルを開きクリーンアップする方法（データ操作チュートリアル）](/cells/ja/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使って CSV を読み込み JSON にエクスポートする包括的ガイド](/cells/ja/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

@@ -233,6 +233,6 @@ Neváhejte experimentovat s různými počty číslic, oddělovači a výběry r
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Jak exportovat Excel do TXT s omezeným počtem významných číslic pomocí Javy](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Nastavit vlastní oddělovač buněk – Export tabulky Excel do TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi](/cells/cs/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Jak exportovat Excel do TXT s omezeným počtem významných číslic pomocí Javy](/cells/cs/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Nastavit vlastní oddělovač buněk – Export tabulky Excel do TXT](/cells/cs/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

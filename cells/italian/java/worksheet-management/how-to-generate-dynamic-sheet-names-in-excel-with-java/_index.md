@@ -209,6 +209,6 @@ Pronto ad estendere questa soluzione? Prova ad aggiungere grafici a ogni foglio 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Gestisci fogli Excel dinamici in Java con Aspose.Cells: Guida completa](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Gestisci fogli Excel dinamici in Java con Aspose.Cells: Guida completa](/cells/it/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Guida ai fogli Excel dinamici Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Guida ai fogli Excel dinamici Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

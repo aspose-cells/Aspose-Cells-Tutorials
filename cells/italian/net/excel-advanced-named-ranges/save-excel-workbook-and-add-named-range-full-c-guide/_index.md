@@ -205,6 +205,6 @@ Provalo, modifica il riferimento o utilizza il nome in una tabella pivot—le po
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Crea e Salva Cartella di Lavoro Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Come Creare e Salvare una Cartella di Lavoro Excel come ODS Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Crea e Salva Cartella di Lavoro Excel PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Crea e Salva Cartella di Lavoro Excel Aspose Cells .NET](/cells/it/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Come Creare e Salvare una Cartella di Lavoro Excel come ODS Usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Crea e Salva Cartella di Lavoro Excel PDF Aspnet Aspose Cells](/cells/it/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

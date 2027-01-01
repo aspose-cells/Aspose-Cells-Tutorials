@@ -194,6 +194,6 @@ Hãy thử, điều chỉnh phạm vi và cảm nhận cách kỹ thuật này �
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/vi/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/vi/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copy Data Within Workbook using Aspose.Cells](/cells/vi/net/worksheet-value-operations/copy-data-within-workbook/)

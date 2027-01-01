@@ -199,6 +199,6 @@ if os.path.exists(tmp_file):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [การแปลงอ้างอิงเซลล์ Excel ด้วย Aspose.Cells .NET: คู่มือเชิงลึก](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [เชี่ยวชาญการจัดการเซลล์ Workbook ด้วย Aspose.Cells ใน Java: คู่มือครบถ้วนสำหรับการอัตโนมัติ Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/th/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [การแปลงอ้างอิงเซลล์ Excel ด้วย Aspose.Cells .NET: คู่มือเชิงลึก](/cells/th/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [เชี่ยวชาญการจัดการเซลล์ Workbook ด้วย Aspose.Cells ใน Java: คู่มือครบถ้วนสำหรับการอัตโนมัติ Excel](/cells/th/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

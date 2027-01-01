@@ -219,6 +219,6 @@ Känn dig fri att anpassa koden för batch‑behandling eller för att integrera
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar form med ShapeExportOptions i Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Hur man exporterar Excel‑ark till PowerPoint med Aspose.Cells i Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Hur man exporterar diagram från Excel till PowerPoint – Fullständig Java‑guide](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Hur man exporterar form med ShapeExportOptions i Java](/cells/sv/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Hur man exporterar Excel‑ark till PowerPoint med Aspose.Cells i Java](/cells/sv/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hur man exporterar diagram från Excel till PowerPoint – Fullständig Java‑guide](/cells/sv/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

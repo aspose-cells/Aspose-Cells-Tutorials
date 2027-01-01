@@ -219,6 +219,6 @@ Probeer het in je volgende export‑routine—je gebruikers zullen je dankbaar z
 
 ## Wat moet je hierna leren?
 
-- [Rijhoogte instellen in werkblad met Aspose.Cells voor .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Excel-celnamen omzetten naar rij‑ en kolomindices met Aspose.Cells voor .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Werkblad‑tabkleuren instellen in Excel met Aspose.Cells .NET – Een uitgebreide gids](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Rijhoogte instellen in werkblad met Aspose.Cells voor .NET](/cells/nl/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Excel-celnamen omzetten naar rij‑ en kolomindices met Aspose.Cells voor .NET](/cells/nl/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Werkblad‑tabkleuren instellen in Excel met Aspose.Cells .NET – Een uitgebreide gids](/cells/nl/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

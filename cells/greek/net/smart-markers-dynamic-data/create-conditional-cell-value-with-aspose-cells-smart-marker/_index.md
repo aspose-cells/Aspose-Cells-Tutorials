@@ -249,6 +249,6 @@ namespace ConditionalCellDemo
 
 ## Σχετικά Μαθήματα
 
-- [Δημιουργία Δυναμικών Αναφορών Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Δημιουργία Δυναμικών Αναφορών Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/el/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/el/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/el/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -187,6 +187,6 @@ dotnet run
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [كيفية التفاف النص في Excel باستخدام Aspose.Cells for .NET | درس تنسيق](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل كامل](/cells/ar/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [كيفية التفاف النص في Excel باستخدام Aspose.Cells for .NET | درس تنسيق](/cells/ar/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

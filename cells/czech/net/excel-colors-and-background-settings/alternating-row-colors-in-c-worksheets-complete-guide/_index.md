@@ -217,6 +217,6 @@ Vyzkoušejte to ve svém dalším exportním procesu – uživatelé vám poděk
 
 ## Co byste se měli naučit dál?
 
-- [Nastavit výšku řádku v listu pomocí Aspose.Cells pro .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Převést názvy buněk Excelu na indexy řádků a sloupců pomocí Aspose.Cells pro .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Nastavit barvy záložek listu v Excelu pomocí Aspose.Cells .NET – Kompletní průvodce](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Nastavit výšku řádku v listu pomocí Aspose.Cells pro .NET](/cells/cs/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Převést názvy buněk Excelu na indexy řádků a sloupců pomocí Aspose.Cells pro .NET](/cells/cs/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Nastavit barvy záložek listu v Excelu pomocí Aspose.Cells .NET – Kompletní průvodce](/cells/cs/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

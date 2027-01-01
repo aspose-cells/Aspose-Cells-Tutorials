@@ -240,6 +240,6 @@ Jika salah satu pemeriksaan ini gagal, periksa kembali bahwa objek `WorkbookSett
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Format Tanggal Aspose Cells: Cara Mengatur Format Tanggal Kustom di Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [Cara Mengatur Bahasa pada File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Cara mengatur format angka sel dan mengonversi tanggal Jepang di C# menggunakan Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [Format Tanggal Aspose Cells: Cara Mengatur Format Tanggal Kustom di Java](/cells/id/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [Cara Mengatur Bahasa pada File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/id/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Cara mengatur format angka sel dan mengonversi tanggal Jepang di C# menggunakan Aspose.Cells](/cells/id/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

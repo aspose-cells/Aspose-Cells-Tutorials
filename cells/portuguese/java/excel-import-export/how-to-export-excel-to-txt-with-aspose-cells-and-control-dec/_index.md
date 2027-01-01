@@ -177,6 +177,6 @@ Sinta‑se à vontade para experimentar diferentes contagens de dígitos e separ
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de operações de pasta de trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Salvar Excel como Texto – Guia completo em C# para exportar Excel para TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Exportar Excel Workbook como Imagem Usando Aspose.Cells para Java&#58; Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de operações de pasta de trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Salvar Excel como Texto – Guia completo em C# para exportar Excel para TXT](/cells/pt/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Exportar Excel Workbook como Imagem Usando Aspose.Cells para Java&#58; Um Guia Passo a Passo](/cells/pt/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

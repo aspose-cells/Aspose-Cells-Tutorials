@@ -223,6 +223,6 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام Aspose.Cells لأتمتة مقاطع Excel Slicer في Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [كيفية استخدام Aspose لإدارة روابط Excel في Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [كيفية استخدام Aspose.Cells لأتمتة مقاطع Excel Slicer في Java](/cells/ar/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [كيفية استخدام Aspose لإدارة روابط Excel في Java](/cells/ar/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

@@ -250,6 +250,6 @@ Jeśli napotkasz problem, zostaw komentarz poniżej lub sprawdź oficjalną doku
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak scalić i zmienić nazwę arkuszy Excel przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak połączyć arkusze Excel w pojedynczy plik tekstowy przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Jak konwertować arkusze Excel do PDF przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Jak scalić i zmienić nazwę arkuszy Excel przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak połączyć arkusze Excel w pojedynczy plik tekstowy przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Jak konwertować arkusze Excel do PDF przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

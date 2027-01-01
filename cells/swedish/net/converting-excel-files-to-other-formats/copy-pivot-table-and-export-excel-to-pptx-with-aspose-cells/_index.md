@@ -187,6 +187,6 @@ Genom att behärska **copy pivot table**, **export excel to pptx** och **generat
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kopierar pivottabell i C# – Konvertera Excel till PPTX, kopiera område och skapa textruta](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Skapa ny Excel-arbetsbok – Kopiera & duplicera pivottabell](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Hur man kopierar pivottabell i C# – Konvertera Excel till PPTX, kopiera område och skapa textruta](/cells/sv/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Skapa ny Excel-arbetsbok – Kopiera & duplicera pivottabell](/cells/sv/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/sv/net/pivot-tables/create-pivot-table/)

@@ -253,6 +253,6 @@ Experimentujte s různými hodnotami `SignificantDigits`, integrujte kód do web
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak načíst HTML do Excelu pomocí Aspose.Cells pro .NET: Průvodce přesností](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Jak načíst HTML do Excelu pomocí Aspose.Cells pro .NET: Průvodce přesností](/cells/cs/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

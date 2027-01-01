@@ -185,6 +185,6 @@ Conversion successful: YOUR_DIRECTORY/charts.docx
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 在 C# 中将 Excel 文件转换为 DOCX](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [如何在 Java 中使用 Aspose.Cells 将 Excel 转换为 PDF：一步一步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 将 Excel 中的图表导出为 docx](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [如何使用 Aspose.Cells for .NET 在 C# 中将 Excel 文件转换为 DOCX](/cells/zh/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [如何在 Java 中使用 Aspose.Cells 将 Excel 转换为 PDF：一步一步指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将 Excel 中的图表导出为 docx](/cells/zh/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

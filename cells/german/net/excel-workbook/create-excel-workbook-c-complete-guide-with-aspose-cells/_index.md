@@ -245,6 +245,6 @@ Experimentieren Sie gern und zögern Sie nicht, einen Kommentar zu hinterlassen,
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Formeln in Excel mit Aspose.Cells .NET anzeigen: Ein umfassender Leitfaden für effizientes Arbeitsmappen‑Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Wie man arbeitsmappen‑bezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Formeln in Excel mit Aspose.Cells .NET anzeigen: Ein umfassender Leitfaden für effizientes Arbeitsmappen‑Management](/cells/de/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Wie man arbeitsmappen‑bezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/de/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/de/net/automation-batch-processing/excel-automation-aspose-cells-net/)

@@ -193,6 +193,6 @@ Lycka till med kodandet, och känn dig fri att anpassa exemplet för att passa d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Exportera Excel till CSV med tomma rader med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Exportera Excel till CSV med tomma rader med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Exportera Excel CSV tomma rader Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Hur man exporterar anpassade Excel‑egenskaper till PDF med Aspose.Cells för Java](/cells/sv/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

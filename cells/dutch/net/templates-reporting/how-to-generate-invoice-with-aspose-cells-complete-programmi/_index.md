@@ -282,6 +282,6 @@ Nu je de kernstappen van **hoe facturen te genereren** beheerst, overweeg je toe
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden maken en opslaan met Aspose.Cells voor .NET&#58; Een complete gids](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Hoe een Excel‑werkmap laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hoe een Excel‑werkmap laden & printerformaten instellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hoe Excel‑bestanden maken en opslaan met Aspose.Cells voor .NET&#58; Een complete gids](/cells/nl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hoe een Excel‑werkmap laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hoe een Excel‑werkmap laden & printerformaten instellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

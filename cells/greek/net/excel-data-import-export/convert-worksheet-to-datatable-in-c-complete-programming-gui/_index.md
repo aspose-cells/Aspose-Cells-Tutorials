@@ -227,6 +227,6 @@ foreach (Worksheet ws in workbook.Worksheets)
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές του παρόντος οδηγού. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσεις επιπλέον δυνατότητες API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου έργα.
 
-- [Πώς να Εισάγετε DataTable σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Εξαγωγή Δεδομένων Excel σε DataTable Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Εξαγωγή HTML Strings από Excel σε DataTable χρησιμοποιώντας Aspose.Cells για .NET: Βήμα‑Βήμα Οδηγός](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Πώς να Εισάγετε DataTable σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/el/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Εξαγωγή Δεδομένων Excel σε DataTable Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Εξαγωγή HTML Strings από Excel σε DataTable χρησιμοποιώντας Aspose.Cells για .NET: Βήμα‑Βήμα Οδηγός](/cells/el/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

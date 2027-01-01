@@ -247,6 +247,6 @@ Run
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells .NET Smart Markers를 사용한 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells와 Smart Markers를 사용하여 데이터로 Excel 채우기](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells for .NET를 사용하여 이름으로 Excel 셀에 접근하는 방법: 단계별 가이드](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells .NET Smart Markers를 사용한 동적 Excel 보고서 생성](/cells/ko/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells와 Smart Markers를 사용하여 데이터로 Excel 채우기](/cells/ko/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells for .NET를 사용하여 이름으로 Excel 셀에 접근하는 방법: 단계별 가이드](/cells/ko/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -143,6 +143,6 @@ Dále můžete prozkoumat související témata, jako je **jak skrýt automatick
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Odstranění automatického filtru z Excelu pomocí Javy – Kompletní průvodce](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [Jak vymazat automatický filtr v Excelu pomocí Javy – Kompletní průvodce](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [Jak vypnout automatický filtr v Excelu pomocí Javy – Kompletní průvodce](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Odstranění automatického filtru z Excelu pomocí Javy – Kompletní průvodce](/cells/cs/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [Jak vymazat automatický filtr v Excelu pomocí Javy – Kompletní průvodce](/cells/cs/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [Jak vypnout automatický filtr v Excelu pomocí Javy – Kompletní průvodce](/cells/cs/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

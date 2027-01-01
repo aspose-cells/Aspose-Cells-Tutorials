@@ -253,6 +253,6 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Pivot Table Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Πώς να Διαχειριστείτε τη Συμβατότητα του Excel Pivot Table με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Δημιουργία Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Pivot Table Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/el/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Πώς να Διαχειριστείτε τη Συμβατότητα του Excel Pivot Table με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/el/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Δημιουργία Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/pivot-tables/create-pivot-table/)

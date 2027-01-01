@@ -277,6 +277,6 @@ Van egy ötleted, amit ki szeretnél próbálni? Talán csak a szűrés után l�
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/hu/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/hu/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/hu/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

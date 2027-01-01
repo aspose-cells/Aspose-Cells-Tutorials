@@ -218,6 +218,6 @@ Az alábbiakban a teljes, önálló program látható, amelyet beilleszthetsz eg
 
 ## Mit érdemes még megtanulni?
 
-- [Excel adatok feltöltése Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hogyan töltsd fel az Excel cellákat Aspose.Cells for .NET használatával: Lépésről lépésre útmutató](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Excel adat export automatizálása Aspose.Cells for .NET használatával: Lépésről lépésre útmutató](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Excel adatok feltöltése Aspose.Cells és Smart Markers használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hogyan töltsd fel az Excel cellákat Aspose.Cells for .NET használatával: Lépésről lépésre útmutató](/cells/hu/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Excel adat export automatizálása Aspose.Cells for .NET használatával: Lépésről lépésre útmutató](/cells/hu/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

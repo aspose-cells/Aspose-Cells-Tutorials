@@ -247,6 +247,6 @@ Du vet nu **hur man kopierar en pivottabell** i C# med
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Skapa ny arbetsbok – Hur man kopierar ett arbetsblad med en pivottabell](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Kopiera pivottabell i C# – Komplett steg‑för‑steg‑guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Hur man kopierar område med pivottabeller i C# – Komplett guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Skapa ny arbetsbok – Hur man kopierar ett arbetsblad med en pivottabell](/cells/sv/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Kopiera pivottabell i C# – Komplett steg‑för‑steg‑guide](/cells/sv/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Hur man kopierar område med pivottabeller i C# – Komplett guide](/cells/sv/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

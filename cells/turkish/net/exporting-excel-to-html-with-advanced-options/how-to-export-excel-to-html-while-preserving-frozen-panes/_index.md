@@ -180,6 +180,6 @@ Gösterilen seçeneklerle denemeler yapın ve sonuçlarınızı yorumlarda payla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Freeze Panes ile Excel'i HTML Olarak Kaydet – Tam C# Rehberi](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Bölmeleri Koru](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Satırları Koru](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Freeze Panes ile Excel'i HTML Olarak Kaydet – Tam C# Rehberi](/cells/tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Bölmeleri Koru](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Satırları Koru](/cells/tr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

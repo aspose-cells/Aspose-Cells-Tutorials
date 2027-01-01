@@ -202,6 +202,6 @@ Hai domande su come perfezionare l’esportazione, o sei curioso di esportare gr
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi nei tuoi progetti.
 
-- [Esporta le proprietà della cartella di lavoro e del foglio di lavoro Excel in HTML usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Come esportare Excel in HTML con linee di griglia usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Esporta Excel in HTML preservando gli stili dei bordi usando Aspose.Cells per Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Esporta le proprietà della cartella di lavoro e del foglio di lavoro Excel in HTML usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Come esportare Excel in HTML con linee di griglia usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Esporta Excel in HTML preservando gli stili dei bordi usando Aspose.Cells per Java](/cells/it/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

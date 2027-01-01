@@ -253,6 +253,6 @@ Om du har frågor, lämna en kommentar—lycka till med kodandet!
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel‑ark till bilder med Aspose.Cells .NET (Steg-för-steg guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells för .NET (Steg-för-steg guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Hur man konverterar Excel till PDF/A med Aspose.Cells för .NET (Omfattande guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Hur man konverterar Excel‑ark till bilder med Aspose.Cells .NET (Steg-för-steg guide)](/cells/sv/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells för .NET (Steg-för-steg guide)](/cells/sv/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Hur man konverterar Excel till PDF/A med Aspose.Cells för .NET (Omfattande guide)](/cells/sv/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)

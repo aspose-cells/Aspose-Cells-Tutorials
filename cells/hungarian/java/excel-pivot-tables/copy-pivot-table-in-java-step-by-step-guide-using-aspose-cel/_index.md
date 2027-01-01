@@ -195,6 +195,6 @@ Nyugodtan adaptálja a kódot saját projektstruktúrájához, kísérletezzen k
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan frissítsük az Excel Pivot Table forrást az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hogyan frissítsük az Excel Pivot Table forrást az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table manipuláció Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

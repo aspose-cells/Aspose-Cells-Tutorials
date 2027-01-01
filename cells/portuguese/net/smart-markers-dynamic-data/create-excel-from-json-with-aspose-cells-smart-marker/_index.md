@@ -277,6 +277,6 @@ Experimente o padrão de nomeação, adicione mais marcadores e integre este flu
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Gerar Relatórios Excel Dinâmicos Usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Preencher Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells para Java | Guia Completo](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Gerar Relatórios Excel Dinâmicos Usando Aspose.Cells .NET Smart Markers](/cells/pt/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Preencher Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/pt/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells para Java | Guia Completo](/cells/pt/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

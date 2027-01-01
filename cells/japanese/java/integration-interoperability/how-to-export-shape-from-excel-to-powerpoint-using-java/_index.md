@@ -216,6 +216,6 @@ Microsoft PowerPoint で `shape.pptx` を開きます。元の Excel チャー�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で ShapeExportOptions を使用してシェイプをエクスポートする方法](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Aspose.Cells を使用して Java で Excel シートを PowerPoint にエクスポートする方法](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Excel から PowerPoint へチャートをエクスポートする方法 – 完全な Java ガイド](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Java で ShapeExportOptions を使用してシェイプをエクスポートする方法](/cells/ja/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Aspose.Cells を使用して Java で Excel シートを PowerPoint にエクスポートする方法](/cells/ja/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Excel から PowerPoint へチャートをエクスポートする方法 – 完全な Java ガイド](/cells/ja/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

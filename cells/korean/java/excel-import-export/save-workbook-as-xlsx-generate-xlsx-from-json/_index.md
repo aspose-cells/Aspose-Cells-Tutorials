@@ -230,6 +230,6 @@ A: `SmartMarkerProcessor.setCustomFieldNames` 메서드를 사용해 JSON 키를
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용하여 XLSX 파일 저장하기: 단계별 가이드](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [Aspose.Cells를 이용한 Java Excel 워크북 저장](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용하여 XLSX 파일 저장하기: 단계별 가이드](/cells/ko/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [Aspose.Cells를 이용한 Java Excel 워크북 저장](/cells/ko/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

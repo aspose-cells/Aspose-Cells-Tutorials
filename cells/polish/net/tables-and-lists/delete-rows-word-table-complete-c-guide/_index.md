@@ -225,6 +225,6 @@ Powodzenia w kodowaniu i niech Twoje tabele Word pozostaną schludne!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak usunąć wiersze w Excelu przy użyciu Aspose.Cells dla Java | Przewodnik i samouczek](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Jak usunąć puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak usunąć wiersze w Excelu przy użyciu Aspose.Cells dla Java | Przewodnik i samouczek](/cells/pl/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Jak usunąć puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/pl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

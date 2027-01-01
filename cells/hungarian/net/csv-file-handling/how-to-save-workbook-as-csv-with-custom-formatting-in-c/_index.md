@@ -187,6 +187,6 @@ Boldog kódolást!
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Munkafüzet mentése CSV‑ként – Teljes útmutató az Excel CSV‑be exportálásához szabályozott módon](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Munkafüzet mentése CSV‑ként – Teljes útmutató az Excel CSV‑be exportálásához szabályozott módon](/cells/hu/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be](/cells/hu/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -244,6 +244,6 @@ def apply_yesterday_highlight(worksheet, address):
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每个资源均提供完整可运行的代码示例和逐步解释。
 
-- [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/zh/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/zh/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/zh/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

@@ -209,6 +209,6 @@ Har du ett eget knep du vill dela? Lämna en kommentar, eller experimentera med 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells i Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Hur man skapar och konfigurerar textrutor i Excel med Aspose.Cells Java för förbättrad datapresentation](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hur man konverterar Excel‑diagram till SVG med Aspose.Cells i Java](/cells/sv/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Hur man skapar och konfigurerar textrutor i Excel med Aspose.Cells Java för förbättrad datapresentation](/cells/sv/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/sv/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

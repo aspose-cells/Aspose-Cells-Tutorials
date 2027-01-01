@@ -295,6 +295,6 @@ Got a twist
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εισάγετε DataTable στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Εφαρμογή Χρωμάτων & Φόντων στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/colors-and-background/)
-- [Αυτοματοποιήστε τα Χρώματα Θέματος του Excel Χρησιμοποιώντας Aspose.Cells .NET για Αποδοτική Μορφοποίηση](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [Πώς να Εισάγετε DataTable στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/el/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Εφαρμογή Χρωμάτων & Φόντων στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/formatting/colors-and-background/)
+- [Αυτοματοποιήστε τα Χρώματα Θέματος του Excel Χρησιμοποιώντας Aspose.Cells .NET για Αποδοτική Μορφοποίηση](/cells/el/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

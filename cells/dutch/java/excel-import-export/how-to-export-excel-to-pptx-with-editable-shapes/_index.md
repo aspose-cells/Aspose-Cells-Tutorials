@@ -230,6 +230,6 @@ Voel je vrij om te experimenteren met verschillende bereiken, meerdere werkblade
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe printgebied in Excel instellen en exporteren naar PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Excel naar PowerPoint converteren en printgebied instellen](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Printgebied instellen in Excel en exporteren naar PowerPoint – Stapsgewijze gids](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Hoe printgebied in Excel instellen en exporteren naar PowerPoint](/cells/nl/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Excel naar PowerPoint converteren en printgebied instellen](/cells/nl/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Printgebied instellen in Excel en exporteren naar PowerPoint – Stapsgewijze gids](/cells/nl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

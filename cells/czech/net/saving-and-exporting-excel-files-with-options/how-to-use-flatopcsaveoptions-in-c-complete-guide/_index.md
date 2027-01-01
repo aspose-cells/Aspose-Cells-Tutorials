@@ -283,6 +283,6 @@ Nyní, když ovládáte **jak používat FlatOpcSaveOptions**, zvažte prozkoum�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak uložit .NET sešity jako Strict Open XML pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
-- [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (2023 průvodce)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Jak importovat XML data do Excelu s Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Jak uložit .NET sešity jako Strict Open XML pomocí Aspose.Cells](/cells/cs/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
+- [Jak uložit Excel soubory v několika formátech pomocí Aspose.Cells .NET (2023 průvodce)](/cells/cs/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Jak importovat XML data do Excelu s Aspose.Cells pro .NET: krok za krokem průvodce](/cells/cs/net/import-export/import-xml-data-net-aspose-cells-guide/)

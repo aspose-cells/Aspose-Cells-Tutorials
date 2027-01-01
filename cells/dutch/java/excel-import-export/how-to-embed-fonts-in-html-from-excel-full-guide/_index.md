@@ -210,6 +210,6 @@ Heb je meer vragen over het inbedden van lettertypen of het exporteren van Excel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen uit Excel‑bestanden te laden en te extraheren met Aspose.Cells Java: Een volledige gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel exporteren naar HTML met Aspose.Cells Java: Een stap‑voor‑stap gids](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Hoe frame‑scripts en documenteigenschappen uit te schakelen bij HTML‑export met Aspose.Cells voor Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Hoe lettertypen uit Excel‑bestanden te laden en te extraheren met Aspose.Cells Java: Een volledige gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel exporteren naar HTML met Aspose.Cells Java: Een stap‑voor‑stap gids](/cells/nl/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Hoe frame‑scripts en documenteigenschappen uit te schakelen bij HTML‑export met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

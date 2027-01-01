@@ -228,6 +228,6 @@ Hemos cubierto todo lo que necesitas saber **how to export Excel table** usando 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar archivos Excel en .NET usando Aspose.Cells: Guía completa](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cómo combinar hojas de Excel en un solo archivo de texto usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Cómo exportar archivos Excel en .NET usando Aspose.Cells: Guía completa](/cells/es/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cómo combinar hojas de Excel en un solo archivo de texto usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

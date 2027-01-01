@@ -206,6 +206,6 @@ public class DynamicArrayDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة قابلة للتنفيذ مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف إكسل باستخدام Aspose.Cells في جافا: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [حساب صيغ إكسل جافا: تحسين باستخدام Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [إتقان صيغ المصفوفات في إكسل مع Aspose.Cells جافا: تبسيط الحسابات والتنسيق](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [إنشاء مصنف إكسل باستخدام Aspose.Cells في جافا: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [حساب صيغ إكسل جافا: تحسين باستخدام Aspose.Cells](/cells/ar/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [إتقان صيغ المصفوفات في إكسل مع Aspose.Cells جافا: تبسيط الحسابات والتنسيق](/cells/ar/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)

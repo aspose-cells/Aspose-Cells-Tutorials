@@ -305,6 +305,6 @@ Hemos recorrido **cómo evaluar fórmulas** en C# usando Aspose.Cells, explorado
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar fórmulas de rango nombrado en .NET usando Aspose.Cells para automatización de Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Cómo crear y dar estilo a rangos nombrados en Excel usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Cómo implementar fórmulas de rango nombrado en .NET usando Aspose.Cells para automatización de Excel](/cells/es/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/es/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Cómo crear y dar estilo a rangos nombrados en Excel usando Aspose.Cells .NET | Guía paso a paso](/cells/es/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

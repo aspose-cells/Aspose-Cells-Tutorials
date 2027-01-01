@@ -154,6 +154,6 @@ import com.aspose.cells.PdfSaveOptions;
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как экспортировать PDF из Excel – Полное руководство по сохранению рабочей книги в PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Как задать параметры PDF в C# – Export Excel to PDF с полным контролем](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Save Workbook as PDF в C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Как экспортировать PDF из Excel – Полное руководство по сохранению рабочей книги в PDF](/cells/ru/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Как задать параметры PDF в C# – Export Excel to PDF с полным контролем](/cells/ru/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Save Workbook as PDF в C# – Export Excel to PDF/A‑3b](/cells/ru/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

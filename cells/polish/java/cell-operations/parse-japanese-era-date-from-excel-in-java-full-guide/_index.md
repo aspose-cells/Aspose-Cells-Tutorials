@@ -259,9 +259,9 @@ A: Tak, ważna licencja Aspose.Cells usuwa ograniczenia wersji próbnej i zapewn
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj system daty 1904 w Excelu przy użyciu Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Efektywne konwertowanie Excela do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Jak wybrać zakresy komórek w Excelu przy użyciu Aspose.Cells dla Javy (przewodnik 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Opanuj system daty 1904 w Excelu przy użyciu Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/pl/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Efektywne konwertowanie Excela do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Javy](/cells/pl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Jak wybrać zakresy komórek w Excelu przy użyciu Aspose.Cells dla Javy (przewodnik 2023)](/cells/pl/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

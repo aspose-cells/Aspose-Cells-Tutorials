@@ -217,6 +217,6 @@ workbook.save("largeFile.csv", SaveFormat.CSV, exportOptions);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Φορτώσετε και να Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Πώς να Εξάγετε CSV με Java – Ορισμός Σημαντικών Ψηφίων & Εξαγωγή Περιοχής σε CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [Περικοπή & Αποθήκευση Αρχείων Excel ως CSV Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Πώς να Φορτώσετε και να Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Πώς να Εξάγετε CSV με Java – Ορισμός Σημαντικών Ψηφίων & Εξαγωγή Περιοχής σε CSV](/cells/el/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [Περικοπή & Αποθήκευση Αρχείων Excel ως CSV Χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

@@ -291,6 +291,6 @@ Aşağıda tek bir HTML dosyasına kopyalayıp yapıştırabileceğiniz tam kod 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al](/cells/tr/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al (Almanca)](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Tam Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Al (Fransızca)](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

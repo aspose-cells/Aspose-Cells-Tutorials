@@ -263,6 +263,6 @@ Bạn giờ đã biết **cách sao chép phạm vi** trong Java bằng Aspose.C
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Cập Nhật Nguồn Bảng Tổng Hợp Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Tối Ưu Tải Bảng Tổng Hợp trong Java bằng Aspose.Cells – Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Cách Sao Chép Bảng Tổng Hợp trong C# – Chuyển Excel sang PPTX, Sao Chép Phạm Vi & Tạo Hộp Văn Bản](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cách Cập Nhật Nguồn Bảng Tổng Hợp Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Tối Ưu Tải Bảng Tổng Hợp trong Java bằng Aspose.Cells – Hướng Dẫn Toàn Diện](/cells/vi/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Cách Sao Chép Bảng Tổng Hợp trong C# – Chuyển Excel sang PPTX, Sao Chép Phạm Vi & Tạo Hộp Văn Bản](/cells/vi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

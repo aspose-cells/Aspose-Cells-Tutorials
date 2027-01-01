@@ -192,5 +192,5 @@ for (int row = 0; row < 3; row++)
 
 以下教程涵盖与本指南紧密相关的主题，构建在所示技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 C# 中使用 WRAPCOLS 进行 Excel 数组和工作簿保存](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [如何在 C# 中创建 Excel 工作簿并使用 WRAPCOLS 拆分数据](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [如何在 C# 中使用 WRAPCOLS 进行 Excel 数组和工作簿保存](/cells/zh/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [如何在 C# 中创建 Excel 工作簿并使用 WRAPCOLS 拆分数据](/cells/zh/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

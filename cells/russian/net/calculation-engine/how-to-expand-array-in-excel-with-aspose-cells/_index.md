@@ -186,6 +186,6 @@ Aspose.Cells не вычисляет формулы автоматически �
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать рабочую книгу Excel C# с формулой динамического массива](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Как расширить массив в Excel и заполнить шаблон](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [Как расширить массив в C# с Aspose.Cells – пошаговое руководство](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Как создать рабочую книгу Excel C# с формулой динамического массива](/cells/ru/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Как расширить массив в Excel и заполнить шаблон](/cells/ru/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Как расширить массив в C# с Aspose.Cells – пошаговое руководство](/cells/ru/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

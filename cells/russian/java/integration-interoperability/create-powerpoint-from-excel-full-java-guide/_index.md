@@ -281,6 +281,6 @@ public class ExcelToPowerPoint {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как конвертировать Excel в PDF на Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Как конвертировать листы Excel в формат XPS с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Как конвертировать Excel в PDF на Java с использованием Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Как конвертировать листы Excel в формат XPS с помощью Aspose.Cells Java](/cells/ru/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: полное руководство](/cells/ru/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

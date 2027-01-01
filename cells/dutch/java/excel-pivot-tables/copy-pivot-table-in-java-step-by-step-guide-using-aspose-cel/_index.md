@@ -193,6 +193,6 @@ Voel je vrij om de code aan te passen aan je eigen projectstructuur, te experime
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende codevoorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel draaitabelbron bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hoe Excel draaitabelbron bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel draaitabel manipulatie Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Nieuw Excel-werkboek maken – Kopiëren & dupliceren draaitabel](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Nieuw Excel-werkboek maken – Kopiëren & dupliceren draaitabel](/cells/nl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

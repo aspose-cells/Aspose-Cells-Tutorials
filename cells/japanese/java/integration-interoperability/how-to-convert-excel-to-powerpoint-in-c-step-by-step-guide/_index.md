@@ -204,6 +204,6 @@ public static void ConvertExcelToPowerPoint(string excelPath, string pptxPath)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [セルをラップして C# で Excel を PowerPoint に変換する方法](/cells/english/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
-- [Aspose.Cells for .NET を使用して Excel ファイルを MHTML に変換する方法：ステップバイステップガイド](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [セルをラップして C# で Excel を PowerPoint に変換する方法](/cells/ja/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
+- [Aspose.Cells for .NET を使用して Excel ファイルを MHTML に変換する方法：ステップバイステップガイド](/cells/ja/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)

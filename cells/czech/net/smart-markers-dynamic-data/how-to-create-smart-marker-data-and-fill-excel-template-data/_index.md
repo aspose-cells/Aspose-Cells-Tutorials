@@ -264,6 +264,6 @@ Nyní víte, jak **vytvořit data pro smart marker**, **vyplnit data šablony Ex
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Automatizujte sešity Excel s Aspose.Cells .NET: Využijte Smart Markery pro efektivní zpracování dat](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Ovládněte Aspose.Cells .NET Smart Markery a integraci DataTable pro efektivní správu dat v Excelu](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [sloučení dat v Excelu v C# – Kompletní průvodce Smart Markery](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Automatizujte sešity Excel s Aspose.Cells .NET: Využijte Smart Markery pro efektivní zpracování dat](/cells/cs/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Ovládněte Aspose.Cells .NET Smart Markery a integraci DataTable pro efektivní správu dat v Excelu](/cells/cs/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [sloučení dat v Excelu v C# – Kompletní průvodce Smart Markery](/cells/cs/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

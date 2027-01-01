@@ -234,6 +234,6 @@ Als je elk object op een aparte rij wilt, vervang dan de marker door `&=JSONData
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-werkboek maken vanuit JSON – Complete Aspose.Cells-gids](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Excel-werkboek C# – JSON invoegen en opslaan als XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Excel-werkboek opslaan vanuit JSON – Complete gids](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Excel-werkboek maken vanuit JSON – Complete Aspose.Cells-gids](/cells/nl/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel-werkboek C# – JSON invoegen en opslaan als XLSX](/cells/nl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Excel-werkboek opslaan vanuit JSON – Complete gids](/cells/nl/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

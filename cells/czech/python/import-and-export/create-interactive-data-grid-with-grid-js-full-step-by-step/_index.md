@@ -273,6 +273,6 @@ Níže je kompletní HTML soubor, který můžete uložit jako `index.html`. Ote
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit seznam validace dat v Excelu pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Tutoriál o validaci dat](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Vytvoření a import XML dat do Excelu pomocí Aspose.Cells pro Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Jak vytvořit seznam validace dat v Excelu pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/cs/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Tutoriál o validaci dat](/cells/cs/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Vytvoření a import XML dat do Excelu pomocí Aspose.Cells pro Java](/cells/cs/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

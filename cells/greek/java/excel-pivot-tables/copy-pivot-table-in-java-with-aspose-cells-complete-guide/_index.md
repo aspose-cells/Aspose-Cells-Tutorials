@@ -280,6 +280,6 @@ A: Το βιβλίο εργασίας προέλευσης ανοίγεται σ
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Βελτιστοποίηση φόρτωσης πίνακα Pivot σε Java χρησιμοποιώντας Aspose.Cells: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Διαχείριση πίνακα Pivot του Excel με Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Βελτιστοποίηση φόρτωσης πίνακα Pivot σε Java χρησιμοποιώντας Aspose.Cells: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Διαχείριση πίνακα Pivot του Excel με Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

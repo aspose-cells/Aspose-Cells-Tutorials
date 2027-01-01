@@ -237,6 +237,6 @@ Máte otázky nebo chcete sdílet své vlastní příběhy o zrychlení? Zanecht
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
+- [Excel Formulas and Calculation Options](/cells/cs/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
-- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/cs/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

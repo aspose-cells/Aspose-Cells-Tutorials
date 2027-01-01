@@ -199,6 +199,6 @@ Chacun de ces sujets s’appuie sur les concepts fondamentaux que nous avons uti
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Ajustement automatique des lignes et colonnes dans Excel avec Aspose.Cells Java pour une gestion fluide des classeurs](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Automatiser la largeur des colonnes Excel : Auto‑Fit Columns avec Aspose.Cells pour .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Ajustement automatique des lignes et colonnes dans Excel avec Aspose.Cells Java pour une gestion fluide des classeurs](/cells/fr/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/fr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatiser la largeur des colonnes Excel : Auto‑Fit Columns avec Aspose.Cells pour .NET](/cells/fr/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

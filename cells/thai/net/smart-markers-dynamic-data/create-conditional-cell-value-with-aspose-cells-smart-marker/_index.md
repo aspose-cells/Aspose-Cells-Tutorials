@@ -247,6 +247,6 @@ Run
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells for .NET&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/th/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/th/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells for .NET&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/cell-operations/access-cell-by-name-aspose-cells-net/)

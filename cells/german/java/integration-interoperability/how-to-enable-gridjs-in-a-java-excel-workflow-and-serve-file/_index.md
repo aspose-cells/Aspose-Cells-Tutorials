@@ -204,6 +204,6 @@ Sie wissen jetzt, **how to enable GridJS** in einer Java‑Anwendung, wie man **
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel mit Aspose.Cells Java nach HTML erstellt und exportiert \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Wie man Excel‑Dateien in verschiedenen Formaten mit Aspose.Cells Java speichert](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Wie man Excel mit Aspose.Cells Java nach HTML erstellt und exportiert \| Workbook Operations Guide](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man Excel‑Dateien in verschiedenen Formaten mit Aspose.Cells Java speichert](/cells/de/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Wie man Excel mit Aspose.Cells für Java als CSV lädt und speichert: Ein umfassender Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

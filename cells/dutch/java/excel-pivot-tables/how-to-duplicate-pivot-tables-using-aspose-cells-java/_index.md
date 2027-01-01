@@ -232,6 +232,6 @@ Je weet nu **hoe draaitabellen te dupliceren** in een Excel‑werkmap door gebru
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe draaitabel te kopiëren in Java met Aspose.Cells – stap‑voor‑stap gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [Hoe draaitabellen te kopiëren tussen Excel‑werkmappen in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hoe draaitabel te kopiëren in Java met Aspose.Cells – stap‑voor‑stap gids](/cells/nl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [Hoe draaitabellen te kopiëren tussen Excel‑werkmappen in Java](/cells/nl/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/nl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

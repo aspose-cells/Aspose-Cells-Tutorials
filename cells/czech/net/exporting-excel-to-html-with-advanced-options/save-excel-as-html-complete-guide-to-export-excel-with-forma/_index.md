@@ -267,6 +267,6 @@ Pokud narazíte na problémy, zanechte komentář níže nebo si projděte dokum
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel do HTML se zachováním stylů okrajů pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Převod HTML do Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel do HTML se zachováním stylů okrajů pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Převod HTML do Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

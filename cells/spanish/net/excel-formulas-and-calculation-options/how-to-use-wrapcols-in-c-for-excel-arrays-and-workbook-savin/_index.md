@@ -235,6 +235,6 @@ Siéntete libre de experimentar con conjuntos de datos más grandes, diferentes 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo libro de trabajo en C# – agregar fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Cómo calcular la cotangente en Excel con C# – crear libro de trabajo, usar EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Crear nuevo libro de trabajo en C# – agregar fórmula y guardar archivo Excel](/cells/es/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Cómo calcular la cotangente en Excel con C# – crear libro de trabajo, usar EXPAND,](/cells/es/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

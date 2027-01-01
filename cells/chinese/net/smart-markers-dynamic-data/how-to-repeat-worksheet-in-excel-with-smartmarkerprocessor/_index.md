@@ -254,6 +254,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试替代实现方式。
 
-- [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/zh/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/zh/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [How to expand array in Excel and populate a template](/cells/zh/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

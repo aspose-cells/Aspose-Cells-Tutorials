@@ -225,6 +225,6 @@ public class WrapDemo {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Δημιουργία Excel Workbook με Aspose.Cells Java - Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Πώς να Ορίσετε ένα Ενεργό Κελί σε Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Πώς να Εφαρμόσετε μια Ονομαστική Περιοχή με Πεδίο Εργασίας Workbook στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Δημιουργία Excel Workbook με Aspose.Cells Java - Πλήρης Οδηγός](/cells/el/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Πώς να Ορίσετε ένα Ενεργό Κελί σε Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Πώς να Εφαρμόσετε μια Ονομαστική Περιοχή με Πεδίο Εργασίας Workbook στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/el/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

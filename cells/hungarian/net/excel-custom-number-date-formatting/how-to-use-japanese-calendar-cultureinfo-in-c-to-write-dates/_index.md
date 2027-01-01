@@ -269,6 +269,6 @@ Nyugodtan kísérletezz különböző korszakkarakterláncokkal, nagyobb adatál
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása japán naptári dátumokkal – Teljes útmutató](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Japán korszak dátumok elemzése Excelben – Teljes útmutató C# fejlesztőknek](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Excel munkafüzet létrehozása és japán dátumok elemzése C#‑ban](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Excel munkafüzet létrehozása japán naptári dátumokkal – Teljes útmutató](/cells/hu/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Japán korszak dátumok elemzése Excelben – Teljes útmutató C# fejlesztőknek](/cells/hu/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Excel munkafüzet létrehozása és japán dátumok elemzése C#‑ban](/cells/hu/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

@@ -237,6 +237,6 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как генерировать динамические имена листов в Excel с помощью Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Как создать Excel из шаблона и генерировать повторяющиеся листы](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Как генерировать отчёт с помощью Excel Smart Markers – Полное руководство Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Как генерировать динамические имена листов в Excel с помощью Java](/cells/ru/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Как создать Excel из шаблона и генерировать повторяющиеся листы](/cells/ru/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Как генерировать отчёт с помощью Excel Smart Markers – Полное руководство Java](/cells/ru/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

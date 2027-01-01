@@ -170,6 +170,6 @@ Silakan sesuaikan kode untuk set data yang lebih besar, integrasikan ke layanan 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Menguasai Workbook Interupsi Perhitungan Formula Aspose Cells Java](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Paksa Perhitungan Formula di C# – Panduan Lengkap Otomasi Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementasikan Mesin Perhitungan Kustom Menggunakan Aspose.Cells untuk .NET | Peningkatan Formula Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Menguasai Workbook Interupsi Perhitungan Formula Aspose Cells Java](/cells/id/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Paksa Perhitungan Formula di C# – Panduan Lengkap Otomasi Excel](/cells/id/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementasikan Mesin Perhitungan Kustom Menggunakan Aspose.Cells untuk .NET | Peningkatan Formula Excel](/cells/id/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

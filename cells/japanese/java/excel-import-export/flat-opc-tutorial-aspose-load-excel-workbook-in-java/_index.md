@@ -189,6 +189,6 @@ Workbook saved as Flat OPC successfully.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java で Aspose.Cells を使用して Excel ワークブックを作成する: ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Java 用 Aspose.Cells で Excel を CSV としてロード・保存する方法: 包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Java で Aspose.Cells を使用して Excel ワークブックを作成する: ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Java 用 Aspose.Cells で Excel を CSV としてロード・保存する方法: 包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)

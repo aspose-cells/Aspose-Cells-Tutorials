@@ -229,6 +229,6 @@ Neváhejte experimentovat s různými rozsahy, více listy nebo vlastními rozvr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak nastavit oblast tisku v Excelu a exportovat do PowerPointu](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Převést Excel do PowerPointu a nastavit oblast tisku](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Nastavit oblast tisku v Excelu a exportovat do PowerPointu – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Jak nastavit oblast tisku v Excelu a exportovat do PowerPointu](/cells/cs/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Převést Excel do PowerPointu a nastavit oblast tisku](/cells/cs/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Nastavit oblast tisku v Excelu a exportovat do PowerPointu – krok za krokem](/cells/cs/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

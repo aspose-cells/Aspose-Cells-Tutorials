@@ -234,6 +234,6 @@ public class PivotTableToPng {
 
 Ниже приведённые учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт рабочей книги Excel в изображение с помощью Aspose.Cells for Java&#58; Пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java&#58; Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Экспорт рабочей книги Excel в изображение с помощью Aspose.Cells for Java&#58; Пошаговое руководство](/cells/ru/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java&#58; Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/ru/java/advanced-excel-charts/trendline-analysis/)

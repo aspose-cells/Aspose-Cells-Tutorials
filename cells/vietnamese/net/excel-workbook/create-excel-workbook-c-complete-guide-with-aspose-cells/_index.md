@@ -245,6 +245,6 @@ Hãy thoải mái thử nghiệm, và đừng ngần ngại để lại bình lu
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Hiển Thị Công Thức trong Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện cho Quản Lý Workbook Hiệu Quả](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Cách Tạo Named Ranges Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Tự Động Hóa Excel với Aspose.Cells .NET: Tạo Workbook & Đặt Liên Kết Ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hiển Thị Công Thức trong Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện cho Quản Lý Workbook Hiệu Quả](/cells/vi/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Cách Tạo Named Ranges Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Tự Động Hóa Excel với Aspose.Cells .NET: Tạo Workbook & Đặt Liên Kết Ngoài](/cells/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/)

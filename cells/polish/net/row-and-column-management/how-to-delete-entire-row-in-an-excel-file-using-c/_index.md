@@ -212,6 +212,6 @@ Dzięki tej wiedzy możesz pewnie wdrożyć funkcjonalność **remove row by ind
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak usunąć wiersz Excel przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Efektywne zarządzanie wierszami w Excel przy użyciu Aspose.Cells dla Java: Wstawianie i usuwanie wierszy](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Jak usunąć wiersz Excel przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excel](/cells/pl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Efektywne zarządzanie wierszami w Excel przy użyciu Aspose.Cells dla Java: Wstawianie i usuwanie wierszy](/cells/pl/java/worksheet-management/aspose-cells-java-row-operations-excel/)

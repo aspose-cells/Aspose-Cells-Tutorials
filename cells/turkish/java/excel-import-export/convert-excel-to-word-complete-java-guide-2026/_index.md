@@ -314,6 +314,6 @@ Deneyin, isteğe bağlı ayarlarla oynayın ve dönüşümün Java araç kutunuz
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da Aspose.Cells Kullanarak Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Java'da Aspose.Cells Kullanarak Excel Çalışma Sayfasını JPEG'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-- [Java'da Aspose.Cells Kullanarak Excel'i HTML'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Java'da Aspose.Cells Kullanarak Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Java'da Aspose.Cells Kullanarak Excel Çalışma Sayfasını JPEG'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Java'da Aspose.Cells Kullanarak Excel'i HTML'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/excel-to-html-aspose-cells-java/)

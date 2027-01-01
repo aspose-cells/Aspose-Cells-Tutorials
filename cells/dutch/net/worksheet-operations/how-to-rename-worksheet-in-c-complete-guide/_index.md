@@ -221,6 +221,6 @@ Loop je tegen problemen aan—bijvoorbeeld een “invalid sheet name”‑fout o
 
 ## Gerelateerde Tutorials
 
-- [Hoe Werkblad Ruiten te Splitsen in Excel met Aspose.Cells .NET voor Verbeterde Data-analyse](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Werkblad Tabkleuren Instellen in Excel met Aspose.Cells .NET - Een Uitgebreide Gids](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Hoe Werkblad Wachtwoordbeveiliging te Controleren in Excel met Aspose.Cells voor .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Hoe Werkblad Ruiten te Splitsen in Excel met Aspose.Cells .NET voor Verbeterde Data-analyse](/cells/nl/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Werkblad Tabkleuren Instellen in Excel met Aspose.Cells .NET - Een Uitgebreide Gids](/cells/nl/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Hoe Werkblad Wachtwoordbeveiliging te Controleren in Excel met Aspose.Cells voor .NET](/cells/nl/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

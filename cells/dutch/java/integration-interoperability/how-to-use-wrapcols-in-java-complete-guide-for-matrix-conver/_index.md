@@ -187,6 +187,6 @@ Veel plezier met coderen, en moge je matrices altijd precies daar spillen waar j
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel-celnamen naar indexen te converteren met Aspose.Cells voor Java: een stapsgewijze gids](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Hoe celbereiken in Excel te selecteren met Aspose.Cells voor Java (2023‑gids)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Hoe een actieve cel in Excel in te stellen met Aspose.Cells voor Java: een complete gids](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Hoe Excel-celnamen naar indexen te converteren met Aspose.Cells voor Java: een stapsgewijze gids](/cells/nl/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Hoe celbereiken in Excel te selecteren met Aspose.Cells voor Java (2023‑gids)](/cells/nl/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Hoe een actieve cel in Excel in te stellen met Aspose.Cells voor Java: een complete gids](/cells/nl/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

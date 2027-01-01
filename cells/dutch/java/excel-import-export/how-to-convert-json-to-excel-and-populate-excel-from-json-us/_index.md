@@ -188,6 +188,6 @@ Veel plezier met coderen, en geniet van het automatiseren van je Excel‑werkstr
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Efficiënt JSON importeren naar Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [JSON‑gegevens importeren in Excel met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Efficiënt JSON importeren naar Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [JSON‑gegevens importeren in Excel met Aspose.Cells Java: Een uitgebreide gids](/cells/nl/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [JSON importeren naar Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)

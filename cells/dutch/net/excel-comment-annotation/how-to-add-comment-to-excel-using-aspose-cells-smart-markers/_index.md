@@ -215,6 +215,6 @@ Vanaf hier kun je de techniek uitbreiden naar batch‑verwerking van meerdere ri
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Commentaar toevoegen aan Excel – Hoe een Excel‑sjabloon te vullen met Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Afbeelding toevoegen aan Excel‑commentaar met Aspose.Cells voor Java: Een volledige gids](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Commentaar toevoegen aan Excel – Hoe een Excel‑sjabloon te vullen met Smart Markers](/cells/nl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Afbeelding toevoegen aan Excel‑commentaar met Aspose.Cells voor Java: Een volledige gids](/cells/nl/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Commentaar automatiseren met Smart Markers Excel met Aspose.Cells voor Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

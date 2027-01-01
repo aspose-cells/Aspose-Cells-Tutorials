@@ -260,6 +260,6 @@ Cotangent of π/4 (B1): " + cells.get("B1").getStringValue());
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar la función IF de Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Cómo establecer la versión del documento Excel usando Aspose.Cells para Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Cómo establecer el idioma en archivos Excel usando Aspose.Cells .NET para soporte multilingüe](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Cómo usar la función IF de Excel](/cells/es/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cómo establecer la versión del documento Excel usando Aspose.Cells para Java](/cells/es/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Cómo establecer el idioma en archivos Excel usando Aspose.Cells .NET para soporte multilingüe](/cells/es/net/formulas-functions/specify-language-excel-aspose-cells-net/)

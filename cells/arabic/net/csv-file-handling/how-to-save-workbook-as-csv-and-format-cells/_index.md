@@ -261,5 +261,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ المصنف كملف CSV مع تنسيق دقيق باستخدام Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [كيفية تصدير مصنف Excel إلى CSV باستخدام Aspose.Cells في C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [كيفية حفظ المصنف كملف CSV مع تنسيق دقيق باستخدام Aspose.Cells](/cells/ar/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [كيفية تصدير مصنف Excel إلى CSV باستخدام Aspose.Cells في C#](/cells/ar/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

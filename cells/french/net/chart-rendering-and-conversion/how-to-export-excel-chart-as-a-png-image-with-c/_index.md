@@ -200,6 +200,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Convertir un graphique circulaire Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Exporter un graphique en PNG – Guide complet pour convertir Excel en HTML avec Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Convertir un graphique circulaire Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/fr/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Exporter un graphique en PNG – Guide complet pour convertir Excel en HTML avec Aspose.Cells](/cells/fr/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/fr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

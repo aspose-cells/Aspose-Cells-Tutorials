@@ -251,6 +251,6 @@ Damit haben Sie ein vollständiges, ausführbares Beispiel, das **wie man Excel 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Excel‑Zelle per Name mit Aspose.Cells für .NET zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Wie man Rahmen zu Excel‑Zellen mit Aspose.Cells für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Wie man Seitenumbrüche in Excel mit Aspose.Cells für .NET hinzufügt – Ein umfassender Leitfaden](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Wie man eine Excel‑Zelle per Name mit Aspose.Cells für .NET zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Wie man Rahmen zu Excel‑Zellen mit Aspose.Cells für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Wie man Seitenumbrüche in Excel mit Aspose.Cells für .NET hinzufügt – Ein umfassender Leitfaden](/cells/de/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

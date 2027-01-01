@@ -220,6 +220,6 @@ Siéntete libre de experimentar con las opciones y adaptar el código a tu propi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar Excel a PowerPoint – Guía paso a paso](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cómo exportar Excel a PowerPoint – Guía paso a paso](/cells/es/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: Guía completa](/cells/es/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

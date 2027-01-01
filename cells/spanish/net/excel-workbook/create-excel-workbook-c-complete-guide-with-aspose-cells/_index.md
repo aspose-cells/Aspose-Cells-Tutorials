@@ -239,6 +239,6 @@ Siéntete libre de experimentar, y no dudes en dejar un comentario si encuentras
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Mostrar fórmulas en Excel usando Aspose.Cells .NET: Guía completa para una gestión eficiente de libros](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Cómo crear rangos con nombre de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatización de Excel con Aspose.Cells .NET: Crear libro y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Mostrar fórmulas en Excel usando Aspose.Cells .NET: Guía completa para una gestión eficiente de libros](/cells/es/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Cómo crear rangos con nombre de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/es/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatización de Excel con Aspose.Cells .NET: Crear libro y establecer enlaces externos](/cells/es/net/automation-batch-processing/excel-automation-aspose-cells-net/)

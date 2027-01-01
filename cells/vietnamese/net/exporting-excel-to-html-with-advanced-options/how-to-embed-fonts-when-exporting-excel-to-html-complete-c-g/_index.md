@@ -214,6 +214,6 @@ Có câu hỏi về tính năng Excel cụ thể hoặc kịch bản triển kha
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất Excel sang HTML với đường viền lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Cách xuất các kiểu viền tương tự từ Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Cách xuất Excel sang HTML với đường viền lưới bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Cách xuất các kiểu viền tương tự từ Excel sang HTML bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

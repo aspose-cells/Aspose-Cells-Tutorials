@@ -223,6 +223,6 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを検討するのに役立ちます。
 
-- [Javaで範囲をコピーしピボットテーブルを保持する方法](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Javaで新しいブックを作成 – ピボットテーブルコピーの完全ガイド](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [ブック間でピボットテーブルをコピー – ステップバイステップ Java ガイド](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Javaで範囲をコピーしピボットテーブルを保持する方法](/cells/ja/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Javaで新しいブックを作成 – ピボットテーブルコピーの完全ガイド](/cells/ja/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [ブック間でピボットテーブルをコピー – ステップバイステップ Java ガイド](/cells/ja/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

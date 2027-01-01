@@ -200,6 +200,6 @@ Ambos enfoques devuelven la misma lista `[6, 15, 24]`, confirmando que **how to 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel con Aspose.Cells Java - Guía completa](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Crear libro de Excel y automatizar informes con Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Crear libro de Excel con Aspose.Cells Java - Guía completa](/cells/es/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Crear libro de Excel y automatizar informes con Aspose.Cells](/cells/es/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

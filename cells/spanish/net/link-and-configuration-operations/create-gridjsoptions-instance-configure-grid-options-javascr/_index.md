@@ -255,6 +255,6 @@ Las posibilidades son prácticamente infinitas, y el patrón que usamos—centra
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Cómo crear y dar estilo a tablas de Excel usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/es/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Cómo crear y dar estilo a tablas de Excel usando Aspose.Cells para .NET | Guía paso a paso](/cells/es/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/formatting/aspose-cells-java-excel-automation-guide/)

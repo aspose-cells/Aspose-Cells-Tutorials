@@ -204,6 +204,6 @@ Feel free to experiment with different image formats, resolutions, and automatio
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Export Pivot Table as Image with C# – Complete Guide](/cells/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

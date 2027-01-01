@@ -183,6 +183,6 @@ Most már tudod, **hogyan ágyazz be betűtípusokat**, amikor **Excel-t PDF-be 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan ágyazz be betűtípusokat Excel PDF-re konvertálásakor – Teljes útmutató](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Hogyan ágyazz be betűtípusokat Excel PDF-re konvertálásakor – Lépésről‑lépésre útmutató](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Hogyan exportálj PDF-et Excelből – Teljes útmutató a munkafüzet PDF-ként mentéséhez](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Hogyan ágyazz be betűtípusokat Excel PDF-re konvertálásakor – Teljes útmutató](/cells/hu/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Hogyan ágyazz be betűtípusokat Excel PDF-re konvertálásakor – Lépésről‑lépésre útmutató](/cells/hu/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Hogyan exportálj PDF-et Excelből – Teljes útmutató a munkafüzet PDF-ként mentéséhez](/cells/hu/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

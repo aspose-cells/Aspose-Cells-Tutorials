@@ -226,6 +226,6 @@ Eksperymentuj z tymi wariantami, aby dostosować wzorzec do własnego potoku rap
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak skopiować zakres i zachować tabelę przestawną w Javie](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Utwórz nowy workbook w Javie – pełny przewodnik po kopiowaniu tabeli przestawnej](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Kopiowanie tabeli przestawnej między workbookami – przewodnik krok po kroku w Javie](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Jak skopiować zakres i zachować tabelę przestawną w Javie](/cells/pl/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Utwórz nowy workbook w Javie – pełny przewodnik po kopiowaniu tabeli przestawnej](/cells/pl/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Kopiowanie tabeli przestawnej między workbookami – przewodnik krok po kroku w Javie](/cells/pl/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

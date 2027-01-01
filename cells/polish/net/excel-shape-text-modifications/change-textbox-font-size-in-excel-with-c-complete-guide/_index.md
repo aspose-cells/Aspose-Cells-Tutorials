@@ -245,6 +245,6 @@ Jeśli wolisz szybki podgląd wizualny, wyobraź sobie następujący diagram:
 
 ## Co warto się nauczyć dalej?
 
-- [Zmiana rozmiaru czcionki w Excelu](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Jak dostosować rozmiar czcionki w komórkach Excela przy użyciu Aspose.Cells .NET | Kompletny przewodnik](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Jak ustawić style czcionki w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Zmiana rozmiaru czcionki w Excelu](/cells/pl/net/working-with-fonts-in-excel/changing-font-size/)
+- [Jak dostosować rozmiar czcionki w komórkach Excela przy użyciu Aspose.Cells .NET | Kompletny przewodnik](/cells/pl/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Jak ustawić style czcionki w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/pl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

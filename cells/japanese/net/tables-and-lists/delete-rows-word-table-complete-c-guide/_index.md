@@ -222,6 +222,6 @@ Happy coding, and may your Word tables stay tidy!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用できる関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Java 用 Aspose.Cells で Excel の行を削除する方法 | ガイド & チュートリアル](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Aspose.Cells .NET で Excel の空白行を削除してデータクリーンアップ](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel の行を挿入・削除する包括的ガイド](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Java 用 Aspose.Cells で Excel の行を削除する方法 | ガイド & チュートリアル](/cells/ja/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Aspose.Cells .NET で Excel の空白行を削除してデータクリーンアップ](/cells/ja/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel の行を挿入・削除する包括的ガイド](/cells/ja/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

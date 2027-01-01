@@ -227,6 +227,6 @@ Buka file yang dihasilkan di Excel – sel `I19:K20` akan menampilkan latar bela
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Workbook Excel Python – Panduan Lengkap](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Buat Workbook Excel Python – Panduan Langkah‑per‑Langkah Lengkap](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Buat Workbook Excel Python – Panduan Lengkap dengan Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Buat Workbook Excel Python – Panduan Lengkap](/cells/id/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Buat Workbook Excel Python – Panduan Langkah‑per‑Langkah Lengkap](/cells/id/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Buat Workbook Excel Python – Panduan Lengkap dengan Lambda](/cells/id/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

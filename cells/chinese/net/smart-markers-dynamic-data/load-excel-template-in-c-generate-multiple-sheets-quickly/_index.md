@@ -223,6 +223,6 @@ namespace ExcelSmartMarkerDemo
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：分步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（分步指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 将 XML 数据导入 Excel：分步指南](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：分步指南](/cells/zh/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（分步指南）](/cells/zh/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 XML 数据导入 Excel：分步指南](/cells/zh/net/import-export/import-xml-data-net-aspose-cells-guide/)

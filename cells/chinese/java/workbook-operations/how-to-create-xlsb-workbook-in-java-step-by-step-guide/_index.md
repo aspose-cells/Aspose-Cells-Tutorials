@@ -180,6 +180,6 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.Cells for Java 保存带有自定义属性的 xlsb 文件](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [创建新工作簿 Aspose – 添加自定义属性并保存为 XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [使用 Aspose.Cells 创建 Java Excel 工作簿 – 完整指南](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 保存带有自定义属性的 xlsb 文件](/cells/zh/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [创建新工作簿 Aspose – 添加自定义属性并保存为 XLSB](/cells/zh/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [使用 Aspose.Cells 创建 Java Excel 工作簿 – 完整指南](/cells/zh/java/automation-batch-processing/automate-excel-aspose-cells-java/)

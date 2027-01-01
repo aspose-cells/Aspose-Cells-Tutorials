@@ -206,6 +206,6 @@ Van kérdésed a szélsőséges esetekkel, licenceléssel vagy a teljesítményh
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet exportálása képként Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Pivot tábla lokalizáció és PDF export testreszabása Java-ban Aspose.Cells segítségével](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [Hogyan kezeld az Excel pivot tábla kompatibilitást Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Excel munkafüzet exportálása képként Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/hu/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Pivot tábla lokalizáció és PDF export testreszabása Java-ban Aspose.Cells segítségével](/cells/hu/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [Hogyan kezeld az Excel pivot tábla kompatibilitást Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/hu/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

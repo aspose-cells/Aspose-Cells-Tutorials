@@ -218,6 +218,6 @@ Voici le programme complet, autonome, que vous pouvez copier‑coller dans une a
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Remplir Excel avec des données en utilisant Aspose.Cells et Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Comment remplir les cellules Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Automatiser l’exportation de données Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Remplir Excel avec des données en utilisant Aspose.Cells et Smart Markers](/cells/fr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Comment remplir les cellules Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [Automatiser l’exportation de données Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

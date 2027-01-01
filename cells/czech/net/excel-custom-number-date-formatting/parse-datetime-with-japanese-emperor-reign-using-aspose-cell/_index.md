@@ -248,6 +248,6 @@ Klidně experimentujte s různými řetězci éry, zpracovávejte neplatný vstu
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Parsování japonských dat podle éry v Excelu – Kompletní průvodce pro vývojáře C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Jak parsovat japonská data v C# – Kompletní průvodce](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [Jak implementovat validaci data v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Parsování japonských dat podle éry v Excelu – Kompletní průvodce pro vývojáře C#](/cells/cs/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Jak parsovat japonská data v C# – Kompletní průvodce](/cells/cs/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [Jak implementovat validaci data v .NET pomocí Aspose.Cells: Komplexní průvodce](/cells/cs/net/data-validation/implement-date-validation-net-aspose-cells/)

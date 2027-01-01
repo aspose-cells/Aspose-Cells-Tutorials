@@ -263,6 +263,6 @@ Most már tudja, **hogyan másolhat tartományt** Java-ban az Aspose.Cells haszn
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan frissíthető az Excel pivot tábla forrása Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Pivot tábla betöltésének optimalizálása Java-ban az Aspose.Cells használatával – Átfogó útmutató](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Hogyan másolhat pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Hogyan frissíthető az Excel pivot tábla forrása Aspose.Cells for Java-val: Átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Pivot tábla betöltésének optimalizálása Java-ban az Aspose.Cells használatával – Átfogó útmutató](/cells/hu/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Hogyan másolhat pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

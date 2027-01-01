@@ -306,6 +306,6 @@ Most már **teljes, vég‑től‑végig** bemutatóval rendelkezel arról, **ho
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelenlegi témához, és a bemutatott technikákra építenek. Minden forrás komplett, működő kódrészleteket és lépés‑ről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhass.
 
-- [Hogyan valósítsuk meg a névvel ellátott tartomány képleteket .NET‑ben az Aspose.Cells for Excel automatizáláshoz](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET‑el: Lépés‑ről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hogyan hozzunk létre és formázzunk névvel ellátott tartományokat Excelben az Aspose.Cells .NET‑el | Lépés‑ről‑lépésre útmutató](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Hogyan valósítsuk meg a névvel ellátott tartomány képleteket .NET‑ben az Aspose.Cells for Excel automatizáláshoz](/cells/hu/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET‑el: Lépés‑ről‑lépésre útmutató](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hogyan hozzunk létre és formázzunk névvel ellátott tartományokat Excelben az Aspose.Cells .NET‑el | Lépés‑ről‑lépésre útmutató](/cells/hu/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

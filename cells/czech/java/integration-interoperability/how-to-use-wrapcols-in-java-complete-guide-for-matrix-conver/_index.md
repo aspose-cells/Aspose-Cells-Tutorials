@@ -187,6 +187,6 @@ Jste připraveni na další výzvu? Zkuste kombinovat `WRAPCOLS` s `FILTER`, `SO
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést názvy buněk Excelu na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: kompletní průvodce](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Jak převést názvy buněk Excelu na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells pro Java (průvodce 2023)](/cells/cs/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: kompletní průvodce](/cells/cs/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

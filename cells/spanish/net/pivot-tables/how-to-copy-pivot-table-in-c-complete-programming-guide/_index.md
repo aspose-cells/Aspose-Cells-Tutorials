@@ -253,6 +253,6 @@ Siéntete libre de experimentar: cambia el rango, agrega segmentadores o combina
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cambiar los datos de origen de una tabla dinámica usando Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Cómo gestionar la compatibilidad de tablas dinámicas de Excel con Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Cómo cambiar los datos de origen de una tabla dinámica usando Aspose.Cells para .NET | Guía de análisis de datos](/cells/es/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Cómo gestionar la compatibilidad de tablas dinámicas de Excel con Aspose.Cells para .NET | Guía de análisis de datos](/cells/es/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/es/net/pivot-tables/create-pivot-table/)

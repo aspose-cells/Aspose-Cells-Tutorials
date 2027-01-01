@@ -202,6 +202,6 @@ Ada pertanyaan tentang penyesuaian ekspor, atau penasaran tentang mengekspor cha
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Cara Mengekspor Excel ke HTML dengan Garis Grid Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Ekspor Excel ke HTML dengan Mempertahankan Gaya Border Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Cara Mengekspor Excel ke HTML dengan Garis Grid Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Ekspor Excel ke HTML dengan Mempertahankan Gaya Border Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

@@ -219,6 +219,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel mit Grid‑Lines nach HTML exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Wie man ähnliche Rahmenstile von Excel nach HTML exportiert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Wie man Excel‑Dateien nach HTML konvertiert mit Aspose.Cells für .NET: Überlagerte Inhalte ausblenden](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Wie man Excel mit Grid‑Lines nach HTML exportiert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Wie man ähnliche Rahmenstile von Excel nach HTML exportiert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Wie man Excel‑Dateien nach HTML konvertiert mit Aspose.Cells für .NET: Überlagerte Inhalte ausblenden](/cells/de/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

@@ -184,6 +184,6 @@ Hãy tự do điều chỉnh ví dụ cho mô hình dữ liệu của bạn và 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách triển khai Named Range với phạm vi Workbook trong Aspose.Cells Java để nâng cao quản lý dữ liệu Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Tạo Style Named Range trong Excel bằng Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Cách tạo và lưu Excel Workbook dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách triển khai Named Range với phạm vi Workbook trong Aspose.Cells Java để nâng cao quản lý dữ liệu Excel](/cells/vi/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Tạo Style Named Range trong Excel bằng Aspose Cells Java](/cells/vi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Cách tạo và lưu Excel Workbook dưới dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

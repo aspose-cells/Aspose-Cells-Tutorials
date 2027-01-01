@@ -296,6 +296,6 @@ A: ไม่สามารถทำได้โดยตรงผ่าน `Ima
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [แปลง Worksheet ของ Excel เป็น JPEG ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [แปลง Worksheet ของ Excel เป็น JPEG ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/workbook-operations/excel-to-html-aspose-cells-java/)

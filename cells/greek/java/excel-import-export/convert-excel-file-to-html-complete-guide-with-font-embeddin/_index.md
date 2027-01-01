@@ -261,6 +261,6 @@ A: Τυλίξτε τη λογική μετατροπής σε βρόχο, επα
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Μετατροπή Excel σε HTML με Tooltips χρησιμοποιώντας Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Εξαγωγή Σχολίων κατά την Αποθήκευση Αρχείου Excel σε HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Μετατροπή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Μετατροπή Excel σε HTML με Tooltips χρησιμοποιώντας Aspose.Cells for .NET: Οδηγός βήμα‑βήμα](/cells/el/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Εξαγωγή Σχολίων κατά την Αποθήκευση Αρχείου Excel σε HTML](/cells/el/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

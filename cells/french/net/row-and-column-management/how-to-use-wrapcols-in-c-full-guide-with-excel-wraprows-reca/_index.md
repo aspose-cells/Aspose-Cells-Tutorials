@@ -285,6 +285,6 @@ N’hésitez pas à modifier l’exemple, ajouter du style, ou l’intégrer dan
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser Aspose.Cells pour .NET afin de regrouper des lignes et colonnes dans Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Comment masquer des lignes et colonnes dans Excel avec Aspose.Cells .NET : guide complet](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Comment créer et configurer des classeurs Excel avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Comment utiliser Aspose.Cells pour .NET afin de regrouper des lignes et colonnes dans Excel](/cells/fr/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Comment masquer des lignes et colonnes dans Excel avec Aspose.Cells .NET : guide complet](/cells/fr/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Comment créer et configurer des classeurs Excel avec Aspose.Cells .NET : guide étape par étape](/cells/fr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

@@ -267,6 +267,6 @@ Gridjs 会在 Promise 未完成时显示加载旋转图标，完成后自动渲�
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在掌握本教程技术的基础上进一步扩展 API 功能并探索替代实现方式。
 
-- [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/zh/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/zh/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

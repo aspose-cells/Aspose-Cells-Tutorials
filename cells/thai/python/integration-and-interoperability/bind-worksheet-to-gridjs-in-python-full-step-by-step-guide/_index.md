@@ -200,6 +200,6 @@ print(config_json)   # In a real app, you’d send this to your template or API
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีโหลด Excel Workbook โดยไม่มี Defined Names ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [วิธีโหลด Excel Workbook และตั้งขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [ส่งออกคุณสมบัติของ Excel Workbook และ Worksheet ไปเป็น HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [วิธีโหลด Excel Workbook โดยไม่มี Defined Names ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [วิธีโหลด Excel Workbook และตั้งขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [ส่งออกคุณสมบัติของ Excel Workbook และ Worksheet ไปเป็น HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

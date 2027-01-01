@@ -214,6 +214,6 @@ Prêt pour l’étape suivante ? Explorez des sujets connexes tels que **l’e
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment intégrer des polices lors de l'enregistrement d'Excel en HTML avec Aspose.Cells pour C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Comment utiliser wrapcols et intégrer des polices lors de l'enregistrement d'Excel en HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Comment intégrer des polices en HTML lors de l'enregistrement d'un classeur](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Comment intégrer des polices lors de l'enregistrement d'Excel en HTML avec Aspose.Cells pour C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Comment utiliser wrapcols et intégrer des polices lors de l'enregistrement d'Excel en HTML](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Comment intégrer des polices en HTML lors de l'enregistrement d'un classeur](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

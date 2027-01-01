@@ -208,6 +208,6 @@ Di seguito trovi il file HTML completo che puoi salvare come `index.html`. April
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Creare un Elenco di Convalida Dati Excel con Aspose.Cells per Java: Guida Passo‑per‑Passo](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Come Creare Caselle di Controllo in Excel usando Aspose.Cells per .NET | Tutorial di Convalida Dati](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Creare e Importare Dati XML in Excel con Aspose.Cells per Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Come Creare un Elenco di Convalida Dati Excel con Aspose.Cells per Java: Guida Passo‑per‑Passo](/cells/it/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Come Creare Caselle di Controllo in Excel usando Aspose.Cells per .NET | Tutorial di Convalida Dati](/cells/it/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Creare e Importare Dati XML in Excel con Aspose.Cells per Java](/cells/it/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

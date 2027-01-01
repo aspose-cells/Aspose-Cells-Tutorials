@@ -189,6 +189,6 @@ class Program
 
 ## دروس ذات صلة
 
-- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells for .NET | درس التحقق من البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells for .NET](/cells/ar/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells for .NET | درس التحقق من البيانات](/cells/ar/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/ar/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -220,6 +220,6 @@ if os.path.exists(tmp_file):
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية الوصول إلى خلية Excel بالاسم باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [تحويل مرجع خلية Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [إتقان معالجة خلايا دفتر العمل باستخدام Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [كيفية الوصول إلى خلية Excel بالاسم باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [تحويل مرجع خلية Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [إتقان معالجة خلايا دفتر العمل باستخدام Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/ar/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

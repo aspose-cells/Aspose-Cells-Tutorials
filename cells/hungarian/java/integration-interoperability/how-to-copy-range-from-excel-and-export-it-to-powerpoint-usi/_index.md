@@ -223,6 +223,6 @@ Nyugodtan kísérletezzen a beállításokkal, és igazítsa a kódot saját jel
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportálja az Excelt PowerPointba – Lépésről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Hogyan másoljon több oszlopot Excelben az Aspose.Cells Java‑val: Teljes útmutató](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Hogyan konvertálja az Excelt PowerPointba az Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan exportálja az Excelt PowerPointba – Lépésről‑lépésre útmutató](/cells/hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Hogyan másoljon több oszlopot Excelben az Aspose.Cells Java‑val: Teljes útmutató](/cells/hu/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Hogyan konvertálja az Excelt PowerPointba az Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

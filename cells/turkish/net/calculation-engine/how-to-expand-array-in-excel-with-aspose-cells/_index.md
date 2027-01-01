@@ -188,6 +188,6 @@ Artık Aspose.Cells kullanarak Excel'de **diziyi nasıl genişletilir** bildiği
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Dinamik dizi formülüyle C# Excel çalışma kitabı nasıl oluşturulur](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Excel'de diziyi genişletme ve bir şablonu doldurma](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [Aspose.Cells ile C#'ta Dizi Nasıl Genişletilir – Adım Adım Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Dinamik dizi formülüyle C# Excel çalışma kitabı nasıl oluşturulur](/cells/tr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Excel'de diziyi genişletme ve bir şablonu doldurma](/cells/tr/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Aspose.Cells ile C#'ta Dizi Nasıl Genişletilir – Adım Adım Kılavuz](/cells/tr/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

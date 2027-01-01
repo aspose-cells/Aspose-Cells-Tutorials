@@ -259,6 +259,6 @@ Boldog kódolást, és legyenek a táblázataid mindig rendezettek!
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Hogyan hozzunk létre és formázzunk Excel táblákat az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hogyan hozzunk létre és formázzunk Excel táblákat az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

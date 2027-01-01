@@ -277,6 +277,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создание динамических Excel‑отчетов с использованием Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Заполнение Excel данными с помощью Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Как создать и объединить книги Excel с помощью Aspose.Cells для Java | Полное руководство](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Создание динамических Excel‑отчетов с использованием Aspose.Cells .NET Smart Markers](/cells/ru/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Заполнение Excel данными с помощью Aspose.Cells и Smart Markers](/cells/ru/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Как создать и объединить книги Excel с помощью Aspose.Cells для Java | Полное руководство](/cells/ru/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

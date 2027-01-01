@@ -230,6 +230,6 @@ A: ได้—เรียก `evaluator.evaluateAll()` บนอ็อบเ�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [เชี่ยวชาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [เชี่ยวชาญการทำงานกับไฟล์ Excel ใน Java ด้วย Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [เชี่ยวชาญการจัดการไฟล์ XLSB ใน Java ด้วย Aspose.Cells: โหลดและแก้ไขการเชื่อมต่อ DB](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [เชี่ยวชาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/th/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [เชี่ยวชาญการทำงานกับไฟล์ Excel ใน Java ด้วย Aspose.Cells](/cells/th/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [เชี่ยวชาญการจัดการไฟล์ XLSB ใน Java ด้วย Aspose.Cells: โหลดและแก้ไขการเชื่อมต่อ DB](/cells/th/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

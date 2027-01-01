@@ -236,6 +236,6 @@ Most már tudja, hogyan **állítsa be a cella számformátumát** C#‑ban az A
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási megközelítések felfedezését saját projektjeiben.
 
-- [Excel dátumformátum beállítása C#-ban – Teljes lépésről‑lépésre útmutató](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
-- [Hogyan alkalmazz számformátumot Excelben az Aspose.Cells segítségével](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-- [Hogyan alkalmazz egyedi számformátumot Excelben C#-ban](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
+- [Excel dátumformátum beállítása C#-ban – Teljes lépésről‑lépésre útmutató](/cells/hu/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
+- [Hogyan alkalmazz számformátumot Excelben az Aspose.Cells segítségével](/cells/hu/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Hogyan alkalmazz egyedi számformátumot Excelben C#-ban](/cells/hu/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)

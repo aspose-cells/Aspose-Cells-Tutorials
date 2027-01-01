@@ -269,6 +269,6 @@ Prova det – byt ut `Dept`‑egenskapen mot dina egna data, justera mallens lay
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel‑listobjekt med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Hur man slår ihop kalkylblad i Excel med Aspose.Cells för .NET&#58; En omfattande guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Hur man låser upp och skyddar Excel‑kalkylblad med Aspose.Cells för .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Skapa Excel‑listobjekt med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Hur man slår ihop kalkylblad i Excel med Aspose.Cells för .NET&#58; En omfattande guide](/cells/sv/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Hur man låser upp och skyddar Excel‑kalkylblad med Aspose.Cells för .NET](/cells/sv/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

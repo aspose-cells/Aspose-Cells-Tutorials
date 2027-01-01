@@ -262,6 +262,6 @@ Neváhejte experimentovat s různými rozsahy řádků, názvy tabulek a podmín
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Načíst soubor Excel C# – Jak odstranit řádky a odstranit konkrétní řádky](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Jak vložit a odstranit řádky v Excelu s Aspose.Cells pro .NET: Komplexní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Načíst soubor Excel C# – Jak odstranit řádky a odstranit konkrétní řádky](/cells/cs/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Jak vložit a odstranit řádky v Excelu s Aspose.Cells pro .NET: Komplexní průvodce](/cells/cs/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/cs/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

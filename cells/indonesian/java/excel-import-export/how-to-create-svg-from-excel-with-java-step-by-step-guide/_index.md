@@ -216,6 +216,6 @@ Selamat coding, dan nikmati grafik yang tajam serta skalabel yang disediakan SVG
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Cara Mengekspor Chart Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Cara Mengonversi SVG dari Chart Excel Menggunakan Aspose.Cells Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cara Mengekspor Chart Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Scalable Vector Graphics](/cells/id/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Cara Mengonversi SVG dari Chart Excel Menggunakan Aspose.Cells Java](/cells/id/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

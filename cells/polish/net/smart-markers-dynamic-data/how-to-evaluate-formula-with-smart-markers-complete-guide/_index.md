@@ -194,6 +194,6 @@ Miłego kodowania i niech Twoje arkusze kalkulacyjne zawsze obliczają poprawnie
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zaimplementować inteligentne znaczniki Aspose.Cells w C# dla dynamicznego raportowania Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Używanie dynamicznych formuł w inteligentnych znacznikach Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Ocena IsBlank przy użyciu inteligentnych znaczników w Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Jak zaimplementować inteligentne znaczniki Aspose.Cells w C# dla dynamicznego raportowania Excel](/cells/pl/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Używanie dynamicznych formuł w inteligentnych znacznikach Aspose.Cells](/cells/pl/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Ocena IsBlank przy użyciu inteligentnych znaczników w Aspose.Cells](/cells/pl/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

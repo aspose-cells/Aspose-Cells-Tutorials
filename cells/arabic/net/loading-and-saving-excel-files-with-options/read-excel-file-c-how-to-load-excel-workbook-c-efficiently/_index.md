@@ -275,6 +275,6 @@ namespace ExcelReaderDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل دفتر عمل Excel دون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [معالجة ملفات Excel بكفاءة: تحميل ملفات دون مخططات باستخدام Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [كيفية تحميل دفتر عمل Excel وتعيين أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [كيفية تحميل دفتر عمل Excel دون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [معالجة ملفات Excel بكفاءة: تحميل ملفات دون مخططات باستخدام Aspose.Cells .NET](/cells/ar/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [كيفية تحميل دفتر عمل Excel وتعيين أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

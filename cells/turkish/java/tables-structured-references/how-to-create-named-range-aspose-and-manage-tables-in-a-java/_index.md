@@ -188,6 +188,6 @@ Sonra, aşağıdaki ilgili konuları keşfedin:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java ile Çalışma Kitabı Kapsamında Adlandırılmış Aralık Uygulama Rehberi – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Stil Adlandırılmış Aralık Oluşturma – Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java ile Çalışma Kitabı Kapsamında Adlandırılmış Aralık Uygulama Rehberi – Gelişmiş Excel Veri Yönetimi](/cells/tr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Stil Adlandırılmış Aralık Oluşturma – Excel Aspose Cells Java](/cells/tr/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

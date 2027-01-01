@@ -194,6 +194,6 @@ Anda telah belajar cara **mengonversi Excel ke HTML** dengan gaya lengkap, dukun
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekspor Excel ke HTML – Mempertahankan Panel Beku di C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Simpan Excel sebagai HTML – Panduan Lengkap Mengekspor Excel dengan Format](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Cara Mengekspor Excel ke HTML – Mempertahankan Panel Beku di C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Simpan Excel sebagai HTML – Panduan Lengkap Mengekspor Excel dengan Format](/cells/id/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

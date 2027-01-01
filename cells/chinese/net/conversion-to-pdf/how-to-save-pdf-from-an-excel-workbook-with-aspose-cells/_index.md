@@ -267,6 +267,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方案。每个资源都包含完整的可运行代码示例和逐步说明。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [如何从 Excel 导出 PDF – 完整的工作簿保存为 PDF 指南](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/zh/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/zh/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [如何从 Excel 导出 PDF – 完整的工作簿保存为 PDF 指南](/cells/zh/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

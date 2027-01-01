@@ -206,6 +206,6 @@ Prova det, justera teckenstorleken, lägg till en bild, och se din PDF komma til
 
 ## Vad bör du lära dig härnäst?
 
-- [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

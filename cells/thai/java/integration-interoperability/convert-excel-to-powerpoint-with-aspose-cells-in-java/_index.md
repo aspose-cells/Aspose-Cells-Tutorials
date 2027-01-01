@@ -208,6 +208,6 @@ Conversion successful! PPTX saved to YOUR_DIRECTORY/Result.pptx
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง
 
-- [วิธีสร้างแผนภูมิ Excel พร้อม Trendline และส่งออกเป็นภาพโดยใช้ Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [วิธีแปลงแผนภูมิ Excel เป็น SVG โดยใช้ Aspose.Cells ใน Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells&#58; คู่มือขั้นตอนโดยขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [วิธีสร้างแผนภูมิ Excel พร้อม Trendline และส่งออกเป็นภาพโดยใช้ Aspose.Cells for Java](/cells/th/java/advanced-excel-charts/trendline-analysis/)
+- [วิธีแปลงแผนภูมิ Excel เป็น SVG โดยใช้ Aspose.Cells ใน Java](/cells/th/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells&#58; คู่มือขั้นตอนโดยขั้นตอน](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

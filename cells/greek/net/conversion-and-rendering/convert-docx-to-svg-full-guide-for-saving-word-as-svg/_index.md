@@ -260,6 +260,6 @@ Successfully converted docx to svg → YOUR_DIRECTORY\var.svg
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Πώς να Μετατρέψετε Διαγράμματα Excel σε SVG Χρησιμοποιώντας το Aspose.Cells σε Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας το Aspose.Cells Java για Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Πώς να Μετατρέψετε Διαγράμματα Excel σε SVG Χρησιμοποιώντας το Aspose.Cells σε Java](/cells/el/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας το Aspose.Cells Java για Scalable Vector Graphics](/cells/el/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

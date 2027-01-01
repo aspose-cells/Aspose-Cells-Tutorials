@@ -267,6 +267,6 @@ Next, try:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Ustaw format liczbowy w Excelu w Javie – Kompletny przewodnik](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Zastosuj format liczbowy w Excelu w Javie – Kompletny przewodnik Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Jak stworzyć skoroszyt Excel z formatem waluty i pogrubioną czcionką w Javie](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Ustaw format liczbowy w Excelu w Javie – Kompletny przewodnik](/cells/pl/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Zastosuj format liczbowy w Excelu w Javie – Kompletny przewodnik Aspose.Cells](/cells/pl/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Jak stworzyć skoroszyt Excel z formatem waluty i pogrubioną czcionką w Javie](/cells/pl/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

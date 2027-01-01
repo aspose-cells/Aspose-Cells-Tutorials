@@ -227,6 +227,6 @@ Kodlamanın tadını çıkarın!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Dondurulmuş Bölmelerle Excel'i HTML'ye Nasıl Dışa Aktarılır](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Aspose.Cells for .NET Kullanarak Izgara Çizgileriyle Excel'i HTML'ye Nasıl Dışa Aktarılır](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'i HTML'ye Dışa Aktarma: Tam Kılavuz](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [C#'ta Dondurulmuş Bölmelerle Excel'i HTML'ye Nasıl Dışa Aktarılır](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Aspose.Cells for .NET Kullanarak Izgara Çizgileriyle Excel'i HTML'ye Nasıl Dışa Aktarılır](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'i HTML'ye Dışa Aktarma: Tam Kılavuz](/cells/tr/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

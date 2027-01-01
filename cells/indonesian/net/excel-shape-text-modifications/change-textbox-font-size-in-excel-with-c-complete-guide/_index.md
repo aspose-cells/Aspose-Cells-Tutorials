@@ -242,6 +242,6 @@ Jika Anda lebih suka petunjuk visual cepat, bayangkan diagram berikut:
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Mengubah Ukuran Font di Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Cara Menyesuaikan Ukuran Font di Sel Excel Menggunakan Aspose.Cells .NET | Panduan Lengkap](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Mengubah Ukuran Font di Excel](/cells/id/net/working-with-fonts-in-excel/changing-font-size/)
+- [Cara Menyesuaikan Ukuran Font di Sel Excel Menggunakan Aspose.Cells .NET | Panduan Lengkap](/cells/id/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/id/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

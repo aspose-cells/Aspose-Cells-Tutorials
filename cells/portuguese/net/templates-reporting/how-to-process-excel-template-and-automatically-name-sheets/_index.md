@@ -293,6 +293,6 @@ Feliz codificação e aproveite a automação simplificada do Excel!
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Excel a partir de Modelo – Guia passo a passo para desenvolvedores .NET](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [Como mesclar e renomear planilhas Excel usando Aspose.Cells para .NET: Guia passo a passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Como vincular planilhas no Excel com SmartMarker – Guia passo a passo](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [Criar Excel a partir de Modelo – Guia passo a passo para desenvolvedores .NET](/cells/pt/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [Como mesclar e renomear planilhas Excel usando Aspose.Cells para .NET: Guia passo a passo](/cells/pt/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Como vincular planilhas no Excel com SmartMarker – Guia passo a passo](/cells/pt/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

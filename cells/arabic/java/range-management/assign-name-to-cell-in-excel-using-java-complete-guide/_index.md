@@ -208,6 +208,6 @@ public class NamedCellDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تحويل أسماء خلايا Excel إلى مؤشرات باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [إتقان معالجة خلايا المصنف مع Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [تكرار مصنفات Excel والخلايا باستخدام Aspose.Cells Java: دليل المطور](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [كيفية تحويل أسماء خلايا Excel إلى مؤشرات باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/ar/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [إتقان معالجة خلايا المصنف مع Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/ar/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [تكرار مصنفات Excel والخلايا باستخدام Aspose.Cells Java: دليل المطور](/cells/ar/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

@@ -252,6 +252,6 @@ Tem mais perguntas ou um cenário complicado? Deixe um comentário abaixo, e fel
 
 ## Tutoriais Relacionados
 
-- [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Como Alterar os Dados de Origem da Tabela Dinâmica Usando Aspose.Cells para .NET | Guia de Análise de Dados](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Dominar a Formatação de Tabelas Dinâmicas em .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/pt/net/pivot-tables/create-pivot-table/)
+- [Como Alterar os Dados de Origem da Tabela Dinâmica Usando Aspose.Cells para .NET | Guia de Análise de Dados](/cells/pt/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Dominar a Formatação de Tabelas Dinâmicas em .NET Usando Aspose.Cells](/cells/pt/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

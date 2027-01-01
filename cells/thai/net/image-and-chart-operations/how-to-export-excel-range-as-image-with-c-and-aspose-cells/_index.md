@@ -261,6 +261,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [ส่งออกเซลล์ Excel เป็นภาพด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [ส่งออก Workbook ของ Excel เป็นภาพด้วย Aspose.Cells สำหรับ Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [วิธีส่งออก Worksheet ของ Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [ส่งออกเซลล์ Excel เป็นภาพด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [ส่งออก Workbook ของ Excel เป็นภาพด้วย Aspose.Cells สำหรับ Java](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [วิธีส่งออก Worksheet ของ Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

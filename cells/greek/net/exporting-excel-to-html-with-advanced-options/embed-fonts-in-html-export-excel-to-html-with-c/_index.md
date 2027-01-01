@@ -238,6 +238,6 @@ class Program
 
 ## Σχετικά Μαθήματα
 
-- [Μετατροπή Excel σε HTML σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Μετατροπή Excel σε HTML με Tooltips χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Μετατροπή Excel σε HTML σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Μετατροπή Excel σε HTML με Tooltips χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/el/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

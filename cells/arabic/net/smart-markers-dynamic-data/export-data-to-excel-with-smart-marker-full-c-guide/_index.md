@@ -200,6 +200,6 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
-- [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [كيفية استرجاع البيانات من خلايا Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [كيفية تصدير بيانات Excel إلى HTML5 باستخدام Aspose.Cells Java](/cells/ar/java/import-export/aspose-cells-java-export-excel-html5/)
+- [تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [كيفية استرجاع البيانات من خلايا Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

@@ -217,6 +217,6 @@ Sonraki adımlar? Dinamik tablolara referans veren grafikler eklemeyi deneyin ve
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells for .NET Kullanarak Excel'de Pivot Tablo Oluşturma](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Dinamik Çizgi Grafikler Oluşturma: Adım Adım Kılavuz](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel'de Onay Kutuları Oluşturma | Veri Doğrulama Öğreticisi](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Pivot Tablo Oluşturma](/cells/tr/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Dinamik Çizgi Grafikler Oluşturma: Adım Adım Kılavuz](/cells/tr/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel'de Onay Kutuları Oluşturma | Veri Doğrulama Öğreticisi](/cells/tr/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

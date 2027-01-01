@@ -303,6 +303,6 @@ Prošli jsme **how to evaluate formulas** v C# pomocí Aspose.Cells, prozkoumali
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak implementovat pojmenované rozsahy vzorců v .NET pomocí Aspose.Cells pro automatizaci Excelu](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: krok‑za‑krokem průvodce](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Jak vytvořit a stylovat pojmenované rozsahy v Excelu pomocí Aspose.Cells .NET | krok‑za‑krokem průvodce](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Jak implementovat pojmenované rozsahy vzorců v .NET pomocí Aspose.Cells pro automatizaci Excelu](/cells/cs/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: krok‑za‑krokem průvodce](/cells/cs/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Jak vytvořit a stylovat pojmenované rozsahy v Excelu pomocí Aspose.Cells .NET | krok‑za‑krokem průvodce](/cells/cs/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

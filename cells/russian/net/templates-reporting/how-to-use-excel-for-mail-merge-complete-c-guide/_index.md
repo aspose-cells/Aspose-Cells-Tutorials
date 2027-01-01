@@ -253,6 +253,6 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как получить ячейку Excel по имени с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Как добавить границы к ячейкам Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Как добавить разрывы страниц в Excel с помощью Aspose.Cells for .NET — полное руководство](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Как получить ячейку Excel по имени с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Как добавить границы к ячейкам Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Как добавить разрывы страниц в Excel с помощью Aspose.Cells for .NET — полное руководство](/cells/ru/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

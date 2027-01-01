@@ -255,6 +255,6 @@ Máte vlastní tip, který chcete sdílet? Zanechte komentář a šťastné prog
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Ovládněte systém dat 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Převod odkazů na buňky v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Ovládněte konverzi HTML do Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Ovládněte systém dat 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/cs/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Převod odkazů na buňky v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce](/cells/cs/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Ovládněte konverzi HTML do Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

@@ -246,6 +246,6 @@ Selamat coding, dan nikmati mengubah pivot data‑berat menjadi PNG ringan!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Buat Slicer untuk Pivot Table di Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Buat Pivot Table Baru Secara Programatis di .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Buat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/pivot-tables/create-pivot-table/)
+- [Buat Slicer untuk Pivot Table di Aspose.Cells .NET](/cells/id/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Buat Pivot Table Baru Secara Programatis di .NET](/cells/id/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

@@ -245,6 +245,6 @@ N'hésitez pas à expérimenter, et n'hésitez pas à laisser un commentaire si 
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Afficher les formules dans Excel avec Aspose.Cells .NET : Guide complet pour une gestion efficace des classeurs](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Comment créer des plages nommées à l'échelle du classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatisation Excel avec Aspose.Cells .NET : Créer un classeur & définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Afficher les formules dans Excel avec Aspose.Cells .NET : Guide complet pour une gestion efficace des classeurs](/cells/fr/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Comment créer des plages nommées à l'échelle du classeur dans Excel avec Aspose.Cells .NET](/cells/fr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatisation Excel avec Aspose.Cells .NET : Créer un classeur & définir des liens externes](/cells/fr/net/automation-batch-processing/excel-automation-aspose-cells-net/)

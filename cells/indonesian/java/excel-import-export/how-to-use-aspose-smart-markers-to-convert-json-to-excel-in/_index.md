@@ -253,6 +253,6 @@ Silakan bereksperimen dengan payload JSON yang berbeda, rentang sel, dan opsi pe
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Membuat Laporan Excel Dinamis Menggunakan Aspose.Cells Java dan Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Menguasai Aspose.Cells Java: Implementasi Smart Markers & Formula untuk Otomatisasi Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Membuat Laporan Excel Dinamis Menggunakan Aspose.Cells Java dan Smart Markers](/cells/id/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Menguasai Aspose.Cells Java: Implementasi Smart Markers & Formula untuk Otomatisasi Excel](/cells/id/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

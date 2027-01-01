@@ -161,6 +161,6 @@ Bằng cách thành thạo **set print area excel**, **export excel to pptx**, *
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt khu vực in trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Cách đặt khu vực in trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Đặt khu vực in Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Đặt khu vực in Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

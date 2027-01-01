@@ -266,6 +266,6 @@ Hai un caso particolare su cui stai lavorando? Lascia un commento e risolviamo i
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come implementare la convalida delle date in .NET usando Aspose.Cells: Guida completa](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Modifica il sistema di data di Excel a 1904 usando Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Converti efficientemente Excel in PDF con formati data personalizzati usando Aspose.Cells per Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Come implementare la convalida delle date in .NET usando Aspose.Cells: Guida completa](/cells/it/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Modifica il sistema di data di Excel a 1904 usando Aspose.Cells .NET](/cells/it/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Converti efficientemente Excel in PDF con formati data personalizzati usando Aspose.Cells per Java](/cells/it/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

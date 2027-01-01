@@ -224,6 +224,6 @@ Probieren Sie den Code aus, passen Sie die Vorlage an, und lassen Sie die Automa
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Excel‑Arbeitsmappen erstellen und speichern – Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Excel‑Arbeitsmappen mit Aspose.Cells Java erstellen und anpassen – Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Excel‑Arbeitsmappen erstellen und speichern – Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Excel‑Arbeitsmappen mit Aspose.Cells Java erstellen und anpassen – Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

@@ -266,6 +266,6 @@ Sie haben nun eine vollständige, produktionsreife Lösung für **aspose cells d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Aspose Cells Zeilen löschen – Kopfzeile in Excel schützen](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Wie man Zeilen in Excel mit Aspose.Cells für .NET einfügt und löscht: Ein umfassender Leitfaden](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Wie man leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löscht](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Zeilen löschen – Kopfzeile in Excel schützen](/cells/de/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Wie man Zeilen in Excel mit Aspose.Cells für .NET einfügt und löscht: Ein umfassender Leitfaden](/cells/de/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Wie man leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löscht](/cells/de/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

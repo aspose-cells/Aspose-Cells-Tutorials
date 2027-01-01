@@ -184,6 +184,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur et définir une taille de papier personnalisée avec Aspose.Cells pour Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Ajouter des propriétés de type de contenu personnalisées aux classeurs Excel avec Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Comment créer et exporter Excel vers HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Créer un classeur et définir une taille de papier personnalisée avec Aspose.Cells pour Java](/cells/fr/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Ajouter des propriétés de type de contenu personnalisées aux classeurs Excel avec Aspose.Cells Java](/cells/fr/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Comment créer et exporter Excel vers HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -167,6 +167,6 @@ Se noti caratteri inattesi, ricontrolla il separatore scelto. Alcuni caratteri (
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Salva Excel come File di Testo con Separatore Personalizzato usando Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Salva Excel come File di Testo con Separatore Personalizzato usando Aspose.Cells](/cells/it/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Salva Excel Testo Separatore Personalizzato Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Sauvegarder Excel Texte Séparateur Personnalisé Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

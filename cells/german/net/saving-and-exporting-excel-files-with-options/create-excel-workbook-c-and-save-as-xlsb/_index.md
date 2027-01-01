@@ -214,6 +214,6 @@ Experimentieren Sie gern mit verschiedenen Eigenschaftsnamen, mehreren Arbeitsbl
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappe in C# erstellen – Benutzerdefinierte Eigenschaft hinzufügen & als XLSB speichern](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Excel-Arbeitsmappe erstellen – Benutzerdefinierte Eigenschaften hinzufügen und als XLSB speichern](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Wie man eine Excel-Arbeitsmappe in C# mit benutzerdefinierter Formatierung erstellt und als XLSX speichert](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Excel-Arbeitsmappe in C# erstellen – Benutzerdefinierte Eigenschaft hinzufügen & als XLSB speichern](/cells/de/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Excel-Arbeitsmappe erstellen – Benutzerdefinierte Eigenschaften hinzufügen und als XLSB speichern](/cells/de/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Wie man eine Excel-Arbeitsmappe in C# mit benutzerdefinierter Formatierung erstellt und als XLSX speichert](/cells/de/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

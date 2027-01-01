@@ -284,6 +284,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した CSV のロードと JSON へのエクスポート：包括的ガイド](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した CSV のロードと JSON へのエクスポート：包括的ガイド](/cells/ja/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Aspose Cells Net で Excel CSV の空白行をエクスポート](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose Cells Net で Excel CSV の空白行をエクスポート](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

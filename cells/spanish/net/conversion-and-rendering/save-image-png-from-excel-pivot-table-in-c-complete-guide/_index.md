@@ -238,6 +238,6 @@ Todas estas ideas implican los mismos pasos básicos—**read xlsx file c#**, **
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Gestionar la Compatibilidad de Tablas Dinámicas de Excel con Aspose.Cells para .NET | Guía de Análisis de Datos](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Cómo Guardar Páginas Específicas de un Archivo Excel como PDF Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Convertir Excel a PNG Usando Aspose.Cells para Java: Guía Paso a Paso](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Cómo Gestionar la Compatibilidad de Tablas Dinámicas de Excel con Aspose.Cells para .NET | Guía de Análisis de Datos](/cells/es/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Cómo Guardar Páginas Específicas de un Archivo Excel como PDF Usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Convertir Excel a PNG Usando Aspose.Cells para Java: Guía Paso a Paso](/cells/es/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

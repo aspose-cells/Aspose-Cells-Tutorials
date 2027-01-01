@@ -236,6 +236,6 @@ Aspose.Cells может встраивать только те шрифты, к�
 
 ## Связанные руководства
 
-- [Преобразование Excel в HTML на Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Экспорт Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Преобразование Excel в HTML с подсказками с использованием Aspose.Cells Java: полное руководство](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Преобразование Excel в HTML на Java с использованием Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Экспорт Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство](/cells/ru/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Преобразование Excel в HTML с подсказками с использованием Aspose.Cells Java: полное руководство](/cells/ru/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

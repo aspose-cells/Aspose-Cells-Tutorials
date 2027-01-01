@@ -305,6 +305,6 @@ Now that you’ve mastered **how to use FlatOpcSaveOptions**, consider exploring
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hogyan mentsünk .NET munkafüzeteket szigorú Open XML formátumban az Aspose.Cells segítségével](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
-- [Hogyan mentsünk Excel fájlokat több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Hogyan importáljunk XML adatot Excel-be az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Hogyan mentsünk .NET munkafüzeteket szigorú Open XML formátumban az Aspose.Cells segítségével](/cells/hu/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
+- [Hogyan mentsünk Excel fájlokat több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)](/cells/hu/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hogyan importáljunk XML adatot Excel-be az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/hu/net/import-export/import-xml-data-net-aspose-cells-guide/)

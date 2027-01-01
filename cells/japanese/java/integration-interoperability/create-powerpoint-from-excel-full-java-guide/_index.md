@@ -277,6 +277,6 @@ public class ExcelToPowerPoint {
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で Aspose.Cells を使用して Excel を PDF に変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells Java を使用して Excel シートを XPS 形式に変換する方法](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [.NET 用 Aspose.Cells を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Java で Aspose.Cells を使用して Excel を PDF に変換する方法：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel シートを XPS 形式に変換する方法](/cells/ja/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [.NET 用 Aspose.Cells を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

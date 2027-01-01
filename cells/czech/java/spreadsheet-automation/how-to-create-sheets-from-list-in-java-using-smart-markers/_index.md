@@ -280,6 +280,6 @@ Dále můžete prozkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit detailní listy v Javě s Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Vytvořit více listů v Excelu s Javou – Kompletní průvodce založený na šablonách](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Vytvořit Excel sešit s Smart Markers – Java průvodce](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Vytvořit detailní listy v Javě s Aspose.Cells smart markers](/cells/cs/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Vytvořit více listů v Excelu s Javou – Kompletní průvodce založený na šablonách](/cells/cs/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Vytvořit Excel sešit s Smart Markers – Java průvodce](/cells/cs/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

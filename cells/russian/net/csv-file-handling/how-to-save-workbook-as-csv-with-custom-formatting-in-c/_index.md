@@ -182,6 +182,6 @@ using (MemoryStream ms = new MemoryStream())
 - Используйте `ExportTableOptions.StartColumn` / `EndColumn` для экспорта только части столбцов.  
 - Сочетайте эти техники с `DataFormatter` из Aspose.Cells для локализованного числового форматирования.  
 
-- [Сохранить книгу в CSV – Полное руководство по экспорту Excel в CSV с контролем](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Сохранить книгу в CSV в C# – Экспорт Excel в CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Создание и сохранение Excel‑книги в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Сохранить книгу в CSV – Полное руководство по экспорту Excel в CSV с контролем](/cells/ru/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Сохранить книгу в CSV в C# – Экспорт Excel в CSV](/cells/ru/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Создание и сохранение Excel‑книги в PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -219,6 +219,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：分步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [使用 Aspose.Cells 将 Excel 工作表转换为 JPEG（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [如何使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：分步指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：分步指南](/cells/zh/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [使用 Aspose.Cells 将 Excel 工作表转换为 JPEG（Java）：分步指南](/cells/zh/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

@@ -179,6 +179,6 @@ Feliz codificação, e que suas planilhas sempre calculem exatamente quando voc�
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Dominando Aspose.Cells Java: Como Interromper o Cálculo de Fórmulas em Pastas de Trabalho Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Como Exportar Linhas Visíveis do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Como Criar e Usar Intervalos de União no Excel com Aspose.Cells .NET (Guia C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Dominando Aspose.Cells Java: Como Interromper o Cálculo de Fórmulas em Pastas de Trabalho Excel](/cells/pt/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Como Exportar Linhas Visíveis do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Como Criar e Usar Intervalos de União no Excel com Aspose.Cells .NET (Guia C#)](/cells/pt/net/range-management/excel-union-range-aspose-cells-net/)

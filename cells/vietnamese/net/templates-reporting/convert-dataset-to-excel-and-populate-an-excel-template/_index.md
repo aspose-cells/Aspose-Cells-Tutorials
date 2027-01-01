@@ -204,6 +204,6 @@ Bằng cách nắm vững **chuyển đổi dataset sang Excel**, **điền mẫ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Comment Excel – Cách Điền Mẫu Excel bằng Smart Markers trong](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Thêm Comment Excel – Cách Điền Mẫu Excel bằng Smart Markers trong](/cells/vi/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Cách Tải Mẫu và Tạo Báo Cáo Excel với SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Hướng Dẫn Mẫu Excel và Báo Cáo cho Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Hướng Dẫn Mẫu Excel và Báo Cáo cho Aspose.Cells Java](/cells/vi/java/templates-reporting/)

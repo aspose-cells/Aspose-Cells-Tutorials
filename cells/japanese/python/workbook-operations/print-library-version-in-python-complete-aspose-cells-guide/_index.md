@@ -197,6 +197,6 @@ Python で Aspose.Cells の **print library version** を行うために必要�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で Aspose.Cells バージョンを取得する方法：ステップバイステップ ガイド](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [C# で Aspose.Cells のバージョンチェッカーを実装する方法 - パフォーマンス最適化ガイド](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Java 用 Aspose.Cells で Excel ドキュメントのバージョンを設定する方法](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Java で Aspose.Cells バージョンを取得する方法：ステップバイステップ ガイド](/cells/ja/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [C# で Aspose.Cells のバージョンチェッカーを実装する方法 - パフォーマンス最適化ガイド](/cells/ja/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Java 用 Aspose.Cells で Excel ドキュメントのバージョンを設定する方法](/cells/ja/java/workbook-operations/set-excel-version-aspose-cells-java/)

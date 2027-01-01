@@ -222,6 +222,6 @@ Si encontraste algún problema—quizá un error de “nombre de hoja inválido�
 
 ## Tutoriales relacionados
 
-- [Cómo dividir paneles de hoja de cálculo en Excel usando Aspose.Cells .NET para un análisis de datos mejorado](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Establecer colores de pestaña de hoja de cálculo en Excel usando Aspose.Cells .NET - Guía completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Cómo comprobar la protección con contraseña de una hoja de cálculo en Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Cómo dividir paneles de hoja de cálculo en Excel usando Aspose.Cells .NET para un análisis de datos mejorado](/cells/es/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Establecer colores de pestaña de hoja de cálculo en Excel usando Aspose.Cells .NET - Guía completa](/cells/es/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Cómo comprobar la protección con contraseña de una hoja de cálculo en Excel usando Aspose.Cells para .NET](/cells/es/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

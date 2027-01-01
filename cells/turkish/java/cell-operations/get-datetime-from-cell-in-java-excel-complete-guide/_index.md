@@ -247,9 +247,9 @@ Zor bir tarih formatıyla mı karşılaştınız? Aşağıya yorum bırakın, bi
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Excel'de 1904 Tarih Sistemini Aspose.Cells Java ile Etkili Hücre İşlemleri İçin Kullanma](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Aspose.Cells Java'da Rekürsif Hücre Hesaplamasını Uygulama ve Gelişmiş Excel Otomasyonu](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Aspose.Cells for Java Kullanarak Excel Hücre İsimlerini İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Excel'de 1904 Tarih Sistemini Aspose.Cells Java ile Etkili Hücre İşlemleri İçin Kullanma](/cells/tr/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells Java'da Rekürsif Hücre Hesaplamasını Uygulama ve Gelişmiş Excel Otomasyonu](/cells/tr/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Aspose.Cells for Java Kullanarak Excel Hücre İsimlerini İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

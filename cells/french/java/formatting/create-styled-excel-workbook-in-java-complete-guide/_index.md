@@ -248,6 +248,6 @@ Aspose.Cells gère efficacement des millions de lignes, mais vous pourriez voulo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Comment créer un classeur Excel avec Aspose.Cells pour Java - Ajout d'une forme d'étiquette](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/fr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Comment créer un classeur Excel avec Aspose.Cells pour Java - Ajout d'une forme d'étiquette](/cells/fr/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/fr/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

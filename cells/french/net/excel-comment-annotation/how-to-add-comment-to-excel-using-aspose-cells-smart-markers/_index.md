@@ -215,6 +215,6 @@ Vous savez maintenant comment **add comment to Excel** en utilisant les smart ma
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Ajouter un commentaire Excel – Comment remplir un modèle Excel avec des Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Ajouter une image à un commentaire Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Ajouter un commentaire Excel – Comment remplir un modèle Excel avec des Smart Markers](/cells/fr/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Ajouter une image à un commentaire Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

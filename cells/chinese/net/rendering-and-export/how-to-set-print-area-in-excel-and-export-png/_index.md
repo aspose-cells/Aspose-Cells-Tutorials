@@ -181,6 +181,6 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Excel 中设置打印区域并导出到 PowerPoint – 步骤指南](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [使用 Aspose.Cells Java 将 Excel 打印区域导出为 HTML](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [在 Excel 中设置打印区域并导出到 PowerPoint – 步骤指南](/cells/zh/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [使用 Aspose.Cells Java 将 Excel 打印区域导出为 HTML](/cells/zh/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域](/cells/zh/net/headers-footers/set-print-area-excel-aspose-cells-net/)

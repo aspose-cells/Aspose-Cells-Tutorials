@@ -173,6 +173,6 @@ Efter beräkning innehåller `A2` **10**. Om du vill ha en produkt istället fö
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose Cells – Excel Engine-handledningar för Java](/cells/english/java/calculation-engine/)
-- [Anpassad SUM-funktion i Excel med Aspose.Cells Java&#58; Förbättra dina beräkningar](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Hur man använder Aspose.Cells för Excel Slicer‑automatisering i Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Hur man använder Aspose Cells – Excel Engine-handledningar för Java](/cells/sv/java/calculation-engine/)
+- [Anpassad SUM-funktion i Excel med Aspose.Cells Java&#58; Förbättra dina beräkningar](/cells/sv/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Hur man använder Aspose.Cells för Excel Slicer‑automatisering i Java](/cells/sv/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

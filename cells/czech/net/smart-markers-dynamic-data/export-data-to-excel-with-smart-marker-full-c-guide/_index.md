@@ -202,6 +202,6 @@ Jste připraveni na další krok? Zkuste přidat grafy, podmíněné formátová
 
 ## Co byste se měli naučit dál?
 
-- [Jak exportovat data z Excelu do HTML5 pomocí Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Export XML dat z Excelu pomocí Aspose.Cells v Java: krok za krokem průvodce](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Jak získat data z buněk Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Jak exportovat data z Excelu do HTML5 pomocí Aspose.Cells Java](/cells/cs/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Export XML dat z Excelu pomocí Aspose.Cells v Java: krok za krokem průvodce](/cells/cs/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Jak získat data z buněk Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/cs/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

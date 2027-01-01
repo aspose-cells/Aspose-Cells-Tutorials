@@ -242,6 +242,6 @@ Experimentieren Sie gern mit verschiedenen Datenquellen (JSON, XML oder einer Da
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anleitung zum Schreiben von Daten und Speichern als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel‑Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel‑Arbeitsmappe erstellen und in C# in eine Datei speichern](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Excel-Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anleitung zum Schreiben von Daten und Speichern als XLSX](/cells/de/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel‑Datei speichern](/cells/de/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel‑Arbeitsmappe erstellen und in C# in eine Datei speichern](/cells/de/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

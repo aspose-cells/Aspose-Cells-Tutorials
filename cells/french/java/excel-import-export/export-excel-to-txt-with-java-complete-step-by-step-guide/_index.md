@@ -301,6 +301,6 @@ Vous avez un cas d’usage à partager ? Laissez un commentaire, ou fork le d�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer des fichiers Excel dans différents formats avec Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Comment enregistrer des fichiers Excel dans différents formats avec Aspose.Cells Java](/cells/fr/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Comment charger et enregistrer Excel en CSV avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)

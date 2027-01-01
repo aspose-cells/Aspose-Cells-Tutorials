@@ -248,6 +248,6 @@ public class DuplicateDetailSheetNames {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Освоение Aspose.Cells Java: использование умных маркеров для динамических данных в листах](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-- [Создание динамических диаграмм с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Освоение Aspose.Cells Java: использование умных маркеров для динамических данных в листах](/cells/ru/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
+- [Создание динамических диаграмм с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/ru/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java: умные маркеры листов](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)

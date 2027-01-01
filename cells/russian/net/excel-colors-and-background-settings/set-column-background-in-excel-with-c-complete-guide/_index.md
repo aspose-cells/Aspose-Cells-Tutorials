@@ -267,6 +267,6 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 
 ## Связанные руководства
 
-- [Как установить ширину столбца Excel в пикселях с помощью Aspose.Cells .NET | Руководство для разработчиков](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Как установить ширину столбца в Excel с помощью Aspose.Cells для .NET — Полное руководство](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Установка ширины столбцов Excel в пикселях с помощью Aspose.Cells для .NET | Пошаговое руководство](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Как установить ширину столбца Excel в пикселях с помощью Aspose.Cells .NET | Руководство для разработчиков](/cells/ru/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Как установить ширину столбца в Excel с помощью Aspose.Cells для .NET — Полное руководство](/cells/ru/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Установка ширины столбцов Excel в пикселях с помощью Aspose.Cells для .NET | Пошаговое руководство](/cells/ru/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

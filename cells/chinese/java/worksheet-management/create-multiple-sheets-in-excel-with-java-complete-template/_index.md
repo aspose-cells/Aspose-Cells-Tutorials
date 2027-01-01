@@ -270,6 +270,6 @@ public class MultiSheetExporter {
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for Java 创建和访问 Excel 工作表，添加 PDF 书签](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 将 Excel 工作表导出为图像 – 综合指南](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
-- [使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [使用 Aspose.Cells for Java 创建和访问 Excel 工作表，添加 PDF 书签](/cells/zh/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 将 Excel 工作表导出为图像 – 综合指南](/cells/zh/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
+- [使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -237,6 +237,6 @@ Sinta-se à vontade para experimentar diferentes nomes de propriedades, várias 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar pasta de trabalho Excel e adicionar rótulos com Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [Como criar e exportar Excel para HTML usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Como adicionar planilhas no Excel usando Aspose.Cells for Java: Um Guia Completo](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Criar pasta de trabalho Excel e adicionar rótulos com Aspose.Cells for Java](/cells/pt/java/advanced-excel-charts/data-labeling/)
+- [Como criar e exportar Excel para HTML usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como adicionar planilhas no Excel usando Aspose.Cells for Java: Um Guia Completo](/cells/pt/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

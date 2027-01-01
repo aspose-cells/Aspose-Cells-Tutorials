@@ -206,6 +206,6 @@ A: `SaveFormat.PDF` と同じ `PdfSaveOptions` を使用します。`setExportEd
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し、画像にエクスポートする方法](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Aspose.Cells for Java を使用して Excel チャートを SVG に変換する方法](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells を使用して Java で Excel を PDF に変換する方法&#58; ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し、画像にエクスポートする方法](/cells/ja/java/advanced-excel-charts/trendline-analysis/)
+- [Aspose.Cells for Java を使用して Excel チャートを SVG に変換する方法](/cells/ja/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells を使用して Java で Excel を PDF に変換する方法&#58; ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

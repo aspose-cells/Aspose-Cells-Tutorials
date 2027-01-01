@@ -253,6 +253,6 @@ Vous avez d'autres questions ou un scénario difficile ? Laissez un commentair
 
 ## Tutoriels associés
 
-- [Créer un tableau croisé dynamique dans Excel avec Aspose.Cells pour .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Comment modifier les données source d'un tableau croisé dynamique avec Aspose.Cells pour .NET | Guide d'analyse de données](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Maîtriser le formatage des tableaux croisés dynamiques en .NET avec Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Créer un tableau croisé dynamique dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/pivot-tables/create-pivot-table/)
+- [Comment modifier les données source d'un tableau croisé dynamique avec Aspose.Cells pour .NET | Guide d'analyse de données](/cells/fr/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Maîtriser le formatage des tableaux croisés dynamiques en .NET avec Aspose.Cells](/cells/fr/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

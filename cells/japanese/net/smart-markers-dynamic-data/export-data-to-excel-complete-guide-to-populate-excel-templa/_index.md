@@ -198,6 +198,6 @@ A: Yes. Replace `Save` with `workbook.Save(stream, SaveFormat.Xlsx)` and return 
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells と Smart Markers を使用した Excel へのデータ入力](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Aspose.Cells .NET で Excel ワークブックを自動化：Smart Markers を活用した効率的なデータ処理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Aspose.Cells .NET Smart Markers による Excel データ統合のマスタリング](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Aspose.Cells と Smart Markers を使用した Excel へのデータ入力](/cells/ja/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Aspose.Cells .NET で Excel ワークブックを自動化：Smart Markers を活用した効率的なデータ処理](/cells/ja/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Aspose.Cells .NET Smart Markers による Excel データ統合のマスタリング](/cells/ja/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

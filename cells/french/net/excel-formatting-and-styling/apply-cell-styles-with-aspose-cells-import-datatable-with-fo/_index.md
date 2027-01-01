@@ -271,6 +271,6 @@ Si vous rencontrez des problèmes, laissez un commentaire ou consultez la docume
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment importer DataTable dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)]( /cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Comment appliquer une ombre de texte dans Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Comment importer DataTable dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/fr/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/fr/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Comment appliquer une ombre de texte dans Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/fr/net/formatting/apply-text-shadow-aspose-cells-net/)

@@ -234,6 +234,6 @@ Próbáld ki ezeket, és hamarosan Excel‑intenzív munkafolyamatokat automatiz
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira építenek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd, illetve alternatív megvalósítási megközelítéseket fedezhess fel.
 
-- [Excel fájlkezelés mestersége Aspose.Cells használatával Java-ban | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Excel fájl műveletek mestersége Java-ban Aspose.Cells használatával](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Excel XLSB fájlkezelés mestersége Java-ban Aspose.Cells segítségével: DB kapcsolatok betöltése és módosítása](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Excel fájlkezelés mestersége Aspose.Cells használatával Java-ban | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Excel fájl műveletek mestersége Java-ban Aspose.Cells használatával](/cells/hu/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Excel XLSB fájlkezelés mestersége Java-ban Aspose.Cells segítségével: DB kapcsolatok betöltése és módosítása](/cells/hu/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

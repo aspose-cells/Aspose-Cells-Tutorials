@@ -222,6 +222,6 @@ Innen tovább
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása C# – Megjegyzés hozzáadása és mentés XLSX-ként](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Új munkafüzet létrehozása C#-ban – Képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel munkafüzet létrehozása – Oszlopok tördelése és mentés XLSX-ként](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Excel munkafüzet létrehozása C# – Megjegyzés hozzáadása és mentés XLSX-ként](/cells/hu/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Új munkafüzet létrehozása C#-ban – Képlet hozzáadása és Excel fájl mentése](/cells/hu/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel munkafüzet létrehozása – Oszlopok tördelése és mentés XLSX-ként](/cells/hu/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

@@ -263,6 +263,6 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel από JSON – Πλήρης Οδηγός Java με Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [Πώς να χρησιμοποιήσετε τα aspose smart markers για μετατροπή JSON σε Excel σε Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [Φόρτωση Αρχείου JSON Java – Πλήρης Οδηγός για Μετατροπή JSON σε Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [Δημιουργία Excel από JSON – Πλήρης Οδηγός Java με Aspose.Cells](/cells/el/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [Πώς να χρησιμοποιήσετε τα aspose smart markers για μετατροπή JSON σε Excel σε Java](/cells/el/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [Φόρτωση Αρχείου JSON Java – Πλήρης Οδηγός για Μετατροπή JSON σε Excel](/cells/el/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

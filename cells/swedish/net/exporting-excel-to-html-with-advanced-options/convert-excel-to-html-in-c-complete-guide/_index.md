@@ -242,6 +242,6 @@ Prova själv – byt ut indatafilen, justera `HtmlSaveOptions` och se HTML‑utd
 
 ## Relaterade handledningar
 
-- [Hur du konverterar Excel‑filer till HTML med Aspose.Cells för .NET: Dölj överlagrat innehåll](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Konvertera Excel till HTML med verktygstips med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Konvertera HTML till Excel med Aspose.Cells .NET: En omfattande guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Hur du konverterar Excel‑filer till HTML med Aspose.Cells för .NET: Dölj överlagrat innehåll](/cells/sv/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Konvertera Excel till HTML med verktygstips med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Konvertera HTML till Excel med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

@@ -226,6 +226,6 @@ Teraz wiesz, jak **wstawić znacznik inteligentny** do arkusza Excel przy użyci
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok po kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wstawić komentarz w Excelu przy użyciu smart markers Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [Jak wstawić obrazy do Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Utwórz Excel z JSON przy użyciu Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Jak wstawić komentarz w Excelu przy użyciu smart markers Aspose.Cells](/cells/pl/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [Jak wstawić obrazy do Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Utwórz Excel z JSON przy użyciu Aspose.Cells Smart Marker](/cells/pl/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

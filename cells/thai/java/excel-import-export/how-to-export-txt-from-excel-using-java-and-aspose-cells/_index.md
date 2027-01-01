@@ -232,6 +232,6 @@ txtOptions.setEnableMemoryOptimization(true);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [บันทึก Excel เป็น txt – คู่มือ C# ฉบับสมบูรณ์เพื่อส่งออกตัวเลขด้วย Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [วิธีส่งออก Excel เป็น TXT ด้วย significant digits จำกัดโดยใช้ Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [ตั้งค่าตัวคั่นเซลล์แบบกำหนดเอง – ส่งออกตาราง Excel ไปยัง TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [บันทึก Excel เป็น txt – คู่มือ C# ฉบับสมบูรณ์เพื่อส่งออกตัวเลขด้วย Significant Digits](/cells/th/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [วิธีส่งออก Excel เป็น TXT ด้วย significant digits จำกัดโดยใช้ Java](/cells/th/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [ตั้งค่าตัวคั่นเซลล์แบบกำหนดเอง – ส่งออกตาราง Excel ไปยัง TXT](/cells/th/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

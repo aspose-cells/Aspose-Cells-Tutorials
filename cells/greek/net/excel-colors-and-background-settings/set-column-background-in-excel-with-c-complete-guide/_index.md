@@ -269,6 +269,6 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 
 ## Σχετικά Tutorials
 
-- [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/el/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/el/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/el/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

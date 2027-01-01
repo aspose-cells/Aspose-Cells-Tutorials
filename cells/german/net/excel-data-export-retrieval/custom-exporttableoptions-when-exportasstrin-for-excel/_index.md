@@ -138,6 +138,6 @@ Wenn Ihr endgültiges Ziel eine reine Textdatei ist, können Sie das `DataTable`
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [HTML‑Strings aus Excel in DataTable exportieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [HTML‑Strings aus Excel in DataTable exportieren mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Benutzerdefinierte Eigenschaften aus Excel/PDF mit Aspose Cells .NET exportieren](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java: Benutzerdefinierte Ladefilter für den Excel‑Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

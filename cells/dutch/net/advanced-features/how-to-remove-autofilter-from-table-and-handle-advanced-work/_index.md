@@ -237,6 +237,6 @@ Voel je vrij om de paden, werkblad‑indices en JSON‑payloads aan te passen aa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe autofilter van tabel verwijderen in Excel met Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Hoe bereik van Excel kopiëren en exporteren naar PowerPoint met Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Hoe PPTX opslaan vanuit Excel – Complete gids om Excel‑blad naar PowerPoint te exporteren](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Hoe autofilter van tabel verwijderen in Excel met Java](/cells/nl/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Hoe bereik van Excel kopiëren en exporteren naar PowerPoint met Java](/cells/nl/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Hoe PPTX opslaan vanuit Excel – Complete gids om Excel‑blad naar PowerPoint te exporteren](/cells/nl/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

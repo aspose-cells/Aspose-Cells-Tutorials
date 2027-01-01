@@ -233,6 +233,6 @@ Workbook saved to YOUR_DIRECTORY\DuplicateSheets.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وحفظ مصنف إكسل بصيغة ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [كيفية إنشاء وحفظ مصنف إكسل بصيغة SVG باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية إنشاء وحفظ مصنف إكسل بصيغة ODS باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [كيفية إنشاء وحفظ مصنف إكسل بصيغة SVG باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)

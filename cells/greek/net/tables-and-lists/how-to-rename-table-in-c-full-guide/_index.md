@@ -291,6 +291,6 @@ Document saved successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Συγχωνεύσετε και Να Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Πώς να Αφαιρέσετε Φύλλα Excel με Όνομα Χρησιμοποιώντας Aspose.Cells σε .NET για Αποδοτική Διαχείριση Αρχείων](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Πώς να Προσαρμόσετε Το Όνομα Καρτέλας Μονού Φύλλου σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Πώς να Συγχωνεύσετε και Να Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/el/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Πώς να Αφαιρέσετε Φύλλα Excel με Όνομα Χρησιμοποιώντας Aspose.Cells σε .NET για Αποδοτική Διαχείριση Αρχείων](/cells/el/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Πώς να Προσαρμόσετε Το Όνομα Καρτέλας Μονού Φύλλου σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

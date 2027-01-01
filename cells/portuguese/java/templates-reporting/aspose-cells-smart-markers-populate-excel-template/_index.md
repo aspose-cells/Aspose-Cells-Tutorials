@@ -220,6 +220,6 @@ Quando você precisar gerar um relatório com dezenas de milhares de linhas, hab
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Automatizar Smart Markers do Excel com Aspose.Cells para Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Domine Aspose.Cells Java: Implemente Smart Markers e Fórmulas para Automação Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Preencha Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Como Automatizar Smart Markers do Excel com Aspose.Cells para Java](/cells/pt/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Domine Aspose.Cells Java: Implemente Smart Markers e Fórmulas para Automação Excel](/cells/pt/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Preencha Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/pt/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

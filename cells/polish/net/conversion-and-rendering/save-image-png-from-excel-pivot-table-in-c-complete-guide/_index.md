@@ -238,6 +238,6 @@ Wszystkie te pomysły opierają się na tych samych podstawowych krokach — **r
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zarządzać kompatybilnością tabel przestawnych Excel przy użyciu Aspose.Cells dla .NET | Przewodnik analizy danych](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Konwersja Excel do PNG przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Jak zarządzać kompatybilnością tabel przestawnych Excel przy użyciu Aspose.Cells dla .NET | Przewodnik analizy danych](/cells/pl/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Jak zapisać wybrane strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Konwersja Excel do PNG przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

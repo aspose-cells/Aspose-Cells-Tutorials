@@ -219,6 +219,6 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Html Save Options でテーブル要素のスタイルにプレフィックスを付ける](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Aspose.Cells for .NET の Excel‑HTML 変換でデフォルトフォントを設定する | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel ブックとワークシートのプロパティを HTML にエクスポート](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Html Save Options でテーブル要素のスタイルにプレフィックスを付ける](/cells/ja/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Aspose.Cells for .NET の Excel‑HTML 変換でデフォルトフォントを設定する | Workbook Operations Guide](/cells/ja/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ブックとワークシートのプロパティを HTML にエクスポート](/cells/ja/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

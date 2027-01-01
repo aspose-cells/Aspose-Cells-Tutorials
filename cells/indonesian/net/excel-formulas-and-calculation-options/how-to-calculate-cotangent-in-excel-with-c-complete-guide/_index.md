@@ -179,6 +179,6 @@ Selanjutnya, Anda mungkin ingin menjelajahi formula yang lebih maju—mungkin `S
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengakses Sel Excel berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Cara Menyesuaikan Ukuran Sel Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [Cara Membuat Named Ranges yang Terbatas pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cara Mengakses Sel Excel berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Cara Menyesuaikan Ukuran Sel Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [Cara Membuat Named Ranges yang Terbatas pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

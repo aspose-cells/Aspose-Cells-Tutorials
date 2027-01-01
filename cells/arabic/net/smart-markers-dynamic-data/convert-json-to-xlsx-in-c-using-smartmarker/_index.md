@@ -195,6 +195,6 @@ namespace JsonToXlsxDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [تحويل JSON إلى Excel باستخدام C# – دليل خطوة بخطوة](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [كيفية إدراج JSON في قالب Excel – خطوة بخطوة](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [إنشاء دفتر عمل Excel C# – إدراج JSON وحفظ كملف XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [تحويل JSON إلى Excel باستخدام C# – دليل خطوة بخطوة](/cells/ar/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [كيفية إدراج JSON في قالب Excel – خطوة بخطوة](/cells/ar/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [إنشاء دفتر عمل Excel C# – إدراج JSON وحفظ كملف XLSX](/cells/ar/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

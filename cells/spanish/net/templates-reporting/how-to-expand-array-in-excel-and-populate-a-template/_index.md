@@ -189,6 +189,6 @@ A continuación, considera ampliar la solución:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar datos a Excel: rellenar una plantilla a partir de una matriz en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Cómo crear una matriz en Excel con C# – Guía paso a paso](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Procesar datos usando la función de matriz en Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Exportar datos a Excel: rellenar una plantilla a partir de una matriz en C#](/cells/es/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Cómo crear una matriz en Excel con C# – Guía paso a paso](/cells/es/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Procesar datos usando la función de matriz en Excel](/cells/es/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

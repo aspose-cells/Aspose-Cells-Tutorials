@@ -280,6 +280,6 @@ public class CopyWorksheetRange {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как копировать несколько столбцов в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Эффективное копирование столбцов Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Копирование изображений между листами в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Как копировать несколько столбцов в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Эффективное копирование столбцов Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Копирование изображений между листами в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

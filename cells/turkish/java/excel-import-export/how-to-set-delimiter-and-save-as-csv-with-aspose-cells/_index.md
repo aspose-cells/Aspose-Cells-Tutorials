@@ -298,6 +298,6 @@ public class AsposeCsvFullDemo {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
-- [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/tr/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
+- [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/tr/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)

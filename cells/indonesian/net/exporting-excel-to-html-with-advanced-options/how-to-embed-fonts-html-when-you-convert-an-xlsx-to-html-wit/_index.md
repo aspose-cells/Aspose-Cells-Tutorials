@@ -242,6 +242,6 @@ Silakan bereksperimen dengan berbagai font, buku kerja besar, atau ekspor multi�
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Cara Menyematkan Font di HTML dari Excel – Panduan Lengkap](/cells/id/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/id/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

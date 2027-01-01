@@ -260,6 +260,6 @@ public class ExpandDemoFull {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να Εισάγετε Γραμμές σε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells for Java | Οδηγός & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Πώς να Αποθηκεύσετε Αρχεία Excel σε Διάφορες Μορφές Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Πώς να Εισάγετε Γραμμές σε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells for Java](/cells/el/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells for Java | Οδηγός & Tutorial](/cells/el/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Πώς να Αποθηκεύσετε Αρχεία Excel σε Διάφορες Μορφές Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/save-excel-files-aspose-cells-java/)

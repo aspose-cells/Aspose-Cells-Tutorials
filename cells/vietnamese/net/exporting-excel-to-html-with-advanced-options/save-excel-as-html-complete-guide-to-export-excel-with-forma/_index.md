@@ -266,6 +266,6 @@ Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dư�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất Excel sang HTML với các đường lưới sử dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Xuất Excel sang HTML giữ nguyên kiểu viền sử dụng Aspose.Cells cho Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Chuyển đổi HTML sang Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Cách xuất Excel sang HTML với các đường lưới sử dụng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Xuất Excel sang HTML giữ nguyên kiểu viền sử dụng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Chuyển đổi HTML sang Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện](/cells/vi/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

@@ -227,6 +227,6 @@ Bonne programmation, et profitez de la fiabilité de la sortie PDF/A‑1b pour t
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Excel en PDF/A avec Aspose.Cells pour .NET (Guide complet)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Comment exporter les graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Comment exporter les segments Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Comment convertir Excel en PDF/A avec Aspose.Cells pour .NET (Guide complet)](/cells/fr/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Comment exporter les graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Comment exporter les segments Excel en PDF avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

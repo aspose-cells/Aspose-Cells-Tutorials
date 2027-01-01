@@ -274,6 +274,6 @@ namespace ExcelDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Create Excel Workbook C# – Применить валютный формат и импортировать DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Create Excel Workbook C# – Пошаговое руководство с условным форматированием](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Create Excel Workbook C# – Добавить комментарий и сохранить как XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Create Excel Workbook C# – Применить валютный формат и импортировать DataTable](/cells/ru/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Create Excel Workbook C# – Пошаговое руководство с условным форматированием](/cells/ru/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Create Excel Workbook C# – Добавить комментарий и сохранить как XLSX](/cells/ru/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

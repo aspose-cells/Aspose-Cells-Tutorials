@@ -308,6 +308,6 @@ A: 浏览器的打印样式通常会忽略 `<thead>` 的粘性行为。你可以
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方案，每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [在 .NET 中使用 Aspose.Cells 导出 Excel 为 HTML：分步指南](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
-- [使用 Aspose.Cells for .NET 导出带网格线的 Excel 为 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 导出 Excel 为 HTML 时保持相似边框样式](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [在 .NET 中使用 Aspose.Cells 导出 Excel 为 HTML：分步指南](/cells/zh/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
+- [使用 Aspose.Cells for .NET 导出带网格线的 Excel 为 HTML](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 导出 Excel 为 HTML 时保持相似边框样式](/cells/zh/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

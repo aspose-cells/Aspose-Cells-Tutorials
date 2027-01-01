@@ -229,6 +229,6 @@ Vous disposez maintenant d’une base solide pour toute tâche d’automatisatio
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des plages nommées au niveau du classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Comment créer et utiliser des plages d'union dans Excel avec Aspose.Cells .NET (Guide C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Comment créer des plages nommées au niveau du classeur dans Excel avec Aspose.Cells .NET](/cells/fr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Comment créer et utiliser des plages d'union dans Excel avec Aspose.Cells .NET (Guide C#)](/cells/fr/net/range-management/excel-union-range-aspose-cells-net/)
+- [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/fr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

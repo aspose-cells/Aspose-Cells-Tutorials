@@ -212,6 +212,6 @@ public class NamedCellDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν εδώ. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα επεξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Ονόματα Κελιών Excel σε Δείκτες Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Κατακτήστε τη Διαχείριση Κελιών Βιβλίου Εργασίας με Aspose.Cells σε Java: Πλήρης Οδηγός Αυτοματοποίησης Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Επανάληψη Βιβλίου Εργασίας και Κελιών με Aspose.Cells Java: Οδηγός για Προγραμματιστές](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Πώς να Μετατρέψετε Ονόματα Κελιών Excel σε Δείκτες Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Κατακτήστε τη Διαχείριση Κελιών Βιβλίου Εργασίας με Aspose.Cells σε Java: Πλήρης Οδηγός Αυτοματοποίησης Excel](/cells/el/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Επανάληψη Βιβλίου Εργασίας και Κελιών με Aspose.Cells Java: Οδηγός για Προγραμματιστές](/cells/el/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

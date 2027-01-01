@@ -188,6 +188,6 @@ Ahora sabes **cómo expandir una matriz** en Excel usando Aspose.Cells, aprovech
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear un libro de Excel C# con una fórmula de matriz dinámica](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [Cómo expandir una matriz en Excel y rellenar una plantilla](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [Cómo expandir una matriz en C# con Aspose.Cells – Guía paso a paso](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Cómo crear un libro de Excel C# con una fórmula de matriz dinámica](/cells/es/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Cómo expandir una matriz en Excel y rellenar una plantilla](/cells/es/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Cómo expandir una matriz en C# con Aspose.Cells – Guía paso a paso](/cells/es/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

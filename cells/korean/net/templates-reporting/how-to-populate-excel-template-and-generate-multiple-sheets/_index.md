@@ -274,6 +274,6 @@ class SmartMarkerDetailSheetDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 전체 작동 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [C#에서 마스터‑디테일 보고서 만들기 – SmartMarker로 Excel 템플릿 채우기](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [C#와 Aspose.Cells를 사용해 템플릿에서 Excel 생성 방법](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Excel 템플릿 채우기](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [C#에서 마스터‑디테일 보고서 만들기 – SmartMarker로 Excel 템플릿 채우기](/cells/ko/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [C#와 Aspose.Cells를 사용해 템플릿에서 Excel 생성 방법](/cells/ko/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Excel 템플릿 채우기](/cells/ko/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

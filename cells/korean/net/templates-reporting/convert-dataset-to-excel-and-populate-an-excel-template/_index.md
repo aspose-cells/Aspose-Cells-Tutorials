@@ -204,6 +204,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/ko/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [템플릿 로드 및 스마트 마커로 Excel 보고서 생성 방법](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Aspose.Cells Java용 Excel 템플릿 및 보고서 튜토리얼](/cells/english/java/templates-reporting/)
+- [Aspose.Cells Java용 Excel 템플릿 및 보고서 튜토리얼](/cells/ko/java/templates-reporting/)

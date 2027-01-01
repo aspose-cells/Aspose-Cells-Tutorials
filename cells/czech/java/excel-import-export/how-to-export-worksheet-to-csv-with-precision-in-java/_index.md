@@ -216,6 +216,6 @@ Nyní máte kompletní, spustitelné řešení pro **export worksheet to CSV** v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Jak exportovat CSV v Javě – Nastavit významné číslice a exportovat rozsah do CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [Oříznout a uložit soubory Excel jako CSV pomocí Aspose.Cells v Javě](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak exportovat CSV v Javě – Nastavit významné číslice a exportovat rozsah do CSV](/cells/cs/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [Oříznout a uložit soubory Excel jako CSV pomocí Aspose.Cells v Javě](/cells/cs/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

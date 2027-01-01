@@ -261,6 +261,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Ορισμός Χρώματος Γραμματοσειράς σε Κελιά Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/setting-font-color/)
-- [Ορισμός Χρώματος Γραμματοσειράς σε .NET Excel με Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Ορισμός Πλάτους Στήλης Excel σε Pixels Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Βήμα‑βήμα](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Ορισμός Χρώματος Γραμματοσειράς σε Κελιά Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/formatting/setting-font-color/)
+- [Ορισμός Χρώματος Γραμματοσειράς σε .NET Excel με Aspose.Cells](/cells/el/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Ορισμός Πλάτους Στήλης Excel σε Pixels Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Βήμα‑βήμα](/cells/el/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

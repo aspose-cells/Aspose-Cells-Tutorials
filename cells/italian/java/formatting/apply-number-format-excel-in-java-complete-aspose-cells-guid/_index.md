@@ -187,6 +187,6 @@ Sentiti libero di sperimentare, e se incontri difficoltà, lascia un commento qu
 
 I seguenti tutorial trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Come applicare stili alle celle di Excel usando Aspose.Cells per Java - Guida completa](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Unire celle e applicare stili in Excel usando Aspose.Cells per Java - Guida completa](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells per Java: Come creare e formattare cartelle di lavoro Excel in modo efficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Come applicare stili alle celle di Excel usando Aspose.Cells per Java - Guida completa](/cells/it/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Unire celle e applicare stili in Excel usando Aspose.Cells per Java - Guida completa](/cells/it/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells per Java: Come creare e formattare cartelle di lavoro Excel in modo efficiente](/cells/it/java/getting-started/aspose-cells-java-workbook-creation-guide/)

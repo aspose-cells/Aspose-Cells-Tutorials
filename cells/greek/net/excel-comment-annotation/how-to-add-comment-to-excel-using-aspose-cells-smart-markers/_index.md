@@ -216,6 +216,6 @@ Comment in A1: Reviewed on 9/27/2026
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη Σχολίου σε Excel – Πώς να Συμπληρώσετε ένα Πρότυπο Excel με Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Προσθήκη Εικόνας σε Σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Προσθήκη Σχολίου σε Excel – Πώς να Συμπληρώσετε ένα Πρότυπο Excel με Smart Markers](/cells/el/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Προσθήκη Εικόνας σε Σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Σχόλιο αυτοματοποίηση Smart Markers Excel με Aspose.Cells για Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

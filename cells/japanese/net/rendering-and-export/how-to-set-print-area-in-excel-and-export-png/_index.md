@@ -185,6 +185,6 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Excelで印刷範囲を設定しPowerPointへエクスポート – ステップバイステップガイド](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Aspose.Cells Java で Excel の印刷範囲を HTML にエクスポート](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Aspose.Cells for .NET で Excel の印刷範囲を設定する方法](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Excelで印刷範囲を設定しPowerPointへエクスポート – ステップバイステップガイド](/cells/ja/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Aspose.Cells Java で Excel の印刷範囲を HTML にエクスポート](/cells/ja/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Aspose.Cells for .NET で Excel の印刷範囲を設定する方法](/cells/ja/net/headers-footers/set-print-area-excel-aspose-cells-net/)

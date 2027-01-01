@@ -285,6 +285,6 @@ A: Absolutely. Use `worksheet.AutoFilter.Range = "A1:C5";` and then `worksheet.A
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
-- [วิธีทำ Implement AutoFilter ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือการวิเคราะห์ข้อมูล)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [วิธีใช้ Autofilter Not Contains ใน Aspose.Cells .NET สำหรับการวิเคราะห์ข้อมูล Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [วิธีทำ Implement Excel Autofilter 'EndsWith' ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [วิธีทำ Implement AutoFilter ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือการวิเคราะห์ข้อมูล)](/cells/th/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [วิธีใช้ Autofilter Not Contains ใน Aspose.Cells .NET สำหรับการวิเคราะห์ข้อมูล Excel](/cells/th/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [วิธีทำ Implement Excel Autofilter 'EndsWith' ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

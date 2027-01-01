@@ -188,6 +188,6 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ορίσετε Στυλ Γραμματοσειρών στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Πώς να Ορίσετε Στυλ Γραμματοσειρών στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/el/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Βήμα‑Βήμα Οδηγός)](/cells/el/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

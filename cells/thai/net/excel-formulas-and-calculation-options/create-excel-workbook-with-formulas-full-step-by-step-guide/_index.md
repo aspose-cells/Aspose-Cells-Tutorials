@@ -227,6 +227,6 @@ namespace ExcelFormulaDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET&#58; การควบคุม Workbook & การคำนวณสูตร](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET&#58; สร้าง Workbook & ตั้งลิงก์ภายนอก](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET&#58; การควบคุม Workbook & การคำนวณสูตร](/cells/th/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET&#58; สร้าง Workbook & ตั้งลิงก์ภายนอก](/cells/th/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

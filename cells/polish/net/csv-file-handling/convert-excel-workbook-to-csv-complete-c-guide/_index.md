@@ -229,6 +229,6 @@ Masz pytania lub zauważyłeś scenariusz, którego nie omówiliśmy? Dodaj kome
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Jak konwertować pliki Excel do MHTML przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [Jak konwertować arkusze Excel na obrazy przy użyciu Aspose.Cells .NET (Przewodnik krok po kroku)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Konwertowanie Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Jak konwertować pliki Excel do MHTML przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Jak konwertować arkusze Excel na obrazy przy użyciu Aspose.Cells .NET (Przewodnik krok po kroku)](/cells/pl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

@@ -240,6 +240,6 @@ namespace ExcelSmartMarkerDemo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel-bladen samenvoegen en hernoemen met Aspose.Cells voor .NET : Een stapsgewijze gids](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hoe Excel-bladen naar afbeeldingen converteren met Aspose.Cells .NET (stapsgewijze gids)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Hoe XML-gegevens importeren in Excel met Aspose.Cells voor .NET : Een stapsgewijze gids](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Hoe Excel-bladen samenvoegen en hernoemen met Aspose.Cells voor .NET : Een stapsgewijze gids](/cells/nl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hoe Excel-bladen naar afbeeldingen converteren met Aspose.Cells .NET (stapsgewijze gids)](/cells/nl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hoe XML-gegevens importeren in Excel met Aspose.Cells voor .NET : Een stapsgewijze gids](/cells/nl/net/import-export/import-xml-data-net-aspose-cells-guide/)

@@ -201,6 +201,6 @@ Bây giờ bạn đã **converted 1d to 2d** cho bất kỳ độ dài nào, và
 
 ## Hướng Dẫn Liên Quan
 
-- [Cách Sử Dụng Aspose.Cells cho .NET để Hiển Thị Dải Ô dưới Dạng Nhãn Dữ Liệu trong Biểu Đồ](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Cách Sử Dụng Aspose.Cells cho .NET để Nhóm Hàng và Cột trong Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Cách Sử Dụng Hàm IF trong Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Cách Sử Dụng Aspose.Cells cho .NET để Hiển Thị Dải Ô dưới Dạng Nhãn Dữ Liệu trong Biểu Đồ](/cells/vi/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Cách Sử Dụng Aspose.Cells cho .NET để Nhóm Hàng và Cột trong Excel](/cells/vi/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Cách Sử Dụng Hàm IF trong Excel](/cells/vi/java/basic-excel-functions/how-to-use-excel-if-function/)

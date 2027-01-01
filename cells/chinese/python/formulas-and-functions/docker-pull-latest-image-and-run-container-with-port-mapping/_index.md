@@ -179,6 +179,6 @@ fi
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Aspose.Cells for .NET 的图表中添加图片：一步步指南](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Java 中的 Excel 转图片转换：使用 Aspose.Cells 的一步步指南](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图片：一步步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [如何在 Aspose.Cells for .NET 的图表中添加图片：一步步指南](/cells/zh/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Java 中的 Excel 转图片转换：使用 Aspose.Cells 的一步步指南](/cells/zh/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图片：一步步指南](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

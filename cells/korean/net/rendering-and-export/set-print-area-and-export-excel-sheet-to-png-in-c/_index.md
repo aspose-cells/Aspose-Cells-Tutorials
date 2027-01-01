@@ -195,6 +195,6 @@ if (worksheet.Pictures.Count == 0)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel을 PNG로 내보내는 방법 – 전체 단계별 가이드](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [C#와 Aspose.Cells를 사용하여 Excel 범위를 이미지로 내보내는 방법](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel sheet to png – C#에서 피벗 테이블을 PNG로 내보내기](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Excel을 PNG로 내보내는 방법 – 전체 단계별 가이드](/cells/ko/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [C#와 Aspose.Cells를 사용하여 Excel 범위를 이미지로 내보내는 방법](/cells/ko/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel sheet to png – C#에서 피벗 테이블을 PNG로 내보내기](/cells/ko/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

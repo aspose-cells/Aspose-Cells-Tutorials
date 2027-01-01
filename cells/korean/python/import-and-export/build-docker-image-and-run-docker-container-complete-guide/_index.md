@@ -279,6 +279,6 @@ docker rmi myflaskapp
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐구하도록 설계되었습니다.
 
-- [Aspose.Cells for .NET을 사용한 Excel 이미지 렌더링 마스터: 종합 가이드](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET으로 차트에 이미지 추가하기: 단계별 가이드](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Aspose.Cells를 사용한 .NET 워크북에 이미지 하이퍼링크 추가하기: 향상된 인터랙티브 기능](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
+- [Aspose.Cells for .NET을 사용한 Excel 이미지 렌더링 마스터: 종합 가이드](/cells/ko/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET으로 차트에 이미지 추가하기: 단계별 가이드](/cells/ko/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Aspose.Cells를 사용한 .NET 워크북에 이미지 하이퍼링크 추가하기: 향상된 인터랙티브 기능](/cells/ko/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)

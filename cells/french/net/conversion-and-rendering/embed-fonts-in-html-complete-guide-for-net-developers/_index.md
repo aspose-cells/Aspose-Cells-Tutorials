@@ -231,6 +231,6 @@ Des questions, ou vous avez rencontré un bug étrange d’intégration de polic
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir efficacement Excel en HTML avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Convertir Excel en HTML avec une présentation améliorée grâce à Aspose.Cells en .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Convertir efficacement Excel en HTML avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Convertir Excel en HTML avec une présentation améliorée grâce à Aspose.Cells en .NET](/cells/fr/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-html-aspose-cells-java/)

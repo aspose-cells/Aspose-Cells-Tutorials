@@ -159,6 +159,6 @@ Sheet1 (original)          Sheet2 (copy)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [新しいワークブックの作成 – ピボットテーブル付きワークシートのコピー方法](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [新しい Excel ワークブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [C# でピボットテーブル付き範囲をコピーする方法 – 完全ガイド](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [新しいワークブックの作成 – ピボットテーブル付きワークシートのコピー方法](/cells/ja/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [新しい Excel ワークブックの作成 – ピボットテーブルのコピーと複製](/cells/ja/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [C# でピボットテーブル付き範囲をコピーする方法 – 完全ガイド](/cells/ja/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

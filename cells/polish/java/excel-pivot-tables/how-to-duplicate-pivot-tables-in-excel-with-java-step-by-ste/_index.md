@@ -271,6 +271,6 @@ public class DuplicatePivot {
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak skopiować tabelę przestawną w Javie – kompletny przewodnik Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak skopiować tabelę przestawną w Javie – kompletny przewodnik Aspose.Cells](/cells/pl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/pl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: kompleksowy przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

@@ -252,6 +252,6 @@ Feliz codificación, y siéntete libre de experimentar con rangos más grandes, 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: una guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: una guía completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: una guía completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: una guía completa](/cells/es/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: una guía completa](/cells/es/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: una guía completa](/cells/es/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

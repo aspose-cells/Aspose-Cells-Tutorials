@@ -223,6 +223,6 @@ Neváhejte experimentovat s různými datovými strukturami a sdílet své pozna
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Vytvoření Excel sešitu z JSON – Kompletní průvodce Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Vytvoření Excel sešitu z JSON – Kompletní průvodce Aspose.Cells](/cells/cs/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Vytvoření a konfigurace Excel sešitu Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Vytvoření a konfigurace Excel sešitu Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

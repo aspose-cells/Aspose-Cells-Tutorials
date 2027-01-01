@@ -265,6 +265,6 @@ Passen Sie das Muster gern an Ihre eigene Reporting‑Pipeline an – sobald Sie
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel‑Daten nach Spaltenfarbe sortiert mit Aspose.Cells Java: Ein vollständiger Leitfaden](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [Meistern Sie den Excel‑Spalten‑Schutz mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [Wie man eine Spalte in Excel mit Aspose.Cells für Java einfügt – Ein umfassender Leitfaden](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Wie man Excel‑Daten nach Spaltenfarbe sortiert mit Aspose.Cells Java: Ein vollständiger Leitfaden](/cells/de/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [Meistern Sie den Excel‑Spalten‑Schutz mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [Wie man eine Spalte in Excel mit Aspose.Cells für Java einfügt – Ein umfassender Leitfaden](/cells/de/java/worksheet-management/aspose-cells-java-insert-column-excel/)

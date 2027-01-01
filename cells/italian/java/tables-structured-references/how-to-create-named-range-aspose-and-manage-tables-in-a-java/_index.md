@@ -188,6 +188,6 @@ Sentiti libero di adattare l'esempio ai tuoi modelli di dati e sperimentare ulte
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come implementare un intervallo denominato con ambito cartella di lavoro in Aspose.Cells Java per una migliore gestione dei dati Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Creare un intervallo denominato con stile Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Come implementare un intervallo denominato con ambito cartella di lavoro in Aspose.Cells Java per una migliore gestione dei dati Excel](/cells/it/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Creare un intervallo denominato con stile Excel Aspose Cells Java](/cells/it/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

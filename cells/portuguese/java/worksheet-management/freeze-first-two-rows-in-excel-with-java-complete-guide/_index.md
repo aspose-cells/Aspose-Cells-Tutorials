@@ -214,6 +214,6 @@ Experimente, ajuste a contagem de linhas ou teste congelamentos de colunas. A AP
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Congelar Painéis no Excel usando Java – Aspose.Cells](/cells/english/java/advanced-features/)  
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)  
-- [Converter Excel para HTML Usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Como Congelar Painéis no Excel usando Java – Aspose.Cells](/cells/pt/java/advanced-features/)  
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)  
+- [Converter Excel para HTML Usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/pt/java/workbook-operations/excel-to-html-aspose-cells-java/)

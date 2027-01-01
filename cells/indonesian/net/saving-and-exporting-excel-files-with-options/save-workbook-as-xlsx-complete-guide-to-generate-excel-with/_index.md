@@ -186,6 +186,6 @@ Punya pertanyaan lebih lanjut? Tinggalkan komentar, atau jelajahi dokumentasi re
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menghasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Menghasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/id/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/id/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

@@ -199,6 +199,6 @@ Row5     5    10    15    20    25
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать и настроить рабочие книги Excel с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Учебник Aspose.Cells .NET: Как легко создавать и изменять рабочие книги Excel](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [Как создавать и стилизовать именованные диапазоны в Excel с помощью Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Как создать и настроить рабочие книги Excel с Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Учебник Aspose.Cells .NET: Как легко создавать и изменять рабочие книги Excel](/cells/ru/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [Как создавать и стилизовать именованные диапазоны в Excel с помощью Aspose.Cells .NET | Пошаговое руководство](/cells/ru/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

@@ -321,6 +321,6 @@ public class ExcelExportDemo {
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for Java 自动化 Excel 条件格式化：完整指南](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [如何在 Aspose.Cells Java 中实现自定义字体设置以进行 Excel 格式化](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [使用 Aspose.Cells Java 在 Excel 中设置字体大小——综合指南](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [使用 Aspose.Cells for Java 自动化 Excel 条件格式化：完整指南](/cells/zh/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [如何在 Aspose.Cells Java 中实现自定义字体设置以进行 Excel 格式化](/cells/zh/java/formatting/aspose-cells-java-custom-fonts/)
+- [使用 Aspose.Cells Java 在 Excel 中设置字体大小——综合指南](/cells/zh/java/formatting/aspose-cells-java-set-font-size-excel/)

@@ -218,6 +218,6 @@ for (int i = 0; i < sheetCount; i++) {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอน](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [แปลง Worksheet ของ Excel เป็น JPEG ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอน](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอน](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอน](/cells/th/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [แปลง Worksheet ของ Excel เป็น JPEG ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอน](/cells/th/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

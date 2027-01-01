@@ -205,6 +205,6 @@ Hai domande su un caso d'uso specifico? Lascia un commento qui sotto, e buona pr
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Automazione Excel con Aspose.Cells .NET: Crea Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Automazione Excel con Aspose.Cells .NET: Crea Workbook & Set External Links](/cells/it/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Crea e Salva Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crea e Salva Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

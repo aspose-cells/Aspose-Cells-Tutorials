@@ -246,6 +246,6 @@ If your original `doc.md` looked like this:
 
 ## Что стоит изучить дальше?
 
-- [Конвертировать Excel в Markdown с Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Как импортировать массивы в Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Конвертировать Excel в Markdown с Aspose.Cells .NET: Полное руководство](/cells/ru/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/ru/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Как импортировать массивы в Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/import-export/import-arrays-excel-aspose-cells-net/)

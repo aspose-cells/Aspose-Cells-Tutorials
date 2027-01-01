@@ -226,6 +226,6 @@ Nếu bạn muốn xác nhận định dạng mà không mở Excel, bạn có t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Excel Automation: Tạo Workbook và Thêm ListBox Sử dụng Aspose.Cells cho .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation: Tạo Workbook và Thêm ListBox Sử dụng Aspose.Cells cho .NET](/cells/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Tạo Excel Workbook và Thêm Nhãn với Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Tạo Workbook Thêm Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

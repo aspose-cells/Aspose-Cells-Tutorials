@@ -248,6 +248,6 @@ Wenn wir alles zusammenfügen, erhalten Sie eine einzelne Datei, die Sie in ein 
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Schriftgröße in Excel ändern](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [Wie man die Schriftgröße in Excel‑Zellen mit Aspose.Cells .NET anpasst | Vollständige Anleitung](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [Wie man Schriftstile in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Schriftgröße in Excel ändern](/cells/de/net/working-with-fonts-in-excel/changing-font-size/)
+- [Wie man die Schriftgröße in Excel‑Zellen mit Aspose.Cells .NET anpasst | Vollständige Anleitung](/cells/de/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [Wie man Schriftstile in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

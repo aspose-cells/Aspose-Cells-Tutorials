@@ -230,6 +230,6 @@ Denemekten, şeyleri kırmaktan çekinmeyin ve ardından kendi ayarlamalarınız
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı ve Formül Hesaplamalarını Ustalıkla Kullanma](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı ve Formül Hesaplamalarını Ustalıkla Kullanma](/cells/tr/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Aspose.Cells .NET ile Excel Otomasyonu: Çalışma Kitabı Oluşturma ve Dış Bağlantılar Ayarlama](/cells/tr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -267,6 +267,6 @@ Vous disposez maintenant d'une solution complète, prête pour la production, po
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Aspose Cells Delete Rows – Protéger la ligne d'en‑tête dans Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Protéger la ligne d'en‑tête dans Excel](/cells/fr/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/fr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/fr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

@@ -195,6 +195,6 @@ Artık **set print area** nasıl yapılacağını ve bir Excel'i dışa aktarmay
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'i PNG olarak dışa aktarma – tam adım‑adım kılavuz](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Excel aralığını C# ve Aspose.Cells ile görüntü olarak dışa aktarma](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel sayfasını png'ye – C#'ta bir Pivot Tabloyu PNG olarak dışa aktarma](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Excel'i PNG olarak dışa aktarma – tam adım‑adım kılavuz](/cells/tr/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Excel aralığını C# ve Aspose.Cells ile görüntü olarak dışa aktarma](/cells/tr/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel sayfasını png'ye – C#'ta bir Pivot Tabloyu PNG olarak dışa aktarma](/cells/tr/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

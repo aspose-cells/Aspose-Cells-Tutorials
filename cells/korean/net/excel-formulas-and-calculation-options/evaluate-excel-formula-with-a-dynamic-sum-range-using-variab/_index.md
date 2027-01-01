@@ -227,6 +227,6 @@ Excel에서 `DynamicSum_Evaluated.xlsx`를 엽니다. 다음과 같이 표시됩
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명이 포함된 완전한 코드 예제를 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel 파일 생성 Java – Excel SUM 수식 가이드](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
-- [동적 배열 수식으로 Excel 워크북 C# 만들기](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [EXPAND 수식으로 Excel 워크북 만들기 – 완전 가이드](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
+- [Excel 파일 생성 Java – Excel SUM 수식 가이드](/cells/ko/java/basic-excel-functions/excel-sum-formula-guide/)
+- [동적 배열 수식으로 Excel 워크북 C# 만들기](/cells/ko/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [EXPAND 수식으로 Excel 워크북 만들기 – 완전 가이드](/cells/ko/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

@@ -272,6 +272,6 @@ namespace DynamicSheetNamingDemo
 
 ## 相关教程
 
-- [如何在 C# 中实现 Aspose.Cells 智能标记以进行动态 Excel 报告](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [使用 Aspose.Cells .NET 智能标记生成动态 Excel 报告](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [精通 Aspose.Cells .NET：实现智能标记和自定义标签以生成动态 Excel 报告](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [如何在 C# 中实现 Aspose.Cells 智能标记以进行动态 Excel 报告](/cells/zh/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [使用 Aspose.Cells .NET 智能标记生成动态 Excel 报告](/cells/zh/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [精通 Aspose.Cells .NET：实现智能标记和自定义标签以生成动态 Excel 报告](/cells/zh/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

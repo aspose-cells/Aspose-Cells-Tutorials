@@ -278,6 +278,6 @@ namespace DynamicSheetNamingDemo
 
 ## Σχετικά Tutorials
 
-- [Πώς να Εφαρμόσετε τα Aspose.Cells Smart Markers σε C# για Δυναμική Αναφορά Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Δημιουργία Δυναμικών Αναφορών Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Κατάκτηση Aspose.Cells .NET: Εφαρμογή Smart Markers και Προσαρμοσμένων Ετικετών για Δυναμικές Αναφορές Excel](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Πώς να Εφαρμόσετε τα Aspose.Cells Smart Markers σε C# για Δυναμική Αναφορά Excel](/cells/el/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Δημιουργία Δυναμικών Αναφορών Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/el/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Κατάκτηση Aspose.Cells .NET: Εφαρμογή Smart Markers και Προσαρμοσμένων Ετικετών για Δυναμικές Αναφορές Excel](/cells/el/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

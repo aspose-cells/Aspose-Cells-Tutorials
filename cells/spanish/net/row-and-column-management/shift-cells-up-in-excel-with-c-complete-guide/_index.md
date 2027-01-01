@@ -235,6 +235,6 @@ Acabamos de cubrir cómo **desplazar celdas hacia arriba** en una hoja de Excel 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Eliminar múltiples filas en Excel con Aspose.Cells .NET: Guía completa para la manipulación de datos](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para la limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Eliminar múltiples filas en Excel con Aspose.Cells .NET: Guía completa para la manipulación de datos](/cells/es/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para la limpieza de datos](/cells/es/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

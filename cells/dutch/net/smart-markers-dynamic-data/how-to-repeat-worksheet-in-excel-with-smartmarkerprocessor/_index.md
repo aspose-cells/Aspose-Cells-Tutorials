@@ -260,6 +260,6 @@ Voel je vrij de code aan te passen aan je eigen rapportagescenario's, en geniet 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe werkbladen te herhalen – Complete gids voor Excel‑automatisering](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Werkblad per item maken – Hoe werkblad te herhalen in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Hoe een array uit te breiden in Excel en een sjabloon te vullen](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Hoe werkbladen te herhalen – Complete gids voor Excel‑automatisering](/cells/nl/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Werkblad per item maken – Hoe werkblad te herhalen in C#](/cells/nl/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Hoe een array uit te breiden in Excel en een sjabloon te vullen](/cells/nl/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

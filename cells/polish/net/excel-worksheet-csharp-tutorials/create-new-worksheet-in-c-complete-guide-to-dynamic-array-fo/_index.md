@@ -261,6 +261,6 @@ Powodzenia w kodowaniu i niech twoje arkusze zawsze będą posortowane!
 
 ## Powiązane tutoriale
 
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Jak utworzyć i stylizować tabele Excel przy użyciu Aspose.Cells for .NET | Przewodnik krok po kroku](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells for .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Jak utworzyć i stylizować tabele Excel przy użyciu Aspose.Cells for .NET | Przewodnik krok po kroku](/cells/pl/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

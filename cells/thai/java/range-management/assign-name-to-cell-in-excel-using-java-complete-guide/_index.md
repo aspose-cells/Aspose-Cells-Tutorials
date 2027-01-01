@@ -210,6 +210,6 @@ public class NamedCellDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีแปลงชื่อเซลล์ Excel เป็นดัชนีโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [เชี่ยวชาญการจัดการเซลล์ใน Workbook ด้วย Aspose.Cells ใน Java: คู่มือครบถ้วนสำหรับการอัตโนมัติ Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [การวนซ้ำ Workbook และเซลล์ Excel ด้วย Aspose.Cells Java: คู่มือสำหรับนักพัฒนา](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [วิธีแปลงชื่อเซลล์ Excel เป็นดัชนีโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [เชี่ยวชาญการจัดการเซลล์ใน Workbook ด้วย Aspose.Cells ใน Java: คู่มือครบถ้วนสำหรับการอัตโนมัติ Excel](/cells/th/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [การวนซ้ำ Workbook และเซลล์ Excel ด้วย Aspose.Cells Java: คู่มือสำหรับนักพัฒนา](/cells/th/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

@@ -233,6 +233,6 @@ Vous savez maintenant comment **créer un classeur Excel**, **écrire une date d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel C# – Ajouter un commentaire & enregistrer en XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Créer un classeur Excel – Envelopper les colonnes et enregistrer en XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Créer un classeur Excel C# – Ajouter un commentaire & enregistrer en XLSX](/cells/fr/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/fr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Créer un classeur Excel – Envelopper les colonnes et enregistrer en XLSX](/cells/fr/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

@@ -228,6 +228,6 @@ Następnie poznaj powiązane tematy, takie jak **automatyzacja Excel w C# z form
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod z przykładami i wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel programowo przy użyciu inteligentnych znaczników](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Jak utworzyć skoroszyt przy użyciu inteligentnych znaczników – Przewodnik Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Utwórz skoroszyt Excel programowo przy użyciu inteligentnych znaczników](/cells/pl/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells](/cells/pl/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Jak utworzyć skoroszyt przy użyciu inteligentnych znaczników – Przewodnik Aspose.Cells](/cells/pl/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

@@ -242,6 +242,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#로 Excel을 XPS로 변환 - 완전 가이드](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel을 XPS로 변환: 단계별 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [C#로 Excel을 XPS로 변환 - 완전 가이드](/cells/ko/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법](/cells/ko/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel을 XPS로 변환: 단계별 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

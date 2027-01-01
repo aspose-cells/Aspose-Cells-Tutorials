@@ -204,6 +204,6 @@ Smart markers требуют источник данных, структура �
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать рабочую книгу Excel программно с использованием Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Создать рабочую книгу Excel C# – Полное руководство по вставке массивов в ячейки](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Создать рабочую книгу Excel и записать данные в C# – Полное пошаговое руководство](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Создать рабочую книгу Excel программно с использованием Smart Markers](/cells/ru/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Создать рабочую книгу Excel C# – Полное руководство по вставке массивов в ячейки](/cells/ru/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Создать рабочую книгу Excel и записать данные в C# – Полное пошаговое руководство](/cells/ru/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

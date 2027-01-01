@@ -199,6 +199,6 @@ Boldog kódolást, és élvezze, ahogy a táblázatai kifinomult prezentációkk
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan másoljuk a pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Új munkafüzet létrehozása – Hogyan másoljunk munkalapot pivot táblával](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET‑tel: Teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hogyan másoljuk a pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Új munkafüzet létrehozása – Hogyan másoljunk munkalapot pivot táblával](/cells/hu/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET‑tel: Teljes útmutató](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

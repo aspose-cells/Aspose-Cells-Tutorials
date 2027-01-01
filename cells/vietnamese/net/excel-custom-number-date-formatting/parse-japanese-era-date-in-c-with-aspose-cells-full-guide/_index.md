@@ -267,6 +267,6 @@ Có vấn đề nào bạn đang gặp phải? Hãy để lại bình luận, ch
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách triển khai xác thực ngày trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Thay đổi hệ thống ngày Excel sang 1904 bằng Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Cách triển khai xác thực ngày trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/vi/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Thay đổi hệ thống ngày Excel sang 1904 bằng Aspose.Cells .NET](/cells/vi/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

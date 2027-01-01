@@ -221,6 +221,6 @@ Deney yapmaktan çekinmeyin—adlandırma desenini değiştirin, farklı veri ya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose.Cells ile Excel Dilimleyici Otomasyonu Nasıl Kullanılır](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [Java'da Aspose ile Excel Hiperlinklerini Yönetme](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells Kullanarak Java'da Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Java'da Aspose.Cells ile Excel Dilimleyici Otomasyonu Nasıl Kullanılır](/cells/tr/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Java'da Aspose ile Excel Hiperlinklerini Yönetme](/cells/tr/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells Kullanarak Java'da Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

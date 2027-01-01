@@ -180,6 +180,6 @@ Projenizin tam ihtiyaçlarına göre farklı basamak sayıları ve ayırıcılar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Aktarma | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel'i Metin Olarak Kaydet – Excel'i TXT'ye Aktarmak İçin Tam C# Kılavuzu](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Aspose.Cells for Java Kullanarak Excel Workbook'u Görüntü Olarak Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Aktarma | Workbook Operations Guide](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel'i Metin Olarak Kaydet – Excel'i TXT'ye Aktarmak İçin Tam C# Kılavuzu](/cells/tr/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Aspose.Cells for Java Kullanarak Excel Workbook'u Görüntü Olarak Aktarma: Adım Adım Kılavuz](/cells/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

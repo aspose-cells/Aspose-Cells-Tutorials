@@ -242,6 +242,6 @@ A: 물론 가능합니다. `workbook.Save(outPath);`를 `using var ms = new Memo
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [json data to excel – JSON 배열을 Excel로 변환하는 전체 가이드](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Convert JSON to Excel with C# – 단계별 가이드](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Create Excel Workbook C# – JSON 삽입 및 XLSX로 저장](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data to excel – JSON 배열을 Excel로 변환하는 전체 가이드](/cells/ko/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Convert JSON to Excel with C# – 단계별 가이드](/cells/ko/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Create Excel Workbook C# – JSON 삽입 및 XLSX로 저장](/cells/ko/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

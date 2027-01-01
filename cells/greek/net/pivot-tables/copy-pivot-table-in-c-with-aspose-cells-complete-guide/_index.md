@@ -199,6 +199,6 @@ class CopyPivotTableDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Δημιουργία Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Αποτελεσματική Αλλαγή Διατάξεων Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Pivot Table](/cells/el/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Δημιουργία Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/pivot-tables/create-pivot-table/)
+- [Αποτελεσματική Αλλαγή Διατάξεων Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

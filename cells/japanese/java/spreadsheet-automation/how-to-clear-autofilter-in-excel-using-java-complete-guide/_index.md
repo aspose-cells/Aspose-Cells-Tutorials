@@ -276,6 +276,6 @@ Java で Excel ワークブックの **how to clear autofilter** を実装する
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれているので、API の追加機能をマスターしたり、別の実装アプローチを探求したりするのに最適です。
 
-- [Java 用 Aspose.Cells で AutoFilter を実装する方法：完全ガイド](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [Java 用 Aspose.Cells で Excel ワークブックを読み込む際にデータを効率的にフィルタリングする方法](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Java 用 Aspose.Cells で Excel の空白セルをフィルタリングする方法：完全ガイド](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Java 用 Aspose.Cells で AutoFilter を実装する方法：完全ガイド](/cells/ja/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [Java 用 Aspose.Cells で Excel ワークブックを読み込む際にデータを効率的にフィルタリングする方法](/cells/ja/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Java 用 Aspose.Cells で Excel の空白セルをフィルタリングする方法：完全ガイド](/cells/ja/java/data-analysis/filter-blank-cells-excel-aspose-java/)

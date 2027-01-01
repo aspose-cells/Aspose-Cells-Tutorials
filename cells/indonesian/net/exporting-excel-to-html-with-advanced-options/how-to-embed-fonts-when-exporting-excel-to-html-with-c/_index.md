@@ -219,6 +219,6 @@ Silakan bereksperimen dengan berbagai font, ukuran workbook, dan lingkungan brow
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Excel ke HTML – Panduan Pemrograman Lengkap](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Cara Mengekspor Excel ke HTML – Panduan Langkah‑per‑Langkah](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Cara Menyematkan Font Saat Mengonversi Excel ke PDF – Panduan Lengkap](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Cara Mengekspor Excel ke HTML – Panduan Pemrograman Lengkap](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Cara Mengekspor Excel ke HTML – Panduan Langkah‑per‑Langkah](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Cara Menyematkan Font Saat Mengonversi Excel ke PDF – Panduan Lengkap](/cells/id/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

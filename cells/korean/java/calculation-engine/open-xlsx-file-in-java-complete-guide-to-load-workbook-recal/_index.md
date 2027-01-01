@@ -229,6 +229,6 @@ A: 가능합니다—시트 객체에 대해 `evaluator.evaluateAll(sheet);`를 
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 여러분의 프로젝트에 다양한 API 기능을 적용할 수 있도록 돕습니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 학습에 큰 도움이 됩니다.
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/ko/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Master Excel File Operations in Java Using Aspose.Cells](/cells/ko/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/ko/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

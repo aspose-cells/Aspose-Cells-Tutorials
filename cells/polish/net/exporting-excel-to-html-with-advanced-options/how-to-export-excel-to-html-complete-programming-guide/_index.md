@@ -266,6 +266,6 @@ If you run into any hiccups, drop a comment below or check the Aspose.Cells docu
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Jak wyeksportować podobne style obramowań z Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Eksportuj właściwości skoroszytu i arkusza Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Jak wyeksportować podobne style obramowań z Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Eksportuj właściwości skoroszytu i arkusza Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

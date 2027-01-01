@@ -210,6 +210,6 @@ Bu kılavuzda
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java Kullanarak Excel Hücre İsimlerini İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Aspose.Cells ile Java'da Çalışma Kitabı Hücre Manipülasyonunu Ustalaştırma: Excel Otomasyonu İçin Tam Kılavuz](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Aspose.Cells Java ile Excel Çalışma Kitabı ve Hücre İterasyonu: Geliştirici Kılavuzu](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Aspose.Cells for Java Kullanarak Excel Hücre İsimlerini İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells ile Java'da Çalışma Kitabı Hücre Manipülasyonunu Ustalaştırma: Excel Otomasyonu İçin Tam Kılavuz](/cells/tr/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Aspose.Cells Java ile Excel Çalışma Kitabı ve Hücre İterasyonu: Geliştirici Kılavuzu](/cells/tr/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

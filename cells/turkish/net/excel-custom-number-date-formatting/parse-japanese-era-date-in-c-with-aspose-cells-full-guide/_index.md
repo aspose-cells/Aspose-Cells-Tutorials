@@ -265,6 +265,6 @@ Karşılaştığınız bir zorluk var mı? Yorum bırakın, birlikte çözümley
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Kullanarak .NET'te Tarih Doğrulamasını Nasıl Uygularsınız: Kapsamlı Rehber](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Aspose.Cells .NET ile Excel Tarih Sistemini 1904'e Değiştirme](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Aspose.Cells for Java Kullanarak Özel Tarih Formatlarıyla Excel'i PDF'e Verimli Şekilde Dönüştürme](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells Kullanarak .NET'te Tarih Doğrulamasını Nasıl Uygularsınız: Kapsamlı Rehber](/cells/tr/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Aspose.Cells .NET ile Excel Tarih Sistemini 1904'e Değiştirme](/cells/tr/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Aspose.Cells for Java Kullanarak Özel Tarih Formatlarıyla Excel'i PDF'e Verimli Şekilde Dönüştürme](/cells/tr/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

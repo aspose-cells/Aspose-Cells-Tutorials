@@ -186,6 +186,6 @@ Boldog kódolást!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan konvertáljunk Excel fájlokat DOCX formátumba Aspose.Cells .NET számára C#-ban](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Hogyan konvertáljunk Excelt PDF-be Java-ban az Aspose.Cells segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Diagram exportálása docx-be Excelből az Aspose.Cells Java verzióval](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Hogyan konvertáljunk Excel fájlokat DOCX formátumba Aspose.Cells .NET számára C#-ban](/cells/hu/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Hogyan konvertáljunk Excelt PDF-be Java-ban az Aspose.Cells segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Diagram exportálása docx-be Excelből az Aspose.Cells Java verzióval](/cells/hu/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

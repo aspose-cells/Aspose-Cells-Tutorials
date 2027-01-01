@@ -206,6 +206,6 @@ public class ExportPivotToPng {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Βιβλίου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Προσαρμογή Παγκοσμιοποίησης Πίνακα Pivot & Εξαγωγή PDF σε Java με Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [Πώς να Διαχειριστείτε τη Συμβατότητα Πίνακα Pivot Excel με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Εξαγωγή Βιβλίου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Προσαρμογή Παγκοσμιοποίησης Πίνακα Pivot & Εξαγωγή PDF σε Java με Aspose.Cells](/cells/el/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [Πώς να Διαχειριστείτε τη Συμβατότητα Πίνακα Pivot Excel με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/el/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

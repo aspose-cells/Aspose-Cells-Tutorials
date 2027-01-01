@@ -184,6 +184,6 @@ Từ đây bạn có thể khám phá các chủ đề liên quan như **Aspose.
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và cấu hình Text Boxes trong Excel bằng Aspose.Cells Java để nâng cao trình bày dữ liệu](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Cách xuất biểu đồ Excel dưới dạng SVG bằng Aspose.Cells Java cho Đồ họa Vector có thể mở rộng](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Cách xuất một worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cách tạo và cấu hình Text Boxes trong Excel bằng Aspose.Cells Java để nâng cao trình bày dữ liệu](/cells/vi/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Cách xuất biểu đồ Excel dưới dạng SVG bằng Aspose.Cells Java cho Đồ họa Vector có thể mở rộng](/cells/vi/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Cách xuất một worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

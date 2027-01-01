@@ -223,6 +223,6 @@ public class WrapDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells Java - دليل كامل](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [كيفية تعيين الخلية النشطة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [كيفية تنفيذ نطاق مسمى بنطاق دفتر العمل في Aspose.Cells Java لإدارة بيانات Excel محسّنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells Java - دليل كامل](/cells/ar/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [كيفية تعيين الخلية النشطة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/ar/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [كيفية تنفيذ نطاق مسمى بنطاق دفتر العمل في Aspose.Cells Java لإدارة بيانات Excel محسّنة](/cells/ar/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

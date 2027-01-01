@@ -293,6 +293,6 @@ Silakan bereksperimen, dan jika Anda menemukan kendala, tinggalkan komentar di b
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Merender Lembar Excel sebagai Gambar Menggunakan Aspose.Cells .NET untuk Visualisasi Data Tanpa Hambatan](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
-- [Cara Merender Lembar Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java (Operasi Workbook)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-- [Cara Efisien Menyaring Data Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Cara Merender Lembar Excel sebagai Gambar Menggunakan Aspose.Cells .NET untuk Visualisasi Data Tanpa Hambatan](/cells/id/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
+- [Cara Merender Lembar Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java (Operasi Workbook)](/cells/id/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Cara Efisien Menyaring Data Saat Memuat Workbook Excel Menggunakan Aspose.Cells di Java](/cells/id/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

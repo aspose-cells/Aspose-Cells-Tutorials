@@ -199,6 +199,6 @@ Sayfa kenar boşluklarını ayarlama veya çalışma kitabının formüllerini g
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java kullanarak Trendline ile Excel Grafiği Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Aspose.Cells Java ile Excel Grafik Erişimini Otomatikleştirme: Adım Adım Kılavuz](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Aspose.Cells for Java kullanarak Excel Grafik Veri Etiketlerini Özelleştirme: Adım Adım Kılavuz](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [Aspose.Cells for Java kullanarak Trendline ile Excel Grafiği Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/tr/java/advanced-excel-charts/trendline-analysis/)
+- [Aspose.Cells Java ile Excel Grafik Erişimini Otomatikleştirme: Adım Adım Kılavuz](/cells/tr/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Aspose.Cells for Java kullanarak Excel Grafik Veri Etiketlerini Özelleştirme: Adım Adım Kılavuz](/cells/tr/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

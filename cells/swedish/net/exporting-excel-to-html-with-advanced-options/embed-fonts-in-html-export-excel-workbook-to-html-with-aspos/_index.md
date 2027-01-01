@@ -174,6 +174,6 @@ Lycka till med kodningen, och må din HTML alltid se exakt ut som det ursprungli
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Ställ in standardteckensnitt i Excel‑till‑HTML‑konvertering med Aspose.Cells för .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Hur man exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Ställ in standardteckensnitt i Excel‑till‑HTML‑konvertering med Aspose.Cells för .NET \| Workbook Operations Guide](/cells/sv/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Hur man exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

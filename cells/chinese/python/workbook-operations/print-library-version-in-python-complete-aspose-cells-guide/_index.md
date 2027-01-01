@@ -215,6 +215,6 @@ Aspose.Cells version: 23.8.0
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中检索 Aspose.Cells 版本：一步步指南](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [如何在 C# 中实现 Aspose.Cells 版本检查器 - 性能优化指南](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [如何在 Java 中检索 Aspose.Cells 版本：一步步指南](/cells/zh/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [如何在 C# 中实现 Aspose.Cells 版本检查器 - 性能优化指南](/cells/zh/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/zh/java/workbook-operations/set-excel-version-aspose-cells-java/)

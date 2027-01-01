@@ -263,6 +263,6 @@ namespace MasterDetailDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [إتقان معالجة ملفات Excel باستخدام Aspose.Cells للـ Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [أتمتة Excel باستخدام Aspose.Cells Java: إنشاء دفتر عمل رئيسي وإظهار/إخفاء الأعمدة والصفوف](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [إتقان معالجة ملفات Excel باستخدام Aspose.Cells للـ Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [أتمتة Excel باستخدام Aspose.Cells Java: إنشاء دفتر عمل رئيسي وإظهار/إخفاء الأعمدة والصفوف](/cells/ar/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

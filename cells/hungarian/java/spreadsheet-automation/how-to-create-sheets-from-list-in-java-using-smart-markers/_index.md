@@ -280,6 +280,6 @@ Boldog kódolást, és élvezd a Smart Markers erejét az Excel automatizálásb
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Részletes munkalapok létrehozása Java-ban Aspose.Cells smart marker-ekkel](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Több munkalap létrehozása Excelben Java-val – Teljes sablon‑alapú útmutató](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Excel munkafüzet létrehozása Smart Markerekkel – Java útmutató](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Részletes munkalapok létrehozása Java-ban Aspose.Cells smart marker-ekkel](/cells/hu/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Több munkalap létrehozása Excelben Java-val – Teljes sablon‑alapú útmutató](/cells/hu/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Excel munkafüzet létrehozása Smart Markerekkel – Java útmutató](/cells/hu/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

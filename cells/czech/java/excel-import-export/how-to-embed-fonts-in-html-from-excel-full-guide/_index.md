@@ -207,6 +207,6 @@ Máte další otázky ohledně vkládání fontů nebo exportu Excel souborů? Z
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak načíst a extrahovat fonty ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Export Excel do HTML pomocí Aspose.Cells Java: Krok za krokem průvodce](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Jak zakázat skripty rámců a vlastnosti dokumentu v HTML exportu pomocí Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Jak načíst a extrahovat fonty ze souborů Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Export Excel do HTML pomocí Aspose.Cells Java: Krok za krokem průvodce](/cells/cs/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Jak zakázat skripty rámců a vlastnosti dokumentu v HTML exportu pomocí Aspose.Cells for Java](/cells/cs/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

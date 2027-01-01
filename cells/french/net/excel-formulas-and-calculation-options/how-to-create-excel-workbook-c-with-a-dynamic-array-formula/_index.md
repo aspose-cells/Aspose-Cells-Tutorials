@@ -272,6 +272,6 @@ Vous savez maintenant comment **créer un classeur Excel C#** avec Aspose.Cells,
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Automatisation Excel avec Aspose.Cells .NET : Maîtriser les classeurs et le calcul des formules](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Créer un classeur Excel C# – Guide complet avec Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/fr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Automatisation Excel avec Aspose.Cells .NET : Maîtriser les classeurs et le calcul des formules](/cells/fr/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Créer un classeur Excel C# – Guide complet avec Aspose.Cells](/cells/fr/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

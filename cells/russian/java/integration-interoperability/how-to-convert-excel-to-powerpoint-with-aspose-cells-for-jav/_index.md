@@ -244,6 +244,6 @@ public class ExcelToPowerPointDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать лист Excel в PowerPoint с помощью Aspose.Cells в Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Как конвертировать Excel в PDF в Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Как экспортировать диаграмму в docx из Excel с помощью Aspose.Cells для Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Как экспортировать лист Excel в PowerPoint с помощью Aspose.Cells в Java](/cells/ru/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Как конвертировать Excel в PDF в Java с использованием Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Как экспортировать диаграмму в docx из Excel с помощью Aspose.Cells для Java](/cells/ru/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

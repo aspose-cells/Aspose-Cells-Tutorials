@@ -204,6 +204,6 @@ Deletion prevented: Cannot delete the header row of a table.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حذف عدة صفوف في Excel باستخدام Aspose.Cells .NET: دليل شامل لتعامل البيانات](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [حذف عدة صفوف في Excel باستخدام Aspose.Cells .NET: دليل شامل لتعامل البيانات](/cells/ar/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/ar/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/ar/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

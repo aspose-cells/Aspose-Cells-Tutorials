@@ -200,6 +200,6 @@ namespace ExcelToPowerPointDemo
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αντιγράψετε πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Δημιουργία Νέου Βιβλίου Εργασίας – Πώς να αντιγράψετε ένα φύλλο εργασίας με πίνακα Pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε αρχεία Excel με Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Πώς να αντιγράψετε πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/el/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας – Πώς να αντιγράψετε ένα φύλλο εργασίας με πίνακα Pivot](/cells/el/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε αρχεία Excel με Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

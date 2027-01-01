@@ -189,6 +189,6 @@ Voel je vrij om te experimenteren met verschillende berekeningsopties en deel je
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe formuleberekening forceren in Java met Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [Hoe een Excel‑werkmap laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hoe formuleberekening forceren en lambda gebruiken in Excel met C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Hoe formuleberekening forceren in Java met Aspose.Cells](/cells/nl/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [Hoe een Excel‑werkmap laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hoe formuleberekening forceren en lambda gebruiken in Excel met C#](/cells/nl/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

@@ -295,6 +295,6 @@ using (MemoryStream htmlStream = new MemoryStream())
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [如何在 Aspose.Cells .NET 中配置 HTML 跨类型设置以实现 Excel 转 HTML 转换](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
-- [如何在 .NET HTML 导出中使用 Aspose.Cells 控制注释](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
-- [如何在 Aspose.Cells .NET 中实现自定义流提供程序用于 HTML 导出](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
+- [如何在 Aspose.Cells .NET 中配置 HTML 跨类型设置以实现 Excel 转 HTML 转换](/cells/zh/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
+- [如何在 .NET HTML 导出中使用 Aspose.Cells 控制注释](/cells/zh/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
+- [如何在 Aspose.Cells .NET 中实现自定义流提供程序用于 HTML 导出](/cells/zh/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)

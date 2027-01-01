@@ -194,6 +194,6 @@ Jeśli chcesz iść dalej, rozważ:
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells for .NET | Przewodnik analizy danych](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Mistrzowskie formatowanie tabel przestawnych w .NET przy użyciu Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Dostęp do zewnętrznych źródeł danych tabeli przestawnej w .NET przy użyciu Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells for .NET | Przewodnik analizy danych](/cells/pl/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Mistrzowskie formatowanie tabel przestawnych w .NET przy użyciu Aspose.Cells](/cells/pl/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Dostęp do zewnętrznych źródeł danych tabeli przestawnej w .NET przy użyciu Aspose.Cells](/cells/pl/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

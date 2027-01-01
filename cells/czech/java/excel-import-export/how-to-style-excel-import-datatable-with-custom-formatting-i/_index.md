@@ -214,6 +214,6 @@ Vyzkoušejte to: upravte pole stylů, přidejte další sloupce nebo zapojte sku
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells for Java: Průvodce krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Jak stylovat buňky Excel a přidávat hypertextové odkazy pomocí Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat sešity Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells for Java: Průvodce krok za krokem](/cells/cs/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Jak stylovat buňky Excel a přidávat hypertextové odkazy pomocí Aspose.Cells for Java](/cells/cs/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat sešity Excel](/cells/cs/java/getting-started/aspose-cells-java-workbook-creation-guide/)

@@ -240,6 +240,6 @@ Viel Spaß beim Coden und möge Ihre Tabellen immer sortiert bleiben!
 
 ## Verwandte Tutorials
 
-- [Wie man ein Excel‑Workbook als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel‑Workbook als PDF erstellen und speichern in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Wie man Excel‑Tabellen erstellt und formatiert mit Aspose.Cells für .NET | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Wie man ein Excel‑Workbook als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel‑Workbook als PDF erstellen und speichern in ASP.NET mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Wie man Excel‑Tabellen erstellt und formatiert mit Aspose.Cells für .NET | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

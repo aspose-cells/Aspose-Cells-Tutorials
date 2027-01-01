@@ -196,6 +196,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java Kullanarak JSON Verilerini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak JSON Verilerini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells Java ile JSON Verilerini Excel'e Aktarma](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells Java ile JSON Verilerini Excel'e Aktarma](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)

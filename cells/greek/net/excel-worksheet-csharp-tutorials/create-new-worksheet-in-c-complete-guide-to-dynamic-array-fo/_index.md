@@ -262,6 +262,6 @@ namespace WorksheetDemo
 
 ## Σχετικά Tutorials
 
-- [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Δημιουργία και Αποθήκευση Excel Workbook ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Πώς να Δημιουργήσετε και Στυλιζάρετε Πίνακες Excel Χρησιμοποιώντας Aspose.Cells for .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Δημιουργία και Αποθήκευση Excel Workbook ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Πώς να Δημιουργήσετε και Στυλιζάρετε Πίνακες Excel Χρησιμοποιώντας Aspose.Cells for .NET | Οδηγός Βήμα‑Βήμα](/cells/el/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

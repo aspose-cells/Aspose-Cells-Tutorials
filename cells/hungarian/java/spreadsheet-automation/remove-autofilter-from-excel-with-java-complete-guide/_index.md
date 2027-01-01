@@ -171,6 +171,6 @@ Nyugodtan kísérletezz, és írd meg a kommentekben, ha bármilyen problémába
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [AutoFilter 'Begins With' implementálása Excelben Aspose.Cells Java használatával](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [‘Ends With’ Autofilter implementálása Excelben Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Hogyan szűrj hatékonyan adatokat Excel munkafüzetek betöltésekor az Aspose.Cells Java‑val](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [AutoFilter 'Begins With' implementálása Excelben Aspose.Cells Java használatával](/cells/hu/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [‘Ends With’ Autofilter implementálása Excelben Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Hogyan szűrj hatékonyan adatokat Excel munkafüzetek betöltésekor az Aspose.Cells Java‑val](/cells/hu/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

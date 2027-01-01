@@ -250,6 +250,6 @@ Máte otázky ohledně práce s většími sešity nebo integrace se Spring Boot
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak aktualizovat zdroj Excel kontingenční tabulky pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatizace stylování a ukládání Excel kontingenční tabulky pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Manipulace s Excel kontingenční tabulkou pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Jak aktualizovat zdroj Excel kontingenční tabulky pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatizace stylování a ukládání Excel kontingenční tabulky pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipulace s Excel kontingenční tabulkou pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

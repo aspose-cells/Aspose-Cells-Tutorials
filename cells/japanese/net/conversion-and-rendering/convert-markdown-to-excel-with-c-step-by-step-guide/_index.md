@@ -245,6 +245,6 @@ class Program
 
 ## 次に学ぶべきことは？
 
-- [Convert Excel to Markdown with Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Convert Excel to Markdown with Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/ja/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/ja/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/ja/net/import-export/import-arrays-excel-aspose-cells-net/)

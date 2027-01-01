@@ -259,6 +259,6 @@ Viel Spaß beim Coden, und möge Ihr HTML immer so poliert aussehen wie Ihre Wor
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java lädt und extrahiert: Eine vollständige Anleitung](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells für .NET extrahiert](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java lädt und extrahiert: Eine vollständige Anleitung](/cells/de/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Workbook Operations Guide](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells für .NET extrahiert](/cells/de/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

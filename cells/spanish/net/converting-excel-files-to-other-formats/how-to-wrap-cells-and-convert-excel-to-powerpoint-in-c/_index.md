@@ -189,6 +189,6 @@ Ahora sabes **cómo envolver celdas** en una hoja de cálculo de Excel, **cómo 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir Excel a PowerPoint usando Aspose.Cells for .NET&#58; Una guía completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cómo envolver texto en Excel usando Aspose.Cells for .NET | Tutorial de formato](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Exportar propiedades del libro y hoja de cálculo de Excel a HTML usando Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Cómo convertir Excel a PowerPoint usando Aspose.Cells for .NET&#58; Una guía completa](/cells/es/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cómo envolver texto en Excel usando Aspose.Cells for .NET | Tutorial de formato](/cells/es/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Exportar propiedades del libro y hoja de cálculo de Excel a HTML usando Aspose.Cells for .NET](/cells/es/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

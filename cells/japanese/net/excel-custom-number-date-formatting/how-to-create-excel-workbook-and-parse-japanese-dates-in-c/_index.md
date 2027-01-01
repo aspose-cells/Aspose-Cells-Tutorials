@@ -213,6 +213,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel Workbook を作成 – カスタム数値書式の適用](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [カスタム書式で Excel Workbook を作成 – C# ガイド](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Aspose.Cells .NET を使用した Excel 自動化：ワークブック作成と外部リンク設定](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [C# で Excel Workbook を作成 – カスタム数値書式の適用](/cells/ja/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [カスタム書式で Excel Workbook を作成 – C# ガイド](/cells/ja/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Aspose.Cells .NET を使用した Excel 自動化：ワークブック作成と外部リンク設定](/cells/ja/net/automation-batch-processing/excel-automation-aspose-cells-net/)

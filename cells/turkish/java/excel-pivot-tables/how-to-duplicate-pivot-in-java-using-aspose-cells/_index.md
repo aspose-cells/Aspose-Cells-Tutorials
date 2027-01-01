@@ -235,6 +235,6 @@ Sonraki adımda, birden fazla sayfa içeren **pivotu çalışma kitabına kopyal
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells for Java ile Excel'de Pivot Tabloları Nasıl Oluşturulur: Kapsamlı Rehber](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Pivot Tablosu Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitaplarında Pivot Alanlarını Gruplama - Kapsamlı Rehber](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
+- [Aspose.Cells for Java ile Excel'de Pivot Tabloları Nasıl Oluşturulur: Kapsamlı Rehber](/cells/tr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablosu Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitaplarında Pivot Alanlarını Gruplama - Kapsamlı Rehber](/cells/tr/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)

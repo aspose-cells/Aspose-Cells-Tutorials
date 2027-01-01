@@ -210,6 +210,6 @@ Probeer het: pas de stijlarray aan, voeg meer kolommen toe, of koppel een echte 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑cellen te Maken & Op te Maken met Aspose.Cells for Java: Een Stapsgewijze Gids](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Hoe Excel‑cellen te Stijlen en Hyperlinks Toe te Voegen met Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: Hoe Excel‑werkboeken Efficiënt te Maken en Op te Maken](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hoe Excel‑cellen te Maken & Op te Maken met Aspose.Cells for Java: Een Stapsgewijze Gids](/cells/nl/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hoe Excel‑cellen te Stijlen en Hyperlinks Toe te Voegen met Aspose.Cells for Java](/cells/nl/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: Hoe Excel‑werkboeken Efficiënt te Maken en Op te Maken](/cells/nl/java/getting-started/aspose-cells-java-workbook-creation-guide/)

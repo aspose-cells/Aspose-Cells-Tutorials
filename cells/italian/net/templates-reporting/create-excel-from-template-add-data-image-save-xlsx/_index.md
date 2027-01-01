@@ -96,6 +96,6 @@ Con la cartella di lavoro in memoria, il passo logico successivo è **aggiungere
 
 ## Tutorial correlati
 
-- [Come inserire immagini in Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Crea cartella di lavoro Excel con grafici usando Aspose.Cells .NET | Guida passo‑passo](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Crea e salva cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Come inserire immagini in Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Crea cartella di lavoro Excel con grafici usando Aspose.Cells .NET | Guida passo‑passo](/cells/it/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Crea e salva cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/it/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

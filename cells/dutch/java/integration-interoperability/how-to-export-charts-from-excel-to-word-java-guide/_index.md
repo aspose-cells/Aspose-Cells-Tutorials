@@ -210,6 +210,6 @@ Heb je vragen of een lastig grafiek‑scenario? Laat een reactie achter hieronde
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑grafieken exporteren als SVG met Aspose.Cells Java voor schaalbare vectorafbeeldingen](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Excel‑grafieken exporteren naar PDF met Aspose.Cells voor Java: gids voor aangepaste paginagroottes](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [Hoe een Excel‑werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hoe Excel‑grafieken exporteren als SVG met Aspose.Cells Java voor schaalbare vectorafbeeldingen](/cells/nl/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Excel‑grafieken exporteren naar PDF met Aspose.Cells voor Java: gids voor aangepaste paginagroottes](/cells/nl/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Hoe een Excel‑werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -221,6 +221,6 @@ foreach (var tbl in worksheet.Tables)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# を使用して Excel テーブルからオートフィルタを削除する方法](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンの削除](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [C# Excel 自動化で AutoFilter を使用する方法 – 完全ステップバイステップガイド](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [C# を使用して Excel テーブルからオートフィルタを削除する方法](/cells/ja/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンの削除](/cells/ja/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [C# Excel 自動化で AutoFilter を使用する方法 – 完全ステップバイステップガイド](/cells/ja/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

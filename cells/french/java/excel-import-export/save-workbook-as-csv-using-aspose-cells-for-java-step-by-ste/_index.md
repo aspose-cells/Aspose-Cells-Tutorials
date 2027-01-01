@@ -224,6 +224,6 @@ Vous savez maintenant comment **enregistrer un classeur au format CSV** avec Asp
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Rogner et enregistrer des fichiers Excel au format CSV avec Aspose.Cells en Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : guide complet](/cells/fr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Rogner et enregistrer des fichiers Excel au format CSV avec Aspose.Cells en Java](/cells/fr/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/fr/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

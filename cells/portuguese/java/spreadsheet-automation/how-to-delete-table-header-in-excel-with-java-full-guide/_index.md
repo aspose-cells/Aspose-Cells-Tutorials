@@ -235,6 +235,6 @@ Se a biblioteca recusar excluir o cabeçalho, você verá a mensagem de fallback
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como excluir linhas no Excel usando Aspose.Cells para Java | Guia e Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Gerenciamento eficiente de linhas no Excel usando Aspose.Cells para Java: Inserir e excluir linhas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Como remover linhas em branco de arquivos Excel usando Aspose.Cells para Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Como excluir linhas no Excel usando Aspose.Cells para Java | Guia e Tutorial](/cells/pt/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Gerenciamento eficiente de linhas no Excel usando Aspose.Cells para Java: Inserir e excluir linhas](/cells/pt/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Como remover linhas em branco de arquivos Excel usando Aspose.Cells para Java](/cells/pt/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

@@ -236,6 +236,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία νέου βιβλίου εργασίας σε C# – Προσθήκη τύπου και αποθήκευση αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Πώς να υπολογίσετε το συνημίτονο σε Excel με C# – Δημιουργία βιβλίου εργασίας, χρήση EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες αρχείου Excel ως PDF χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Δημιουργία νέου βιβλίου εργασίας σε C# – Προσθήκη τύπου και αποθήκευση αρχείου Excel](/cells/el/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Πώς να υπολογίσετε το συνημίτονο σε Excel με C# – Δημιουργία βιβλίου εργασίας, χρήση EXPAND,](/cells/el/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες αρχείου Excel ως PDF χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

@@ -300,6 +300,6 @@ public class ExportExcelToTxtDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как сохранять файлы Excel в различных форматах с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells for Java&#58; Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как сохранять файлы Excel в различных форматах с помощью Aspose.Cells Java](/cells/ru/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells for Java&#58; Полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)

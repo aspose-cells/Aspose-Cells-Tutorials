@@ -243,6 +243,6 @@ namespace ExcelAutomationDemo
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [แสดงสูตรใน Excel ด้วย Aspose.Cells .NET: คู่มือครบวงจรสำหรับการจัดการ Workbook อย่างมีประสิทธิภาพ](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [การทำ Automation ของ Excel ด้วย Aspose.Cells .NET: สร้าง Workbook & ตั้งค่า External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [แสดงสูตรใน Excel ด้วย Aspose.Cells .NET: คู่มือครบวงจรสำหรับการจัดการ Workbook อย่างมีประสิทธิภาพ](/cells/th/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel ด้วย Aspose.Cells .NET](/cells/th/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [การทำ Automation ของ Excel ด้วย Aspose.Cells .NET: สร้าง Workbook & ตั้งค่า External Links](/cells/th/net/automation-batch-processing/excel-automation-aspose-cells-net/)

@@ -214,6 +214,6 @@ Experiment with these variations to streamline your Excel automation tasks. If y
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [JavaでWRAPCOLSを使用する方法 – Excel配列数式の完全ガイド](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [JavaでWRAPCOLSを使用する方法 – 完全なExcel WRAPCOLS例](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [JavaでExcelのReduceを使用する方法 – ラムダ数式ガイド](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [JavaでWRAPCOLSを使用する方法 – Excel配列数式の完全ガイド](/cells/ja/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [JavaでWRAPCOLSを使用する方法 – 完全なExcel WRAPCOLS例](/cells/ja/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [JavaでExcelのReduceを使用する方法 – ラムダ数式ガイド](/cells/ja/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

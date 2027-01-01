@@ -224,6 +224,6 @@ Máte otázky nebo obtížný Excel soubor, který se vám nedaří rozluštit? 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Export dat z Excelu do DataTable pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Export HTML řetězců z Excelu do DataTable pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Export dat z Excelu do DataTable pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Export HTML řetězců z Excelu do DataTable pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

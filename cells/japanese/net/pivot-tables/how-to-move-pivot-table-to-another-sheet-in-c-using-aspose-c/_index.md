@@ -266,6 +266,6 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 
 ### 次に探求すべきこと
 
-* [別シートへのピボットテーブルコピー – 完全 C# ガイド](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-* [C# と Aspose.Cells を使用した Excel でのピボットテーブルコピー方法](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-* [Aspose.Cells for .NET を使用した Excel でのピボットテーブル作成](/cells/english/net/pivot-tables/create-pivot-table/)
+* [別シートへのピボットテーブルコピー – 完全 C# ガイド](/cells/ja/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+* [C# と Aspose.Cells を使用した Excel でのピボットテーブルコピー方法](/cells/ja/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+* [Aspose.Cells for .NET を使用した Excel でのピボットテーブル作成](/cells/ja/net/pivot-tables/create-pivot-table/)

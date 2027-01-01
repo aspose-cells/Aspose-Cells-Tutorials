@@ -203,6 +203,6 @@ Vyzkoušejte to, upravte adresu oblasti a sledujte, jak rychle můžete automati
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak implementovat pojmenovaný rozsah s rozsahem sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Uložení Excel sešitu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Uložení Excel souboru v Javě s Aspose.Cells – Ovládání automatizace sešitu](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Jak implementovat pojmenovaný rozsah s rozsahem sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/cs/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Uložení Excel sešitu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/cs/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Uložení Excel souboru v Javě s Aspose.Cells – Ovládání automatizace sešitu](/cells/cs/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

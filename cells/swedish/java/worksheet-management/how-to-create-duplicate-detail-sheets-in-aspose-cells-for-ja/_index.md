@@ -200,6 +200,6 @@ Var och en av dessa utökningar bygger på samma Smart Marker‑arbetsflöde som
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa och komma åt Excel‑blad, lägg till PDF‑bokmärken med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Skapa och komma åt Excel‑blad, lägg till PDF‑bokmärken med Aspose.Cells för Java](/cells/sv/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Skapa åtkomst till Excel‑blad, lägg till PDF‑bokmärken Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Skapa åtkomst till Excel‑blad, lägg till PDF‑bokmärken Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

@@ -171,5 +171,5 @@ N’hésitez pas à expérimenter avec différentes plages sources, nombres de c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment utiliser la fonction expand dans le traitement Excel Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Comment utiliser Expand en Java – Guide complet Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Comment utiliser la fonction expand dans le traitement Excel Java](/cells/fr/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Comment utiliser Expand en Java – Guide complet Excel](/cells/fr/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

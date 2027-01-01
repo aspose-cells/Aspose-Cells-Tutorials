@@ -274,6 +274,6 @@ class SmartMarkerDetailSheetDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء تقرير master detail في C# – تعبئة قالب Excel باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [كيفية إنشاء Excel من قالب باستخدام C# و Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – تعبئة قالب Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [إنشاء تقرير master detail في C# – تعبئة قالب Excel باستخدام SmartMarker](/cells/ar/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [كيفية إنشاء Excel من قالب باستخدام C# و Aspose.Cells](/cells/ar/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – تعبئة قالب Excel](/cells/ar/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

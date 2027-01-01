@@ -249,6 +249,6 @@ Wypróbuj go, zmodyfikuj formuły i zobacz, jak szybko możesz zautomatyzować p
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Jak wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Zapisz plik Excel Java z Aspose.Cells – Mistrzostwo automatyzacji skoroszytu](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach na skoroszycie](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Zapisz plik Excel Java z Aspose.Cells – Mistrzostwo automatyzacji skoroszytu](/cells/pl/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

@@ -242,6 +242,6 @@ The same
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe dynamische bladnamen te genereren in Excel met Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [Hoe Excel te maken vanuit een template en herhaalde bladen te genereren](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [Hoe een rapport te genereren met Excel Smart Markers – volledige Java‑gids](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [Hoe dynamische bladnamen te genereren in Excel met Java](/cells/nl/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [Hoe Excel te maken vanuit een template en herhaalde bladen te genereren](/cells/nl/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [Hoe een rapport te genereren met Excel Smart Markers – volledige Java‑gids](/cells/nl/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

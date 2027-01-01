@@ -190,6 +190,6 @@ Silakan sesuaikan kode dengan sumber data Anda sendiri, dan bagikan hasilnya di 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Impor JSON ke Excel secara Efisien menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Impor Data JSON ke Excel menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah-demi-Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Impor JSON ke Excel secara Efisien menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Impor Data JSON ke Excel menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah-demi-Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)

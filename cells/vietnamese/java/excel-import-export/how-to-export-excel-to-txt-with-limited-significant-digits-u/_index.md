@@ -274,6 +274,6 @@ Chúc lập trình vui vẻ!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi Văn bản thành Số trong Excel bằng Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách Xuất Thuộc tính Excel Tùy chỉnh sang PDF bằng Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Cách chuyển đổi Văn bản thành Số trong Excel bằng Aspose.Cells for Java](/cells/vi/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn Thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách Xuất Thuộc tính Excel Tùy chỉnh sang PDF bằng Aspose.Cells for Java](/cells/vi/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

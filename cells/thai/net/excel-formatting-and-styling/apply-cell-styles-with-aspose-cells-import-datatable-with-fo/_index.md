@@ -263,6 +263,6 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [วิธีตั้งค่าสไตล์ฟอนต์ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [วิธีใช้เงาข้อความใน Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอน](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [วิธีนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/th/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [วิธีตั้งค่าสไตล์ฟอนต์ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/th/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [วิธีใช้เงาข้อความใน Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอน](/cells/th/net/formatting/apply-text-shadow-aspose-cells-net/)

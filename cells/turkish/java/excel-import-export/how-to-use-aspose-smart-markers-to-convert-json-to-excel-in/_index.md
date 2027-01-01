@@ -253,6 +253,6 @@ Farklı JSON yükleri, hücre aralıkları ve biçimlendirme seçenekleriyle den
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose.Cells kullanarak Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java ve Smart Markers ile Dinamik Excel Raporları Oluşturma](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Aspose.Cells Java'da Uzmanlaşma: Excel Otomasyonu için Smart Markers ve Formüller Uygulama](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Java'da Aspose.Cells kullanarak Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java ve Smart Markers ile Dinamik Excel Raporları Oluşturma](/cells/tr/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Aspose.Cells Java'da Uzmanlaşma: Excel Otomasyonu için Smart Markers ve Formüller Uygulama](/cells/tr/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

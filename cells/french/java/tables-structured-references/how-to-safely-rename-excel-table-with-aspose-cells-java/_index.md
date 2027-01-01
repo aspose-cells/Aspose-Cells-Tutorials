@@ -230,6 +230,6 @@ N'hésitez pas à expérimenter avec différents noms de tables, structures de c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Maîtriser la gestion des tables de requête Excel avec Aspose.Cells en Java : guide complet](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Maîtriser la gestion des tables de requête Excel avec Aspose.Cells en Java : guide complet](/cells/fr/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Gestion des tables de requête Excel avec Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

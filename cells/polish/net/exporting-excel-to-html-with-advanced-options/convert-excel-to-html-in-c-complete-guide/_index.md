@@ -240,6 +240,6 @@ Spróbuj — zamień plik wejściowy, dostosuj `HtmlSaveOptions` i obserwuj naty
 
 ## Powiązane samouczki
 
-- [Jak konwertować pliki Excel do HTML przy użyciu Aspose.Cells dla .NET&#58; Ukrywanie nakładającej się treści](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Konwertuj Excel do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Konwertuj HTML do Excel przy użyciu Aspose.Cells .NET&#58; kompleksowy przewodnik](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Jak konwertować pliki Excel do HTML przy użyciu Aspose.Cells dla .NET&#58; Ukrywanie nakładającej się treści](/cells/pl/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Konwertuj Excel do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/pl/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Konwertuj HTML do Excel przy użyciu Aspose.Cells .NET&#58; kompleksowy przewodnik](/cells/pl/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

@@ -227,6 +227,6 @@ Bu varyasyonları deneyerek deseni kendi raporlama hattınıza uyarlayın. Dış
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Java'da aralığı kopyala ve pivot tabloyu koru](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Java'da Yeni Çalışma Kitabı Oluştur – Pivot Tablo Kopyalama Tam Rehberi](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Çalışma Kitapları Arasında Pivot Tablo Kopyala – Adım Adım Java Rehberi](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Java'da aralığı kopyala ve pivot tabloyu koru](/cells/tr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Java'da Yeni Çalışma Kitabı Oluştur – Pivot Tablo Kopyalama Tam Rehberi](/cells/tr/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Çalışma Kitapları Arasında Pivot Tablo Kopyala – Adım Adım Java Rehberi](/cells/tr/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

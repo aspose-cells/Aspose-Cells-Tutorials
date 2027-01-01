@@ -203,6 +203,6 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание и доступ к листам Excel, добавление PDF‑закладок с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Создание и доступ к листам Excel, добавление PDF‑закладок с помощью Aspose.Cells for Java](/cells/ru/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Создание доступа к листам Excel, добавление PDF‑закладок Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Создание доступа к листам Excel, добавление PDF‑закладок Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)

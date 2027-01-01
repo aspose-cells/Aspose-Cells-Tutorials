@@ -206,6 +206,6 @@ Każdy z tych tematów buduje na fundamencie, który właśnie zdobyłeś — *u
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak zaimplementować nazwany zakres z zakresem skoroszytu w Aspose.Cells Java dla lepszego zarządzania danymi w Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Jak ustawić komentarze w obiektach list Excel przy użyciu Aspose.Cells for Java | Przewodnik krok po kroku](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak zaimplementować nazwany zakres z zakresem skoroszytu w Aspose.Cells Java dla lepszego zarządzania danymi w Excelu](/cells/pl/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Jak ustawić komentarze w obiektach list Excel przy użyciu Aspose.Cells for Java | Przewodnik krok po kroku](/cells/pl/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

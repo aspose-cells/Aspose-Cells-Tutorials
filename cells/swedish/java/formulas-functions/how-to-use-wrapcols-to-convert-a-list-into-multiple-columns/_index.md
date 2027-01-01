@@ -216,6 +216,6 @@ Experimentera med dessa variationer för att effektivisera dina Excel‑automati
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man använder WRAPCOLS i Java – Komplett guide till Excel‑array‑formler](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Hur man använder WRAPCOLS i Java – Komplett Excel WRAPCOLS‑exempel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Hur man använder Reduce i Excel med Java – Lambda‑formelguide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Hur man använder WRAPCOLS i Java – Komplett guide till Excel‑array‑formler](/cells/sv/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Hur man använder WRAPCOLS i Java – Komplett Excel WRAPCOLS‑exempel](/cells/sv/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Hur man använder Reduce i Excel med Java – Lambda‑formelguide](/cells/sv/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

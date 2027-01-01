@@ -268,6 +268,6 @@ namespace ExcelDateDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إتقان معالجة Excel باستخدام Aspose.Cells للـ Java: دليل عمليات المصنف وتنسيق الخلايا](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [إتقان معالجة Excel باستخدام Aspose.Cells للـ Java: دليل عمليات المصنف وتنسيق الخلايا](/cells/ar/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [عمليات Excel Aspose Cells Java: تكرار خلايا المصنف](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [عمليات Excel Aspose Cells Java: تحميل المصنف وعدّ الخلايا](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

@@ -265,6 +265,6 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Excel para HTML com Linhas de Grade Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportar Excel para HTML Preservando Estilos de Borda Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Converter HTML para Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Como Exportar Excel para HTML com Linhas de Grade Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportar Excel para HTML Preservando Estilos de Borda Usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Converter HTML para Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/pt/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

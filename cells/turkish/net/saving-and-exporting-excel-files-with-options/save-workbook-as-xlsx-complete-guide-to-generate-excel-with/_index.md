@@ -185,6 +185,6 @@ Daha fazla sorunuz mu var? Yorum bırakın ya da daha derin özelleştirme seçe
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edilen yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET Akıllı İşaretçileri Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirme: Verimli Veri İşleme İçin Akıllı İşaretçileri Kullanma](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells .NET Akıllı İşaretçileri Kullanarak Dinamik Excel Raporları Oluşturma](/cells/tr/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirme: Verimli Veri İşleme İçin Akıllı İşaretçileri Kullanma](/cells/tr/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

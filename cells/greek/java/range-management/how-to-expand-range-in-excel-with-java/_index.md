@@ -175,5 +175,5 @@ public class ExpandRangeDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε τη συνάρτηση expand σε επεξεργασία Excel με Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Πώς να χρησιμοποιήσετε το Expand στη Java – Πλήρης Οδηγός Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Πώς να χρησιμοποιήσετε τη συνάρτηση expand σε επεξεργασία Excel με Java](/cells/el/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Πώς να χρησιμοποιήσετε το Expand στη Java – Πλήρης Οδηγός Excel](/cells/el/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

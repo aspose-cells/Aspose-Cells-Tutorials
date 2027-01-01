@@ -187,6 +187,6 @@ Silakan bereksperimen, dan jika menemukan kendala, tinggalkan komentar di bawah.
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menerapkan Style pada Sel Excel Menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Menggabungkan Sel & Menerapkan Style di Excel menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells untuk Java: Cara Membuat dan Memformat Workbook Excel secara Efisien](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cara Menerapkan Style pada Sel Excel Menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/id/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Menggabungkan Sel & Menerapkan Style di Excel menggunakan Aspose.Cells untuk Java - Panduan Lengkap](/cells/id/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells untuk Java: Cara Membuat dan Memformat Workbook Excel secara Efisien](/cells/id/java/getting-started/aspose-cells-java-workbook-creation-guide/)

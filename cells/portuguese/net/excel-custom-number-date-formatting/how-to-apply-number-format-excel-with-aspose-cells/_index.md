@@ -219,6 +219,6 @@ Sinta-se à vontade para experimentar diferentes IDs numéricos ou strings perso
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [aplicar formatação numérica no Excel – Guia passo a passo para formatar colunas](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Criar Pasta de Trabalho Excel C# – Aplicar Formatação de Moeda e Importar DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Definir formatação de data no Excel com C# – Guia completo de formatação de importação](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [aplicar formatação numérica no Excel – Guia passo a passo para formatar colunas](/cells/pt/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Criar Pasta de Trabalho Excel C# – Aplicar Formatação de Moeda e Importar DataTable](/cells/pt/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Definir formatação de data no Excel com C# – Guia completo de formatação de importação](/cells/pt/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

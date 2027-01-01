@@ -222,6 +222,6 @@ public class ExpandFunctionDemo {
 
 以下教程与本指南紧密相关，进一步深化所示技术。每篇资源均包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并探索项目中的替代实现方案。
 
-- [精通 Aspose.Cells Java：如何在 Excel 中中断公式计算](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [使用 Aspose.Cells Java 将 Excel 表格转换为范围：一步步指南](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [精通 Aspose.Cells Java：如何在 Excel 中中断公式计算](/cells/zh/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [使用 Aspose.Cells Java 将 Excel 表格转换为范围：一步步指南](/cells/zh/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/zh/java/workbook-operations/set-excel-version-aspose-cells-java/)

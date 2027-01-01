@@ -181,6 +181,6 @@ Nyní víte **jak vložit písma**, když **exportujete Excel do PDF** pomocí C
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak vložit písma při převodu Excel do PDF – Kompletní průvodce](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Jak vložit písma při převodu Excel do PDF – Průvodce krok za krokem](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Jak exportovat PDF z Excel – Kompletní průvodce pro uložení sešitu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Jak vložit písma při převodu Excel do PDF – Kompletní průvodce](/cells/cs/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Jak vložit písma při převodu Excel do PDF – Průvodce krok za krokem](/cells/cs/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Jak exportovat PDF z Excel – Kompletní průvodce pro uložení sešitu jako PDF](/cells/cs/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

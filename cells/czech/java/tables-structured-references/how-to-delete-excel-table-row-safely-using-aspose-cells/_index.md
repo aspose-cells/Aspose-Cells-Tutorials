@@ -279,6 +279,6 @@ Experimentujte s různými rozvrženími tabulek, vzorci a pravidly pro ověřov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Jak smazat sloupec v Excelu pomocí Aspose.Cells .NET v C# – Kompletní průvodce](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [Jak vkládat a mazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak smazat prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat](/cells/cs/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Jak smazat sloupec v Excelu pomocí Aspose.Cells .NET v C# – Kompletní průvodce](/cells/cs/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

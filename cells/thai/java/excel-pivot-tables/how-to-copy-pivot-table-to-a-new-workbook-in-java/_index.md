@@ -180,6 +180,6 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโครงการของคุณ
 
-- [สร้าง Workbook ใหม่ใน Java – คู่มือเต็มการคัดลอก Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [คัดลอก Pivot Table ระหว่าง Workbook – คู่มือ Java ทีละขั้นตอน](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [วิธีคัดลอกช่วงและรักษา Pivot Table ใน Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [สร้าง Workbook ใหม่ใน Java – คู่มือเต็มการคัดลอก Pivot Table](/cells/th/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [คัดลอก Pivot Table ระหว่าง Workbook – คู่มือ Java ทีละขั้นตอน](/cells/th/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [วิธีคัดลอกช่วงและรักษา Pivot Table ใน Java](/cells/th/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

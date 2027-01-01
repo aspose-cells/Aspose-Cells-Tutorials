@@ -255,6 +255,6 @@ public class DuplicateDetailSheets {
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Dinamikus diagramok létrehozása okos jelölőkkel az Aspose.Cells for Java-ban | Lépésről‑lépésre útmutató](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Excel munkafüzetek létrehozása és egyesítése az Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Dinamikus diagramok létrehozása okos jelölőkkel az Aspose.Cells for Java-ban | Lépésről‑lépésre útmutató](/cells/hu/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Excel munkafüzetek létrehozása és egyesítése az Aspose.Cells for Java használatával | Teljes útmutató](/cells/hu/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

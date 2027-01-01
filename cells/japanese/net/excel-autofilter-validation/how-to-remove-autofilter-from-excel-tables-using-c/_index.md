@@ -210,6 +210,6 @@ namespace ExcelFilterRemoval
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [C# で Excel のフィルタ矢印を非表示にする – 完全ガイド](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンを削除](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [C# Excel 自動化で AutoFilter を使用する方法 – 完全ステップバイステップ ガイド](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [C# で Excel のフィルタ矢印を非表示にする – 完全ガイド](/cells/ja/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンを削除](/cells/ja/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [C# Excel 自動化で AutoFilter を使用する方法 – 完全ステップバイステップ ガイド](/cells/ja/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

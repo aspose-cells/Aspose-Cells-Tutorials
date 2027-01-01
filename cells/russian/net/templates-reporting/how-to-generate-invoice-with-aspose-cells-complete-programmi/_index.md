@@ -281,6 +281,6 @@ namespace InvoiceGenerator
 
 Ниже перечислены руководства, тесно связанные с темами, рассмотренными в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создавать и сохранять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Как загрузить книгу Excel без определённых имён с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Как загрузить книгу Excel и задать размеры печати с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Как создавать и сохранять файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Как загрузить книгу Excel без определённых имён с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Как загрузить книгу Excel и задать размеры печати с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

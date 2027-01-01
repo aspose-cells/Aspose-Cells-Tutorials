@@ -262,9 +262,9 @@ Feliz codificação!
 
 Depois de dominar a conversão de colunas, você pode explorar cenários de exportação relacionados, como renderizar células como imagens, gerar relatórios HTML ou converter planilhas em gráficos PNG, cada um construído sobre os mesmos conceitos centrais da API.
 
-- [Como Exportar Células do Excel como Imagens Usando Aspose.Cells para Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Como Exportar uma Planilha do Excel para PNG Usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Como Exportar Células do Excel como Imagens Usando Aspose.Cells para Java](/cells/pt/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como Exportar uma Planilha do Excel para PNG Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

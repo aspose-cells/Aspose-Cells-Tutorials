@@ -269,6 +269,6 @@ Hieronder vind je het volledige HTML‑bestand dat je kunt opslaan als `gridjs-d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Aspose.Cells for Java: Hoe Excel‑werkboeken efficiënt maken en opmaken](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Hoe Excel exporteren naar HTML met Aspose.Cells Java | Werkboek‑operaties gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hoe Excel‑werkboeken maken en samenvoegen met Aspose.Cells for Java | Complete gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java: Hoe Excel‑werkboeken efficiënt maken en opmaken](/cells/nl/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hoe Excel exporteren naar HTML met Aspose.Cells Java | Werkboek‑operaties gids](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe Excel‑werkboeken maken en samenvoegen met Aspose.Cells for Java | Complete gids](/cells/nl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

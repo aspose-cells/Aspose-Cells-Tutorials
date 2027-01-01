@@ -244,6 +244,6 @@ Nyugodtan kísérletezz különböző betűtípusokkal, nagy munkafüzetekkel va
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Részletes útmutató](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Excel konvertálása HTML-re az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmutató](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Részletes útmutató](/cells/hu/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Excel konvertálása HTML-re az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

@@ -205,6 +205,6 @@ namespace WorkbookFromXlsxDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel 자동화: Aspose.Cells for .NET을 사용하여 워크북을 만들고 ListBox 추가하기](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/ko/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel 자동화: Aspose.Cells for .NET을 사용하여 워크북을 만들고 ListBox 추가하기](/cells/ko/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

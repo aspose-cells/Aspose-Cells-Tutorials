@@ -261,9 +261,9 @@ Jste připraveni na další výzvu? Vyzkoušejte stejnou techniku na celém rozs
 
 Po zvládnutí převodu sloupce můžete prozkoumat související scénáře exportu, jako je renderování buněk jako obrázků, generování HTML reportů nebo převod listů na PNG grafiku, přičemž všechny staví na stejných základních API konceptech.
 
-- [Jak exportovat buňky Excel jako obrázky pomocí Aspose.Cells pro Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak exportovat buňky Excel jako obrázky pomocí Aspose.Cells pro Java](/cells/cs/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

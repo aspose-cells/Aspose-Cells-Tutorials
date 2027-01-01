@@ -229,6 +229,6 @@ Bạn có thể tự do thử nghiệm với các tên bảng khác nhau, cấu 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Bí quyết quản lý Excel Query Table bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [Cách cập nhật nguồn dữ liệu Excel Pivot Table với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Bí quyết quản lý Excel Query Table bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/vi/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Cách cập nhật nguồn dữ liệu Excel Pivot Table với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Quản lý Excel Query Table với Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

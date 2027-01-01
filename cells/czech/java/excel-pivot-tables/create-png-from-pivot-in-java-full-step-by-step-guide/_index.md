@@ -206,6 +206,6 @@ Máte otázky ohledně hraničních případů, licencování nebo ladění výk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Přizpůsobení globalizace kontingenční tabulky a exportu PDF v Javě s Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [Jak spravovat kompatibilitu kontingenční tabulky Excel s Aspose.Cells pro .NET \| Průvodce analýzou dat](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/cs/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Přizpůsobení globalizace kontingenční tabulky a exportu PDF v Javě s Aspose.Cells](/cells/cs/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [Jak spravovat kompatibilitu kontingenční tabulky Excel s Aspose.Cells pro .NET \| Průvodce analýzou dat](/cells/cs/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

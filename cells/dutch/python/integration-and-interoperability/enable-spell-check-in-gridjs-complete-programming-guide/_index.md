@@ -283,6 +283,6 @@ Als je ergens tegenaan loopt of ideeën hebt om de functionaliteit uit te breide
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de taal in Excel‑bestanden in te stellen met Aspose.Cells .NET voor meertalige ondersteuning](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Hoe werkblad‑wachtwoordbeveiliging in Excel te controleren met Aspose.Cells voor .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Hoe VBA‑projectvergrendelingen in Excel‑bestanden te controleren met Aspose.Cells voor .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Hoe de taal in Excel‑bestanden in te stellen met Aspose.Cells .NET voor meertalige ondersteuning](/cells/nl/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hoe werkblad‑wachtwoordbeveiliging in Excel te controleren met Aspose.Cells voor .NET](/cells/nl/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Hoe VBA‑projectvergrendelingen in Excel‑bestanden te controleren met Aspose.Cells voor .NET](/cells/nl/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

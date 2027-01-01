@@ -233,6 +233,6 @@ namespace PivotToPngDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel ピボットテーブルの互換性管理方法 | データ分析ガイド](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for Java を使用した Excel の PNG 変換：ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用した Excel ピボットテーブルの互換性管理方法 | データ分析ガイド](/cells/ja/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/ja/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for Java を使用した Excel の PNG 変換：ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

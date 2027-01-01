@@ -169,6 +169,6 @@ Aspose.Cells は大規模なワークブックを扱う際のパフォーマン�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose Cells Java で数式計算を中断するワークブックのマスター](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [C# で数式計算を強制 – Excel 自動化の完全ガイド](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Aspose.Cells for .NET を使用したカスタム計算エンジンの実装 | Excel 数式の強化](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Aspose Cells Java で数式計算を中断するワークブックのマスター](/cells/ja/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [C# で数式計算を強制 – Excel 自動化の完全ガイド](/cells/ja/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Aspose.Cells for .NET を使用したカスタム計算エンジンの実装 | Excel 数式の強化](/cells/ja/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

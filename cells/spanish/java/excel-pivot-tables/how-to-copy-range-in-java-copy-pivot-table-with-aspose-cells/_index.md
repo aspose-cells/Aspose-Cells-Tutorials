@@ -248,6 +248,6 @@ Acabamos de cubrir **how to copy range** en Java usando Aspose.Cells, mostrándo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar un rango nombrado con alcance de libro en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: una guía completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Cómo implementar un rango nombrado con alcance de libro en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/es/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: una guía completa](/cells/es/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET copiar datos de rango](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

@@ -224,6 +224,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする方法：ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して Excel スライサーを PDF にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする方法：ステップバイステップガイド](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel スライサーを PDF にエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

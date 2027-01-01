@@ -296,6 +296,6 @@ Hãy tự do thử nghiệm với việc thay đổi tỉ lệ, kiểu dáng tù
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ, ví dụ làm việc thực tế và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi các Sheet Excel sang SVG bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [Chuyển đổi Excel sang SVG bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells trong Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Chuyển đổi các Sheet Excel sang SVG bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [Chuyển đổi Excel sang SVG bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells trong Java](/cells/vi/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

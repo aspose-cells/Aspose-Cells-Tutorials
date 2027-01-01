@@ -205,6 +205,6 @@ public class ExcelToHtmlWithFonts {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel ファイルからフォントをロードおよび抽出する方法：完全ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java を使用した Excel の HTML へのエクスポート：ステップバイステップガイド](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した HTML エクスポートでフレームスクリプトとドキュメントプロパティを無効にする方法](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel ファイルからフォントをロードおよび抽出する方法：完全ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java を使用した Excel の HTML へのエクスポート：ステップバイステップガイド](/cells/ja/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した HTML エクスポートでフレームスクリプトとドキュメントプロパティを無効にする方法](/cells/ja/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

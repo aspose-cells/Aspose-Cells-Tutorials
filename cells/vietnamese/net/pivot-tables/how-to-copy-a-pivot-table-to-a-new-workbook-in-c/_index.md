@@ -276,6 +276,6 @@ Hãy tự do thử nghiệm với các phạm vi khác nhau, thêm kiểu dáng 
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook mới trong C# – Sao chép Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [Cách sao chép pivot table trong Excel với C# và Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Sao chép pivot table vào workbook mới, xuất shape sang PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Tạo Workbook mới trong C# – Sao chép Pivot Table](/cells/vi/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Cách sao chép pivot table trong Excel với C# và Aspose.Cells](/cells/vi/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Sao chép pivot table vào workbook mới, xuất shape sang PowerPoint](/cells/vi/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

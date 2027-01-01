@@ -232,6 +232,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hoe de bron van een Excel‑pivot‑tabel bij te werken met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Pivot‑velden groeperen in Excel‑werkboeken met Aspose.Cells voor Java - Uitgebreide gids](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
+- [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/nl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hoe de bron van een Excel‑pivot‑tabel bij te werken met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Pivot‑velden groeperen in Excel‑werkboeken met Aspose.Cells voor Java - Uitgebreide gids](/cells/nl/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)

@@ -98,6 +98,6 @@ Met het werkboek in het geheugen, is de volgende logische stap om **add data to 
 
 ## Gerelateerde tutorials
 
-- [Hoe afbeeldingen in Excel in te voegen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Excel-werkboek maken met grafieken met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel-werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hoe afbeeldingen in Excel in te voegen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Excel-werkboek maken met grafieken met Aspose.Cells .NET | Stapsgewijze gids](/cells/nl/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel-werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

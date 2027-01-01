@@ -219,6 +219,6 @@ Neváhejte přizpůsobit příklad svým vlastním projektům a nechte funkci `E
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak použít SEQUENCE v Java Excel sešitu – krok za krokem průvodce](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-- [Jak použít WRAPCOLS v Javě – kompletní příklad Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Jak použít Reduce v Excelu s Javou – průvodce Lambda vzorci](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Jak použít SEQUENCE v Java Excel sešitu – krok za krokem průvodce](/cells/cs/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Jak použít WRAPCOLS v Javě – kompletní příklad Excel WRAPCOLS](/cells/cs/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Jak použít Reduce v Excelu s Javou – průvodce Lambda vzorci](/cells/cs/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

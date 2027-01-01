@@ -251,6 +251,6 @@ Aspose.Cells verarbeitet Millionen von Zeilen effizient, Sie sollten jedoch den 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstellen eines Excel-Workbooks mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Wie man ein Excel-Workbook mit Aspose.Cells für Java erstellt – Hinzufügen einer Beschriftungsform](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Erstellen eines Excel-Workbooks mit einem Button unter Verwendung von Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Erstellen eines Excel-Workbooks mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Wie man ein Excel-Workbook mit Aspose.Cells für Java erstellt – Hinzufügen einer Beschriftungsform](/cells/de/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Erstellen eines Excel-Workbooks mit einem Button unter Verwendung von Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

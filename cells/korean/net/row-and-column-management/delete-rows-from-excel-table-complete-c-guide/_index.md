@@ -204,6 +204,6 @@ Deletion prevented: Cannot delete the header row of a table.
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells .NET으로 Excel에서 여러 행 삭제: 데이터 조작을 위한 종합 가이드](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET으로 Excel에서 행 삽입 및 삭제하는 방법: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells .NET을 사용하여 Excel에서 빈 행 삭제하기: 데이터 정리를 위한 가이드](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells .NET으로 Excel에서 여러 행 삭제: 데이터 조작을 위한 종합 가이드](/cells/ko/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET으로 Excel에서 행 삽입 및 삭제하는 방법: 종합 가이드](/cells/ko/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 빈 행 삭제하기: 데이터 정리를 위한 가이드](/cells/ko/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

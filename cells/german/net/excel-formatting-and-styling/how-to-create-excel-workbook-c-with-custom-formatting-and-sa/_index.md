@@ -296,6 +296,6 @@ Jeder dieser Punkte baut auf den hier behandelten Kernkonzepten auf — Date
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsbuch in C# erstellen – Benutzerdefiniertes Zahlenformat anwenden](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Excel-Arbeitsbuch mit benutzerdefiniertem Format – C#‑Leitfaden](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Excel-Arbeitsbuch C# – Schritt‑für‑Schritt‑Anleitung zum Schreiben von Daten & Speichern als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Excel-Arbeitsbuch in C# erstellen – Benutzerdefiniertes Zahlenformat anwenden](/cells/de/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Excel-Arbeitsbuch mit benutzerdefiniertem Format – C#‑Leitfaden](/cells/de/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Excel-Arbeitsbuch C# – Schritt‑für‑Schritt‑Anleitung zum Schreiben von Daten & Speichern als XLSX](/cells/de/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

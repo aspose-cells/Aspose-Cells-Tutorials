@@ -265,6 +265,6 @@ Desde aquí puedes experimentar—añadir más celdas, aplicar formato condicion
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Dominar operaciones de libros de trabajo en Aspose.Cells .NET: cargar archivos Excel y rastrear precedentes de celdas de manera eficaz](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Dominar el formato de celdas Excel y la gestión de libros de trabajo con Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Dominar Aspose.Cells para .NET: gestión avanzada de libros de trabajo y celdas Excel](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Dominar operaciones de libros de trabajo en Aspose.Cells .NET: cargar archivos Excel y rastrear precedentes de celdas de manera eficaz](/cells/es/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Dominar el formato de celdas Excel y la gestión de libros de trabajo con Aspose.Cells para .NET](/cells/es/net/formatting/excel-formatting-aspose-cells-net/)
+- [Dominar Aspose.Cells para .NET: gestión avanzada de libros de trabajo y celdas Excel](/cells/es/net/advanced-features/excel-aspose-cells-net-create-manage/)

@@ -189,6 +189,6 @@ Hai domande su scenari più avanzati—come incorporare font personalizzati che 
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare gli stili dei caratteri in Excel usando Aspose.Cells per .NET (Guida passo passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Come estrarre i caratteri dai file Excel usando Aspose.Cells per .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Come convertire i fogli Excel in immagini usando Aspose.Cells .NET (Guida passo passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Come impostare gli stili dei caratteri in Excel usando Aspose.Cells per .NET (Guida passo passo)](/cells/it/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Come estrarre i caratteri dai file Excel usando Aspose.Cells per .NET](/cells/it/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Come convertire i fogli Excel in immagini usando Aspose.Cells .NET (Guida passo passo)](/cells/it/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

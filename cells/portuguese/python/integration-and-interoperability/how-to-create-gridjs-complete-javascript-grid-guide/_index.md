@@ -270,6 +270,6 @@ Abaixo está o arquivo HTML completo que você pode salvar como `gridjs-demo.htm
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Aspose.Cells for Java: Como Criar e FormatAR Pastas de Trabalho Excel de Forma Eficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pastas de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells for Java | Guia Completo](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java: Como Criar e FormatAR Pastas de Trabalho Excel de Forma Eficiente](/cells/pt/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pastas de Trabalho](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells for Java | Guia Completo](/cells/pt/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

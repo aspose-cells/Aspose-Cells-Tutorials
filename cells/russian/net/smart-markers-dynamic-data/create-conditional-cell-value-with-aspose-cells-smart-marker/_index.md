@@ -249,6 +249,6 @@ namespace ConditionalCellDemo
 
 ## Связанные руководства
 
-- [Создание динамических отчетов Excel с помощью Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Заполнение Excel данными с помощью Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells для .NET&#58; пошаговое руководство](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Создание динамических отчетов Excel с помощью Aspose.Cells .NET Smart Markers](/cells/ru/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Заполнение Excel данными с помощью Aspose.Cells и Smart Markers](/cells/ru/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells для .NET&#58; пошаговое руководство](/cells/ru/net/cell-operations/access-cell-by-name-aspose-cells-net/)

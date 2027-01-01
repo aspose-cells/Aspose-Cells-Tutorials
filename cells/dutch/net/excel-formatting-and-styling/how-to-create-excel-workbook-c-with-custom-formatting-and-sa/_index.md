@@ -295,6 +295,6 @@ Al deze onderwerpen bouwen voort op de kernconcepten die hier behandeld zijn �
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Maak Excel-werkmap in C# – Pas aangepast getalformaat toe](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Maak Excel-werkmap met aangepast formaat – C#‑gids](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Maak Excel-werkmap C# – Stapsgewijze gids om datums te schrijven & opslaan als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Maak Excel-werkmap in C# – Pas aangepast getalformaat toe](/cells/nl/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Maak Excel-werkmap met aangepast formaat – C#‑gids](/cells/nl/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Maak Excel-werkmap C# – Stapsgewijze gids om datums te schrijven & opslaan als XLSX](/cells/nl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

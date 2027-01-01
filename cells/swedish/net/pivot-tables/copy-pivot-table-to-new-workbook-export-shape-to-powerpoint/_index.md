@@ -226,6 +226,6 @@ Nästa steg kan vara att utforska:
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa ny arbetsbok – Hur man kopierar ett kalkylblad med en pivottabell](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Kopiera pivottabell och exportera Excel till PPTX med Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [Skapa ny arbetsbok i C# – Kopiera pivottabell](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Skapa ny arbetsbok – Hur man kopierar ett kalkylblad med en pivottabell](/cells/sv/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Kopiera pivottabell och exportera Excel till PPTX med Aspose.Cells](/cells/sv/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+- [Skapa ny arbetsbok i C# – Kopiera pivottabell](/cells/sv/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)

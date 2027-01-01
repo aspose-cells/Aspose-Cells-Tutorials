@@ -203,6 +203,6 @@ Em seguida, explore tópicos relacionados, como **exportar gráficos do Excel co
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Converter Excel para PowerPoint Usando Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Como Adicionar e Acessar Caixas de Texto no Excel usando Aspose.Cells .NET | Guia Passo a Passo](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Como Converter Planilhas do Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Como Converter Excel para PowerPoint Usando Aspose.Cells para .NET: Um Guia Completo](/cells/pt/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Como Adicionar e Acessar Caixas de Texto no Excel usando Aspose.Cells .NET | Guia Passo a Passo](/cells/pt/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Como Converter Planilhas do Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/pt/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

@@ -191,6 +191,6 @@ Aspose.Cells поддерживает полную библиотеку функ
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание Excel Workbook с использованием Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Как создать и объединить Excel Workbook с помощью Aspose.Cells для Java | Полный гид](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Как отобразить листы Excel как изображения с помощью Aspose.Cells для Java (операции с рабочей книгой)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Создание Excel Workbook с использованием Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Как создать и объединить Excel Workbook с помощью Aspose.Cells для Java | Полный гид](/cells/ru/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Как отобразить листы Excel как изображения с помощью Aspose.Cells для Java (операции с рабочей книгой)](/cells/ru/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

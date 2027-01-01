@@ -219,6 +219,6 @@ Känn dig fri att experimentera med de valfria inställningarna ovan och integre
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Exportera Excel-diagram till PowerPoint med C# – komplett Aspose.Cells‑guide](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [Hur man exporterar Excel till PowerPoint med C# – komplett guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Hur man exporterar former från Excel till PowerPoint – komplett guide](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [Exportera Excel-diagram till PowerPoint med C# – komplett Aspose.Cells‑guide](/cells/sv/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [Hur man exporterar Excel till PowerPoint med C# – komplett guide](/cells/sv/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Hur man exporterar former från Excel till PowerPoint – komplett guide](/cells/sv/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

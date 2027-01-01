@@ -198,6 +198,6 @@ Artık **tablo başlığını korumak** için güvenilir ve programlı bir yönt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/tr/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [how to delete rows in Excel with C# – protect table header](/cells/tr/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/tr/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

@@ -219,6 +219,6 @@ Ensuite, explorez des sujets connexes tels que **ajouter des graphiques à une f
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer une plage nommée de cellules dans Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Comment implémenter des formules de plage nommée en .NET avec Aspose.Cells pour l'automatisation Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Comment créer des plages nommées limitées au classeur dans Excel en utilisant Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Créer une plage nommée de cellules dans Excel](/cells/fr/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Comment implémenter des formules de plage nommée en .NET avec Aspose.Cells pour l'automatisation Excel](/cells/fr/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Comment créer des plages nommées limitées au classeur dans Excel en utilisant Aspose.Cells .NET](/cells/fr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -256,6 +256,6 @@ Nyugodtan kísérletezz különböző JSON payload‑okkal, cellatartományokkal
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Excel munkafüzet létrehozása Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Dinamikus Excel jelentések készítése Aspose.Cells Java és Smart Markerek segítségével](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Aspose.Cells Java mesterkurzus: Smart Markerek és képletek implementálása Excel automatizáláshoz](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Excel munkafüzet létrehozása Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Dinamikus Excel jelentések készítése Aspose.Cells Java és Smart Markerek segítségével](/cells/hu/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Aspose.Cells Java mesterkurzus: Smart Markerek és képletek implementálása Excel automatizáláshoz](/cells/hu/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

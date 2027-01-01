@@ -222,6 +222,6 @@ Spróbuj, zmień ilość przesunięcia lub zamień `BITLSHIFT` na `BITRSHIFT` �
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak uzyskać dostęp do komórki Excel po nazwie przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Konwersja odwołań do komórek Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Mistrzowska manipulacja komórkami skoroszytu przy użyciu Aspose.Cells w Javie: Kompletny przewodnik po automatyzacji Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Jak uzyskać dostęp do komórki Excel po nazwie przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Konwersja odwołań do komórek Excel przy użyciu Aspose.Cells .NET: Kompleksowy przewodnik](/cells/pl/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Mistrzowska manipulacja komórkami skoroszytu przy użyciu Aspose.Cells w Javie: Kompletny przewodnik po automatyzacji Excel](/cells/pl/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

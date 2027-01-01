@@ -227,6 +227,6 @@ PDF successfully created at output/compatible.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
-- [Aspose.Cells for .NET で Excel を PDF/A に変換する方法（包括的ガイド）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET で Excel の特定ページだけを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel → PDF のファイルサイズを最適化する方法](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET で Excel を PDF/A に変換する方法（包括的ガイド）](/cells/ja/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET で Excel の特定ページだけを PDF として保存する方法](/cells/ja/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel → PDF のファイルサイズを最適化する方法](/cells/ja/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

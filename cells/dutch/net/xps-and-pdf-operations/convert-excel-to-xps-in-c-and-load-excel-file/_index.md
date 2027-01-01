@@ -243,6 +243,6 @@ Je hebt nu een volledige, productie‑klare oplossing om **Excel naar XPS** te *
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [excel naar xps converteren met C# - Complete gids](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [Hoe Excel‑bladen naar XPS‑formaat converteren met Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Excel naar XPS converteren met Aspose.Cells voor Java: Een stap‑voor‑stap gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [excel naar xps converteren met C# - Complete gids](/cells/nl/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [Hoe Excel‑bladen naar XPS‑formaat converteren met Aspose.Cells Java](/cells/nl/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Excel naar XPS converteren met Aspose.Cells voor Java: Een stap‑voor‑stap gids](/cells/nl/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

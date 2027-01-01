@@ -253,6 +253,6 @@ class ExcelTemplateDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создать и сохранить файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Как сохранять файлы Excel в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Как сохранить книгу Excel в Java с использованием Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Как создать и сохранить файлы Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Как сохранять файлы Excel в нескольких форматах с помощью Aspose.Cells .NET (руководство 2023)](/cells/ru/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Как сохранить книгу Excel в Java с использованием Aspose.Cells](/cells/ru/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

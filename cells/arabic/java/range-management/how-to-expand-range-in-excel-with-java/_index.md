@@ -172,5 +172,5 @@ public class ExpandRangeDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام دالة expand في معالجة Excel باستخدام Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [كيفية استخدام Expand في Java – دليل Excel كامل](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [كيفية استخدام دالة expand في معالجة Excel باستخدام Java](/cells/ar/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [كيفية استخدام Expand في Java – دليل Excel كامل](/cells/ar/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

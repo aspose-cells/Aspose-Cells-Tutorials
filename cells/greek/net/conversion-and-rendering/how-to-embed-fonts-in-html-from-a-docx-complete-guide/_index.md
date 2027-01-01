@@ -257,6 +257,6 @@ foreach (var file in docxFiles)
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Πώς να Φορτώσετε και να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Φύλλου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Πώς να Φορτώσετε και να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Φύλλου Εργασίας](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

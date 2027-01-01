@@ -230,6 +230,6 @@ Hãy tự do thử nghiệm với các phạm vi khác nhau, nhiều worksheet, 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt vùng in excel và xuất sang PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Chuyển đổi Excel sang PowerPoint và đặt vùng in](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Đặt vùng in trong Excel và xuất sang PowerPoint – Hướng dẫn từng bước](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Cách đặt vùng in excel và xuất sang PowerPoint](/cells/vi/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Chuyển đổi Excel sang PowerPoint và đặt vùng in](/cells/vi/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Đặt vùng in trong Excel và xuất sang PowerPoint – Hướng dẫn từng bước](/cells/vi/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

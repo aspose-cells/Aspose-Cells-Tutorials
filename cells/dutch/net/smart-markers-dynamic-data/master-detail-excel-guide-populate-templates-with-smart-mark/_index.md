@@ -239,6 +239,6 @@ Heb je een twist die je wilt delen? Laat een reactie achter, en happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Genereer dynamische Excel‑rapporten met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Beheers dynamische Excel‑rapportage: Smart Markers & grafieken met Aspose.Cells voor .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Beheers Aspose.Cells .NET Smart Markers voor gegevensintegratie in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Genereer dynamische Excel‑rapporten met Aspose.Cells .NET Smart Markers](/cells/nl/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Beheers dynamische Excel‑rapportage: Smart Markers & grafieken met Aspose.Cells voor .NET](/cells/nl/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Beheers Aspose.Cells .NET Smart Markers voor gegevensintegratie in Excel](/cells/nl/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

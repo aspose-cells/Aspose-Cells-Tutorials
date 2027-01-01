@@ -177,6 +177,6 @@ C2 = 6
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells Java 마스터하기: Excel 워크북에서 수식 계산 중단 방법](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Aspose.Cells for .NET을 사용하여 보이는 Excel 행 내보내기: 단계별 가이드](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells .NET으로 Excel에서 유니온 범위 만들고 사용하기 (C# 가이드)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells Java 마스터하기: Excel 워크북에서 수식 계산 중단 방법](/cells/ko/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Aspose.Cells for .NET을 사용하여 보이는 Excel 행 내보내기: 단계별 가이드](/cells/ko/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells .NET으로 Excel에서 유니온 범위 만들고 사용하기 (C# 가이드)](/cells/ko/net/range-management/excel-union-range-aspose-cells-net/)

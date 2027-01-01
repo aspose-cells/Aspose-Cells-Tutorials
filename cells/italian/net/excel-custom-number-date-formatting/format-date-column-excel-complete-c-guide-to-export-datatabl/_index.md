@@ -305,6 +305,6 @@ Cosa potresti esplorare prossimamente?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come importare DataTable in Excel usando Aspose.Cells per .NET (Guida passo‑passo)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Esportare dati Excel in DataTable usando Aspose.Cells per .NET: Guida completa](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Esportare stringhe HTML da Excel a DataTable usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Come importare DataTable in Excel usando Aspose.Cells per .NET (Guida passo‑passo)](/cells/it/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Esportare dati Excel in DataTable usando Aspose.Cells per .NET: Guida completa](/cells/it/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Esportare stringhe HTML da Excel a DataTable usando Aspose.Cells per .NET: Guida passo‑passo](/cells/it/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

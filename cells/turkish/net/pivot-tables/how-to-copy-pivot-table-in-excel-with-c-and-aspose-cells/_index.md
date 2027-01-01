@@ -246,6 +246,6 @@ Bir sonraki adıma hazır mısınız? Kopyalanan pivotu programlı olarak yenile
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [C# ile Pivot Tablo Kopyalama – Tam Adım‑Adım Kılavuz](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablo Kopyala & Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [excel satırlarını kopyala – Satırları Çoğaltırken Pivot Tablosunu Koru](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [C# ile Pivot Tablo Kopyalama – Tam Adım‑Adım Kılavuz](/cells/tr/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablo Kopyala & Çoğalt](/cells/tr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [excel satırlarını kopyala – Satırları Çoğaltırken Pivot Tablosunu Koru](/cells/tr/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

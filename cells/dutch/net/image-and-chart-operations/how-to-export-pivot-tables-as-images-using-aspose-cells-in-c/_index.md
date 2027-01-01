@@ -204,6 +204,6 @@ Volgende stappen die je kunt verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [pivot exporteren naar png in C# – Stapsgewijze gids](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Pivot‑tabel exporteren als afbeelding met C# – Complete gids](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Excel‑pivot‑tabel vernieuwen in C# – Exporteren als PNG‑afbeelding](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [pivot exporteren naar png in C# – Stapsgewijze gids](/cells/nl/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Pivot‑tabel exporteren als afbeelding met C# – Complete gids](/cells/nl/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Excel‑pivot‑tabel vernieuwen in C# – Exporteren als PNG‑afbeelding](/cells/nl/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

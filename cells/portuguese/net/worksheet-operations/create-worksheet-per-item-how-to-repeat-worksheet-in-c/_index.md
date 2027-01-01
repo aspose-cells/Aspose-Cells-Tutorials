@@ -235,6 +235,6 @@ Experimente essas ideias, e você rapidamente se tornará a pessoa de referênci
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como dividir painéis de planilha no Excel usando Aspose.Cells .NET para análise de dados avançada](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Como criar e estilizar pastas de trabalho Excel usando Aspose.Cells para .NET (Guia 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Gerar miniaturas de planilhas Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Como dividir painéis de planilha no Excel usando Aspose.Cells .NET para análise de dados avançada](/cells/pt/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Como criar e estilizar pastas de trabalho Excel usando Aspose.Cells para .NET (Guia 2023)](/cells/pt/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Gerar miniaturas de planilhas Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/pt/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

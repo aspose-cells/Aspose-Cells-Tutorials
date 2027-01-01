@@ -177,6 +177,6 @@ Ekstensi ini memungkinkan Anda membangun pipeline otomatisasi Excel yang kuat ya
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Workbook Excel C# – Tambahkan Properti Kustom & Simpan XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Cara Menyimpan XLSB dan Menambahkan Properti Dokumen Kustom di C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [Cara Menyimpan XLSB dengan Properti Kustom di C# – Panduan Langkah‑per‑Langkah](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Buat Workbook Excel C# – Tambahkan Properti Kustom & Simpan XLSB](/cells/id/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Cara Menyimpan XLSB dan Menambahkan Properti Dokumen Kustom di C#](/cells/id/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [Cara Menyimpan XLSB dengan Properti Kustom di C# – Panduan Langkah‑per‑Langkah](/cells/id/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

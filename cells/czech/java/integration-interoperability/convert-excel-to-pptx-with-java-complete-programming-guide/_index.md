@@ -215,6 +215,6 @@ Máte vlastní úpravu, kterou chcete sdílet? Zanechte komentář nebo experime
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést grafy z Excelu do SVG pomocí Aspose.Cells v Javě](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Jak vytvořit a konfigurovat textová pole v Excelu pomocí Aspose.Cells Java pro vylepšenou prezentaci dat](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Javu](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak převést grafy z Excelu do SVG pomocí Aspose.Cells v Javě](/cells/cs/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Jak vytvořit a konfigurovat textová pole v Excelu pomocí Aspose.Cells Java pro vylepšenou prezentaci dat](/cells/cs/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Javu](/cells/cs/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

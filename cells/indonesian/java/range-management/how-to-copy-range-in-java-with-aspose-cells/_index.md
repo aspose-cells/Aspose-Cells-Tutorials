@@ -263,6 +263,6 @@ Anda kini mengetahui **cara menyalin rentang** di Java menggunakan Aspose.Cells,
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Optimalkan Pemuatan Tabel Pivot di Java menggunakan Aspose.Cells – Panduan Komprehensif](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Cara Menyalin Tabel Pivot di C# – Konversi Excel ke PPTX, Salin Rentang & Buat Kotak Teks](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Optimalkan Pemuatan Tabel Pivot di Java menggunakan Aspose.Cells – Panduan Komprehensif](/cells/id/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Cara Menyalin Tabel Pivot di C# – Konversi Excel ke PPTX, Salin Rentang & Buat Kotak Teks](/cells/id/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

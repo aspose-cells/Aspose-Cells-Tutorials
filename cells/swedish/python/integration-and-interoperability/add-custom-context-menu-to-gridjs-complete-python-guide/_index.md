@@ -289,6 +289,6 @@ def command(name):
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till anpassade innehållstypsegenskaper i Excel‑arbetsböcker med Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Lägg till anpassade XML‑delar med ID i arbetsboken](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Lägg till anpassade innehållstypsegenskaper i Excel‑arbetsböcker med Aspose.Cells Java](/cells/sv/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Lägg till anpassade XML‑delar med ID i arbetsboken](/cells/sv/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java anpassade laddningsfilter för Excel‑export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

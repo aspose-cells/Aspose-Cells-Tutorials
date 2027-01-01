@@ -223,6 +223,6 @@ Nyugodtan kísérletezz, és jelezd, milyen szélhelyzetekkel találkozol. Boldo
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan exportáljunk Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hogyan konvertáljunk Excel diagramokat SVG‑be az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Hogyan alkalmazzunk témákat Excel diagramokra az Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Hogyan exportáljunk Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel diagramokat SVG‑be az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Hogyan alkalmazzunk témákat Excel diagramokra az Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

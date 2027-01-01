@@ -259,6 +259,6 @@ A: 변환 로직을 루프에 넣고 `HtmlSaveOptions` 인스턴스를 재사용
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공하여 API 기능을 더 깊이 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.Cells Java를 사용한 Excel → HTML 변환: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Aspose.Cells for .NET을 사용한 Excel → HTML 변환 (툴팁 포함): 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Excel 파일을 HTML로 저장하면서 주석 내보내기](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Aspose.Cells Java를 사용한 Excel → HTML 변환: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용한 Excel → HTML 변환 (툴팁 포함): 단계별 가이드](/cells/ko/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Excel 파일을 HTML로 저장하면서 주석 내보내기](/cells/ko/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

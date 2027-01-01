@@ -253,6 +253,6 @@ Ada pertanyaan lebih lanjut atau skenario rumit? Tinggalkan komentar di bawah, d
 
 ## Tutorial Terkait
 
-- [Buat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Cara Mengubah Sumber Data Pivot Table Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Menguasai Pemformatan Pivot Table di .NET Menggunakan Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Buat Pivot Table di Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/pivot-tables/create-pivot-table/)
+- [Cara Mengubah Sumber Data Pivot Table Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/id/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Menguasai Pemformatan Pivot Table di .NET Menggunakan Aspose.Cells](/cells/id/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

@@ -297,6 +297,6 @@ Fühlen Sie sich frei, mit benutzerdefinierten Arbeitsblättern, bedingter Forma
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Markdown nach Excel konvertieren – Vollständiger C#‑Leitfaden](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [Wie man Markdown in Excel lädt – Vollständiger C#‑Leitfaden](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [Wie man Markdown in Excel lädt – Markdown‑Datei mit Aspose.Cells importieren](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Markdown nach Excel konvertieren – Vollständiger C#‑Leitfaden](/cells/de/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [Wie man Markdown in Excel lädt – Vollständiger C#‑Leitfaden](/cells/de/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [Wie man Markdown in Excel lädt – Markdown‑Datei mit Aspose.Cells importieren](/cells/de/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

@@ -219,6 +219,6 @@ Neváhejte experimentovat s různými písmy, velikostmi sešitu a prostředími
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat Excel do HTML – Kompletní programovací průvodce](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Jak exportovat Excel do HTML – Průvodce krok za krokem](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Jak vložit písma při konverzi Excelu do PDF – Kompletní průvodce](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Jak exportovat Excel do HTML – Kompletní programovací průvodce](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Jak exportovat Excel do HTML – Průvodce krok za krokem](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Jak vložit písma při konverzi Excelu do PDF – Kompletní průvodce](/cells/cs/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

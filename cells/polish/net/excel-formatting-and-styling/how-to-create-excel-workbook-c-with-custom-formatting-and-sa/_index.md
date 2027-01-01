@@ -315,6 +315,6 @@ Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel w C# – Zastosuj niestandardowy format liczbowy](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Utwórz skoroszyt Excel z niestandardowym formatem – Przewodnik C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Utwórz skoroszyt Excel C# – Przewodnik krok po kroku, jak zapisywać daty i zapisywać jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Utwórz skoroszyt Excel w C# – Zastosuj niestandardowy format liczbowy](/cells/pl/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Utwórz skoroszyt Excel z niestandardowym formatem – Przewodnik C#](/cells/pl/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Utwórz skoroszyt Excel C# – Przewodnik krok po kroku, jak zapisywać daty i zapisywać jako XLSX](/cells/pl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

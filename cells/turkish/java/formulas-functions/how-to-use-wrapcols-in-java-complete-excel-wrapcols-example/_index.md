@@ -238,6 +238,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Java için Aspose.Cells ile Excel’de Hücre Aralıklarını Nasıl Seçilir (2023 Rehberi)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Java için Aspose.Cells ile Excel’de Aktif Hücreyi Nasıl Ayarlarsınız: Tam Rehber](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Java için Aspose.Cells ile Excel Çalışma Kitaplarına Satır Nasıl Eklenir](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Java için Aspose.Cells ile Excel’de Hücre Aralıklarını Nasıl Seçilir (2023 Rehberi)](/cells/tr/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Java için Aspose.Cells ile Excel’de Aktif Hücreyi Nasıl Ayarlarsınız: Tam Rehber](/cells/tr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Java için Aspose.Cells ile Excel Çalışma Kitaplarına Satır Nasıl Eklenir](/cells/tr/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

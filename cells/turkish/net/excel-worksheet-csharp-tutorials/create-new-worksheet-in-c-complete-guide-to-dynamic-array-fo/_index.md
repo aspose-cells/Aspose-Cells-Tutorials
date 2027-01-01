@@ -259,6 +259,6 @@ Deneyin, kaynak aralığı değiştirin, `SORT` yerine `FILTER` koyun ya da çı
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells kullanarak ASP.NET içinde Excel Çalışma Kitabını PDF olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme | Adım Adım Kılavuz](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells kullanarak ASP.NET içinde Excel Çalışma Kitabını PDF olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme | Adım Adım Kılavuz](/cells/tr/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

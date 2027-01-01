@@ -240,5 +240,5 @@ Masz pytania lub ciekawy przypadek użycia, który chciałbyś podzielić? Dodaj
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Wyświetlanie formuły Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Jak usunąć wiersze w Excelu przy użyciu Aspose.Cells dla Java \| Przewodnik i samouczek](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET \| Samouczek walidacji danych](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Jak usunąć wiersze w Excelu przy użyciu Aspose.Cells dla Java \| Przewodnik i samouczek](/cells/pl/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Jak tworzyć pola wyboru w Excelu przy użyciu Aspose.Cells dla .NET \| Samouczek walidacji danych](/cells/pl/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

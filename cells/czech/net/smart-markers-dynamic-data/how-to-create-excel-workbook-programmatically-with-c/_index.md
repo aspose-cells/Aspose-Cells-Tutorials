@@ -225,6 +225,6 @@ Dále prozkoumejte související témata, jako je **C# Excel automatizace s form
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel sešit programově pomocí Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Vytvořit Excel sešit z JSON – Kompletní průvodce Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Jak vytvořit sešit pomocí Smart Markers – Průvodce Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Vytvořit Excel sešit programově pomocí Smart Markers](/cells/cs/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Vytvořit Excel sešit z JSON – Kompletní průvodce Aspose.Cells](/cells/cs/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Jak vytvořit sešit pomocí Smart Markers – Průvodce Aspose.Cells](/cells/cs/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

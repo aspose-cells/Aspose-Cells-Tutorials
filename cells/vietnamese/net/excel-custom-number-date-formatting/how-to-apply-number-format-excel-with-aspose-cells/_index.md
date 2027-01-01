@@ -216,6 +216,6 @@ Bạn có thể thoải mái thử nghiệm các ID số khác nhau hoặc chu�
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động được kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [áp dụng định dạng số excel – Hướng dẫn từng bước để định dạng các cột](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Tạo Excel Workbook C# – Áp dụng định dạng tiền tệ và nhập DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Đặt định dạng ngày trong Excel bằng C# – Hướng dẫn định dạng nhập đầy đủ](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [áp dụng định dạng số excel – Hướng dẫn từng bước để định dạng các cột](/cells/vi/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Tạo Excel Workbook C# – Áp dụng định dạng tiền tệ và nhập DataTable](/cells/vi/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Đặt định dạng ngày trong Excel bằng C# – Hướng dẫn định dạng nhập đầy đủ](/cells/vi/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

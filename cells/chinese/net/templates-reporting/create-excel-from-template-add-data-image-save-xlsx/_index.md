@@ -94,6 +94,6 @@ Worksheet sheet = workbook.Worksheets[0];
 
 ## 相关教程
 
-- [如何使用 Aspose.Cells for .NET 将图片插入 Excel：分步指南](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 创建带图表的 Excel 工作簿 | 分步指南](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 将图片插入 Excel：分步指南](/cells/zh/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 创建带图表的 Excel 工作簿 | 分步指南](/cells/zh/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

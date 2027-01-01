@@ -288,6 +288,6 @@ Mit szeretne legközelebb felfedezni?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan importáljunk DataTable-t Excelbe Aspose.Cells for .NET használatával (lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Excel adatok exportálása DataTable-be Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [HTML karakterláncok exportálása Excelből DataTable-be Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Hogyan importáljunk DataTable-t Excelbe Aspose.Cells for .NET használatával (lépésről‑lépésre útmutató)](/cells/hu/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Excel adatok exportálása DataTable-be Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/hu/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [HTML karakterláncok exportálása Excelből DataTable-be Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/hu/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

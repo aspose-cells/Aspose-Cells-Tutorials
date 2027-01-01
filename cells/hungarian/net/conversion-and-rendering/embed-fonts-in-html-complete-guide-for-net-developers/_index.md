@@ -232,6 +232,6 @@ Van kérdésed, vagy furcsa betűkészlet‑beágyazási hibába ütköztél? Í
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tovább építik a jelen útmutatóban bemutatott technikákat. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket próbálhass ki a saját projektjeidben.
 
-- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/hu/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/hu/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/hu/java/workbook-operations/convert-excel-html-aspose-cells-java/)

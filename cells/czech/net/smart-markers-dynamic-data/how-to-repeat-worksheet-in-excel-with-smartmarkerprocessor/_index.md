@@ -258,6 +258,6 @@ Neváhejte přizpůsobit kód vašim vlastním scénářům reportování a už�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak opakovat listy – Kompletní průvodce pro automatizaci Excelu](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Vytvořit list pro položku – Jak opakovat list v C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Jak rozšířit pole v Excelu a naplnit šablonu](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Jak opakovat listy – Kompletní průvodce pro automatizaci Excelu](/cells/cs/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Vytvořit list pro položku – Jak opakovat list v C#](/cells/cs/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Jak rozšířit pole v Excelu a naplnit šablonu](/cells/cs/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

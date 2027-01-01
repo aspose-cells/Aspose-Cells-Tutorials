@@ -235,6 +235,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment filtrer les cellules vides dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Obtenir les indices des lignes masquées après le rafraîchissement du filtre automatique dans Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Comment filtrer les cellules vides dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/fr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Obtenir les indices des lignes masquées après le rafraîchissement du filtre automatique dans Excel](/cells/fr/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

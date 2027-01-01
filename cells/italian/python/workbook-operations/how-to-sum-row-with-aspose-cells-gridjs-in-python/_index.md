@@ -277,6 +277,6 @@ Hai un'idea diversa che vorresti provare? Forse sommare solo le righe visibili d
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come eliminare una riga Excel usando Aspose.Cells .NET: Guida completa](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Come nascondere le intestazioni di righe e colonne in Excel usando Aspose.Cells per .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Come separare raggruppamenti di righe e colonne in Excel usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Come eliminare una riga Excel usando Aspose.Cells .NET: Guida completa](/cells/it/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Come nascondere le intestazioni di righe e colonne in Excel usando Aspose.Cells per .NET](/cells/it/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Come separare raggruppamenti di righe e colonne in Excel usando Aspose.Cells Java: Guida passo‑passo](/cells/it/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

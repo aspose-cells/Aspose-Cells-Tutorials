@@ -297,6 +297,6 @@ Bir deneyin, marker'ları ayarlayın ve raporlama iş akışınızın büyük ö
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java Kullanarak İç İçe Veriyle Excel Doldurma: Kapsamlı Rehber](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells ile Java'da Excel'den XML Verisi Dışa Aktarma: Adım Adım Rehber](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel Hücreleri Oluşturma ve Biçimlendirme: Adım Adım Rehber](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for Java Kullanarak İç İçe Veriyle Excel Doldurma: Kapsamlı Rehber](/cells/tr/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells ile Java'da Excel'den XML Verisi Dışa Aktarma: Adım Adım Rehber](/cells/tr/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Hücreleri Oluşturma ve Biçimlendirme: Adım Adım Rehber](/cells/tr/java/formatting/aspose-cells-java-excel-automation-guide/)

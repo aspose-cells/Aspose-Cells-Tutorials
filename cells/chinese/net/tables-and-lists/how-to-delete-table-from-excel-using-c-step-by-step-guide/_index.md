@@ -231,6 +231,6 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [读取 Excel 文件 C# – 如何高效加载 Excel 工作簿 C#](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [如何在 C# 中删除 Excel 表格中的行并更改其名称](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [如何使用 C# 重命名 Excel 表格 – 步骤指南](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [读取 Excel 文件 C# – 如何高效加载 Excel 工作簿 C#](/cells/zh/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [如何在 C# 中删除 Excel 表格中的行并更改其名称](/cells/zh/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [如何使用 C# 重命名 Excel 表格 – 步骤指南](/cells/zh/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

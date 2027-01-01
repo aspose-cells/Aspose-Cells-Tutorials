@@ -184,6 +184,6 @@ Provalo, modifica l'intervallo e lascia che la generazione del CSV diventi una p
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta Excel in CSV con righe vuote usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Esporta Excel in CSV con righe vuote usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Esporta Excel Csv righe vuote Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Esporta Excel Csv righe vuote Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

@@ -212,6 +212,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit Excel soubor C# – stylovat buňky a nastavit formát měny](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Jak formátovat sloupce v Excelu v C# – kompletní průvodce](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Vytvořit Excel sešit C# – aplikovat formát měny a importovat DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Vytvořit Excel soubor C# – stylovat buňky a nastavit formát měny](/cells/cs/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Jak formátovat sloupce v Excelu v C# – kompletní průvodce](/cells/cs/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Vytvořit Excel sešit C# – aplikovat formát měny a importovat DataTable](/cells/cs/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

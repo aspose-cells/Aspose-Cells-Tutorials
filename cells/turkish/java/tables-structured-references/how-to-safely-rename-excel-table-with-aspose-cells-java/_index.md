@@ -230,6 +230,6 @@ Farklı tablo adları, çalışma kitabı yapıları ve hata‑işleme stratejil
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan içeriklerdir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri sunar, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells ile Java’da Excel Sorgu Tablosu Yönetimini Ustalaştırın: Kapsamlı Rehber](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells ile Java’da Excel Sorgu Tablosu Yönetimini Ustalaştırın: Kapsamlı Rehber](/cells/tr/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Sorgu Tablosu Yönetimi Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

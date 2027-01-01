@@ -271,6 +271,6 @@ Sinta‑se à vontade para experimentar diferentes fontes, planilhas maiores ou 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como incorporar fontes ao exportar Excel para HTML com C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [Como incorporar fontes ao exportar Excel para HTML – Guia Completo em C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [Como usar wrapcols e incorporar fontes ao salvar Excel em HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Como incorporar fontes ao exportar Excel para HTML com C#](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [Como incorporar fontes ao exportar Excel para HTML – Guia Completo em C#](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [Como usar wrapcols e incorporar fontes ao salvar Excel em HTML](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

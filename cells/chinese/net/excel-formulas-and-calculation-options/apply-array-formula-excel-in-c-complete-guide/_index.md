@@ -250,6 +250,6 @@ for (int i = 0; i < values.Length; i++)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [创建并保存 Excel 文件 Aspose Cells .NET](/cells/zh/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/zh/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

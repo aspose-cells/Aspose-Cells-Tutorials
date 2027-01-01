@@ -210,6 +210,6 @@ Ezzel a tudással magabiztosan megvalósíthatja a **sor törlése index szerint
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan töröljünk Excel sort Aspose.Cells .NET: Átfogó útmutató](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Sorok törlése – Fejléc sor védelme Excelben](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Hatékony sorkezelés Excelben Aspose.Cells for Java: Sorok beszúrása és törlése](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Hogyan töröljünk Excel sort Aspose.Cells .NET: Átfogó útmutató](/cells/hu/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Sorok törlése – Fejléc sor védelme Excelben](/cells/hu/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Hatékony sorkezelés Excelben Aspose.Cells for Java: Sorok beszúrása és törlése](/cells/hu/java/worksheet-management/aspose-cells-java-row-operations-excel/)

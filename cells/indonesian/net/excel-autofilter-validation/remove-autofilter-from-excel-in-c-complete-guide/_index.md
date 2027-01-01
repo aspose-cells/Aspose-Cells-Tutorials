@@ -240,6 +240,6 @@ Jangan ragu bereksperimen dengan banyak tabel, workbook besar, atau format file 
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Cara Mengimplementasikan AutoFilter di Excel menggunakan Aspose.Cells for .NET (Panduan Analisis Data)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Cara Mengimplementasikan Autofilter Excel 'EndsWith' Menggunakan Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/id/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Cara Mengimplementasikan AutoFilter di Excel menggunakan Aspose.Cells for .NET (Panduan Analisis Data)](/cells/id/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Cara Mengimplementasikan Autofilter Excel 'EndsWith' Menggunakan Aspose.Cells for .NET](/cells/id/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

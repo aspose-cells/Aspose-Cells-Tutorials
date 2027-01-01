@@ -212,6 +212,6 @@ Neváhejte experimentovat s alternativními přístupy uvedenými v tabulce okra
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [skrýt šipky filtru v Excelu s C# – Kompletní průvodce](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
-- [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Jak použít AutoFilter v C# Excel automatizaci – Kompletní krok‑za‑krokem průvodce](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [skrýt šipky filtru v Excelu s C# – Kompletní průvodce](/cells/cs/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
+- [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/cs/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Jak použít AutoFilter v C# Excel automatizaci – Kompletní krok‑za‑krokem průvodce](/cells/cs/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

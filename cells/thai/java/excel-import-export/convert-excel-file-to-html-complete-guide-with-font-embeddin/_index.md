@@ -257,6 +257,6 @@ A: ห่อรอบตรรกะการแปลงในลูป ใช�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนที่ละเอียด](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [ส่งออกคอมเมนต์ขณะบันทึกไฟล์ Excel เป็น HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนที่ละเอียด](/cells/th/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [แปลง Excel เป็น HTML พร้อม Tooltip ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/th/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [ส่งออกคอมเมนต์ขณะบันทึกไฟล์ Excel เป็น HTML](/cells/th/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

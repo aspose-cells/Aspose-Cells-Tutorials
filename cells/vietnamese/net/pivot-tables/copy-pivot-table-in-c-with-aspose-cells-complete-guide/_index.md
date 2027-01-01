@@ -197,6 +197,6 @@ Chúc lập trình vui vẻ, và hãy thoải mái thử nghiệm mã để phù
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel Mới – Sao chép & Nhân bản Bảng Tổng hợp](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Tạo Bảng Tổng hợp trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Thay đổi Bố cục Bảng Tổng hợp Excel một cách Hiệu quả bằng Aspose.Cells cho .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Tạo Workbook Excel Mới – Sao chép & Nhân bản Bảng Tổng hợp](/cells/vi/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Tạo Bảng Tổng hợp trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/pivot-tables/create-pivot-table/)
+- [Thay đổi Bố cục Bảng Tổng hợp Excel một cách Hiệu quả bằng Aspose.Cells cho .NET](/cells/vi/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

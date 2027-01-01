@@ -189,6 +189,6 @@ Viel Spaß beim Programmieren!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Arbeitsmappe als CSV speichern – Vollständige Anleitung zum Export von Excel nach CSV mit kontrollierter](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Arbeitsmappe als CSV in C# speichern – Excel nach CSV exportieren](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Excel‑Arbeitsmappe in ASP.NET mit Aspose.Cells als PDF erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Arbeitsmappe als CSV speichern – Vollständige Anleitung zum Export von Excel nach CSV mit kontrollierter](/cells/de/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Arbeitsmappe als CSV in C# speichern – Excel nach CSV exportieren](/cells/de/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Excel‑Arbeitsmappe in ASP.NET mit Aspose.Cells als PDF erstellen und speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

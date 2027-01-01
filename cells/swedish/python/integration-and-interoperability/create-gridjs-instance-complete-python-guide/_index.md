@@ -243,6 +243,6 @@ Ge det ett försök, justera modalens dimensioner, byt worksheet mot en riktig d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Skapa en anpassad storleksdiagram‑PDF med Aspose.Cells .NET: Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Hur man skapar en anpassad statisk värdefunktion i Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Skapa en anpassad storleksdiagram‑PDF med Aspose.Cells .NET: Steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Hur man skapar en anpassad statisk värdefunktion i Aspose.Cells Java](/cells/sv/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

@@ -163,6 +163,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neue Arbeitsmappe erstellen – Wie man ein Arbeitsblatt mit einer Pivot‑Tabelle kopiert](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Neue Excel‑Arbeitsmappe erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Wie man Bereiche mit Pivot‑Tabellen in C# kopiert – Komplett‑Leitfaden](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Neue Arbeitsmappe erstellen – Wie man ein Arbeitsblatt mit einer Pivot‑Tabelle kopiert](/cells/de/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Neue Excel‑Arbeitsmappe erstellen – Pivot‑Tabelle kopieren & duplizieren](/cells/de/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Wie man Bereiche mit Pivot‑Tabellen in C# kopiert – Komplett‑Leitfaden](/cells/de/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

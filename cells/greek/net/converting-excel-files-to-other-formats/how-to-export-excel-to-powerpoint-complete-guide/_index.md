@@ -213,6 +213,6 @@ File saved as PowerPoint: C:\Data\output.pptx
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να Προσθέσετε και να Πρόσβαση σε Πλαίσια Κειμένου στο Excel χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας Aspose.Cells: Αναλυτικός Οδηγός](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να Προσθέσετε και να Πρόσβαση σε Πλαίσια Κειμένου στο Excel χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα‑Βήμα](/cells/el/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Πώς να Εξάγετε Αρχεία Excel σε .NET Χρησιμοποιώντας Aspose.Cells: Αναλυτικός Οδηγός](/cells/el/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

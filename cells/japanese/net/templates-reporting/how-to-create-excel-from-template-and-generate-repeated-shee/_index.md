@@ -219,6 +219,6 @@ namespace ExcelTemplateRepeater
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Java で Aspose.Cells を使用して Excel ワークブックを作成する: ステップバイステップ ガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Excel ワークブックの作成と保存 - ステップバイステップ ガイド](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Java で Aspose.Cells を使用して Excel ワークブックを作成・カスタマイズする: ステップバイステップ ガイド](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Java で Aspose.Cells を使用して Excel ワークブックを作成する: ステップバイステップ ガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Excel ワークブックの作成と保存 - ステップバイステップ ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Java で Aspose.Cells を使用して Excel ワークブックを作成・カスタマイズする: ステップバイステップ ガイド](/cells/ja/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

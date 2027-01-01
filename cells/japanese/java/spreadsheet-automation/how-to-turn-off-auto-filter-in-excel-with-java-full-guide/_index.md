@@ -229,6 +229,6 @@ A: はい。Aspose.Cells は純粋な Java ライブラリで、Excel のイン�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells for Java を使用した Excel の空白セルフィルタリング方法 – 完全ガイド](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Aspose.Cells for Java で Excel ワークブックを読み込む際にデータを効率的にフィルタリングする方法](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Excel で自動フィルターを更新した後に非表示行インデックスを取得する方法](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Aspose.Cells for Java を使用した Excel の空白セルフィルタリング方法 – 完全ガイド](/cells/ja/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Aspose.Cells for Java で Excel ワークブックを読み込む際にデータを効率的にフィルタリングする方法](/cells/ja/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Excel で自動フィルターを更新した後に非表示行インデックスを取得する方法](/cells/ja/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

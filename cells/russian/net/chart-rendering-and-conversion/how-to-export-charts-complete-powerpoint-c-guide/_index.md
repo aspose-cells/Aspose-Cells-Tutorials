@@ -222,6 +222,6 @@ foreach (ISlide slide in presentation.Slides)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Как преобразовать диаграммы Excel в SVG с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Как применить темы к диаграммам Excel с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Как преобразовать диаграммы Excel в SVG с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/ru/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Как применить темы к диаграммам Excel с помощью Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

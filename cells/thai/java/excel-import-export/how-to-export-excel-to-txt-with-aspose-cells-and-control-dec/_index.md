@@ -176,6 +176,6 @@ public class ExportExcelToTxtDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
 
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [บันทึก Excel เป็น Text – คู่มือ C# ฉบับสมบูรณ์สำหรับการส่งออก Excel เป็น TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพด้วย Aspose.Cells for Java&#58; คู่มือขั้นตอนเต็ม](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [บันทึก Excel เป็น Text – คู่มือ C# ฉบับสมบูรณ์สำหรับการส่งออก Excel เป็น TXT](/cells/th/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพด้วย Aspose.Cells for Java&#58; คู่มือขั้นตอนเต็ม](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

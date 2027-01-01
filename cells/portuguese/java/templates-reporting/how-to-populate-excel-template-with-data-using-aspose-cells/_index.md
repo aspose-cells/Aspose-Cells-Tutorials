@@ -257,6 +257,6 @@ Sinta‑se à vontade para experimentar diferentes expressões de marcador, conj
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Vinculação de Dados de Modelo no Excel: Preencher Modelos com C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [repetir dados no excel – Preencher modelo com SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Vinculação de Dados de Modelo no Excel: Preencher Modelos com C#](/cells/pt/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/pt/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [repetir dados no excel – Preencher modelo com SmartMarker](/cells/pt/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

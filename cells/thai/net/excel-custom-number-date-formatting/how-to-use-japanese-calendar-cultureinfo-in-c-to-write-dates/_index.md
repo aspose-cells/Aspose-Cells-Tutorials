@@ -269,6 +269,6 @@ dotnet run
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง Excel Workbook ด้วยวันที่ Japanese Calendar – คู่มือเต็ม](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [แยกวิเคราะห์ Japanese Era Dates ใน Excel – คู่มือเต็มสำหรับนักพัฒนา C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [วิธีสร้าง Excel workbook และแยกวิเคราะห์วันที่ญี่ปุ่นใน C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [สร้าง Excel Workbook ด้วยวันที่ Japanese Calendar – คู่มือเต็ม](/cells/th/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [แยกวิเคราะห์ Japanese Era Dates ใน Excel – คู่มือเต็มสำหรับนักพัฒนา C#](/cells/th/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [วิธีสร้าง Excel workbook และแยกวิเคราะห์วันที่ญี่ปุ่นใน C#](/cells/th/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

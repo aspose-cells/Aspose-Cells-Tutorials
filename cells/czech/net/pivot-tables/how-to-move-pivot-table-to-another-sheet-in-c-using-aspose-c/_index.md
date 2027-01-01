@@ -275,6 +275,6 @@ Klidně experimentujte s různými zdrojovými soubory, více kontingenčními t
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Kopírovat kontingenční tabulku do jiného listu – Kompletní průvodce C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Jak kopírovat kontingenční tabulku v Excelu pomocí C# a Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Kopírovat kontingenční tabulku do jiného listu – Kompletní průvodce C#](/cells/cs/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Jak kopírovat kontingenční tabulku v Excelu pomocí C# a Aspose.Cells](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/pivot-tables/create-pivot-table/)

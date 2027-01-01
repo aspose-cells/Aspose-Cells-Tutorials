@@ -208,6 +208,6 @@ Neváhejte experimentovat s různými strukturami sešitu a sdílet své poznatk
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Implementace 'Ends With' Autofilter v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Implementace AutoFilter 'Begins With' v Excelu pomocí Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/cs/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Implementace 'Ends With' Autofilter v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Implementace AutoFilter 'Begins With' v Excelu pomocí Aspose.Cells Java](/cells/cs/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

@@ -217,6 +217,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [أتمتة تصدير بيانات Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [أتمتة تصدير بيانات Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

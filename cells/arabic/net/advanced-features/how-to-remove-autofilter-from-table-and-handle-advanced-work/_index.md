@@ -234,6 +234,6 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إزالة الفلتر التلقائي من الجدول في Excel باستخدام Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [كيفية نسخ النطاق من Excel وتصديره إلى PowerPoint باستخدام Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [كيفية حفظ PPTX من Excel – دليل كامل لتصدير ورقة Excel إلى PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [كيفية إزالة الفلتر التلقائي من الجدول في Excel باستخدام Java](/cells/ar/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [كيفية نسخ النطاق من Excel وتصديره إلى PowerPoint باستخدام Java](/cells/ar/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [كيفية حفظ PPTX من Excel – دليل كامل لتصدير ورقة Excel إلى PowerPoint](/cells/ar/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

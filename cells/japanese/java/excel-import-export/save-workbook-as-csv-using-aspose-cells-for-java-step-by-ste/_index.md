@@ -253,6 +253,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel を CSV としてロードおよび保存する方法：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells を使用して Java で Excel ファイルをトリムして CSV として保存する](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Aspose.Cells を使用して Java で Excel ワークブックを保存する方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Aspose.Cells for Java を使用して Excel を CSV としてロードおよび保存する方法：包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells を使用して Java で Excel ファイルをトリムして CSV として保存する](/cells/ja/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Aspose.Cells を使用して Java で Excel ワークブックを保存する方法](/cells/ja/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

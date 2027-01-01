@@ -218,6 +218,6 @@ Java'da **WRAPCOLS nasıl kullanılır** konusunu ele aldık, **apply array form
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java&#58; Excel Çalışma Kitaplarını Verimli Oluşturma ve Biçimlendirme](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Aspose.Cells for Java ile Excel Veri Doğrulama Listesi Oluşturma&#58; Adım Adım Kılavuz](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; Excel Çalışma Kitaplarını Verimli Oluşturma ve Biçimlendirme](/cells/tr/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Aspose.Cells for Java ile Excel Veri Doğrulama Listesi Oluşturma&#58; Adım Adım Kılavuz](/cells/tr/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/tr/java/formatting/apply-styles-excel-aspose-cells-java/)

@@ -215,6 +215,6 @@ Conversion complete! Check YOUR_DIRECTORY/presentation.pptx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε γραφήματα Excel σε SVG χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να διαμορφώσετε πλαίσια κειμένου σε Excel χρησιμοποιώντας Aspose.Cells Java για βελτιωμένη παρουσίαση δεδομένων](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Πώς να μετατρέψετε γραφήματα Excel σε SVG χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να διαμορφώσετε πλαίσια κειμένου σε Excel χρησιμοποιώντας Aspose.Cells Java για βελτιωμένη παρουσίαση δεδομένων](/cells/el/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

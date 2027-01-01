@@ -191,6 +191,6 @@ Sonra, **Excel dinamik dizi** teknikleri (`SEQUENCE`, `FILTER`, `SORT`) ve daha 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java ile Excel'de Dizi Genişletme – Adım Adım Kılavuz](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Java'da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluşturma ve Tüm Formülleri Hesaplama](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Java Excel Çalışma Kitabında SEQUENCE Kullanımı – Adım Adım Kılavuz](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Java ile Excel'de Dizi Genişletme – Adım Adım Kılavuz](/cells/tr/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Java'da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluşturma ve Tüm Formülleri Hesaplama](/cells/tr/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Java Excel Çalışma Kitabında SEQUENCE Kullanımı – Adım Adım Kılavuz](/cells/tr/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

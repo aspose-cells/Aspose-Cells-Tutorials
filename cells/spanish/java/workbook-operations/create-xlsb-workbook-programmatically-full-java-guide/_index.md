@@ -186,6 +186,6 @@ Siéntete libre de copiar‑pegar el fragmento, ajustar los nombres de las propi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de trabajo y establecer tamaño de papel personalizado usando Aspose.Cells para Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Agregar propiedades de tipo de contenido personalizadas a libros de trabajo Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Crear libro de trabajo y establecer tamaño de papel personalizado usando Aspose.Cells para Java](/cells/es/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Agregar propiedades de tipo de contenido personalizadas a libros de trabajo Excel usando Aspose.Cells Java](/cells/es/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)

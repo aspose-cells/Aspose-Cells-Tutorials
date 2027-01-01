@@ -251,6 +251,6 @@ Klar för nästa steg? Prova att lägga till kolumnsortering, anpassade cell‑r
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Läs CSV & exportera till JSON med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [Exportera Excel‑data med Aspose.Cells .NET: En komplett guide för sömlös dataexport](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [Importera JSON‑data till Excel med Aspose.Cells Java: En omfattande guide](/cells/sv/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Läs CSV & exportera till JSON med Aspose.Cells för .NET: En omfattande guide](/cells/sv/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Exportera Excel‑data med Aspose.Cells .NET: En komplett guide för sömlös dataexport](/cells/sv/net/import-export/export-excel-data-aspose-cells-net-guide/)

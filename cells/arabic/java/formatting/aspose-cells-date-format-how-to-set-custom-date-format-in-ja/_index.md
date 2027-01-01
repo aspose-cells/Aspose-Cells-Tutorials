@@ -310,6 +310,6 @@ public class AsposeCellsDateFormatDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل Excel إلى PDF بكفاءة مع تنسيقات تاريخ مخصصة باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [إتقان عرض البيانات في Excel: تنسيق الأرقام وتواريخ مخصصة باستخدام Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [تحويل Excel إلى PDF بكفاءة مع تنسيقات تاريخ مخصصة باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [إتقان عرض البيانات في Excel: تنسيق الأرقام وتواريخ مخصصة باستخدام Aspose.Cells for Java](/cells/ar/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/ar/java/formatting/aspose-cells-java-excel-automation-guide/)

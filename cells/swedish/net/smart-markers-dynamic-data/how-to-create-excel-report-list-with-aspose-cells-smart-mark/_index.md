@@ -281,6 +281,6 @@ Experimentera med olika markeringslayouter, så kommer du snabbt att bemästra E
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel‑listobjekt med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Hur man skapar och formaterar Excel‑tabeller med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Skapa Excel‑listobjekt med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Hur man skapar och formaterar Excel‑tabeller med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/sv/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/sv/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

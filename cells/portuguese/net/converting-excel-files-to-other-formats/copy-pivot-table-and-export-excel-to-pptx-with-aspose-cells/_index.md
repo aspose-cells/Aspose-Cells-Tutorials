@@ -188,6 +188,6 @@ Ao dominar **copiar tabela dinâmica**, **exportar excel para pptx** e **gerar p
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como copiar tabela dinâmica em C# – Converter Excel para PPTX, copiar intervalo e criar caixa de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Criar nova pasta de trabalho Excel – Copiar e duplicar tabela dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Criar uma tabela dinâmica no Excel usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Como copiar tabela dinâmica em C# – Converter Excel para PPTX, copiar intervalo e criar caixa de texto](/cells/pt/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Criar nova pasta de trabalho Excel – Copiar e duplicar tabela dinâmica](/cells/pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Criar uma tabela dinâmica no Excel usando Aspose.Cells para .NET](/cells/pt/net/pivot-tables/create-pivot-table/)

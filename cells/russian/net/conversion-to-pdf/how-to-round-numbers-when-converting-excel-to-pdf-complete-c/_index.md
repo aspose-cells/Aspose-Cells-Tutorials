@@ -234,6 +234,6 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как конвертировать Excel в PDF/A с помощью Aspose.Cells for .NET (Полное руководство)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Как сохранить отдельные страницы файла Excel в PDF с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Как конвертировать Excel в PDF/A с помощью Aspose.Cells for .NET (Полное руководство)](/cells/ru/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Как сохранить отдельные страницы файла Excel в PDF с помощью Aspose.Cells for .NET](/cells/ru/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

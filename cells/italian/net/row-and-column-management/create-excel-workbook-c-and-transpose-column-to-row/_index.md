@@ -227,6 +227,6 @@ Buon coding, e sentiti libero di sperimentare con diversi intervalli e impostazi
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Padroneggiare lo stile di righe e colonne in Excel con Aspose.Cells .NET&#58; Guida completa per sviluppatori](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Crea cartella di lavoro Excel con grafico a torta usando Aspose.Cells .NET - Guida completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/it/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Padroneggiare lo stile di righe e colonne in Excel con Aspose.Cells .NET&#58; Guida completa per sviluppatori](/cells/it/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Crea cartella di lavoro Excel con grafico a torta usando Aspose.Cells .NET - Guida completa](/cells/it/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

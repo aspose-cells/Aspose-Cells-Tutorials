@@ -227,6 +227,6 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير Excel إلى HTML – الحفاظ على الألواح المجمدة في C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [تصدير Excel إلى HTML باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [كيفية تصدير Excel إلى HTML – الحفاظ على الألواح المجمدة في C#](/cells/ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [تصدير Excel إلى HTML باستخدام Aspose.Cells for .NET: دليل كامل](/cells/ar/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

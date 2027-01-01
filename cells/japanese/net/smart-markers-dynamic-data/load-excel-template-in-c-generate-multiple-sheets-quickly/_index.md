@@ -219,6 +219,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel シートをマージおよびリネームする方法：ステップバイステップガイド](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells .NET を使用して Excel シートを画像に変換する方法（ステップバイステップガイド）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET で XML データを Excel にインポートする方法：ステップバイステップガイド](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET を使用して Excel シートをマージおよびリネームする方法：ステップバイステップガイド](/cells/ja/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel シートを画像に変換する方法（ステップバイステップガイド）](/cells/ja/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET で XML データを Excel にインポートする方法：ステップバイステップガイド](/cells/ja/net/import-export/import-xml-data-net-aspose-cells-guide/)

@@ -204,6 +204,6 @@ Gotowy na kolejny krok? Zapoznaj się z powiązanymi tematami, takimi jak **zapi
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak osadzić czcionki przy zapisywaniu Excela do HTML z Aspose.Cells dla C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Jak używać wrapcols i osadzać czcionki przy zapisywaniu Excela do HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Jak osadzić czcionki w HTML przy zapisywaniu skoroszytu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Jak osadzić czcionki przy zapisywaniu Excela do HTML z Aspose.Cells dla C#](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Jak używać wrapcols i osadzać czcionki przy zapisywaniu Excela do HTML](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Jak osadzić czcionki w HTML przy zapisywaniu skoroszytu](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

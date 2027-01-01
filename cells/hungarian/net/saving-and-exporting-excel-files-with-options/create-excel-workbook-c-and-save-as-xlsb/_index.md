@@ -211,6 +211,6 @@ Nyugodtan kísérletezz különböző tulajdonságnevekkel, több munkalappal va
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása C# – Egyéni tulajdonság hozzáadása és mentés XLSB formátumban](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Excel munkafüzet – Egyéni tulajdonságok hozzáadása és mentés XLSB formátumban](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Hogyan hozzunk létre Excel munkafüzetet C#-ban egyéni formázással és mentés XLSX formátumban](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Excel munkafüzet létrehozása C# – Egyéni tulajdonság hozzáadása és mentés XLSB formátumban](/cells/hu/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Excel munkafüzet – Egyéni tulajdonságok hozzáadása és mentés XLSB formátumban](/cells/hu/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Hogyan hozzunk létre Excel munkafüzetet C#-ban egyéni formázással és mentés XLSX formátumban](/cells/hu/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

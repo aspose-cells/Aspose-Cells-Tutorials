@@ -212,6 +212,6 @@ public class NamedCellDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как преобразовать имена ячеек Excel в индексы с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Мастерство манипуляций ячейками книги с Aspose.Cells в Java: полное руководство по автоматизации Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Итерация по рабочей книге и ячейкам Excel с Aspose.Cells Java: руководство разработчика](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Как преобразовать имена ячеек Excel в индексы с помощью Aspose.Cells for Java: пошаговое руководство](/cells/ru/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Мастерство манипуляций ячейками книги с Aspose.Cells в Java: полное руководство по автоматизации Excel](/cells/ru/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Итерация по рабочей книге и ячейкам Excel с Aspose.Cells Java: руководство разработчика](/cells/ru/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

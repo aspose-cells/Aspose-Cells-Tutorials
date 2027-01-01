@@ -211,6 +211,6 @@ public class ExcelExportController : ControllerBase
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML 方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML 时导出相似的边框样式](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：分步指南](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML 方法](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML 时导出相似的边框样式](/cells/zh/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：分步指南](/cells/zh/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

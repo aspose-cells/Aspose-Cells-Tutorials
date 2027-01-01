@@ -267,6 +267,6 @@ Känn dig fri att justera färgerna, utöka stilarrayen eller ansluta din egen d
 
 ## Relaterade handledningar
 
-- [Hur man ställer in Excel‑kolumnbredd i pixlar med Aspose.Cells .NET | Guide för utvecklare](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Hur man ställer in kolumnbredd i Excel med Aspose.Cells för .NET – En komplett guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Ställ in Excel‑kolumnbredder i pixlar med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Hur man ställer in Excel‑kolumnbredd i pixlar med Aspose.Cells .NET | Guide för utvecklare](/cells/sv/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Hur man ställer in kolumnbredd i Excel med Aspose.Cells för .NET – En komplett guide](/cells/sv/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Ställ in Excel‑kolumnbredder i pixlar med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/sv/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

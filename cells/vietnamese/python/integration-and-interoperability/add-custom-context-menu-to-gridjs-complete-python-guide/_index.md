@@ -285,6 +285,6 @@ def command(name):
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Thuộc Tính Loại Nội Dung Tùy Chỉnh vào Workbook Excel bằng Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Thêm Phần XML Tùy Chỉnh với ID vào Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Thêm Thuộc Tính Loại Nội Dung Tùy Chỉnh vào Workbook Excel bằng Aspose.Cells Java](/cells/vi/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Thêm Phần XML Tùy Chỉnh với ID vào Workbook](/cells/vi/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

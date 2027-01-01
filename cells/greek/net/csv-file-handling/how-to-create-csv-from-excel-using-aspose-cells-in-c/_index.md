@@ -222,6 +222,6 @@ class ExcelToCsvDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθηκεύστε το βιβλίο εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Μετατροπή CSV σε Excel με Aspose.Cells για Java – Οδηγός Βιβλίου Εργασίας & Κελιών](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Αποθηκεύστε το βιβλίο εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV](/cells/el/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Μετατροπή Excel σε CSV χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Μετατροπή CSV σε Excel με Aspose.Cells για Java – Οδηγός Βιβλίου Εργασίας & Κελιών](/cells/el/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

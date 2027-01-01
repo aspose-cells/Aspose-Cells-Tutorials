@@ -228,6 +228,6 @@ Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és jó kódolást!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk Excel fájlokat .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Hogyan exportáljunk látható Excel sorokat az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Hogyan kombináljunk Excel lapokat egyetlen szövegfájlba az Aspose.Cells for .NET‑el](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Hogyan exportáljunk Excel fájlokat .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/hu/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Hogyan exportáljunk látható Excel sorokat az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hogyan kombináljunk Excel lapokat egyetlen szövegfájlba az Aspose.Cells for .NET‑el](/cells/hu/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

@@ -250,6 +250,6 @@ Got more questions or a tricky scenario? Drop a comment below, and happy coding!
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [วิธีเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells สำหรับ .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [เชี่ยวชาญการจัดรูปแบบ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/pivot-tables/create-pivot-table/)
+- [วิธีเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells สำหรับ .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/th/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [เชี่ยวชาญการจัดรูปแบบ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/th/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

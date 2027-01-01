@@ -221,6 +221,6 @@ namespace WorksheetDemo
 
 ## Связанные руководства
 
-- [Как разделить области листа в Excel с помощью Aspose.Cells .NET для улучшенного анализа данных](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Установка цветов вкладок листа в Excel с помощью Aspose.Cells .NET — Полное руководство](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Как проверить защиту листа паролем в Excel с помощью Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Как разделить области листа в Excel с помощью Aspose.Cells .NET для улучшенного анализа данных](/cells/ru/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Установка цветов вкладок листа в Excel с помощью Aspose.Cells .NET — Полное руководство](/cells/ru/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Как проверить защиту листа паролем в Excel с помощью Aspose.Cells for .NET](/cells/ru/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

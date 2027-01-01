@@ -280,6 +280,6 @@ class Item
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [สร้างอ็อบเจกต์รายการ Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [วิธีสร้างและจัดรูปแบบตาราง Excel ด้วย Aspose.Cells for .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [วิธีส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [สร้างอ็อบเจกต์รายการ Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [วิธีสร้างและจัดรูปแบบตาราง Excel ด้วย Aspose.Cells for .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [วิธีส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

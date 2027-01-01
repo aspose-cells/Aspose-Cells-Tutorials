@@ -198,6 +198,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Κύρια Εξωτερικά Σύνδεσμοι Συναρτήσεων σε Excel Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Κύρια Δυναμικά Φύλλα Excel σε Java με Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Κύρια Δυναμικές Αναφορές Excel Χρησιμοποιώντας Aspose.Cells Java: Ονομαστικές Περιοχές & Πολύπλοκοι Τύποι](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Κύρια Εξωτερικά Σύνδεσμοι Συναρτήσεων σε Excel Χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Κύρια Δυναμικά Φύλλα Excel σε Java με Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/el/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Κύρια Δυναμικές Αναφορές Excel Χρησιμοποιώντας Aspose.Cells Java: Ονομαστικές Περιοχές & Πολύπλοκοι Τύποι](/cells/el/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

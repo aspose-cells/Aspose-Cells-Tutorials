@@ -264,6 +264,6 @@ Maintenant que vous pouvez **exporter JSON vers Excel**, envisagez d'explorer le
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Importer des données JSON dans Excel avec Aspose.Cells Java : Guide complet](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Comment insérer plusieurs lignes dans Excel avec Aspose.Cells pour Java](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
-- [Comment insérer des images dans Excel avec Java et Aspose.Cells](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
+- [Importer des données JSON dans Excel avec Aspose.Cells Java : Guide complet](/cells/fr/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Comment insérer plusieurs lignes dans Excel avec Aspose.Cells pour Java](/cells/fr/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
+- [Comment insérer des images dans Excel avec Java et Aspose.Cells](/cells/fr/java/images-shapes/insert-image-into-excel-java-aspose-cells/)

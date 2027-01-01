@@ -167,6 +167,6 @@ N’hésitez pas à expérimenter—remplacez le classeur source, essayez diffé
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir Excel en SVG avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Comment extraire les polices des fichiers Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (guide étape par étape)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Convertir Excel en SVG avec Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Comment extraire les polices des fichiers Excel avec Aspose.Cells pour .NET](/cells/fr/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Comment définir les styles de police dans Excel avec Aspose.Cells pour .NET (guide étape par étape)](/cells/fr/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

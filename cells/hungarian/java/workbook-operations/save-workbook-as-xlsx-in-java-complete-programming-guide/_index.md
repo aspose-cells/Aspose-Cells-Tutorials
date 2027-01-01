@@ -250,6 +250,6 @@ Van több ötleted? Írj egy megjegyzést, vagy forkold a kódrészletet a GitHu
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Hogyan mentsünk Excel munkafüzetet Java‑ban az Aspose.Cells használatával](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Hogyan mentsünk Excel munkafüzetet Java‑ban az Aspose.Cells használatával](/cells/hu/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hu/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

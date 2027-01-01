@@ -259,9 +259,9 @@ A: Ναι, μια έγκυρη άδεια Aspose.Cells αφαιρεί τους �
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε το σύστημα ημερομηνίας 1904 στο Excel χρησιμοποιώντας το Aspose.Cells Java για αποτελεσματικές λειτουργίες κελιών](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Αποτελεσματική μετατροπή Excel σε PDF με προσαρμοσμένες μορφές ημερομηνίας χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Πώς να επιλέξετε περιοχές κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για Java (οδηγός 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Κατακτήστε το σύστημα ημερομηνίας 1904 στο Excel χρησιμοποιώντας το Aspose.Cells Java για αποτελεσματικές λειτουργίες κελιών](/cells/el/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Αποτελεσματική μετατροπή Excel σε PDF με προσαρμοσμένες μορφές ημερομηνίας χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Πώς να επιλέξετε περιοχές κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για Java (οδηγός 2023)](/cells/el/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

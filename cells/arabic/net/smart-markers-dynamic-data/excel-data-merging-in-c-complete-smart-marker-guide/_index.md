@@ -258,6 +258,6 @@ namespace ExcelDataMergingDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بـ‑خطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [ملء Excel ببيانات متداخلة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: إتقان اتصالات مصنف Excel لتكامل البيانات والتحليل](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [كيفية تنفيذ نطاق مسمى بنطاق المصنف في Aspose.Cells Java لإدارة بيانات Excel محسنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [ملء Excel ببيانات متداخلة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: إتقان اتصالات مصنف Excel لتكامل البيانات والتحليل](/cells/ar/java/import-export/aspose-cells-java-excel-connections/)
+- [كيفية تنفيذ نطاق مسمى بنطاق المصنف في Aspose.Cells Java لإدارة بيانات Excel محسنة](/cells/ar/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

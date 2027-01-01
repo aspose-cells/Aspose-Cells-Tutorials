@@ -235,6 +235,6 @@ Se la libreria rifiuta di eliminare l'intestazione, vedrai invece il messaggio d
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche illustrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come eliminare righe in Excel usando Aspose.Cells per Java | Guida & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Gestione efficiente delle righe in Excel usando Aspose.Cells per Java: Inserire ed eliminare righe](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Come rimuovere righe vuote dai file Excel usando Aspose.Cells per Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Come eliminare righe in Excel usando Aspose.Cells per Java | Guida & Tutorial](/cells/it/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Gestione efficiente delle righe in Excel usando Aspose.Cells per Java: Inserire ed eliminare righe](/cells/it/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Come rimuovere righe vuote dai file Excel usando Aspose.Cells per Java](/cells/it/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

@@ -281,6 +281,6 @@ python gridjs_helpers.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين اللغة في ملفات Excel باستخدام Aspose.Cells .NET لدعم متعدد اللغات](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [كيفية فحص حماية كلمة مرور ورقة العمل في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [كيفية فحص أقفال مشروع VBA في ملفات Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [كيفية تعيين اللغة في ملفات Excel باستخدام Aspose.Cells .NET لدعم متعدد اللغات](/cells/ar/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [كيفية فحص حماية كلمة مرور ورقة العمل في Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [كيفية فحص أقفال مشروع VBA في ملفات Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

@@ -190,6 +190,6 @@ Ezután fedezze fel a kapcsolódó témákat, mint például a **több dátum os
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Excel munkafüzet létrehozása C#-ban – Egyedi számformátum alkalmazása](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Excel munkafüzet létrehozása egyedi formátummal – C# útmutató](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Excel automatizálás Aspose.Cells .NET-tel: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Excel munkafüzet létrehozása C#-ban – Egyedi számformátum alkalmazása](/cells/hu/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Excel munkafüzet létrehozása egyedi formátummal – C# útmutató](/cells/hu/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Excel automatizálás Aspose.Cells .NET-tel: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/hu/net/automation-batch-processing/excel-automation-aspose-cells-net/)

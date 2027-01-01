@@ -198,6 +198,6 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [как экспортировать excel – руководство по табуляционно‑разделённому тексту](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Сохранить Excel как текстовый файл с пользовательским разделителем с помощью Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Как сохранить Excel в текст с Aspose.Cells – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [как экспортировать excel – руководство по табуляционно‑разделённому тексту](/cells/ru/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Сохранить Excel как текстовый файл с пользовательским разделителем с помощью Aspose.Cells](/cells/ru/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Как сохранить Excel в текст с Aspose.Cells – пошаговое руководство](/cells/ru/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

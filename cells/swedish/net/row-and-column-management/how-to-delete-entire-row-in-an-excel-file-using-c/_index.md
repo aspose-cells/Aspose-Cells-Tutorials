@@ -212,6 +212,6 @@ Med denna kunskap kan du tryggt implementera **remove row by index**‑funktiona
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man tar bort en Excel‑rad med Aspose.Cells .NET: En omfattande guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Skydda rubrikrad i Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Effektiv rad‑hantering i Excel med Aspose.Cells för Java: Infoga och ta bort rader](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Hur man tar bort en Excel‑rad med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Skydda rubrikrad i Excel](/cells/sv/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Effektiv rad‑hantering i Excel med Aspose.Cells för Java: Infoga och ta bort rader](/cells/sv/java/worksheet-management/aspose-cells-java-row-operations-excel/)

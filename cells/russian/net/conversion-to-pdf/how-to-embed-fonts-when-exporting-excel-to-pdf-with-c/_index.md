@@ -184,6 +184,6 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как встраивать шрифты при конвертации Excel в PDF – Полное руководство](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Как встраивать шрифты при конвертации Excel в PDF – Пошаговое руководство](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Как экспортировать PDF из Excel – Полное руководство по сохранению рабочей книги в PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Как встраивать шрифты при конвертации Excel в PDF – Полное руководство](/cells/ru/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Как встраивать шрифты при конвертации Excel в PDF – Пошаговое руководство](/cells/ru/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Как экспортировать PDF из Excel – Полное руководство по сохранению рабочей книги в PDF](/cells/ru/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

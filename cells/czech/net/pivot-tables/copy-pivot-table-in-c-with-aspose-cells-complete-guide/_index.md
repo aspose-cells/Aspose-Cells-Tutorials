@@ -196,6 +196,6 @@ Dále můžete zkoumat scénáře **duplicate pivot table excel**, jako je kopí
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit nový Excel sešit – Kopírovat a duplikovat kontingenční tabulku](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Efektivně měnit rozvržení kontingenční tabulky v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Vytvořit nový Excel sešit – Kopírovat a duplikovat kontingenční tabulku](/cells/cs/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/pivot-tables/create-pivot-table/)
+- [Efektivně měnit rozvržení kontingenční tabulky v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

@@ -236,6 +236,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как экспортировать файлы Excel в .NET с помощью Aspose.Cells: Полное руководство](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Как экспортировать файлы Excel в .NET с помощью Aspose.Cells: Полное руководство](/cells/ru/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

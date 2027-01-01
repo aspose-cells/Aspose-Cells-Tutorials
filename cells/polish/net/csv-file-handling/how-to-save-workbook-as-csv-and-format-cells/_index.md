@@ -262,5 +262,5 @@ Teraz wiesz, jak **zapisać skoroszyt jako CSV** z kontrolowaną precyzją, **do
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells](/cells/pl/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#](/cells/pl/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

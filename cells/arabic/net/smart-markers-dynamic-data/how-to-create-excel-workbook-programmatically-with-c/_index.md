@@ -227,6 +227,6 @@ namespace ExcelSmartMarkerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel برمجيًا باستخدام العلامات الذكية](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [كيفية إنشاء مصنف باستخدام العلامات الذكية – دليل Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [إنشاء مصنف Excel برمجيًا باستخدام العلامات الذكية](/cells/ar/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/ar/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [كيفية إنشاء مصنف باستخدام العلامات الذكية – دليل Aspose.Cells](/cells/ar/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
