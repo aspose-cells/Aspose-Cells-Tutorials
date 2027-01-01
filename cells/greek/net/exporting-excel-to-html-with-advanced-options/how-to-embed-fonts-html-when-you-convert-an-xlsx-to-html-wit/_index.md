@@ -244,6 +244,6 @@ namespace ExcelToHtmlWithEmbeddedFonts
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Excel – Πλήρης Οδηγός](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Excel – Πλήρης Οδηγός](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Μετατροπή Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Excel – Πλήρης Οδηγός](/cells/el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Excel – Πλήρης Οδηγός](/cells/el/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Μετατροπή Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

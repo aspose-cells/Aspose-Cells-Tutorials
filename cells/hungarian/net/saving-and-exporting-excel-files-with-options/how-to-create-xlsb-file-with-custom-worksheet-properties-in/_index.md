@@ -177,6 +177,6 @@ Ezek a kiterjesztések lehetővé teszik robusztus Excel automatizálási folyam
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/hu/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [How to Save XLSB and Add Custom Document Properties in C#](/cells/hu/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/hu/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

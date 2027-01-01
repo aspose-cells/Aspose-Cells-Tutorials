@@ -254,6 +254,6 @@ class ExportPivotImage
 
 ## Σχετικά Μαθήματα
 
-- [Δημιουργία Πίνακα Pivot στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Πίνακα Pivot Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Αριστεία Διαμόρφωση Πίνακα Pivot σε .NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Δημιουργία Πίνακα Pivot στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/pivot-tables/create-pivot-table/)
+- [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Πίνακα Pivot Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/el/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Αριστεία Διαμόρφωση Πίνακα Pivot σε .NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

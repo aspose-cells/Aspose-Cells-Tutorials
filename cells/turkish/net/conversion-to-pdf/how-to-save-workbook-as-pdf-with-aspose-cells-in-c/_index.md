@@ -228,6 +228,6 @@ Seçeneklerle denemeler yapmaktan, uç durumları test etmekten ve sonuçların�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [C#’ta Çalışma Kitabını PDF Olarak Kaydet – Excel’i PDF/A‑3b’ye Dışa Aktarma](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydetme](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [C#’ta Çalışma Kitabını PDF Olarak Kaydet – Excel’i PDF/A‑3b’ye Dışa Aktarma](/cells/tr/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

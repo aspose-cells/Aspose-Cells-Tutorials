@@ -260,6 +260,6 @@ Hemos cubierto todo lo que necesitas para **guardar Excel como TSV** usando Java
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/es/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/es/java/import-export/aspose-cells-java-excel-data-export/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/es/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

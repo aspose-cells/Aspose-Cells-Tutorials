@@ -237,6 +237,6 @@ Ora sai come **impostare il formato numerico delle celle** in C# usando Aspose.C
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [set excel date format in C# – Complete Step‑by‑Step Guide](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
-- [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-- [How to apply a custom number format excel in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
+- [set excel date format in C# – Complete Step‑by‑Step Guide](/cells/it/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
+- [How to apply number format excel with Aspose.Cells](/cells/it/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [How to apply a custom number format excel in C#](/cells/it/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)

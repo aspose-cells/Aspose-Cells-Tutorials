@@ -232,6 +232,6 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертация Excel в HTML на Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Экспорт Excel в HTML с помощью Aspose.Cells for Java: полный гид](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Экспорт Excel в HTML с использованием IStreamProvider и Aspose.Cells for Java: всестороннее руководство](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Конвертация Excel в HTML на Java с использованием Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Экспорт Excel в HTML с помощью Aspose.Cells for Java: полный гид](/cells/ru/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Экспорт Excel в HTML с использованием IStreamProvider и Aspose.Cells for Java: всестороннее руководство](/cells/ru/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

@@ -237,6 +237,6 @@ Neváhejte upravit cesty, indexy listů a JSON payloady tak, aby odpovídaly va�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak odstranit automatický filtr z tabulky v Excelu pomocí Javy](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Jak kopírovat oblast z Excelu a exportovat ji do PowerPointu pomocí Javy](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Jak odstranit automatický filtr z tabulky v Excelu pomocí Javy](/cells/cs/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Jak kopírovat oblast z Excelu a exportovat ji do PowerPointu pomocí Javy](/cells/cs/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu](/cells/cs/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

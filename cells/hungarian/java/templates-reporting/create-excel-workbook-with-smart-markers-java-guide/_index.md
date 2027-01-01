@@ -261,6 +261,6 @@ Ha elakadsz, írj egy megjegyzést alul, vagy nézd meg az Aspose hivatalos doku
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -187,6 +187,6 @@ Pivot table อยู่ภายในบล็อกสี่เหลี่�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีการเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [เชี่ยวชาญการจัดรูปแบบ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [เข้าถึงแหล่งข้อมูลภายนอกของ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [วิธีการเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/th/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [เชี่ยวชาญการจัดรูปแบบ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/th/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [เข้าถึงแหล่งข้อมูลภายนอกของ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/th/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

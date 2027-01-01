@@ -224,4 +224,4 @@ namespace ExcelToPowerPointDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีแปลง Excel ไปยัง PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีแปลง Excel ไปยัง PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

@@ -179,6 +179,6 @@ Dále můžete zkoumat pokročilejší vzorce — například `SUMPRODUCT` s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Jak upravit velikost buňky v Excelu v pixelech pomocí Aspose.Cells pro .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Jak upravit velikost buňky v Excelu v pixelech pomocí Aspose.Cells pro .NET](/cells/cs/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/cs/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -215,6 +215,6 @@ if (!projectId.equals(expectedId)) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Create Save Excel Workbook Aspose Cells Java](/cells/el/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/el/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

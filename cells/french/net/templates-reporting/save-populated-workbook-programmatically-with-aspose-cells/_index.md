@@ -270,6 +270,6 @@ Essayez, modifiez le modèle, et voyez votre automatisation Excel devenir un jeu
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Enregistrer un classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/fr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Enregistrer un classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

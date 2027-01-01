@@ -184,6 +184,6 @@ Hãy thoải mái thử nghiệm với các phạm vi khác nhau, cài đặt DP
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/vi/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/vi/net/headers-footers/set-print-area-excel-aspose-cells-net/)

@@ -217,6 +217,6 @@ Hãy thử nghiệm các biến thể này để tối ưu hoá công việc t�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/vi/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/vi/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/vi/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

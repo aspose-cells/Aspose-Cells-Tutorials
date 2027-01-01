@@ -273,6 +273,6 @@ class SmartMarkerDetailSheetDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# でマスターディテイルレポートを作成 – SmartMarker を使用した Excel テンプレートへのデータ入力](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [C# と Aspose.Cells を使用してテンプレートから Excel を生成する方法](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Excel テンプレートへのデータ入力](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [C# でマスターディテイルレポートを作成 – SmartMarker を使用した Excel テンプレートへのデータ入力](/cells/ja/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [C# と Aspose.Cells を使用してテンプレートから Excel を生成する方法](/cells/ja/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Excel テンプレートへのデータ入力](/cells/ja/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

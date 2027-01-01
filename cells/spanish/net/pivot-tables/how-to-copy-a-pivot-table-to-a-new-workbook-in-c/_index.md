@@ -277,6 +277,6 @@ Siéntete libre de experimentar con diferentes rangos, agregar estilos personali
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo libro de trabajo en C# – Copiar tabla dinámica](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [Cómo copiar tabla dinámica en Excel con C# y Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Copiar tabla dinámica a nuevo libro de trabajo, exportar forma a PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Crear nuevo libro de trabajo en C# – Copiar tabla dinámica](/cells/es/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Cómo copiar tabla dinámica en Excel con C# y Aspose.Cells](/cells/es/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Copiar tabla dinámica a nuevo libro de trabajo, exportar forma a PowerPoint](/cells/es/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

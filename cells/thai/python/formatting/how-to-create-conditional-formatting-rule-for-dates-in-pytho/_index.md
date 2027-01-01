@@ -218,6 +218,6 @@ Feel free to experiment with different colors, periods, and ranges to fit your p
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [วิธีดึงสีการจัดรูปแบบตามเงื่อนไขโดยใช้ Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
-- [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขด้วยฟอนต์กำหนดเองใน Excel โดยใช้ Aspose.Cells for .NET และ C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/th/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [วิธีดึงสีการจัดรูปแบบตามเงื่อนไขโดยใช้ Aspose.Cells for .NET](/cells/th/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
+- [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขด้วยฟอนต์กำหนดเองใน Excel โดยใช้ Aspose.Cells for .NET และ C#](/cells/th/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

@@ -217,6 +217,6 @@ public class ExcelToSvg {
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать и сохранить рабочую книгу Excel в SVG с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Как экспортировать диаграммы Excel в SVG, используя Aspose.Cells Java для масштабируемой векторной графики](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Как преобразовать SVG из диаграмм Excel с помощью Aspose.Cells Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Как создать и сохранить рабочую книгу Excel в SVG с помощью Aspose.Cells for Java](/cells/ru/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Как экспортировать диаграммы Excel в SVG, используя Aspose.Cells Java для масштабируемой векторной графики](/cells/ru/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Как преобразовать SVG из диаграмм Excel с помощью Aspose.Cells Java](/cells/ru/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

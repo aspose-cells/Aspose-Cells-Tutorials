@@ -205,6 +205,6 @@ Ezután fedezze fel a kapcsolódó témákat, például a **Excel diagramok expo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan konvertálja az Excelt PowerPointba az Aspose.Cells for .NET segítségével: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hogyan adjon hozzá és érjen el szövegdobozokat az Excelben az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Hogyan konvertálja az Excel munkalapokat képekké az Aspose.Cells .NET segítségével (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hogyan konvertálja az Excelt PowerPointba az Aspose.Cells for .NET segítségével: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan adjon hozzá és érjen el szövegdobozokat az Excelben az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Hogyan konvertálja az Excel munkalapokat képekké az Aspose.Cells .NET segítségével (Lépésről‑lépésre útmutató)](/cells/hu/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

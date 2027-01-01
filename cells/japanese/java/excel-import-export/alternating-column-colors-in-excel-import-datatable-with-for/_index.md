@@ -258,6 +258,6 @@ public class ExcelAlternatingColorsExport {
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/ja/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ja/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/ja/java/worksheet-management/aspose-cells-java-insert-column-excel/)

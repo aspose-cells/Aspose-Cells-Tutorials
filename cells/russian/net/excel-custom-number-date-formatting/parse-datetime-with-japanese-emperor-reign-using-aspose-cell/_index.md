@@ -248,6 +248,6 @@ Parsed Gregorian date: 2021-05-10
 
 Следующие учебники охватывают тесно связанные темы, которые расширяют техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Разбор японских дат эпох в Excel – Полное руководство для разработчиков C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Как разобрать японские даты в C# – Полное руководство](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [Как реализовать проверку дат в .NET с помощью Aspose.Cells: Полное руководство](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Разбор японских дат эпох в Excel – Полное руководство для разработчиков C#](/cells/ru/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Как разобрать японские даты в C# – Полное руководство](/cells/ru/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [Как реализовать проверку дат в .NET с помощью Aspose.Cells: Полное руководство](/cells/ru/net/data-validation/implement-date-validation-net-aspose-cells/)

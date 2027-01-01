@@ -282,6 +282,6 @@ wb.getSettings().setMemorySetting(MemorySetting.MEMORY_PREFERENCE);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Create detail sheets in Java with Aspose.Cells smart markers](/cells/el/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/el/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Create Excel Workbook with Smart Markers – Java Guide](/cells/el/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

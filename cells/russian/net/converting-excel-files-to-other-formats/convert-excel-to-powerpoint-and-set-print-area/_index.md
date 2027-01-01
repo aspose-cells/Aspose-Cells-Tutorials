@@ -241,6 +241,6 @@ namespace ExcelToPowerPointDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как установить область печати в Excel с помощью Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Установка области печати в Excel и экспорт в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Как установить область печати в Excel с помощью Aspose.Cells for .NET](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Установка области печати в Excel и экспорт в PowerPoint – пошаговое руководство](/cells/ru/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)

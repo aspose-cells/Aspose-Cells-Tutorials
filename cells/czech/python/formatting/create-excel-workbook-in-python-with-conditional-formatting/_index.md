@@ -226,6 +226,6 @@ Pokud chcete potvrdit formátování bez otevření Excelu, můžete po uložen�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Excel Automation&#58; Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Vytvoření sešitu Excel a přidání popisků pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Excel Automation&#58; Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/cs/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Vytvoření sešitu Excel a přidání popisků pomocí Aspose.Cells pro Java](/cells/cs/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation: Vytvoření sešitu a přidání ListBoxu pomocí Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

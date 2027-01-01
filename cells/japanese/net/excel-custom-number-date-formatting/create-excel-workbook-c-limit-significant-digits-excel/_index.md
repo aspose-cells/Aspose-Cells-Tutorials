@@ -153,6 +153,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/ja/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

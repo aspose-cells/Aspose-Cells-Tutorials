@@ -236,6 +236,6 @@ We hebben zojuist **set number of threads** ingesteld voor een Python‑gedreven
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-berekeningen optimaliseren met Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Hoe een Excel-werkmap te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Excel eerste paginanummer instellen](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Excel-berekeningen optimaliseren met Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/nl/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Hoe een Excel-werkmap te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel eerste paginanummer instellen](/cells/nl/net/excel-page-setup/set-excel-first-page-number/)

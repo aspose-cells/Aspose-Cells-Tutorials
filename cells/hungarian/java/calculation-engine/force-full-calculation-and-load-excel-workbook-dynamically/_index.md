@@ -190,6 +190,6 @@ Kísérletezz bátran különböző számítási beállításokkal, és oszd meg
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy még jobban elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess saját projektjeidben.
 
-- [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [How to force formula calculation in Java with Aspose.Cells](/cells/hu/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to force formula calculation and use lambda in Excel with C#](/cells/hu/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

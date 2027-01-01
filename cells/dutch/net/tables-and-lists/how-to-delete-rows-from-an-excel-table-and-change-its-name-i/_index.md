@@ -244,6 +244,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **celwaarden bijwerk
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een tabel te hernoemen in Excel met C# – Stapsgewijze gids](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Een Excel‑tabel maken in C# – Stapsgewijze gids](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Eerste tabel uit een Excel‑werkmap halen in C# – Complete gids](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [Hoe een tabel te hernoemen in Excel met C# – Stapsgewijze gids](/cells/nl/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Een Excel‑tabel maken in C# – Stapsgewijze gids](/cells/nl/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Eerste tabel uit een Excel‑werkmap halen in C# – Complete gids](/cells/nl/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

@@ -216,6 +216,6 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
-- [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [วิธีเติมเซลล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละขั้นตอน](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [อัตโนมัติการส่งออกข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละขั้นตอน](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/th/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [วิธีเติมเซลล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละขั้นตอน](/cells/th/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
+- [อัตโนมัติการส่งออกข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละขั้นตอน](/cells/th/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)

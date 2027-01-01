@@ -199,6 +199,6 @@ Veel plezier met coderen, en moge je via het web gegenereerde spreadsheets er al
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe lettertypen laden en extraheren uit Excel‑bestanden met Aspose.Cells Java: Een complete gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel naar HTML converteren met Aspose.Cells Java: Een stap‑voor‑stap gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Hoe afbeeldingsvoorkeuren instellen voor HTML‑conversie van Excel‑bestanden](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Hoe lettertypen laden en extraheren uit Excel‑bestanden met Aspose.Cells Java: Een complete gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel naar HTML converteren met Aspose.Cells Java: Een stap‑voor‑stap gids](/cells/nl/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Hoe afbeeldingsvoorkeuren instellen voor HTML‑conversie van Excel‑bestanden](/cells/nl/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

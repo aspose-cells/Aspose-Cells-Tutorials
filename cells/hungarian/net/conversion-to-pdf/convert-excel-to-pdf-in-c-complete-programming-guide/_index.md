@@ -227,6 +227,6 @@ Boldog kódolást, és élvezd a PDF/A‑1b kimenet megbízhatóságát minden E
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel-t PDF/A formátumba az Aspose.Cells for .NET használatával (Átfogó útmutató)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Hogyan exportáljunk Excel diagramokat PDF-be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hogyan exportáljunk Excel szeletelőket PDF-be az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel-t PDF/A formátumba az Aspose.Cells for .NET használatával (Átfogó útmutató)](/cells/hu/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Hogyan exportáljunk Excel diagramokat PDF-be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hogyan exportáljunk Excel szeletelőket PDF-be az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

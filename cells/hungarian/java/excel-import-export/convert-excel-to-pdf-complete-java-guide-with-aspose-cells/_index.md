@@ -282,6 +282,6 @@ Mindezek a kiterjesztések az általunk felállított **Aspose Cells PDF convers
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is felfedezhess a saját projektjeidben.
 
-- [Excel optimalizált PDF‑re konvertálása Aspose.Cells Java‑val: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Excel megfelelõ PDF‑re konvertálása Aspose.Cells Java‑ban: Átfogó útmutató](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Excel PDF‑re konvertálása oszlopok igazításával Java‑ban Aspose.Cells‑szel](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Excel optimalizált PDF‑re konvertálása Aspose.Cells Java‑val: Lépés‑ről‑lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Excel megfelelõ PDF‑re konvertálása Aspose.Cells Java‑ban: Átfogó útmutató](/cells/hu/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Excel PDF‑re konvertálása oszlopok igazításával Java‑ban Aspose.Cells‑szel](/cells/hu/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

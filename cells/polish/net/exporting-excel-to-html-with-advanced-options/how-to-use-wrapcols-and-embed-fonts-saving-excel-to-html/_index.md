@@ -136,6 +136,6 @@ Gdy `EmbedFonts` jest ustawione na `true`, Aspose.Cells konwertuje każdą używ
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać WRAPCOLS w C# – Tworzenie skoroszytu Excel z funkcjami Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Jak osadzać czcionki w HTML – Konwertowanie Excela do HTML przy użyciu C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Jak konwertować pliki Excel do HTML przy użyciu Aspose.Cells dla .NET: Ukrywanie nakładającej się zawartości](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Jak używać WRAPCOLS w C# – Tworzenie skoroszytu Excel z funkcjami Wrap](/cells/pl/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Jak osadzać czcionki w HTML – Konwertowanie Excela do HTML przy użyciu C#](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Jak konwertować pliki Excel do HTML przy użyciu Aspose.Cells dla .NET: Ukrywanie nakładającej się zawartości](/cells/pl/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

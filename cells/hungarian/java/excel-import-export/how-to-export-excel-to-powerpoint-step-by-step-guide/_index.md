@@ -198,6 +198,6 @@ Kísérletezzen különböző nyomtatási területekkel, oldalorientációkkal �
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Hogyan konvertáljuk az Excelt PowerPointba az Aspose.Cells for .NET‑el: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hogyan másoljuk a Pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Hogyan konvertáljuk az Excelt PowerPointba az Aspose.Cells for .NET‑el: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan másoljuk a Pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

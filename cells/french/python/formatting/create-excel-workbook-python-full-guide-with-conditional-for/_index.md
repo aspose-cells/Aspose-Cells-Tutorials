@@ -204,6 +204,6 @@ Des questions sur un cas d'utilisation spécifique ? Laissez un commentaire ci
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/fr/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

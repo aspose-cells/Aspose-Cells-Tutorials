@@ -205,6 +205,6 @@ Každý z těchto kroků staví na stejných základních konceptech, které jsm
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak převést listy Excelu do formátu XPS pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Převod Excelu do formátu XPS pomocí Aspose.Cells pro Java: Krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Převod Excelu do XPS pomocí Aspose.Cells pro Java: Krok za krokem](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Jak převést listy Excelu do formátu XPS pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Převod Excelu do formátu XPS pomocí Aspose.Cells pro Java: Krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Převod Excelu do XPS pomocí Aspose.Cells pro Java: Krok za krokem](/cells/cs/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

@@ -199,6 +199,6 @@ Nach dem Ausführen des Programms:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel exportiert – Tab‑getrennter Text Leitfaden](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Excel als Textdatei mit benutzerdefiniertem Trennzeichen speichern mit Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Wie man Excel als Text mit Aspose.Cells speichert – Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [Wie man Excel exportiert – Tab‑getrennter Text Leitfaden](/cells/de/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Excel als Textdatei mit benutzerdefiniertem Trennzeichen speichern mit Aspose.Cells](/cells/de/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Wie man Excel als Text mit Aspose.Cells speichert – Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

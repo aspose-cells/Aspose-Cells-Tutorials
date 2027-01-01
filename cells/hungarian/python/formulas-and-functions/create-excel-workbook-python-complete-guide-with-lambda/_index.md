@@ -212,6 +212,6 @@ for r_idx, row in enumerate(matrix, start=1):
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Excel munkafüzet létrehozása Aspose.Cells Java-val – Teljes útmutató](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Excel munkafüzet létrehozása és jelentések automatizálása Aspose.Cells-szel](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Hogyan hozzunk létre és mentsünk el egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel munkafüzet létrehozása Aspose.Cells Java-val – Teljes útmutató](/cells/hu/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Excel munkafüzet létrehozása és jelentések automatizálása Aspose.Cells-szel](/cells/hu/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Hogyan hozzunk létre és mentsünk el egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

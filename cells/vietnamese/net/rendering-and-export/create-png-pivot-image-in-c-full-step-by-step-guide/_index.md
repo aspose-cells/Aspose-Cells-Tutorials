@@ -246,6 +246,6 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến những pivot nặ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/vi/net/pivot-tables/create-pivot-table/)
+- [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/vi/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Create a New Pivot Table Programmatically in .NET](/cells/vi/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

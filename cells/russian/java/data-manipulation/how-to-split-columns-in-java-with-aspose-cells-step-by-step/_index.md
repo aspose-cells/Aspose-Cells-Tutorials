@@ -211,6 +211,6 @@ public class SplitColumnsExample {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [aspose cells java – Split Names into Columns](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Split Names into Columns](/cells/ru/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/ru/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/ru/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

@@ -226,6 +226,6 @@ Bây giờ bạn có nền tảng vững chắc cho bất kỳ nhiệm vụ tự
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo phạm vi đặt tên có phạm vi Workbook trong Excel bằng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Cách tạo và sử dụng Union Ranges trong Excel với Aspose.Cells .NET (Hướng dẫn C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Tạo Excel Workbook với biểu đồ bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Cách tạo phạm vi đặt tên có phạm vi Workbook trong Excel bằng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cách tạo và sử dụng Union Ranges trong Excel với Aspose.Cells .NET (Hướng dẫn C#)](/cells/vi/net/range-management/excel-union-range-aspose-cells-net/)
+- [Tạo Excel Workbook với biểu đồ bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/vi/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

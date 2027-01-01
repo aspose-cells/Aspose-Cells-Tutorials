@@ -216,6 +216,6 @@ Bereksperimenlah dengan berbagai bentuk JSON, sesuaikan opsi Smart Marker, dan A
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat Workbook dan Menyisipkan JSON ke Excel](/cells/english/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
-- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Cara Membuat Workbook dan Menyisipkan JSON ke Excel](/cells/id/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/)
+- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Impor Data Json ke Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)

@@ -251,6 +251,6 @@ C# を使って **add table to excel** を最初から最後まで実装する�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/ja/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/ja/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/ja/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

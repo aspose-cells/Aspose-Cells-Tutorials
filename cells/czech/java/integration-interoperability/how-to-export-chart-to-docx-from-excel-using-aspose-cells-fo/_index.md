@@ -200,6 +200,6 @@ Experimentujte s dalšími možnostmi – například nastavením okrajů strán
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit graf v Excelu s trendovou čárou a exportovat jej jako obrázek pomocí Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Automatizace přístupu ke grafům v Excelu pomocí Aspose.Cells Java: krok za krokem](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Přizpůsobení popisků dat v grafu Excelu pomocí Aspose.Cells for Java: krok za krokem](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [Jak vytvořit graf v Excelu s trendovou čárou a exportovat jej jako obrázek pomocí Aspose.Cells for Java](/cells/cs/java/advanced-excel-charts/trendline-analysis/)
+- [Automatizace přístupu ke grafům v Excelu pomocí Aspose.Cells Java: krok za krokem](/cells/cs/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Přizpůsobení popisků dat v grafu Excelu pomocí Aspose.Cells for Java: krok za krokem](/cells/cs/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

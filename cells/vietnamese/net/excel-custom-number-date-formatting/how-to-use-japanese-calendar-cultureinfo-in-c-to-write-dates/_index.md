@@ -270,6 +270,6 @@ Hãy thoải mái thử nghiệm với các chuỗi niên hiệu khác, bộ d�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel với ngày theo Japanese Calendar – Hướng dẫn đầy đủ](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Phân tích ngày theo Japanese Era trong Excel – Hướng dẫn đầy đủ cho nhà phát triển C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Cách tạo workbook Excel và phân tích ngày Nhật trong C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Tạo Workbook Excel với ngày theo Japanese Calendar – Hướng dẫn đầy đủ](/cells/vi/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Phân tích ngày theo Japanese Era trong Excel – Hướng dẫn đầy đủ cho nhà phát triển C#](/cells/vi/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Cách tạo workbook Excel và phân tích ngày Nhật trong C#](/cells/vi/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

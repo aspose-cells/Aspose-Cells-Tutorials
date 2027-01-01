@@ -206,6 +206,6 @@ Tất cả những điều này đều dựa trên nền tảng **Aspose.Cells**
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/vi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

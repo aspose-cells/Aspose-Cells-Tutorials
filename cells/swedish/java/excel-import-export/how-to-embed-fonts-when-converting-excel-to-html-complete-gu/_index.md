@@ -197,6 +197,6 @@ Lycka till med kodningen, och må dina webbgenererade kalkylblad alltid se lika 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar och extraherar typsnitt från Excel‑filer med Aspose.Cells Java: En komplett guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: Hur man ställer in bildpreferenser för HTML‑konvertering av Excel‑filer](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Hur man laddar och extraherar typsnitt från Excel‑filer med Aspose.Cells Java: En komplett guide](/cells/sv/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: Hur man ställer in bildpreferenser för HTML‑konvertering av Excel‑filer](/cells/sv/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

@@ -255,6 +255,6 @@ Neváhejte experimentovat s variantami – například odstraňovat filtry z ví
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Odstranit AutoFilter z Excelu – Kompletní průvodce C#](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Přidat tabulku do Excelu s C# – Vymazat AutoFilter a uložit soubor](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/cs/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Odstranit AutoFilter z Excelu – Kompletní průvodce C#](/cells/cs/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Přidat tabulku do Excelu s C# – Vymazat AutoFilter a uložit soubor](/cells/cs/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

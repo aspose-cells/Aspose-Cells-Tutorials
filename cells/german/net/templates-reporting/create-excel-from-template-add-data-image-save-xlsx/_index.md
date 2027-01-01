@@ -98,6 +98,6 @@ Nachdem die Arbeitsmappe im Speicher ist, ist der nächste logische Schritt, **D
 
 ## Verwandte Tutorials
 
-- [Wie man Bilder in Excel mit Aspose.Cells für .NET einfügt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel-Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Wie man Bilder in Excel mit Aspose.Cells für .NET einfügt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel-Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells erstellen und speichern](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

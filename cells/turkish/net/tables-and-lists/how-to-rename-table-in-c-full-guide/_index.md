@@ -290,6 +290,6 @@ Başka sorularınız mı var? Yorum bırakın veya *how to add rows to a table i
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells ile .NET'te Excel Çalışma Sayfalarını İsimle Kaldırma: Verimli Dosya Yönetimi](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak HTML'de Tek Sayfa Sekme Adını Özelleştirme](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Birleştirme ve Yeniden Adlandırma: Adım Adım Kılavuz](/cells/tr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells ile .NET'te Excel Çalışma Sayfalarını İsimle Kaldırma: Verimli Dosya Yönetimi](/cells/tr/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak HTML'de Tek Sayfa Sekme Adını Özelleştirme](/cells/tr/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

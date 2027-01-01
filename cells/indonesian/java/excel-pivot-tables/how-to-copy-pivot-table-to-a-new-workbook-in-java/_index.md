@@ -182,6 +182,6 @@ Selanjutnya Anda dapat menjelajahi topik terkait seperti **bagaimana menyalin pi
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/id/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/id/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [How to copy range and preserve a pivot table in Java](/cells/id/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

@@ -219,6 +219,6 @@ Keyifli kodlamalar ve hassasiyet kontrolüyle CSV dışa aktarmaların tadını 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [How to Export CSV with Java – Set Significant Digits & Export Range to CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Export CSV with Java – Set Significant Digits & Export Range to CSV](/cells/tr/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/tr/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

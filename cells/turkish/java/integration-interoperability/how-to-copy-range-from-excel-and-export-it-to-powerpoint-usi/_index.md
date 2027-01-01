@@ -220,6 +220,6 @@ Seçeneklerle denemeler yapın ve kodu kendi raporlama hattınıza uyarlayın. S
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı bir şekilde ele alan tam çalışan kod örnekleri içerir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar sunar.
 
-- [Excel'i PowerPoint'e Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Aspose.Cells Java ile Excel'de Birden Fazla Sütunu Kopyalama: Tam Kılavuz](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Excel'i PowerPoint'e Aktarma – Adım Adım Kılavuz](/cells/tr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Aspose.Cells Java ile Excel'de Birden Fazla Sütunu Kopyalama: Tam Kılavuz](/cells/tr/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

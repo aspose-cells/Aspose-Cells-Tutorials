@@ -314,6 +314,6 @@ Provalo, sperimenta con le impostazioni opzionali e lascia che la conversione di
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/it/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/it/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/it/java/workbook-operations/excel-to-html-aspose-cells-java/)

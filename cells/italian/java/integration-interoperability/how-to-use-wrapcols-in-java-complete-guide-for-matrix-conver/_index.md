@@ -188,6 +188,6 @@ Buon coding, e che le tue matrici si “spilino” sempre esattamente dove ti as
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire i nomi delle celle Excel in indici usando Aspose.Cells per Java&#58; Guida passo passo](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Come impostare una cella attiva in Excel usando Aspose.Cells per Java&#58; Guida completa](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Come convertire i nomi delle celle Excel in indici usando Aspose.Cells per Java&#58; Guida passo passo](/cells/it/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/it/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Come impostare una cella attiva in Excel usando Aspose.Cells per Java&#58; Guida completa](/cells/it/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

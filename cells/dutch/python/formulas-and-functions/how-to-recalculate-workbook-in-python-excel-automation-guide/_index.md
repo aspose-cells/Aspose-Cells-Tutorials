@@ -211,6 +211,6 @@ Klaar voor de volgende uitdaging? Probeer meerdere MAP‑aanroepen te koppelen o
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

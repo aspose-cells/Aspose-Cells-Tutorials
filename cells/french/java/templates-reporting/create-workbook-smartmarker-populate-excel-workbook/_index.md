@@ -165,6 +165,6 @@ Une idée qui vous intrigue ? Laissez un commentaire, et bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/fr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/fr/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

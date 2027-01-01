@@ -235,6 +235,6 @@ Aspose.Cells はランタイムで利用可能なフォントのみ埋め込む�
 
 ## 関連チュートリアル
 
-- [Aspose.Cells を使用した Java での Excel を HTML に変換: ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Aspose.Cells Java を使用した Excel の HTML へのエクスポート: ステップバイステップガイド](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Aspose.Cells Java を使用したツールチップ付き Excel の HTML 変換: 包括的ガイド](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Aspose.Cells を使用した Java での Excel を HTML に変換: ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Aspose.Cells Java を使用した Excel の HTML へのエクスポート: ステップバイステップガイド](/cells/ja/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Aspose.Cells Java を使用したツールチップ付き Excel の HTML 変換: 包括的ガイド](/cells/ja/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

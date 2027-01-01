@@ -226,6 +226,6 @@ Happy coding, and feel free to experiment with different ranges and workbook set
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/pl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/pl/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/pl/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

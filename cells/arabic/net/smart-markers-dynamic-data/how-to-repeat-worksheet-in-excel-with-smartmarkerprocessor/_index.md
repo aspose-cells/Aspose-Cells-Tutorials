@@ -248,6 +248,6 @@ class Program
 
 بعد ذلك، قد تستكشف:
 
-- [كيفية تكرار أوراق العمل – دليل كامل لأتمتة Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [إنشاء ورقة عمل لكل عنصر – كيفية تكرار ورقة العمل في C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [كيفية توسيع المصفوفة في Excel وتعبئة قالب](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [كيفية تكرار أوراق العمل – دليل كامل لأتمتة Excel](/cells/ar/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [إنشاء ورقة عمل لكل عنصر – كيفية تكرار ورقة العمل في C#](/cells/ar/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [كيفية توسيع المصفوفة في Excel وتعبئة قالب](/cells/ar/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

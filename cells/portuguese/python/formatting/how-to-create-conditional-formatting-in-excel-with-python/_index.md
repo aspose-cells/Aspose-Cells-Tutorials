@@ -202,6 +202,6 @@ Boa codificação, e sinta-se à vontade para experimentar diferentes cores, int
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Create Excel workbook Python date conditional formatting](/cells/pt/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [How to apply time period conditional formatting in Excel using Python](/cells/pt/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/pt/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)

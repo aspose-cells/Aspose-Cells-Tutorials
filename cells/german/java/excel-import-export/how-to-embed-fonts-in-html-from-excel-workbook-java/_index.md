@@ -195,6 +195,6 @@ Unten finden Sie eine komplette, eigenständige Java‑Klasse, die Sie kompilier
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java&#58; Ein vollständiger Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel nach HTML konvertieren mit Aspose.Cells Java&#58; Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Wie man Excel‑Daten mit Aspose.Cells Java nach HTML5 exportiert](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java&#58; Ein vollständiger Leitfaden](/cells/de/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel nach HTML konvertieren mit Aspose.Cells Java&#58; Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Wie man Excel‑Daten mit Aspose.Cells Java nach HTML5 exportiert](/cells/de/java/import-export/aspose-cells-java-export-excel-html5/)

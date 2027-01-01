@@ -210,6 +210,6 @@ public class CreateExcelTable {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโครงการของคุณ  
 
-- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)  
+- [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/th/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)  
 - [สร้างและบันทึก Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)  
 - [สร้างและบันทึก Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)  

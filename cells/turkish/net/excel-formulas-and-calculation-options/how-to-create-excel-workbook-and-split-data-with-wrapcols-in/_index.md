@@ -248,6 +248,6 @@ Farklı dizi kaynakları, sütun sayıları ve ek formüllerle deney yaparak bu 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Excel Çalışma Kitabı Oluştur – WRAPCOLS ile Diziyi Matrise Dönüştür](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Excel Çalışma Kitabı C# – Adım Adım Kılavuz](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [C#'ta WRAPCOLS Kullanımı – Wrap Fonksiyonlarıyla Excel Çalışma Kitabı Oluşturma](/cells/tr/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Excel Çalışma Kitabı Oluştur – WRAPCOLS ile Diziyi Matrise Dönüştür](/cells/tr/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Excel Çalışma Kitabı C# – Adım Adım Kılavuz](/cells/tr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

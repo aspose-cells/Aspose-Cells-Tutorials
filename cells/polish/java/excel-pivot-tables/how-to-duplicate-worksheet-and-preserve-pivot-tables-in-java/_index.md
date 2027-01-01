@@ -181,6 +181,6 @@ Poniżej znajduje się pełny program, który zawiera wszystkie omówione kroki.
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Jak wdrożyć segmentatory w tabelach przestawnych przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak wdrożyć segmentatory w tabelach przestawnych przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

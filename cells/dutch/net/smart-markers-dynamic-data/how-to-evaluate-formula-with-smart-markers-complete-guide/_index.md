@@ -194,6 +194,6 @@ Veel plezier met coderen, en moge je spreadsheets altijd correct berekenen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose.Cells Smart Markers te Implementeren in C# voor Dynamische Excel‑Rapportage](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Dynamische Formules Gebruiken in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [IsBlank Evalueren met Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Hoe Aspose.Cells Smart Markers te Implementeren in C# voor Dynamische Excel‑Rapportage](/cells/nl/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Dynamische Formules Gebruiken in Smart Markers Aspose.Cells](/cells/nl/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [IsBlank Evalueren met Smart Markers in Aspose.Cells](/cells/nl/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

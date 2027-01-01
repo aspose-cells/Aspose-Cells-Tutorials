@@ -205,6 +205,6 @@ Destination workbook saved successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει ολοκληρωμένα παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/el/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/el/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/el/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

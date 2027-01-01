@@ -197,6 +197,6 @@ Selamat coding, semoga spreadsheet Anda selalu menghitung dengan benar!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengimplementasikan Aspose.Cells Smart Markers dalam C# untuk Pelaporan Excel Dinamis](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Gunakan Formula Dinamis dalam Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Evaluasi IsBlank dengan Smart Markers di Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Cara Mengimplementasikan Aspose.Cells Smart Markers dalam C# untuk Pelaporan Excel Dinamis](/cells/id/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Gunakan Formula Dinamis dalam Smart Markers Aspose.Cells](/cells/id/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Evaluasi IsBlank dengan Smart Markers di Aspose.Cells](/cells/id/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

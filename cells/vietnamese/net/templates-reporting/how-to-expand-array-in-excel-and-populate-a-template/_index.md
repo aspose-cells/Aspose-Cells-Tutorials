@@ -187,6 +187,6 @@ Bạn có thể thoải mái thử nghiệm với các mảng nguồn khác nhau
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất dữ liệu ra Excel: Điền mẫu từ một mảng trong C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Cách tạo mảng trong Excel với C# – Hướng dẫn từng bước](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Xử lý dữ liệu bằng hàm mảng trong Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Xuất dữ liệu ra Excel: Điền mẫu từ một mảng trong C#](/cells/vi/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Cách tạo mảng trong Excel với C# – Hướng dẫn từng bước](/cells/vi/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Xử lý dữ liệu bằng hàm mảng trong Excel](/cells/vi/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

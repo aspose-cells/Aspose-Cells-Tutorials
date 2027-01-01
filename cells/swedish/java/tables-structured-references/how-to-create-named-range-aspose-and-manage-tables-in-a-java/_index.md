@@ -184,6 +184,6 @@ Känn dig fri att anpassa exemplet till dina egna datamodeller och experimentera
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Skapa stil‑namngivet område Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/sv/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Skapa stil‑namngivet område Excel Aspose Cells Java](/cells/sv/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/sv/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

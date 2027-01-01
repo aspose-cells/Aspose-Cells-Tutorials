@@ -251,6 +251,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.Cells for Java 将 Excel 工作簿保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可缩放矢量图形）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells 在 Java 中将 Excel 图表转换为 SVG](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将 Excel 工作簿保存为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可缩放矢量图形）](/cells/zh/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells 在 Java 中将 Excel 图表转换为 SVG](/cells/zh/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

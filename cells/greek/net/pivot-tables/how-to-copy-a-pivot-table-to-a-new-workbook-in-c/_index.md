@@ -278,6 +278,6 @@ A: Όχι. Ένας πίνακας pivot χρειάζεται την cache το�
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Αντιγραφή Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [Πώς να αντιγράψετε πίνακα pivot στο Excel με C# και Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Αντιγραφή πίνακα pivot σε νέο βιβλίο εργασίας, εξαγωγή σχήματος σε PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Αντιγραφή Πίνακα Pivot](/cells/el/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Πώς να αντιγράψετε πίνακα pivot στο Excel με C# και Aspose.Cells](/cells/el/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Αντιγραφή πίνακα pivot σε νέο βιβλίο εργασίας, εξαγωγή σχήματος σε PowerPoint](/cells/el/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

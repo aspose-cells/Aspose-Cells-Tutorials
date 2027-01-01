@@ -228,6 +228,6 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/ar/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/ar/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/ar/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

@@ -287,6 +287,6 @@ Console.WriteLine($"First imported name: {firstName}");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [استيراد JSON إلى Excel بسهولة باستخدام Aspose.Cells للـ .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [استيراد JSON إلى Excel بسهولة باستخدام Aspose.Cells للـ .NET](/cells/ar/net/import-export/import-json-excel-aspose-cells-net/)

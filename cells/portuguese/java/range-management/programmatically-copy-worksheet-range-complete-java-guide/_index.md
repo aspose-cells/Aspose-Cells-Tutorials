@@ -282,6 +282,6 @@ Sinta‑se à vontade para experimentar e, se encontrar algum obstáculo, deixe 
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Copiar Múltiplas Colunas no Excel Usando Aspose.Cells Java: Um Guia Completo](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Copiar Colunas do Excel de Forma Eficiente Usando Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Copiar Imagens Entre Planilhas no Excel Usando Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Como Copiar Múltiplas Colunas no Excel Usando Aspose.Cells Java: Um Guia Completo](/cells/pt/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Copiar Colunas do Excel de Forma Eficiente Usando Aspose.Cells for Java: Um Guia Abrangente](/cells/pt/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Copiar Imagens Entre Planilhas no Excel Usando Aspose.Cells for Java: Um Guia Abrangente](/cells/pt/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

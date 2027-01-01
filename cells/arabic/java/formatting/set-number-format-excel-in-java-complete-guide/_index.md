@@ -264,6 +264,6 @@ public class ExcelNumberFormatDemo {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java تعيين خلية نشطة Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java تعيين خلية نشطة Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

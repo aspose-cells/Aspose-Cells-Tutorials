@@ -251,6 +251,6 @@ Denemeler yapmaktan çekinmeyin: aralığı değiştirin, dilimleyiciler ekleyin
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Pivot Tablo Kaynak Verisini Değiştirme | Veri Analizi Rehberi](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Pivot Tablo Uyumluluğunu Yönetme | Veri Analizi Rehberi](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel’de Pivot Tablo Oluşturma](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET ile Pivot Tablo Kaynak Verisini Değiştirme | Veri Analizi Rehberi](/cells/tr/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Pivot Tablo Uyumluluğunu Yönetme | Veri Analizi Rehberi](/cells/tr/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel’de Pivot Tablo Oluşturma](/cells/tr/net/pivot-tables/create-pivot-table/)

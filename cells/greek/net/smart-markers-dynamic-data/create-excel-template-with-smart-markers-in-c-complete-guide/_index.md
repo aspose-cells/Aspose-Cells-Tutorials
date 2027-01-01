@@ -233,6 +233,6 @@ Open the file and you’ll see "High" in cell A1.
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Excel Automation: Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Δημιουργία και Αποθήκευση Excel Workbook ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel Automation: Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Δημιουργία και Αποθήκευση Excel Workbook ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/el/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

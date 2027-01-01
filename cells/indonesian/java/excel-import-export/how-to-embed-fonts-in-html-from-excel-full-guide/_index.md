@@ -210,6 +210,6 @@ Ada pertanyaan lebih lanjut tentang menyematkan font atau mengekspor file Excel?
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Ekspor Excel ke HTML menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Cara Menonaktifkan Skrip Frame dan Properti Dokumen dalam Ekspor HTML Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/id/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Ekspor Excel ke HTML menggunakan Aspose.Cells Java: Panduan Langkah‑per‑Langkah](/cells/id/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Cara Menonaktifkan Skrip Frame dan Properti Dokumen dalam Ekspor HTML Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

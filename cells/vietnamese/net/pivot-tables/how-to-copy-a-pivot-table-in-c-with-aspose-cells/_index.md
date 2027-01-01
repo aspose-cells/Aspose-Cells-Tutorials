@@ -247,6 +247,6 @@ Bạn giờ đã biết **cách sao chép một pivot table** trong C# bằng c�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/vi/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/vi/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/vi/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

@@ -224,6 +224,6 @@ Veel programmeerplezier, en voel je vrij om het voorbeeld aan te passen aan je e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/nl/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/nl/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [How to create workbook and convert string to date in C#](/cells/nl/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

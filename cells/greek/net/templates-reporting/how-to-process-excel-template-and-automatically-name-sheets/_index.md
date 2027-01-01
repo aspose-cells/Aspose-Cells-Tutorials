@@ -291,6 +291,6 @@ class ExcelTemplateProcessor
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικότατα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel από Πρότυπο – Οδηγός βήμα‑βήμα για .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [Πώς να συγχωνεύσετε και να μετονομάσετε φύλλα Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα‑βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Πώς να συνδέσετε φύλλα στο Excel με SmartMarker – Οδηγός βήμα‑βήμα](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [Δημιουργία Excel από Πρότυπο – Οδηγός βήμα‑βήμα για .NET Developers](/cells/el/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [Πώς να συγχωνεύσετε και να μετονομάσετε φύλλα Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα‑βήμα](/cells/el/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Πώς να συνδέσετε φύλλα στο Excel με SmartMarker – Οδηγός βήμα‑βήμα](/cells/el/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

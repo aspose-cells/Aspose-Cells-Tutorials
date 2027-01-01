@@ -213,6 +213,6 @@ Silakan bereksperimen dengan nama properti yang berbeda, beberapa lembar kerja, 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Excel Workbook C# – Tambahkan Properti Kustom & Simpan XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Buat Excel Workbook – Tambahkan Properti Kustom dan Simpan sebagai XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Cara membuat Excel workbook C# dengan format khusus dan simpan sebagai XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Buat Excel Workbook C# – Tambahkan Properti Kustom & Simpan XLSB](/cells/id/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Buat Excel Workbook – Tambahkan Properti Kustom dan Simpan sebagai XLSB](/cells/id/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Cara membuat Excel workbook C# dengan format khusus dan simpan sebagai XLSX](/cells/id/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

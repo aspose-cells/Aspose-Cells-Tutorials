@@ -167,6 +167,6 @@ Siéntete libre de experimentar—cambia el libro de origen, prueba diferentes f
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir Excel a SVG usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Cómo extraer fuentes de archivos Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Cómo establecer estilos de fuente en Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Convertir Excel a SVG usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Cómo extraer fuentes de archivos Excel usando Aspose.Cells para .NET](/cells/es/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Cómo establecer estilos de fuente en Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/es/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

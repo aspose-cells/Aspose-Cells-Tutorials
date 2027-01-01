@@ -187,6 +187,6 @@ workbook.getWorksheets().get(0).autoFitColumns();
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจคของคุณ
 
-- [นำเข้า JSON ไปยัง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [นำเข้าข้อมูล JSON ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [นำเข้า JSON ไปยัง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [นำเข้าข้อมูล JSON ไปยัง Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/th/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [นำเข้า Json ไปยัง Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)

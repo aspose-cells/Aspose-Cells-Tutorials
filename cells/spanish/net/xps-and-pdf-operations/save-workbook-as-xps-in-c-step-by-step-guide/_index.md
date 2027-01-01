@@ -250,6 +250,6 @@ Hemos cubierto todo lo necesario para **guardar libro de trabajo como XPS** usan
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/es/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)

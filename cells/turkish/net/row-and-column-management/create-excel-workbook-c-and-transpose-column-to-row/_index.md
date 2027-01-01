@@ -226,6 +226,6 @@ Artık **create excel workbook c#** nasıl oluşturulur, verilerle nasıl doldur
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta Yeni Çalışma Kitabı Oluşturma – Formül Ekle ve Excel Dosyasını Kaydet](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Aspose.Cells .NET ile Excel'de Satır ve Sütun Stilini Ustalıkla Kullanma: Geliştiriciler İçin Kapsamlı Rehber](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Aspose.Cells .NET Kullanarak Pasta Grafikli Excel Çalışma Kitabı Oluşturma - Kapsamlı Rehber](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [C#'ta Yeni Çalışma Kitabı Oluşturma – Formül Ekle ve Excel Dosyasını Kaydet](/cells/tr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Aspose.Cells .NET ile Excel'de Satır ve Sütun Stilini Ustalıkla Kullanma: Geliştiriciler İçin Kapsamlı Rehber](/cells/tr/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Aspose.Cells .NET Kullanarak Pasta Grafikli Excel Çalışma Kitabı Oluşturma - Kapsamlı Rehber](/cells/tr/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

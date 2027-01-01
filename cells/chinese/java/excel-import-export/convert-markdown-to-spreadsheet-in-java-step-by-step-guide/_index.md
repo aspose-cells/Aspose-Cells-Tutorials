@@ -257,6 +257,6 @@ class MarkdownExcelConverterTest {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.Cells 将 Markdown 加载到 Excel – 导入 Markdown 文件](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [如何使用 Aspose.Cells for Java 将 Excel 加载并保存为 Markdown](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [如何使用 Aspose.Cells 将 Markdown 加载到 Excel – 导入 Markdown 文件](/cells/zh/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [如何使用 Aspose.Cells for Java 将 Excel 加载并保存为 Markdown](/cells/zh/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)

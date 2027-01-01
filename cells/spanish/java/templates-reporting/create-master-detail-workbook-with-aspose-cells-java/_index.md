@@ -198,6 +198,6 @@ Los conceptos de **maestro‑
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/es/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)

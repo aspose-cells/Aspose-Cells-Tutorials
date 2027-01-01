@@ -201,6 +201,6 @@ Om du fann den här guiden hjälpsam, ge den ett stjärnmärke, dela den med dit
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/sv/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

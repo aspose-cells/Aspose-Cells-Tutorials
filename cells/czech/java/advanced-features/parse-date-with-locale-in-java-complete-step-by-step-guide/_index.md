@@ -244,6 +244,6 @@ Máte složitý locale nebo neočekávanou chybu při parsování? Zanechte kome
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Mistrovství prezentace dat v Excelu: číselné a vlastní formátování data s Aspose.Cells pro Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Efektivní převod Excelu do PDF s vlastními formáty data pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Ovládněte systém data 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Mistrovství prezentace dat v Excelu: číselné a vlastní formátování data s Aspose.Cells pro Java](/cells/cs/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Efektivní převod Excelu do PDF s vlastními formáty data pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Ovládněte systém data 1904 v Excelu pomocí Aspose.Cells Java pro efektivní operace s buňkami](/cells/cs/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

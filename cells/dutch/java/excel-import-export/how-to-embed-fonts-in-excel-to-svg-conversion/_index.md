@@ -167,6 +167,6 @@ Voel je vrij om te experimenteren—verwissel de bron‑werkmap, probeer verschi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel naar SVG converteren met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Hoe lettertypen uit Excel‑bestanden te extraheren met Aspose.Cells voor .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Hoe lettertype‑stijlen in te stellen in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Excel naar SVG converteren met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/nl/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Hoe lettertypen uit Excel‑bestanden te extraheren met Aspose.Cells voor .NET](/cells/nl/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Hoe lettertype‑stijlen in te stellen in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

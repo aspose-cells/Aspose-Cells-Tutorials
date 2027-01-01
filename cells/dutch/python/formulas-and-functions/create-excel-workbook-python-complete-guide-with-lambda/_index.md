@@ -201,6 +201,6 @@ Beide benaderingen geven je dezelfde lijst `[6, 15, 24]`, wat bevestigt dat **ho
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Excel-werkmap met Aspose.Cells Java - Complete gids](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Maak Excel-werkmap & automatiseer rapporten met Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Hoe een Excel-werkmap te maken en op te slaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Maak Excel-werkmap met Aspose.Cells Java - Complete gids](/cells/nl/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Maak Excel-werkmap & automatiseer rapporten met Aspose.Cells](/cells/nl/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Hoe een Excel-werkmap te maken en op te slaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

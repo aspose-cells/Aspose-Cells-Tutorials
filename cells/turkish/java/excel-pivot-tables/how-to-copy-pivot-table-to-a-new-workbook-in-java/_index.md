@@ -183,6 +183,6 @@ Buradan, **how to copy pivot**'ı farklı çalışma sayfalarına kopyalama, piv
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da Yeni Çalışma Kitabı Oluşturma – Pivot Tablosunu Kopyalama Tam Rehberi](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Çalışma Kitapları Arasında Pivot Tablosu Kopyalama – Adım Adım Java Rehberi](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Java'da Aralığı Nasıl Kopyalar ve Pivot Tablosunu Nasıl Korur](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Java'da Yeni Çalışma Kitabı Oluşturma – Pivot Tablosunu Kopyalama Tam Rehberi](/cells/tr/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Çalışma Kitapları Arasında Pivot Tablosu Kopyalama – Adım Adım Java Rehberi](/cells/tr/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Java'da Aralığı Nasıl Kopyalar ve Pivot Tablosunu Nasıl Korur](/cells/tr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

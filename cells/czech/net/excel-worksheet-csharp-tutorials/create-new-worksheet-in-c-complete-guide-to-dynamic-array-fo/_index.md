@@ -259,6 +259,6 @@ Vyzkoušejte to, upravte zdrojovou oblast, vyměňte `SORT` za `FILTER` nebo nas
 
 ## Související tutoriály
 
-- [Jak vytvořit a uložit Excel workbook jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Vytvořit a uložit Excel workbook jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Jak vytvořit a stylovat Excel tabulky pomocí Aspose.Cells pro .NET | Průvodce krok za krokem](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Jak vytvořit a uložit Excel workbook jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Vytvořit a uložit Excel workbook jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Jak vytvořit a stylovat Excel tabulky pomocí Aspose.Cells pro .NET | Průvodce krok za krokem](/cells/cs/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

@@ -233,6 +233,6 @@ A partir daqui, você pode
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código totalmente funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Create Excel Workbook – Wrap Columns and Save as XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/pt/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/pt/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create Excel Workbook – Wrap Columns and Save as XLSX](/cells/pt/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

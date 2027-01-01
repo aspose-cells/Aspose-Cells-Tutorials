@@ -189,6 +189,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/vi/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/vi/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

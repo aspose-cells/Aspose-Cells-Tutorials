@@ -198,6 +198,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **convert Excel to Powe
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã đầy đủ, hoạt động, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cách sao chép Pivot Table trong C# – Chuyển đổi Excel sang PPTX, sao chép vùng và tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Cách lưu file Excel ở nhiều định dạng bằng Aspose.Cells .NET (Hướng dẫn 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/vi/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cách sao chép Pivot Table trong C# – Chuyển đổi Excel sang PPTX, sao chép vùng và tạo Textbox](/cells/vi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Cách lưu file Excel ở nhiều định dạng bằng Aspose.Cells .NET (Hướng dẫn 2023)](/cells/vi/net/workbook-operations/aspose-cells-net-save-excel-formats/)

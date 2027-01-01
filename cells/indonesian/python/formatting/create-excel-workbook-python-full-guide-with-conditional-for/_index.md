@@ -203,6 +203,6 @@ Ada pertanyaan tentang kasus penggunaan tertentu? Tinggalkan komentar di bawah, 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Otomatisasi Excel dengan Aspose.Cells .NET: Buat Workbook & Atur Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Otomatisasi Excel dengan Aspose.Cells .NET: Buat Workbook & Atur Tautan Eksternal](/cells/id/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Buat & Simpan Workbook Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Buat & Simpan Workbook Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

@@ -187,6 +187,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/zh/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/zh/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/zh/net/pivot-tables/create-pivot-table/)

@@ -192,6 +192,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο Εργασίας σε Άλλο χρησιμοποιώντας Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Αντιγραφή Φύλλων Εντός Βιβλίου Εργασίας Χρησιμοποιώντας Aspose.Cells για .NET - Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Αντιγραφή Δεδομένων Εντός Βιβλίου Εργασίας χρησιμοποιώντας Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο Εργασίας σε Άλλο χρησιμοποιώντας Aspose.Cells](/cells/el/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Αντιγραφή Φύλλων Εντός Βιβλίου Εργασίας Χρησιμοποιώντας Aspose.Cells για .NET - Οδηγός Βήμα‑Βήμα](/cells/el/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Αντιγραφή Δεδομένων Εντός Βιβλίου Εργασίας χρησιμοποιώντας Aspose.Cells](/cells/el/net/worksheet-value-operations/copy-data-within-workbook/)

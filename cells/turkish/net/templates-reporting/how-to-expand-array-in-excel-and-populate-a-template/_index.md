@@ -187,6 +187,6 @@ Farklı kaynak dizileri, işaretçi adları ve çalışma kitabı düzenleriyle 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Export Data to Excel: Populate a Template from an Array in C#](/cells/tr/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [How to create array in Excel with C# – Step-by-Step Guide](/cells/tr/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Processing Data Using Array Function in Excel](/cells/tr/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

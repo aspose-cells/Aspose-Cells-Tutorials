@@ -205,6 +205,6 @@ Selamat coding!
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Mengonversi Excel ke PDF yang Mematuhi Standar menggunakan Aspose.Cells di Java: Panduan Komprehensif](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Panduan Komprehensif untuk Mengonversi Workbook Excel ke PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Mengonversi Excel ke PDF yang Mematuhi Standar menggunakan Aspose.Cells di Java: Panduan Komprehensif](/cells/id/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Panduan Komprehensif untuk Mengonversi Workbook Excel ke PDF](/cells/id/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

@@ -219,6 +219,6 @@ Vyzkoušejte kód, upravte šablonu a nechte automatizaci, aby za vás udělala 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java: Vytvoření a uložení Excel sešitů – průvodce krok za krokem](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [Vytvoření a přizpůsobení Excel sešitů pomocí Aspose.Cells Java: průvodce krok za krokem](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java: Vytvoření a uložení Excel sešitů – průvodce krok za krokem](/cells/cs/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [Vytvoření a přizpůsobení Excel sešitů pomocí Aspose.Cells Java: průvodce krok za krokem](/cells/cs/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

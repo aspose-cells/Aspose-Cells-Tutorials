@@ -203,6 +203,6 @@ Vyzkoušejte to a proměňte jednoduchý export buňky v univerzální nástroj 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Jak exportovat soubory Excel v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Jak exportovat soubory Excel v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/cs/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/cell-operations/access-cell-by-name-aspose-cells-net/)

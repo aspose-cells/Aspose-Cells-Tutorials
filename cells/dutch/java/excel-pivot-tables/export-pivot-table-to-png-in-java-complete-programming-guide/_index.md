@@ -249,6 +249,6 @@ Heb je vragen over het verwerken van grotere werkmappen of integratie met Spring
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je de bron van een Excel Pivot Table bijwerkt met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatiseer Excel Pivot Table styling en opslaan met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Excel Pivot Table manipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hoe je de bron van een Excel Pivot Table bijwerkt met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatiseer Excel Pivot Table styling en opslaan met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Excel Pivot Table manipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/nl/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

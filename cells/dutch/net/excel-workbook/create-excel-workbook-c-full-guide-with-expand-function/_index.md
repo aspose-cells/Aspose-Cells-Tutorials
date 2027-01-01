@@ -226,6 +226,6 @@ You now have a solid foundation for any automation task that involves generating
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hoe maak je werkmap‑gescopeerde benoemde bereiken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Hoe maak en gebruik je unie‑bereiken in Excel met Aspose.Cells .NET (C#‑gids)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Excel-werkmap maken met grafieken met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Hoe maak je werkmap‑gescopeerde benoemde bereiken in Excel met Aspose.Cells .NET](/cells/nl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Hoe maak en gebruik je unie‑bereiken in Excel met Aspose.Cells .NET (C#‑gids)](/cells/nl/net/range-management/excel-union-range-aspose-cells-net/)
+- [Excel-werkmap maken met grafieken met Aspose.Cells .NET | Stapsgewijze gids](/cells/nl/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

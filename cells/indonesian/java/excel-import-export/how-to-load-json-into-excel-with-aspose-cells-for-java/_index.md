@@ -234,6 +234,6 @@ Jika Anda lebih suka setiap objek pada baris terpisah, ganti marker dengan `&=JS
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Buat Workbook Excel C# – Sisipkan JSON dan Simpan sebagai XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Simpan Workbook Excel dari JSON – Panduan Lengkap](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells](/cells/id/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Buat Workbook Excel C# – Sisipkan JSON dan Simpan sebagai XLSX](/cells/id/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Simpan Workbook Excel dari JSON – Panduan Lengkap](/cells/id/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

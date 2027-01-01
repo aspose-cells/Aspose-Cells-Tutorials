@@ -240,6 +240,6 @@ Se incontri un problema, lascia un commento qui sotto o consulta la documentazio
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni del Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni del Workbook](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)

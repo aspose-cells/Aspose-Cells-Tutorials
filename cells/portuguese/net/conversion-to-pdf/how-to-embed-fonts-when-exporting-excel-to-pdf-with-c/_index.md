@@ -185,6 +185,6 @@ Agora você sabe **como incorporar fontes** ao **exportar Excel para PDF** usand
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/pt/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/pt/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/pt/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

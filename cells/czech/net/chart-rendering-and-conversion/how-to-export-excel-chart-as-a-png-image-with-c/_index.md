@@ -203,6 +203,6 @@ S tímto základem můžete integrovat export grafů do automatizovaného report
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod koláčového grafu z Excelu na obrázek pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Export grafu jako PNG – Kompletní průvodce převodem Excelu do HTML s Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Export buněk Excelu na obrázek pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Převod koláčového grafu z Excelu na obrázek pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/cs/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Export grafu jako PNG – Kompletní průvodce převodem Excelu do HTML s Aspose.Cells](/cells/cs/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Export buněk Excelu na obrázek pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/cs/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

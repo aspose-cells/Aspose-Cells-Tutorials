@@ -245,6 +245,6 @@ Mỗi chủ đề trên đều dựa trên nền tảng chúng ta đã xây dự
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ hoạt động cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/vi/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/vi/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

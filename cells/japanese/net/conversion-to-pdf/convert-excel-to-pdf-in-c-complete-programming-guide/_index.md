@@ -225,6 +225,6 @@ pdfOptions.ImageQuality = 80; // reduces size while keeping decent quality
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/ja/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

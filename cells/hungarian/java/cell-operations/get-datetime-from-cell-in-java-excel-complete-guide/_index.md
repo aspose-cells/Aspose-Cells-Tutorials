@@ -247,9 +247,9 @@ Van egy bonyolult dátumformátum, amit nem tudsz megoldani? Hagyj megjegyzést 
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Mesteri szintű 1904-es dátumrendszer kezelése Excelben az Aspose.Cells Java segítségével a hatékony cellaműveletekhez](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Hogyan valósítsunk meg rekurzív cellaszámítást az Aspose.Cells Java-ban a fejlett Excel automatizálásért](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Hogyan konvertáljuk az Excel cellaneveket indexekre az Aspose.Cells for Java segítségével: lépésről‑lépésre útmutató](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Mesteri szintű 1904-es dátumrendszer kezelése Excelben az Aspose.Cells Java segítségével a hatékony cellaműveletekhez](/cells/hu/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Hogyan valósítsunk meg rekurzív cellaszámítást az Aspose.Cells Java-ban a fejlett Excel automatizálásért](/cells/hu/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Hogyan konvertáljuk az Excel cellaneveket indexekre az Aspose.Cells for Java segítségével: lépésről‑lépésre útmutató](/cells/hu/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

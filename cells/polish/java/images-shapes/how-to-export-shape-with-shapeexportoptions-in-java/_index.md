@@ -249,6 +249,6 @@ Teraz wiesz, jak **eksportować kształt przy użyciu ShapeExportOptions** w Jav
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dostosować marginesy kształtu w Excelu przy użyciu Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Jak zastosować formatowanie 3D kształtu w Excelu przy użyciu Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Jak dostosować marginesy kształtu w Excelu przy użyciu Aspose.Cells for Java](/cells/pl/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Jak zastosować formatowanie 3D kształtu w Excelu przy użyciu Aspose.Cells for Java](/cells/pl/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Przewodnik po kopiowaniu kształtów w skoroszycie Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

@@ -231,6 +231,6 @@ Viel Spaß beim Coden, und mögen Ihre Tabellen immer so sauber sein wie Ihr JSO
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/de/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/de/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

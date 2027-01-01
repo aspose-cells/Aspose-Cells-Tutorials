@@ -193,6 +193,6 @@ Excel で `CopyPivot.xlsx` を開きます。元のピボットテーブルは�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [新しい Excel ワークブックの作成 – コピー & 複製ピボットテーブル](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Aspose.Cells for .NET を使用して Excel にピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET を使用して Excel ピボットテーブルのレイアウトを効率的に変更する](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [新しい Excel ワークブックの作成 – コピー & 複製ピボットテーブル](/cells/ja/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Aspose.Cells for .NET を使用して Excel にピボットテーブルを作成する](/cells/ja/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET を使用して Excel ピボットテーブルのレイアウトを効率的に変更する](/cells/ja/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

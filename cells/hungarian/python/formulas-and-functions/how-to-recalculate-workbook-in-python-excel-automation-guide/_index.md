@@ -212,6 +212,6 @@ Készen állsz a következő kihívásra? Próbáld meg egymás után több MAP 
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

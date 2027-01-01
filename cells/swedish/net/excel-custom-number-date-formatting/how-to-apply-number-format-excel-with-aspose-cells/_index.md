@@ -215,6 +215,6 @@ Känn dig fri att experimentera med olika tal‑ID:n eller anpassade strängar f
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [apply number format excel – Steg‑för‑steg‑guide för att formatera kolumner](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Skapa Excel‑arbetsbok C# – Tillämpa valutformat och importera DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Ställ in datumformat i Excel med C# – Full guide för importformatering](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [apply number format excel – Steg‑för‑steg‑guide för att formatera kolumner](/cells/sv/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Skapa Excel‑arbetsbok C# – Tillämpa valutformat och importera DataTable](/cells/sv/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Ställ in datumformat i Excel med C# – Full guide för importformatering](/cells/sv/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

@@ -179,6 +179,6 @@ A következő lépésként érdemes lehet bonyolultabb képletekkel kísérletez
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/hu/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/hu/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

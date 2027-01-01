@@ -227,6 +227,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Χρησιμοποιήσετε τη Συνάρτηση IF του Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Πώς να Ορίσετε την Έκδοση Εγγράφου Excel Χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Πώς να Ορίσετε τη Γλώσσα σε Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells .NET για Πολυγλωσσική Υποστήριξη](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Πώς να Χρησιμοποιήσετε τη Συνάρτηση IF του Excel](/cells/el/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Πώς να Ορίσετε την Έκδοση Εγγράφου Excel Χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Πώς να Ορίσετε τη Γλώσσα σε Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells .NET για Πολυγλωσσική Υποστήριξη](/cells/el/net/formulas-functions/specify-language-excel-aspose-cells-net/)

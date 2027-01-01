@@ -295,6 +295,6 @@ Gotowy na kolejny krok?
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
-- [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/pl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/pl/net/formatting/colors-and-background/)
+- [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/pl/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

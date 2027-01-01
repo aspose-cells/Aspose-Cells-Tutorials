@@ -219,6 +219,6 @@ Feel free to experiment, and if you hit a snag, drop a comment below. Happy codi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Cách sao chép các hàng trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Sao chép Worksheet từ một Workbook sang Workbook khác bằng Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Cách xuất các hàng Excel hiển thị bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cách sao chép các hàng trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn C#](/cells/vi/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Sao chép Worksheet từ một Workbook sang Workbook khác bằng Aspose.Cells](/cells/vi/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Cách xuất các hàng Excel hiển thị bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước](/cells/vi/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

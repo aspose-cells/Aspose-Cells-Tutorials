@@ -293,6 +293,6 @@ Gridjs автоматически добавляет ARIA‑атрибуты, н
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
-- [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/ru/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/ru/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/ru/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

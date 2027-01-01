@@ -219,6 +219,6 @@ Ahora sabes **how to use Aspose** para:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo usar Aspose Cells – Tutoriales del motor Excel para Java](/cells/english/java/calculation-engine/)
-- [Cómo crear una función de valor estático personalizada en Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells para Java&#58; Cómo crear y formatear libros de Excel eficientemente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cómo usar Aspose Cells – Tutoriales del motor Excel para Java](/cells/es/java/calculation-engine/)
+- [Cómo crear una función de valor estático personalizada en Aspose.Cells Java](/cells/es/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells para Java&#58; Cómo crear y formatear libros de Excel eficientemente](/cells/es/java/getting-started/aspose-cells-java-workbook-creation-guide/)

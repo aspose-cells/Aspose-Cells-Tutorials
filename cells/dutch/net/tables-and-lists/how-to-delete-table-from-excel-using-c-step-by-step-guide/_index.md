@@ -234,6 +234,6 @@ Voel je vrij om te experimenteren met meerdere tabellen, verschillende werkblade
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel‑bestand lezen C# – Hoe Excel‑werkmap C# efficiënt te laden](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Hoe rijen uit een Excel‑tabel te verwijderen en de naam te wijzigen in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Hoe een tabel in Excel te hernoemen met C# – Stapsgewijze gids](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Excel‑bestand lezen C# – Hoe Excel‑werkmap C# efficiënt te laden](/cells/nl/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Hoe rijen uit een Excel‑tabel te verwijderen en de naam te wijzigen in C#](/cells/nl/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Hoe een tabel in Excel te hernoemen met C# – Stapsgewijze gids](/cells/nl/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

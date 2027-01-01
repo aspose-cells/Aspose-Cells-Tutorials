@@ -249,6 +249,6 @@ Heb je een eigen twist die je wilt delen? Laat een reactie achter, of ping me op
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Hoe Excel‑werkboeken te maken en configureren met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hoe Excel‑bestanden te maken en op te slaan met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Hoe Excel‑werkboeken te maken en te stylen met Aspose.Cells voor .NET (2023‑gids)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Hoe Excel‑werkboeken te maken en configureren met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/nl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hoe Excel‑bestanden te maken en op te slaan met Aspose.Cells voor .NET: Een volledige gids](/cells/nl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hoe Excel‑werkboeken te maken en te stylen met Aspose.Cells voor .NET (2023‑gids)](/cells/nl/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

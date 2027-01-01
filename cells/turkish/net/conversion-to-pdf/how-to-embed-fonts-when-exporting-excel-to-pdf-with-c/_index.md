@@ -183,6 +183,6 @@ Artık C# kullanarak **Excel'i PDF'ye dışa aktarırken yazı tiplerini nasıl 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Tam Kılavuz](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Adım Adım Kılavuz](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Tam Kılavuz](/cells/tr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Adım Adım Kılavuz](/cells/tr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Excel'den PDF Dışa Aktarma – Çalışma Kitabını PDF Olarak Kaydetme Tam Kılavuzu](/cells/tr/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

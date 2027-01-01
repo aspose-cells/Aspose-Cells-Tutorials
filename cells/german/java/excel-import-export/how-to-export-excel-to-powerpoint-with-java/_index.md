@@ -172,6 +172,6 @@ Ab hier können Sie verwandte Themen erkunden, wie **Aspose.Cells Java Diagrammb
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Textfelder in Excel mit Aspose.Cells Java erstellt und konfiguriert für verbesserte Datenpräsentation](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Wie man Excel‑Diagramme als SVG mit Aspose.Cells Java für skalierbare Vektorgrafiken exportiert](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Wie man ein Excel‑Arbeitsblatt mit Aspose.Cells Java nach PNG exportiert](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Wie man Textfelder in Excel mit Aspose.Cells Java erstellt und konfiguriert für verbesserte Datenpräsentation](/cells/de/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Wie man Excel‑Diagramme als SVG mit Aspose.Cells Java für skalierbare Vektorgrafiken exportiert](/cells/de/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Wie man ein Excel‑Arbeitsblatt mit Aspose.Cells Java nach PNG exportiert](/cells/de/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -267,6 +267,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel を HTML にエクスポートする際にフォントを埋め込む方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [Excel を HTML にエクスポートする際にフォントを埋め込む – 完全 C# ガイド](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [wrapcols を使用し、Excel を HTML に保存する際にフォントを埋め込む方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [C# で Excel を HTML にエクスポートする際にフォントを埋め込む方法](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [Excel を HTML にエクスポートする際にフォントを埋め込む – 完全 C# ガイド](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [wrapcols を使用し、Excel を HTML に保存する際にフォントを埋め込む方法](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

@@ -277,6 +277,6 @@ Sinta‑se à vontade para experimentar diferentes layouts de modelo, padrões d
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/pt/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [How to generate Excel from template with C# and Aspose.Cells](/cells/pt/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Populate Excel Template](/cells/pt/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

@@ -243,6 +243,6 @@ fc.setStyle(conditionStyle);
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/zh/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [How to Create Excel File Java and Style It with Aspose.Cells](/cells/zh/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

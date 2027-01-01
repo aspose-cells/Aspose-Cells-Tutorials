@@ -257,6 +257,6 @@ Java と Aspose.Cells を使って **Excel を TSV として保存** する方�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/ja/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/ja/java/import-export/aspose-cells-java-excel-data-export/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

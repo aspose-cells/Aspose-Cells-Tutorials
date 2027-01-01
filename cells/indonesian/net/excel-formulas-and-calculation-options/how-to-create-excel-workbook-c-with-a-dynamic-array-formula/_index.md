@@ -272,6 +272,6 @@ Dari sini Anda dapat menjelajahi skenario yang lebih maju: menggabungkan beberap
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/id/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/id/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/id/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

@@ -278,6 +278,6 @@ A: Нет. Сводная таблица требует кэш данных. С�
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом материале. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Create New Workbook in C# – Copy Pivot Table](/cells/ru/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/ru/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Copy pivot table to new workbook, export shape to PowerPoint](/cells/ru/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

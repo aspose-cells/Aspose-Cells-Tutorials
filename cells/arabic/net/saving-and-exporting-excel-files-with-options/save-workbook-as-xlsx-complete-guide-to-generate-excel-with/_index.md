@@ -187,6 +187,6 @@ worksheet.Cells["C1"].PutValue("Result");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروح خطوة بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشروعاتك.
 
-- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [أتمتة مصنفات Excel باستخدام Aspose.Cells .NET&#58; استغلال العلامات الذكية لمعالجة البيانات بكفاءة](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/ar/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [أتمتة مصنفات Excel باستخدام Aspose.Cells .NET&#58; استغلال العلامات الذكية لمعالجة البيانات بكفاءة](/cells/ar/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

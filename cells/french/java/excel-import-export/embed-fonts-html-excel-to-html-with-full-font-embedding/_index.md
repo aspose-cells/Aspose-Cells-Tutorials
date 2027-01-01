@@ -239,6 +239,6 @@ Essayez‑le avec vos propres fichiers Excel, expérimentez l’intégration sé
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : Comment définir les préférences d’image pour la conversion HTML des fichiers Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Convertir Excel en HTML avec infobulles en utilisant Aspose.Cells Java : Guide complet](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/fr/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : Comment définir les préférences d’image pour la conversion HTML des fichiers Excel](/cells/fr/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Convertir Excel en HTML avec infobulles en utilisant Aspose.Cells Java : Guide complet](/cells/fr/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

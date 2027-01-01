@@ -277,6 +277,6 @@ Kísérletezz az elnevezési mintával, adj hozzá több markert, és integráld
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerek használatával](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Excel feltöltése adatokkal Aspose.Cells és Smart Markerek segítségével](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Excel munkafüzetek létrehozása és egyesítése Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerek használatával](/cells/hu/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Excel feltöltése adatokkal Aspose.Cells és Smart Markerek segítségével](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel munkafüzetek létrehozása és egyesítése Aspose.Cells for Java használatával | Teljes útmutató](/cells/hu/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

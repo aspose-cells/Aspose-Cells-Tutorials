@@ -183,6 +183,6 @@ class JapaneseDateExample
 
 ## 接下来您应该学习什么？
 
-- [在 C# 中创建 Excel 工作簿 – 应用自定义数字格式](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [使用自定义格式创建 Excel 工作簿 – C# 指南](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [在 C# 中创建 Excel 工作簿 – 应用自定义数字格式](/cells/zh/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [使用自定义格式创建 Excel 工作簿 – C# 指南](/cells/zh/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/zh/net/automation-batch-processing/excel-automation-aspose-cells-net/)

@@ -269,6 +269,6 @@ Níže je kompletní HTML soubor, který můžete uložit jako `gridjs-demo.html
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat Excel sešity](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells for Java | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat Excel sešity](/cells/cs/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells for Java | Kompletní průvodce](/cells/cs/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

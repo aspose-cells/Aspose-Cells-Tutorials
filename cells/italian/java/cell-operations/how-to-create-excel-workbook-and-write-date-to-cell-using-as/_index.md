@@ -208,6 +208,6 @@ Queste estensioni approfondiranno la tua padronanza di **come usare aspose** per
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Come creare una cartella di lavoro Excel con date di era giapponese in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-- [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Come creare una cartella di lavoro Excel con date di era giapponese in Java](/cells/it/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
+- [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/formatting/aspose-cells-java-excel-automation-guide/)

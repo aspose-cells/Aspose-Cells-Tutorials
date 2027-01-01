@@ -246,6 +246,6 @@ Nyugodtan kísérletezz különböző színekkel, tartományokkal és időszak�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Az Excel cellaformázás és munkafüzet‑kezelés elsajátítása Aspose.Cells for .NET segítségével](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Excel automatizálás Aspose.Cells .NET‑vel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Az Excel cellaformázás és munkafüzet‑kezelés elsajátítása Aspose.Cells for .NET segítségével](/cells/hu/net/formatting/excel-formatting-aspose-cells-net/)
+- [Excel automatizálás Aspose.Cells .NET‑vel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/hu/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET használatával](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

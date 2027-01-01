@@ -191,6 +191,6 @@ Workbook saved as Flat OPC successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -225,6 +225,6 @@ workbook.Save(saveOptions);
 
 ## Что следует изучить дальше?
 
-- [Как конвертировать файлы Excel в DOCX с помощью Aspose.Cells для .NET на C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Как конвертировать Excel в PDF/A с помощью Aspose.Cells для .NET (полное руководство)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Как конвертировать файлы Excel в DOCX с помощью Aspose.Cells для .NET на C#](/cells/ru/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Как конвертировать Excel в PDF/A с помощью Aspose.Cells для .NET (полное руководство)](/cells/ru/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

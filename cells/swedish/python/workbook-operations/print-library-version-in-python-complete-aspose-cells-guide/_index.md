@@ -218,6 +218,6 @@ Har du fler frågor om versionshantering eller andra Aspose.Cells‑möjligheter
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man hämtar Aspose.Cells‑version i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [Hur man implementerar en versionskontroll för Aspose.Cells i C# – Prestandaoptimeringsguide](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [Hur man ställer in Excel-dokumentversion med Aspose.Cells för Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Hur man hämtar Aspose.Cells‑version i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [Hur man implementerar en versionskontroll för Aspose.Cells i C# – Prestandaoptimeringsguide](/cells/sv/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [Hur man ställer in Excel-dokumentversion med Aspose.Cells för Java](/cells/sv/java/workbook-operations/set-excel-version-aspose-cells-java/)

@@ -197,6 +197,6 @@ Sonra, **grafiği PowerPoint'e dışa aktar** gibi özelleştirilmiş temalarla 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'den PPTX Kaydetme – Excel Sayfasını PowerPoint'e Dışa Aktarma Tam Kılavuzu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Aspose.Cells for Java ile Excel'i PowerPoint'e Dönüştürme](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [Aspose.Cells ile Java'da Excel Sayfasını PowerPoint'e Dışa Aktarma](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Excel'den PPTX Kaydetme – Excel Sayfasını PowerPoint'e Dışa Aktarma Tam Kılavuzu](/cells/tr/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Aspose.Cells for Java ile Excel'i PowerPoint'e Dönüştürme](/cells/tr/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [Aspose.Cells ile Java'da Excel Sayfasını PowerPoint'e Dışa Aktarma](/cells/tr/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

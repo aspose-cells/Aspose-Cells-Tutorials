@@ -193,6 +193,6 @@ Excel（または任意のビューア）で `TimePeriodDemo.out.xlsx` を開く
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Java を使用した Excel の行と列の自動調整 – シームレスなワークブック管理](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Aspose.Cells Java で Excel ワークブックを作成する – ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for .NET を使用した Excel 列幅の自動化 – Auto-Fit Columns](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Aspose.Cells Java を使用した Excel の行と列の自動調整 – シームレスなワークブック管理](/cells/ja/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Aspose.Cells Java で Excel ワークブックを作成する – ステップバイステップガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用した Excel 列幅の自動化 – Auto-Fit Columns](/cells/ja/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

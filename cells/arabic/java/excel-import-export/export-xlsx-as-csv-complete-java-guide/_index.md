@@ -242,6 +242,6 @@ java -cp ".:path/to/aspose-cells-24.10.jar" ExcelToCsvDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل وحفظ Excel كـ CSV باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [تقليم وحفظ ملفات Excel كـ CSV باستخدام Aspose.Cells في Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل كامل](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [كيفية تحميل وحفظ Excel كـ CSV باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [تقليم وحفظ ملفات Excel كـ CSV باستخدام Aspose.Cells في Java](/cells/ar/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل كامل](/cells/ar/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

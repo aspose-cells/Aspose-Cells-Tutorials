@@ -202,6 +202,6 @@ Si encontraste útil esta guía, dale una estrella, compártela con tu equipo o 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar archivos Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Cómo cargar un libro de trabajo Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Cómo guardar archivos Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/es/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Cómo cargar un libro de trabajo Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

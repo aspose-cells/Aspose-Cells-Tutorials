@@ -204,6 +204,6 @@ By mastering **convert dataset to Excel**, **populate Excel template**, and **ho
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-- [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
+- [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/java/templates-reporting/)

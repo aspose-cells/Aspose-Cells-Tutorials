@@ -268,6 +268,6 @@ Bunları deneyin, kısa sürede ekibinizde temiz CSV dışa aktarımları konusu
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/tr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

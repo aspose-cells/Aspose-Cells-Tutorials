@@ -319,6 +319,6 @@ Farklı aralıklar, birden fazla çalışma sayfası veya daha büyük JSON yap�
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Yeni Çalışma Kitabı Oluştur – Pivot Tablosu İçeren Çalışma Sayfasını Kopyalama](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [C# ile Pivot Tabloyu Kopyalama – Excel'i PPTX'e Dönüştürme, Aralık Kopyalama ve Metin Kutusu Oluşturma](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Aspose.Cells for .NET Kullanarak Çalışma Kitabı İçinde Sayfaları Kopyalama - Adım Adım Kılavuz](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Yeni Çalışma Kitabı Oluştur – Pivot Tablosu İçeren Çalışma Sayfasını Kopyalama](/cells/tr/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [C# ile Pivot Tabloyu Kopyalama – Excel'i PPTX'e Dönüştürme, Aralık Kopyalama ve Metin Kutusu Oluşturma](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Aspose.Cells for .NET Kullanarak Çalışma Kitabı İçinde Sayfaları Kopyalama - Adım Adım Kılavuz](/cells/tr/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)

@@ -181,6 +181,6 @@ class ExcelRowDeletion
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εισάγετε και να Διαγράψετε Γραμμές στο Excel με Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Πώς να Προστατέψετε Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Πώς να Διαγράψετε Κενές Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Πώς να Εισάγετε και να Διαγράψετε Γραμμές στο Excel με Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/el/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Πώς να Προστατέψετε Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/el/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Πώς να Διαγράψετε Κενές Γραμμές στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Καθαρισμό Δεδομένων](/cells/el/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

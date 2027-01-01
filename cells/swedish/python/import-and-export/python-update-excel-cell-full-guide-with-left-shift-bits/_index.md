@@ -202,6 +202,6 @@ Prova det, justera förskjutningsvärdet, eller ersätt `BITLSHIFT` med `BITRSHI
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man får åtkomst till en Excel‑cell efter namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel‑cellreferenskonvertering med Aspose.Cells .NET: En omfattande guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Mästra arbetsboks‑cellmanipulation med Aspose.Cells i Java: En komplett guide till Excel‑automatisering](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Hur man får åtkomst till en Excel‑cell efter namn med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel‑cellreferenskonvertering med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Mästra arbetsboks‑cellmanipulation med Aspose.Cells i Java: En komplett guide till Excel‑automatisering](/cells/sv/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

@@ -211,6 +211,6 @@ class EmbedFontsInXpsDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Export Excel to XPS with Aspose.Cells .NET](/cells/ar/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/ar/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/ar/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

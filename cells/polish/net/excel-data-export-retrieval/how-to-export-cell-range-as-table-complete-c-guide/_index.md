@@ -203,6 +203,6 @@ Wypróbuj te możliwości, a zamienisz prosty eksport komórki w wszechstronny s
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wyeksportować widoczne wiersze Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Jak wyeksportować pliki Excel w .NET przy użyciu Aspose.Cells: kompleksowy przewodnik](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Jak uzyskać dostęp do komórki Excela po nazwie przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Jak wyeksportować widoczne wiersze Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Jak wyeksportować pliki Excel w .NET przy użyciu Aspose.Cells: kompleksowy przewodnik](/cells/pl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Jak uzyskać dostęp do komórki Excela po nazwie przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/cell-operations/access-cell-by-name-aspose-cells-net/)

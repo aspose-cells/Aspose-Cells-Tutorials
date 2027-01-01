@@ -216,6 +216,6 @@ Provalo: modifica l'array di stili, aggiungi altre colonne o collega una query r
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/it/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/it/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/it/java/getting-started/aspose-cells-java-workbook-creation-guide/)

@@ -264,6 +264,6 @@ public class CsvExportDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

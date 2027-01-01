@@ -218,6 +218,6 @@ Siéntete libre de experimentar con diferentes fuentes, tamaños de libros y ent
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo exportar Excel a HTML – Guía completa de programación](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Cómo exportar Excel a HTML – Guía paso a paso](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Cómo incrustar fuentes al convertir Excel a PDF – Guía completa](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Cómo exportar Excel a HTML – Guía completa de programación](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Cómo exportar Excel a HTML – Guía paso a paso](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Cómo incrustar fuentes al convertir Excel a PDF – Guía completa](/cells/es/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

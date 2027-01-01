@@ -250,6 +250,6 @@ Nyugodtan kísérletezz különböző era karakterláncokkal, kezeld az érvény
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Japán era dátumok elemzése Excelben – Teljes útmutató C# fejlesztőknek](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Hogyan elemezzünk japán dátumokat C#‑ban – Teljes útmutató](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [Hogyan valósítsunk meg dátumvalidációt .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Japán era dátumok elemzése Excelben – Teljes útmutató C# fejlesztőknek](/cells/hu/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Hogyan elemezzünk japán dátumokat C#‑ban – Teljes útmutató](/cells/hu/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [Hogyan valósítsunk meg dátumvalidációt .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/hu/net/data-validation/implement-date-validation-net-aspose-cells/)

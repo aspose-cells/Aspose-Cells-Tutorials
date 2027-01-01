@@ -290,6 +290,6 @@ Added custom title slide and saved final_output.pptx
 
 ## Связанные руководства
 
-- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Конвертировать Excel в PowerPoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Конвертировать Excel в PowerPoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

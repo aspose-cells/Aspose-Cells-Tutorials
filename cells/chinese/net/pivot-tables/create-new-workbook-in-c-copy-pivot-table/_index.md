@@ -235,6 +235,6 @@ A: 使用接受 `CopyOptions` 对象的 `CopyRows`/`CopyColumns` 重载——根
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [在 .NET 中以编程方式创建新数据透视表](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [使用 Aspose.Cells for .NET 更改数据透视表源数据 | 数据分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 管理 Excel 数据透视表兼容性 | 数据分析指南](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [在 .NET 中以编程方式创建新数据透视表](/cells/zh/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [使用 Aspose.Cells for .NET 更改数据透视表源数据 | 数据分析指南](/cells/zh/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 管理 Excel 数据透视表兼容性 | 数据分析指南](/cells/zh/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

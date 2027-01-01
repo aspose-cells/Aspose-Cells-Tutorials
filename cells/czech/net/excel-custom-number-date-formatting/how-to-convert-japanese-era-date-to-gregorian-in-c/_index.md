@@ -223,6 +223,6 @@ Nyní víte, jak **převést řetězce s datem japonské éry** na standardní g
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/cs/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/cs/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [How to create workbook and convert string to date in C#](/cells/cs/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

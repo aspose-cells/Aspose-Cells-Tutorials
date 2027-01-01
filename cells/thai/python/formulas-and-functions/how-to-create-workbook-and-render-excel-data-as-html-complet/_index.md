@@ -252,6 +252,6 @@ A: The renderer displays the *calculated* values, not the formulas themselves. I
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/th/java/import-export/aspose-cells-java-export-excel-html5/)
+- [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/th/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

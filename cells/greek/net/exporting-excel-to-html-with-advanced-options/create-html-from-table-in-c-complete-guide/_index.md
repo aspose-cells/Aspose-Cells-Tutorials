@@ -219,6 +219,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Πώς να Εξάγετε Παρόμοια Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Πώς να Μετατρέψετε Αρχεία Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET: Απόκρυψη Επικάλυψης Περιεχομένου](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Πώς να Εξάγετε Παρόμοια Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Πώς να Μετατρέψετε Αρχεία Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET: Απόκρυψη Επικάλυψης Περιεχομένου](/cells/el/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

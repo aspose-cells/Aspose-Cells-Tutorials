@@ -338,6 +338,6 @@ Jika Anda ingin menggali lebih dalam:
 
 Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Aspose.Cells .NET&#58; Cara Membuat & Menata Workbook Excel Secara Programatis](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Cara Membuat Named Ranges yang Scoped pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET&#58; Cara Membuat & Menata Workbook Excel Secara Programatis](/cells/id/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells for .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cara Membuat Named Ranges yang Scoped pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

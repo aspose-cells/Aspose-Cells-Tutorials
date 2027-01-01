@@ -257,6 +257,6 @@ Kolejne kroki, które możesz rozważyć:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Powiązanie danych szablonu w Excel: Wypełnianie szablonów w C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Eksport danych do Excel: Wypełnianie szablonu z tablicy w C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [powtarzanie danych w Excel – Wypełnianie szablonu SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Powiązanie danych szablonu w Excel: Wypełnianie szablonów w C#](/cells/pl/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Eksport danych do Excel: Wypełnianie szablonu z tablicy w C#](/cells/pl/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [powtarzanie danych w Excel – Wypełnianie szablonu SmartMarker](/cells/pl/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

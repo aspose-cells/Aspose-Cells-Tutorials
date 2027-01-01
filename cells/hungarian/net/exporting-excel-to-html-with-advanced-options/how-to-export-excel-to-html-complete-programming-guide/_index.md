@@ -264,6 +264,6 @@ Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat, és alternatív megvalósítási módokat fedezhess fel saját projektjeidben.
 
-- [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Hogyan exportáljunk hasonló szegélystílusokat Excelből HTML-be az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Excel munkafüzet és munkalap tulajdonságok exportálása HTML-be az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hogyan exportáljunk hasonló szegélystílusokat Excelből HTML-be az Aspose.Cells for .NET segítségével](/cells/hu/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Excel munkafüzet és munkalap tulajdonságok exportálása HTML-be az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

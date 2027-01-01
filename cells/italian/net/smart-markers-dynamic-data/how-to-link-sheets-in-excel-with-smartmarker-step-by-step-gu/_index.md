@@ -209,6 +209,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Formule di collegamento esterno master in Excel usando Aspose.Cells per Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Fogli Excel dinamici master in Java con Aspose.Cells&#58; Guida completa](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Report Excel dinamici master usando Aspose.Cells Java&#58; Intervalli denominati & Formule complesse](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Formule di collegamento esterno master in Excel usando Aspose.Cells per Java](/cells/it/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Fogli Excel dinamici master in Java con Aspose.Cells&#58; Guida completa](/cells/it/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Report Excel dinamici master usando Aspose.Cells Java&#58; Intervalli denominati & Formule complesse](/cells/it/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

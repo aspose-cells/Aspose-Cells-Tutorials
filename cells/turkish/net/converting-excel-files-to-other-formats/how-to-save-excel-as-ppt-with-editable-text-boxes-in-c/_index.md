@@ -205,6 +205,6 @@ Sonraki adımda, **Excel grafiklerini yüksek çözünürlüklü görüntüler o
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells .NET ile Excel'de Metin Kutuları Ekleme ve Erişme | Adım Adım Kılavuz](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Aspose.Cells .NET Kullanarak Excel Sayfalarını Görüntülere Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel'de Metin Kutuları Ekleme ve Erişme | Adım Adım Kılavuz](/cells/tr/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Aspose.Cells .NET Kullanarak Excel Sayfalarını Görüntülere Dönüştürme (Adım Adım Kılavuz)](/cells/tr/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

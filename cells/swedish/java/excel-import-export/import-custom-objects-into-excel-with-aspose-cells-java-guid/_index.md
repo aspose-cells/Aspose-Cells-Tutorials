@@ -186,6 +186,6 @@ Lycka till med kodandet och njut av enkelheten att flytta Java‑objekt direkt t
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Importera anpassade objekt till sammanslagna Excel‑celler med Aspose.Cells för Java: En omfattande guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Importera ArrayList‑data till Excel med Aspose.Cells för Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Excel‑dataimport‑ och export‑handledningar för Aspose.Cells Java](/cells/english/java/import-export/)
+- [Importera anpassade objekt till sammanslagna Excel‑celler med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Importera ArrayList‑data till Excel med Aspose.Cells för Java](/cells/sv/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Excel‑dataimport‑ och export‑handledningar för Aspose.Cells Java](/cells/sv/java/import-export/)

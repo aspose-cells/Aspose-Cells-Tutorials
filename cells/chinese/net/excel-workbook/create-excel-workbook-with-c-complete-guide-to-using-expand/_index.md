@@ -187,6 +187,6 @@ class Program
 
 ## 相关教程
 
-- [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿作用域的命名范围](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/zh/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/zh/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿作用域的命名范围](/cells/zh/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

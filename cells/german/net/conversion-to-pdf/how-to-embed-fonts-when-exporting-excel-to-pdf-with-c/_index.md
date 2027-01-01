@@ -179,6 +179,6 @@ Sie wissen jetzt, **wie man Schriftarten einbettet**, wenn Sie **Excel nach PDF 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Komplettanleitung](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Wie man PDF aus Excel exportiert – Komplettanleitung zum Speichern der Arbeitsmappe als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Komplettanleitung](/cells/de/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Wie man PDF aus Excel exportiert – Komplettanleitung zum Speichern der Arbeitsmappe als PDF](/cells/de/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

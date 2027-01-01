@@ -224,6 +224,6 @@ foreach (var file in files)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες ενός αρχείου Excel ως PDF χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας το Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Πώς να αποθηκεύσετε συγκεκριμένες σελίδες ενός αρχείου Excel ως PDF χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας το Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

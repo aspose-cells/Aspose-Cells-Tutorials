@@ -274,6 +274,6 @@ catch (Exception ex)
 
 บทเรียนต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/th/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/th/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/th/net/formulas-functions/specify-language-excel-aspose-cells-net/)

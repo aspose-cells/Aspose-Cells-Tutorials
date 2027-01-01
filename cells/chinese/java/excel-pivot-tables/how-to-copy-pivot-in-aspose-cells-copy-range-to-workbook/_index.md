@@ -197,6 +197,6 @@ Aspose.Cells 会覆盖目标单元格。为避免数据丢失，请确保目标�
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您在项目中进一步应用这些技巧。每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

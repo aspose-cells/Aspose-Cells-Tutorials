@@ -197,6 +197,6 @@ foreach (Table tbl in ws.Tables)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/ko/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [how to delete rows in Excel with C# – protect table header](/cells/ko/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/ko/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

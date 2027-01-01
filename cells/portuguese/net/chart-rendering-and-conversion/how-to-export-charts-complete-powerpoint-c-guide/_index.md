@@ -221,6 +221,6 @@ Sinta‑se à vontade para experimentar e nos informe quais casos limites você 
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Gráficos do Excel para PDF Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Como Converter Gráficos do Excel para SVG Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Como Aplicar Temas a Gráficos do Excel Usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Como Exportar Gráficos do Excel para PDF Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Como Converter Gráficos do Excel para SVG Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/pt/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Como Aplicar Temas a Gráficos do Excel Usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/pt/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

@@ -241,6 +241,6 @@ Om du stöter på problem, kolla Aspose‑dokumentationen för de senaste `Image
 
 De följande handledningarna täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Konvertera SmartArt till gruppformer i Java med Aspose.Cells: En omfattande guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Hur man lägger till och formaterar former i Excel med Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Konvertera SmartArt till gruppformer i Java med Aspose.Cells: En omfattande guide](/cells/sv/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Hur man lägger till och formaterar former i Excel med Aspose.Cells Java](/cells/sv/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

@@ -220,6 +220,6 @@ OOXML 標準に対応しているバージョン（PowerPoint 2007 以降）�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel チャートの PDF へのエクスポート方法 – ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel チャートの SVG 変換方法 – ステップバイステップガイド](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Aspose.Cells .NET で Excel チャートにテーマを適用する方法 – ステップバイステップガイド](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel チャートの PDF へのエクスポート方法 – ステップバイステップガイド](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel チャートの SVG 変換方法 – ステップバイステップガイド](/cells/ja/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells .NET で Excel チャートにテーマを適用する方法 – ステップバイステップガイド](/cells/ja/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

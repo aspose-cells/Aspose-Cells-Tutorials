@@ -224,6 +224,6 @@ class TableCleaner
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells للغة Java | دليل وتعليم](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells للـ .NET&#58; دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells للغة Java | دليل وتعليم](/cells/ar/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/ar/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells للـ .NET&#58; دليل شامل](/cells/ar/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

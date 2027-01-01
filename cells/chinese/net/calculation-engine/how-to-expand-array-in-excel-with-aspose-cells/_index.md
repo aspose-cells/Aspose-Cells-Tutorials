@@ -186,6 +186,6 @@ Excel 的动态数组引擎可以使用字面量数组常量。我们将在单�
 
 以下教程与本指南紧密相关，进一步深化您所学的技术。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方案。
 
-- [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [How to create Excel workbook C# with a dynamic array formula](/cells/zh/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [How to expand array in Excel and populate a template](/cells/zh/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/zh/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

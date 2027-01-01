@@ -196,6 +196,6 @@ Neváhejte experimentovat s komplexnějšími strukturami JSON, přidávat vzorc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod JSON do Excelu s C# – krok za krokem průvodce](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Jak vložit JSON do šablony Excel – krok za krokem](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [Vytvořit Excel sešit v C# – vložit JSON a uložit jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Převod JSON do Excelu s C# – krok za krokem průvodce](/cells/cs/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Jak vložit JSON do šablony Excel – krok za krokem](/cells/cs/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [Vytvořit Excel sešit v C# – vložit JSON a uložit jako XLSX](/cells/cs/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

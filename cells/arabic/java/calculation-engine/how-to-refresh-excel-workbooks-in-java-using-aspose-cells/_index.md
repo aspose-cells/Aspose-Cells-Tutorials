@@ -214,6 +214,6 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/ar/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/ar/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/ar/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

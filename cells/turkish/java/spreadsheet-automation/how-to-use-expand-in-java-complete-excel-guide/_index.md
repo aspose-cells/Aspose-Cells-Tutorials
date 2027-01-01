@@ -259,6 +259,6 @@ public class ExpandDemoFull {
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitaplarına Satır Ekleme](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Aspose.Cells for Java Kullanarak Excel'de Satır Silme | Kılavuz ve Öğretici](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Formatlarda Kaydetme](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Çalışma Kitaplarına Satır Ekleme](/cells/tr/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Aspose.Cells for Java Kullanarak Excel'de Satır Silme | Kılavuz ve Öğretici](/cells/tr/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Formatlarda Kaydetme](/cells/tr/java/workbook-operations/save-excel-files-aspose-cells-java/)

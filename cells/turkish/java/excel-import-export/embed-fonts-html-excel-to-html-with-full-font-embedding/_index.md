@@ -256,6 +256,6 @@ Kendi Excel dosyalarınızla deneyin, seçmeli font gömmeyi test edin ve web sa
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/tr/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/tr/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/tr/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

@@ -217,6 +217,6 @@ Sinta‑se à vontade para experimentar diferentes fontes, tamanhos de pasta de 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Excel para HTML – Guia de Programação Completo](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
-- [Como Exportar Excel para HTML – Guia Passo a Passo](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Como Incorporar Fontes ao Converter Excel para PDF – Guia Completo](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Como Exportar Excel para HTML – Guia de Programação Completo](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
+- [Como Exportar Excel para HTML – Guia Passo a Passo](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Como Incorporar Fontes ao Converter Excel para PDF – Guia Completo](/cells/pt/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)

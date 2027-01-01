@@ -197,6 +197,6 @@ Następnie, zapoznaj się z powiązanymi tematami, takimi jak **export chart to 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisać PPTX z Excela – Kompletny przewodnik po eksporcie arkusza Excel do PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Jak konwertować Excel do PowerPoint przy użyciu Aspose.Cells dla Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [Jak wyeksportować arkusz Excel do PowerPoint przy użyciu Aspose.Cells w Javie](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Jak zapisać PPTX z Excela – Kompletny przewodnik po eksporcie arkusza Excel do PowerPoint](/cells/pl/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Jak konwertować Excel do PowerPoint przy użyciu Aspose.Cells dla Java](/cells/pl/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [Jak wyeksportować arkusz Excel do PowerPoint przy użyciu Aspose.Cells w Javie](/cells/pl/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

@@ -250,6 +250,6 @@ namespace ExcelCustomPropertiesDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать книгу Excel – добавить пользовательские свойства и сохранить как XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Как получить доступ к пользовательским свойствам документа в Excel с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Мастерство пользовательских свойств Excel с использованием Aspose.Cells .NET для улучшенного управления данными](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Создать книгу Excel – добавить пользовательские свойства и сохранить как XLSB](/cells/ru/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Как получить доступ к пользовательским свойствам документа в Excel с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Мастерство пользовательских свойств Excel с использованием Aspose.Cells .NET для улучшенного управления данными](/cells/ru/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

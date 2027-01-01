@@ -245,6 +245,6 @@ Silakan bereksperimen, dan jangan ragu meninggalkan komentar jika Anda mengalami
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Tampilkan Formula di Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif untuk Manajemen Workbook Efisien](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Cara Membuat Named Ranges Berjangka Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Otomasi Excel dengan Aspose.Cells .NET: Buat Workbook & Atur Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Tampilkan Formula di Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif untuk Manajemen Workbook Efisien](/cells/id/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Cara Membuat Named Ranges Berjangka Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Otomasi Excel dengan Aspose.Cells .NET: Buat Workbook & Atur Tautan Eksternal](/cells/id/net/automation-batch-processing/excel-automation-aspose-cells-net/)

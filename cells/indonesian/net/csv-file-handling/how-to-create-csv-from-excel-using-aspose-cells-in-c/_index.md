@@ -222,6 +222,6 @@ Silakan bereksperimen dengan pemisah yang berbeda, pengaturan locale, dan piliha
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan workbook sebagai CSV di C# – Ekspor Excel ke CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Konversi CSV ke Excel dengan Aspose.Cells untuk Java – Panduan Operasi Workbook & Sel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Simpan workbook sebagai CSV di C# – Ekspor Excel ke CSV](/cells/id/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/id/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Konversi CSV ke Excel dengan Aspose.Cells untuk Java – Panduan Operasi Workbook & Sel](/cells/id/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

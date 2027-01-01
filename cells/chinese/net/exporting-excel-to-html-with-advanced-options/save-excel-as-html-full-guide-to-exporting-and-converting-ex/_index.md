@@ -235,6 +235,6 @@ class Program
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的替代方案。
 
-- [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/zh/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/zh/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

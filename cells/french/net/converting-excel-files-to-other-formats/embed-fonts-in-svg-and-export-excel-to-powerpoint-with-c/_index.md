@@ -230,6 +230,6 @@ Voici une application console minimale qui démontre les quatre scénarios dans 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment intégrer des polices dans SVG lors de la conversion de fichiers Excel en SVG et PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Enregistrer le classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Intégrer des polices dans HTML – Exporter le classeur Excel vers HTML avec Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Comment intégrer des polices dans SVG lors de la conversion de fichiers Excel en SVG et PowerPoint](/cells/fr/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Enregistrer le classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Intégrer des polices dans HTML – Exporter le classeur Excel vers HTML avec Aspose.Cells](/cells/fr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

@@ -211,6 +211,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Formelkalkulation in C# erzwingen – Vollständiger Leitfaden zur Excel‑Automatisierung](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Eine benutzerdefinierte Berechnungs‑Engine mit Aspose.Cells für .NET implementieren | Excel‑Formel‑Erweiterung](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Excel‑Arbeitsmappen optimieren durch manuelle Formelkalkulation in Aspose.Cells für .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [Formelkalkulation in C# erzwingen – Vollständiger Leitfaden zur Excel‑Automatisierung](/cells/de/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Eine benutzerdefinierte Berechnungs‑Engine mit Aspose.Cells für .NET implementieren | Excel‑Formel‑Erweiterung](/cells/de/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Excel‑Arbeitsmappen optimieren durch manuelle Formelkalkulation in Aspose.Cells für .NET](/cells/de/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

@@ -260,6 +260,6 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [คัดลอกตาราง Pivot ใน Java – รักษาไว้, ส่งออกเป็น PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [วิธีอัปเดตแหล่งข้อมูลของตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [วิธีส่งออกตาราง Pivot เป็นภาพใน C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
+- [คัดลอกตาราง Pivot ใน Java – รักษาไว้, ส่งออกเป็น PPTX](/cells/th/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- [วิธีอัปเดตแหล่งข้อมูลของตาราง Pivot ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [วิธีส่งออกตาราง Pivot เป็นภาพใน C# – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

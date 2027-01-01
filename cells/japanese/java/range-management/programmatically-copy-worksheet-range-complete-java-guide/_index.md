@@ -278,6 +278,6 @@ Java で **プログラムでワークシート範囲をコピー** するクリ
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel で複数列をコピーする方法&#58; 完全ガイド](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Aspose.Cells for Java で Excel 列を効率的にコピーする方法&#58; 包括的ガイド](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel のシート間で画像をコピーする方法&#58; 包括的ガイド](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel で複数列をコピーする方法&#58; 完全ガイド](/cells/ja/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Aspose.Cells for Java で Excel 列を効率的にコピーする方法&#58; 包括的ガイド](/cells/ja/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel のシート間で画像をコピーする方法&#58; 包括的ガイド](/cells/ja/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

@@ -274,6 +274,6 @@ Happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe tekst naar getallen converteren in Excel met Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Hoe een Excel‑bestand maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hoe aangepaste Excel‑eigenschappen exporteren naar PDF met Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Hoe tekst naar getallen converteren in Excel met Aspose.Cells for Java](/cells/nl/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Hoe een Excel‑bestand maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hoe aangepaste Excel‑eigenschappen exporteren naar PDF met Aspose.Cells for Java](/cells/nl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

@@ -221,6 +221,6 @@ Nyugodtan adaptáld a példát a saját projektjeidhez, és hagyd, hogy az `EXPA
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-- [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/hu/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/hu/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/hu/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

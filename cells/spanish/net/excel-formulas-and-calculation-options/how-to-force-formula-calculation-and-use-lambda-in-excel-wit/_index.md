@@ -212,6 +212,6 @@ Ahora tienes una base sólida para crear automatizaciones avanzadas de hojas de 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/es/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/es/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/es/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

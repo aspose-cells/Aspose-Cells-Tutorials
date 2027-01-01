@@ -247,6 +247,6 @@ Experimentera med olika array‑källor, kolumnantal och ytterligare formler fö
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder WRAPCOLS i C# – Skapa Excel workbook med wrap‑funktioner](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Skapa Excel workbook – Konvertera array till matris med WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Skapa Excel workbook C# – Steg‑för‑steg‑guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Hur man använder WRAPCOLS i C# – Skapa Excel workbook med wrap‑funktioner](/cells/sv/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Skapa Excel workbook – Konvertera array till matris med WRAPCOLS](/cells/sv/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Skapa Excel workbook C# – Steg‑för‑steg‑guide](/cells/sv/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

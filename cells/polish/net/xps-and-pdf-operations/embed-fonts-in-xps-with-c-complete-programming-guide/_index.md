@@ -210,6 +210,6 @@ Masz pytania dotyczące licencji, podzbioru czcionek lub wydajności? Napisz kom
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportuj Excel do XPS przy użyciu Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Jak wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Renderowanie Excela do PNG, TIFF, PDF z własnymi czcionkami w .NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Eksportuj Excel do XPS przy użyciu Aspose.Cells .NET](/cells/pl/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Jak wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells for .NET](/cells/pl/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Renderowanie Excela do PNG, TIFF, PDF z własnymi czcionkami w .NET przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

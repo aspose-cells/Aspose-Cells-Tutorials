@@ -208,6 +208,6 @@ Lycka till med kodandet!
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara Excel som text – Komplett C#‑guide för att exportera Excel till TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Skapa ny arbetsbok och exportera Excel till TXT med precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [Skapa ny arbetsbok – Exportera Excel till TXT med full precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [Spara Excel som text – Komplett C#‑guide för att exportera Excel till TXT](/cells/sv/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Skapa ny arbetsbok och exportera Excel till TXT med precision](/cells/sv/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [Skapa ny arbetsbok – Exportera Excel till TXT med full precision](/cells/sv/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

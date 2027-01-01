@@ -276,6 +276,6 @@ POI 的实现更冗长，这也是许多开发者更倾向于使用 Aspose 的�
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 Aspose.Cells for Java 中实现自动筛选：完整指南](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [如何在使用 Aspose.Cells for Java 加载 Excel 工作簿时高效筛选数据](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [如何使用 Aspose.Cells for Java 在 Excel 中筛选空白单元格：完整指南](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [如何在 Aspose.Cells for Java 中实现自动筛选：完整指南](/cells/zh/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [如何在使用 Aspose.Cells for Java 加载 Excel 工作簿时高效筛选数据](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中筛选空白单元格：完整指南](/cells/zh/java/data-analysis/filter-blank-cells-excel-aspose-java/)

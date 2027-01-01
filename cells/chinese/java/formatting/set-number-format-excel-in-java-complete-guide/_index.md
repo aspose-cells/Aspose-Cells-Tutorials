@@ -262,6 +262,6 @@ public class ExcelNumberFormatDemo {
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/zh/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

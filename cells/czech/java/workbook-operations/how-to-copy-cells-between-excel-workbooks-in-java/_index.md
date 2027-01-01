@@ -270,6 +270,6 @@ Nyní víte, **jak kopírovat buňky** mezi sešity Excel v Javě, **jak kopíro
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, které vám pomůže zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Uložit nový sešit v Javě – tutoriál Kopírování oblasti mezi sešity](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [Jak kopírovat kontingenční tabulky mezi sešity Excel v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Jak kopírovat oblast v Javě – Kopírování kontingenční tabulky s Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Uložit nový sešit v Javě – tutoriál Kopírování oblasti mezi sešity](/cells/cs/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [Jak kopírovat kontingenční tabulky mezi sešity Excel v Javě](/cells/cs/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Jak kopírovat oblast v Javě – Kopírování kontingenční tabulky s Aspose.Cells](/cells/cs/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

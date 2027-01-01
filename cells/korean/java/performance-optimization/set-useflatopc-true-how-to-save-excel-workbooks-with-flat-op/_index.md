@@ -270,6 +270,6 @@ saveOptions.setUseFlatOpc(false); // or simply don't call it
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다. 각 리소스는 완전한 동작 코드 예제와 단계별 설명을 포함하고 있습니다.
 
-- [Create XLSX Files Using Aspose.Cells Java: A Complete Guide for Developers](/cells/english/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
-- [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Create XLSX Files Using Aspose.Cells Java: A Complete Guide for Developers](/cells/ko/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
+- [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/ko/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/ko/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

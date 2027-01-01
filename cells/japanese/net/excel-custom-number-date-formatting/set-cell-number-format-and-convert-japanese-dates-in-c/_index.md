@@ -232,6 +232,6 @@ wb.CalculateFormula();
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel の日付形式を設定 – 完全ステップバイステップガイド](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
-- [Aspose.Cells で Excel の数値形式を適用する方法](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-- [C# で Excel のカスタム数値形式を適用する方法](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
+- [C# で Excel の日付形式を設定 – 完全ステップバイステップガイド](/cells/ja/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
+- [Aspose.Cells で Excel の数値形式を適用する方法](/cells/ja/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [C# で Excel のカスタム数値形式を適用する方法](/cells/ja/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)

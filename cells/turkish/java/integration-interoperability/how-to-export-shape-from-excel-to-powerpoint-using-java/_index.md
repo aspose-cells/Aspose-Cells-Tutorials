@@ -223,6 +223,6 @@ Kodu toplu işleme uyarlamaktan veya daha büyük bir raporlama hizmetine entegr
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da ShapeExportOptions ile şekil dışa aktarma](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Aspose.Cells ile Java'da Excel sayfasını PowerPoint'e dışa aktarma](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Excel'den PowerPoint'e Grafik Dışa Aktarma – Tam Java Rehberi](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Java'da ShapeExportOptions ile şekil dışa aktarma](/cells/tr/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Aspose.Cells ile Java'da Excel sayfasını PowerPoint'e dışa aktarma](/cells/tr/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Excel'den PowerPoint'e Grafik Dışa Aktarma – Tam Java Rehberi](/cells/tr/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

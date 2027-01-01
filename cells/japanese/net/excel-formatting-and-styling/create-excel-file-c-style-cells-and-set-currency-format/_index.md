@@ -281,6 +281,6 @@ Console.WriteLine(isCurrency ? "Currency format applied." : "Currency format mis
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
-- [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
-- [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
+- [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/ja/net/formatting/excel-automation-aspose-cells-create-format-save/)
+- [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/ja/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
+- [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/ja/net/charts/applying-3d-format/)

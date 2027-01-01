@@ -253,6 +253,6 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。
 
-- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/zh/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/zh/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/zh/net/pivot-tables/create-pivot-table/)

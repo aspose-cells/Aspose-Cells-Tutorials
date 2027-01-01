@@ -242,6 +242,6 @@ Sinta‑se à vontade para experimentar configurações de DPI, layouts de slide
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como exportar planilha Excel para PowerPoint com Aspose.Cells em Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Como converter Excel para PDF em Java usando Aspose.Cells: Um guia passo a passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Como exportar gráfico para docx a partir do Excel usando Aspose.Cells para Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Como exportar planilha Excel para PowerPoint com Aspose.Cells em Java](/cells/pt/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Como converter Excel para PDF em Java usando Aspose.Cells: Um guia passo a passo](/cells/pt/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Como exportar gráfico para docx a partir do Excel usando Aspose.Cells para Java](/cells/pt/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

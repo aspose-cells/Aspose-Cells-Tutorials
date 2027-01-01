@@ -262,9 +262,9 @@ Bir sonraki zorluğa hazır mısınız? Aynı tekniği bir aralık için uygulam
 
 Sütun dönüşümünü öğrendikten sonra, aynı temel API kavramlarını kullanan hücreleri görüntü olarak render etme, HTML raporları oluşturma veya çalışma sayfalarını PNG grafiklerine dönüştürme gibi ilgili dışa aktarma senaryolarını keşfedebilirsiniz.
 
-- [Aspose.Cells for Java kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel’i HTML’ye Oluşturma ve Dışa Aktarma | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG’ye Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/tr/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel’i HTML’ye Oluşturma ve Dışa Aktarma | Workbook Operations Guide](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG’ye Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

@@ -192,6 +192,6 @@ Excel에서 파일을 확인하고 싶다면 디스크에 저장합니다. 저�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 숙달하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java와 함께 Excel에서 배열 확장 – 단계별 가이드](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Java에서 동적 배열 수식 – Excel 워크북 생성 및 모든 수식 계산](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Java Excel 워크북에서 SEQUENCE 사용 방법 – 단계별 가이드](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Java와 함께 Excel에서 배열 확장 – 단계별 가이드](/cells/ko/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Java에서 동적 배열 수식 – Excel 워크북 생성 및 모든 수식 계산](/cells/ko/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Java Excel 워크북에서 SEQUENCE 사용 방법 – 단계별 가이드](/cells/ko/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

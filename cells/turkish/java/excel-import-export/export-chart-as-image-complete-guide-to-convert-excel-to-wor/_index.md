@@ -234,6 +234,6 @@ Excel dosyalarını dönüştürme, görüntü ekleme veya performans optimizasy
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells .NET ile Excel Grafiğini Görüntü Olarak Dönüştür](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [Aspose.Cells for Java ile Trendline'lı Excel Grafiği Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Aspose.Cells .NET ile Excel Pasta Grafiğini Görüntü Olarak Dönüştürme: Adım Adım Kılavuz](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Grafiğini Görüntü Olarak Dönüştür](/cells/tr/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [Aspose.Cells for Java ile Trendline'lı Excel Grafiği Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/tr/java/advanced-excel-charts/trendline-analysis/)
+- [Aspose.Cells .NET ile Excel Pasta Grafiğini Görüntü Olarak Dönüştürme: Adım Adım Kılavuz](/cells/tr/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

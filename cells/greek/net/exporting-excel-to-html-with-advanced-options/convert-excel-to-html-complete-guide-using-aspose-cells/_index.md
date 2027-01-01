@@ -264,6 +264,6 @@ C:\Data\output\frozen.html
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Μετατροπή Excel σε HTML με Tooltips Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Μετατροπή HTML σε Excel Χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Μετατροπή Excel σε HTML με Tooltips Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Μετατροπή HTML σε Excel Χρησιμοποιώντας Aspose.Cells .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

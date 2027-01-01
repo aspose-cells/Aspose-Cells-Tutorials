@@ -251,6 +251,6 @@ Sorularınız mı var
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Uygulama - Tam Kılavuz](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells for .NET Kullanarak DataTable'ı Excel'e İçe Aktarma (Adım Adım Kılavuz)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/tr/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Uygulama - Tam Kılavuz](/cells/tr/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells for .NET Kullanarak DataTable'ı Excel'e İçe Aktarma (Adım Adım Kılavuz)](/cells/tr/net/import-export/import-datatable-excel-aspose-cells-net/)

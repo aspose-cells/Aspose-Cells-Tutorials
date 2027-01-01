@@ -246,6 +246,6 @@ Känn dig fri att experimentera med olika former, utdataformat och upplösningsi
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man justerar formmarginaler i Excel med Aspose.Cells för Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Hur man tillämpar 3D‑formatering i Excel med Aspose.Cells för Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Hur man justerar formmarginaler i Excel med Aspose.Cells för Java](/cells/sv/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Hur man tillämpar 3D‑formatering i Excel med Aspose.Cells för Java](/cells/sv/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java Arbetsbok Formkopieringsguide](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

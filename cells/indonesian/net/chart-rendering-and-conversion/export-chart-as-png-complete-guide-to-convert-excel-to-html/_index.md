@@ -304,6 +304,6 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekspor Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Ekspor Excel ke HTML Tanpa Skrip Frame Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Ekspor Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Ekspor Excel ke HTML Tanpa Skrip Frame Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

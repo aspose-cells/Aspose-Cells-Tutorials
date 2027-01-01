@@ -177,6 +177,6 @@ Tiếp theo, bạn có thể khám phá các công thức nâng cao hơn—có t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Truy Cập Ô Excel theo Tên Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Cách Điều Chỉnh Kích Thước Ô Excel Theo Pixel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [Cách Tạo Phạm Vi Đặt Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Cách Truy Cập Ô Excel theo Tên Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Cách Điều Chỉnh Kích Thước Ô Excel Theo Pixel Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [Cách Tạo Phạm Vi Đặt Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

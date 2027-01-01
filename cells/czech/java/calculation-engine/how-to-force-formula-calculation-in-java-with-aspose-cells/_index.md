@@ -172,6 +172,6 @@ Neváhejte kód přizpůsobit pro větší datové sady, integrovat jej do webov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/cs/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/cs/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/cs/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

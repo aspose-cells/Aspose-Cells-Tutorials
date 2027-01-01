@@ -261,6 +261,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells Java를 사용하여 다양한 형식으로 Excel 파일 저장 방법](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장 방법](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [사용자 정의 속성이 있는 XLSB 저장 – 단계별 C# 가이드](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Aspose.Cells Java를 사용하여 다양한 형식으로 Excel 파일 저장 방법](/cells/ko/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장 방법](/cells/ko/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [사용자 정의 속성이 있는 XLSB 저장 – 단계별 C# 가이드](/cells/ko/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

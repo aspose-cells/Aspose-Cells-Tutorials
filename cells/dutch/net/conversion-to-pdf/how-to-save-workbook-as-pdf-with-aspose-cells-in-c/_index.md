@@ -226,6 +226,6 @@ Voel je vrij om met de opties te experimenteren, randgevallen te testen en je re
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Werkmap opslaan als PDF in C# – Excel exporteren naar PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Werkmap opslaan als PDF in C# – Excel exporteren naar PDF/A‑3b](/cells/nl/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

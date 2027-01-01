@@ -217,6 +217,6 @@ Feel free to experiment with different range addresses, multiple pivot tables, o
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel Copy Worksheets Between Workbooks](/cells/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

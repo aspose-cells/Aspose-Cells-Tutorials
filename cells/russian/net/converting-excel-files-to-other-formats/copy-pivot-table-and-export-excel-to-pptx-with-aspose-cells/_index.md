@@ -189,6 +189,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, копировать диапазон и создавать текстовое поле](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Создать новую рабочую книгу Excel – Копировать и дублировать сводную таблицу](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Создать сводную таблицу в Excel с помощью Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Как скопировать сводную таблицу в C# – Конвертировать Excel в PPTX, копировать диапазон и создавать текстовое поле](/cells/ru/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Создать новую рабочую книгу Excel – Копировать и дублировать сводную таблицу](/cells/ru/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Создать сводную таблицу в Excel с помощью Aspose.Cells for .NET](/cells/ru/net/pivot-tables/create-pivot-table/)

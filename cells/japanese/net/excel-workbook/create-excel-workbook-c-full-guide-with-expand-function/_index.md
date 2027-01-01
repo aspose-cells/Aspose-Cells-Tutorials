@@ -224,6 +224,6 @@ A: はい、`workbook.Save(stream, SaveFormat.Xlsx);` は、ファイルをダ�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装方法を検討するのに役立ちます。
 
-- [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET (C# ガイド) で Excel のユニオン範囲を作成・使用する方法](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Aspose.Cells .NET を使用してチャート付き Excel ワークブックを作成する方法 | ステップバイステップ ガイド](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/ja/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET (C# ガイド) で Excel のユニオン範囲を作成・使用する方法](/cells/ja/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells .NET を使用してチャート付き Excel ワークブックを作成する方法 | ステップバイステップ ガイド](/cells/ja/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

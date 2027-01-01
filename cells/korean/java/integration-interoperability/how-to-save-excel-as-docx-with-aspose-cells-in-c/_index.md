@@ -240,6 +240,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/ko/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/ko/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

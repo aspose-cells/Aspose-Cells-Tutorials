@@ -231,6 +231,6 @@ Seçenekleri deneyin, kodu projenizin özel gereksinimlerine göre uyarlayın. �
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/tr/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/tr/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/tr/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

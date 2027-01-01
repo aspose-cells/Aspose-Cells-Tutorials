@@ -234,6 +234,6 @@ Ready to automate your reporting workflow? Try swapping the sample `DataTable` w
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-- [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-- [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
+- [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/net/import-export/aspose-cells-net-data-table-import-html-formatting/)

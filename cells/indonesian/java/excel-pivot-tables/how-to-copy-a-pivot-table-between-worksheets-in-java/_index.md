@@ -223,6 +223,6 @@ Silakan bereksperimen dengan alamat rentang yang berbeda, struktur buku kerja, a
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyalin rentang di Java – Salin Tabel Pivot dengan Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Salin Tabel Pivot Excel – Panduan Langkah‑per‑Langkah Menggunakan Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Cara menyalin rentang di Java – Salin Tabel Pivot dengan Aspose.Cells](/cells/id/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells](/cells/id/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Salin Tabel Pivot Excel – Panduan Langkah‑per‑Langkah Menggunakan Java](/cells/id/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

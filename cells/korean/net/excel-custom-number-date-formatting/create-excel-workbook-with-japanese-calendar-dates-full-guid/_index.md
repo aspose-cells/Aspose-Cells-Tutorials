@@ -239,6 +239,6 @@ class JapaneseDateExcelDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함합니다.
 
-- [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

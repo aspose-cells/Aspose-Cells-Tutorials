@@ -254,6 +254,6 @@ public class ExcelToHtmlWithEmbeddedFonts {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/ar/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/ar/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/ar/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

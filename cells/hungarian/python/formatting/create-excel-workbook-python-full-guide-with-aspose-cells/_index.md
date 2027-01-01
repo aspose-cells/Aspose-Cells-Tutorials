@@ -200,6 +200,6 @@ Ezek a témák mind ugyanazokra az alapvető koncepciókra épülnek, amelyeket 
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Auto-Fit sorok és oszlopok Excelben Aspose.Cells Java-val a zökkenőmentes munkafüzetkezeléshez](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Excel munkafüzet létrehozása Aspose.Cells Java-val: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Excel oszlopszélességek automatizálása: Auto-Fit oszlopok Aspose.Cells .NET-hez](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Auto-Fit sorok és oszlopok Excelben Aspose.Cells Java-val a zökkenőmentes munkafüzetkezeléshez](/cells/hu/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Excel munkafüzet létrehozása Aspose.Cells Java-val: lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Excel oszlopszélességek automatizálása: Auto-Fit oszlopok Aspose.Cells .NET-hez](/cells/hu/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

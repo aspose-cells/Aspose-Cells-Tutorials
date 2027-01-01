@@ -230,6 +230,6 @@ Nyugodtan kísérletezz különböző tartományokkal, több munkalappal vagy eg
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állítsuk be a nyomtatási területet Excelben és exportáljunk PowerPointba](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Excel konvertálása PowerPointba és nyomtatási terület beállítása](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Nyomtatási terület beállítása Excelben és exportálás PowerPointba – Lépés‑ről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Hogyan állítsuk be a nyomtatási területet Excelben és exportáljunk PowerPointba](/cells/hu/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Excel konvertálása PowerPointba és nyomtatási terület beállítása](/cells/hu/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Nyomtatási terület beállítása Excelben és exportálás PowerPointba – Lépés‑ről‑lépésre útmutató](/cells/hu/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

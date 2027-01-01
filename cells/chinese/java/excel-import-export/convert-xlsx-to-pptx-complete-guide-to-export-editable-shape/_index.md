@@ -246,6 +246,6 @@ Aspose.Slides 提供了一个名为 `setSaveEditableShape` 的标志。将其设
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在本教程的基础上进一步掌握 API 功能并探索其他实现思路：
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/zh/java/images-shapes/convert-smartart-group-shapes-java/)
+- [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/zh/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

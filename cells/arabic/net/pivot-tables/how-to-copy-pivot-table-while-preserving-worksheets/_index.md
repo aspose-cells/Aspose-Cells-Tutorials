@@ -319,6 +319,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف جديد – كيفية نسخ ورقة عمل مع جدول محوري](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [كيفية نسخ جدول محوري في C# – تحويل Excel إلى PPTX، نسخ نطاق وإضافة صندوق نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [نسخ أوراق داخل المصنف باستخدام Aspose.Cells for .NET - دليل خطوة بخطوة](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [إنشاء مصنف جديد – كيفية نسخ ورقة عمل مع جدول محوري](/cells/ar/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [كيفية نسخ جدول محوري في C# – تحويل Excel إلى PPTX، نسخ نطاق وإضافة صندوق نص](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [نسخ أوراق داخل المصنف باستخدام Aspose.Cells for .NET - دليل خطوة بخطوة](/cells/ar/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)

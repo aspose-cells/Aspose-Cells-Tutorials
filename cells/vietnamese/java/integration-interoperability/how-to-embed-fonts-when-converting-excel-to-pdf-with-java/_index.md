@@ -220,6 +220,6 @@ Hãy để lại bình luận nếu có câu hỏi, hoặc chia sẻ cách bạn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/vi/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/vi/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)

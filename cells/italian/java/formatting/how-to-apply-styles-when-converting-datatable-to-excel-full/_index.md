@@ -253,6 +253,6 @@ Hai domande
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Applicare Stili alle Celle Excel Usando Aspose.Cells per Java - Guida Completa](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Unire Celle & Applicare Stili in Excel usando Aspose.Cells per Java - Guida Completa](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Come Importare DataTable in Excel Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Come Applicare Stili alle Celle Excel Usando Aspose.Cells per Java - Guida Completa](/cells/it/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Unire Celle & Applicare Stili in Excel usando Aspose.Cells per Java - Guida Completa](/cells/it/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Come Importare DataTable in Excel Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/it/net/import-export/import-datatable-excel-aspose-cells-net/)

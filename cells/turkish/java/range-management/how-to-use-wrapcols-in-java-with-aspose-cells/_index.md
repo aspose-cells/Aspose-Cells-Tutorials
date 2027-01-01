@@ -206,6 +206,6 @@ Farklı sütun sayıları, dinamik aralıklar veya isteğe bağlı Java‑only d
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Java'da bir listeyi birden fazla sütuna dönüştürmek için wrapcols nasıl kullanılır](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Java'da WRAPCOLS Kullanımı – Excel Dizi Formüllerine Tam Kılavuz](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Java'da WRAPCOLS Kullanımı – Tam Excel WRAPCOLS Örneği](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Java'da bir listeyi birden fazla sütuna dönüştürmek için wrapcols nasıl kullanılır](/cells/tr/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Java'da WRAPCOLS Kullanımı – Excel Dizi Formüllerine Tam Kılavuz](/cells/tr/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java'da WRAPCOLS Kullanımı – Tam Excel WRAPCOLS Örneği](/cells/tr/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

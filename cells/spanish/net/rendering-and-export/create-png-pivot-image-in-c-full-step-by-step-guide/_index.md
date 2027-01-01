@@ -247,6 +247,6 @@ Siéntete libre de experimentar, romper cosas y luego arreglarlas—así se logr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Crear segmentador para tabla dinámica en Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Crear una nueva tabla dinámica programáticamente en .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/es/net/pivot-tables/create-pivot-table/)
+- [Crear segmentador para tabla dinámica en Aspose.Cells .NET](/cells/es/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Crear una nueva tabla dinámica programáticamente en .NET](/cells/es/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

@@ -257,6 +257,6 @@ Got a tricky Excel file you’re struggling with? Drop a comment below, and we�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Exporting Comments while Saving Excel File to HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/ja/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/ja/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Exporting Comments while Saving Excel File to HTML](/cells/ja/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

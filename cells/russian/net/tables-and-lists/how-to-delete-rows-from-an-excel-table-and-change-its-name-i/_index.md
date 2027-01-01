@@ -244,6 +244,6 @@ using (Workbook wb = new Workbook(inputPath))
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/ru/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/ru/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/ru/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

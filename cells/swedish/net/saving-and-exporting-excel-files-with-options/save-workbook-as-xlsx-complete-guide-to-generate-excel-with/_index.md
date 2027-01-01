@@ -185,6 +185,6 @@ Har du fler frågor? Lämna en kommentar, eller utforska den officiella Aspose.C
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Automatisera Excel‑arbetsböcker med Aspose.Cells .NET: Använd Smart Markers för effektiv databehandling](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/sv/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Automatisera Excel‑arbetsböcker med Aspose.Cells .NET: Använd Smart Markers för effektiv databehandling](/cells/sv/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

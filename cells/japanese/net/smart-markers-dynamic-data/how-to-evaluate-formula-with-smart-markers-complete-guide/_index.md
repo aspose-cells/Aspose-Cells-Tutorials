@@ -192,6 +192,6 @@ Aspose.Cells のスマートマーカーを使用して Excel ファイル内で
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [動的 Excel レポートのための Aspose.Cells スマートマーカーの C# 実装方法](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [スマートマーカーで動的数式を使用する Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Aspose.Cells のスマートマーカーで IsBlank を評価する](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [動的 Excel レポートのための Aspose.Cells スマートマーカーの C# 実装方法](/cells/ja/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [スマートマーカーで動的数式を使用する Aspose.Cells](/cells/ja/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Aspose.Cells のスマートマーカーで IsBlank を評価する](/cells/ja/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

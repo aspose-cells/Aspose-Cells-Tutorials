@@ -281,6 +281,6 @@ Teraz, gdy opanowałeś podstawowe kroki **how to generate invoice**, rozważ do
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/pl/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/pl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

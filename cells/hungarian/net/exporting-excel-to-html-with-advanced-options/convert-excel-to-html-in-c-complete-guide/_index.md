@@ -244,6 +244,6 @@ Próbáld ki – cseréld le a bemeneti fájlt, finomhangold a `HtmlSaveOptions`
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan konvertáljunk Excel fájlokat HTML-re az Aspose.Cells for .NET: átfedett tartalom elrejtése](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Excel konvertálása HTML-re tooltippekkel az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [HTML konvertálása Excel-re az Aspose.Cells .NET: átfogó útmutató](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel fájlokat HTML-re az Aspose.Cells for .NET: átfedett tartalom elrejtése](/cells/hu/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Excel konvertálása HTML-re tooltippekkel az Aspose.Cells for .NET: lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [HTML konvertálása Excel-re az Aspose.Cells .NET: átfogó útmutató](/cells/hu/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

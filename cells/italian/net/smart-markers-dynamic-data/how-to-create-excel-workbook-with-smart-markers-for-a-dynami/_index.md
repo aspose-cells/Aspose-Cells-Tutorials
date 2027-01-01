@@ -208,6 +208,6 @@ Buona programmazione e divertiti a costruire automazioni Excel flessibili con As
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Creare una cartella di lavoro Excel programmaticamente usando Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Creare una cartella di lavoro Excel C# – Guida completa all’inserimento di array nelle celle](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Creare una cartella di lavoro Excel e scrivere dati in C# – Guida passo‑passo completa](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Creare una cartella di lavoro Excel programmaticamente usando Smart Markers](/cells/it/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Creare una cartella di lavoro Excel C# – Guida completa all’inserimento di array nelle celle](/cells/it/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Creare una cartella di lavoro Excel e scrivere dati in C# – Guida passo‑passo completa](/cells/it/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

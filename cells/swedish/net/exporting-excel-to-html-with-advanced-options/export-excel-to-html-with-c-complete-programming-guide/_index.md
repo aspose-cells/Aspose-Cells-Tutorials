@@ -250,6 +250,6 @@ Om du stöter på problem eller har idéer för ytterligare förbättringar, lä
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Exportera Excel till HTML med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Hur du exporterar Excel till HTML med rutlinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportera Excel‑arbetsbok och arbetsblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Exportera Excel till HTML med Aspose.Cells för .NET: En komplett guide](/cells/sv/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Hur du exporterar Excel till HTML med rutlinjer med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportera Excel‑arbetsbok och arbetsblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

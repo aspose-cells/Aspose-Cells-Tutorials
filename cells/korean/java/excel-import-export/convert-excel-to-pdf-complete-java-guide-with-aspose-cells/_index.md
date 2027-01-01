@@ -280,6 +280,6 @@ public class ExcelToPdfConverter {
 
 아래 튜토리얼들은 이번 가이드에서 배운 기술을 확장하거나 변형하는 데 도움이 되는 관련 주제들을 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하니, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용해 보세요.
 
-- [Aspose.Cells Java로 최적화된 PDF 변환하기](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Aspose.Cells Java로 규격 준수 PDF 변환하기](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java로 열 맞춤 PDF 변환하기](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Aspose.Cells Java로 최적화된 PDF 변환하기](/cells/ko/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Aspose.Cells Java로 규격 준수 PDF 변환하기](/cells/ko/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java로 열 맞춤 PDF 변환하기](/cells/ko/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

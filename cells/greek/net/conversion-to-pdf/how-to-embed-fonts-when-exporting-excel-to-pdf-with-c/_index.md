@@ -185,6 +185,6 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Πλήρης Οδηγός](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Οδηγός βήμα‑βήμα](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Πώς να εξάγετε PDF από Excel – Πλήρης Οδηγός για την αποθήκευση βιβλίου εργασίας ως PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Πλήρης Οδηγός](/cells/el/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Οδηγός βήμα‑βήμα](/cells/el/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Πώς να εξάγετε PDF από Excel – Πλήρης Οδηγός για την αποθήκευση βιβλίου εργασίας ως PDF](/cells/el/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

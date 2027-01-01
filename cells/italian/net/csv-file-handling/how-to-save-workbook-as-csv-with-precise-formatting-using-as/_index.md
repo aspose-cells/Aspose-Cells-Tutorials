@@ -215,6 +215,6 @@ Buona programmazione e goditi la semplicità di esportare dati numerici esatti c
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Save Workbook to Text CSV Format](/cells/it/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/it/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/it/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

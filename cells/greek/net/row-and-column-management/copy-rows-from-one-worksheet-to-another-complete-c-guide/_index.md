@@ -220,6 +220,6 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αντιγράψετε Γραμμές στο Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Ένας Οδηγός C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο Εργασίας σε Άλλο χρησιμοποιώντας το Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Πώς να Αντιγράψετε Γραμμές στο Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Ένας Οδηγός C#](/cells/el/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Αντιγραφή Φύλλου Εργασίας από Ένα Βιβλίο Εργασίας σε Άλλο χρησιμοποιώντας το Aspose.Cells](/cells/el/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Πώς να Εξάγετε Ορατές Γραμμές Excel Χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

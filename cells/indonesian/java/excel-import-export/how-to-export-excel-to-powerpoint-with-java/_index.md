@@ -186,6 +186,6 @@ Dari sini Anda dapat menjelajahi topik terkait seperti **manipulasi grafik Aspos
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat dan Mengonfigurasi Kotak Teks di Excel Menggunakan Aspose.Cells Java untuk Penyajian Data yang Ditingkatkan](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cara Membuat dan Mengonfigurasi Kotak Teks di Excel Menggunakan Aspose.Cells Java untuk Penyajian Data yang Ditingkatkan](/cells/id/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/id/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

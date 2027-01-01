@@ -203,6 +203,6 @@ Klar för nästa steg? Utforska relaterade ämnen som **saving Excel as PDF with
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man bäddar in teckensnitt när man sparar Excel till HTML med Aspose.Cells för C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Hur man använder wrapcols och bäddar in teckensnitt när man sparar Excel till HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Hur man bäddar in teckensnitt i HTML när man sparar en arbetsbok](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Hur man bäddar in teckensnitt när man sparar Excel till HTML med Aspose.Cells för C#](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Hur man använder wrapcols och bäddar in teckensnitt när man sparar Excel till HTML](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Hur man bäddar in teckensnitt i HTML när man sparar en arbetsbok](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

@@ -262,6 +262,6 @@ Anda kini memiliki jawaban yang jelas, menyeluruh tentang **cara menyalin tabel 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cara Menerapkan Slicer pada Tabel Pivot Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cara Menerapkan Slicer pada Tabel Pivot Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

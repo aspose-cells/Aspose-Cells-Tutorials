@@ -220,6 +220,6 @@ Feel free to experiment with different delimiters, locale settings, and workshee
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C# でワークブックを CSV として保存 – Excel を CSV にエクスポート](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Aspose.Cells .NET を使用した Excel から CSV への変換：完全ガイド](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Aspose.Cells for Java で CSV を Excel に変換 – ワークブックとセル操作ガイド](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [C# でワークブックを CSV として保存 – Excel を CSV にエクスポート](/cells/ja/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Aspose.Cells .NET を使用した Excel から CSV への変換：完全ガイド](/cells/ja/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Aspose.Cells for Java で CSV を Excel に変換 – ワークブックとセル操作ガイド](/cells/ja/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

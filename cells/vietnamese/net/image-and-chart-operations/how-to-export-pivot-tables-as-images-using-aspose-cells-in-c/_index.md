@@ -205,6 +205,6 @@ Hãy thoải mái thử nghiệm các định dạng ảnh, độ phân giải v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/vi/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Export Pivot Table as Image with C# – Complete Guide](/cells/vi/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/vi/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

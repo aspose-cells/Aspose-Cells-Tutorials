@@ -236,6 +236,6 @@ Teraz wiesz, jak **create Excel workbook** w Javie, **add custom property**, ora
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/pl/java/advanced-excel-charts/data-labeling/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/pl/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)

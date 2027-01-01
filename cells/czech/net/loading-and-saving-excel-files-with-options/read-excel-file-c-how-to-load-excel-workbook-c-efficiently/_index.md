@@ -275,6 +275,6 @@ Máte otázky nebo chcete sdílet, jak jste workflow upravili? Zanechte komentá
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/cs/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/cs/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/cs/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

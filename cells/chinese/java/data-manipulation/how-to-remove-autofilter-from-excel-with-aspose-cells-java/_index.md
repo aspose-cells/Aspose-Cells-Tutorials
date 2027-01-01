@@ -205,6 +205,6 @@ System.out.println("Filter present? " + hasFilter); // should print false
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [在 Excel 中使用 Aspose.Cells for Java 实现 ‘Ends With’ 自动筛选：完整指南](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [使用 Aspose.Cells Java 实现 AutoFilter ‘Begins With’](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/zh/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [在 Excel 中使用 Aspose.Cells for Java 实现 ‘Ends With’ 自动筛选：完整指南](/cells/zh/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [使用 Aspose.Cells Java 实现 AutoFilter ‘Begins With’](/cells/zh/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

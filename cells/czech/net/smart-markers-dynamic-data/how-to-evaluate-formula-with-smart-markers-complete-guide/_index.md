@@ -197,6 +197,6 @@ Jste připraveni na další výzvu? Vyzkoušejte **jak použít chytré značky*
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické reportování v Excelu](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Použití dynamických vzorců v chytrých značkách Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Vyhodnocení IsBlank pomocí chytrých značek v Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické reportování v Excelu](/cells/cs/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Použití dynamických vzorců v chytrých značkách Aspose.Cells](/cells/cs/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Vyhodnocení IsBlank pomocí chytrých značek v Aspose.Cells](/cells/cs/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

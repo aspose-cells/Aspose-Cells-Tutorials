@@ -189,6 +189,6 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。每篇资源都包含完整的可运行代码示例和逐步解释。
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/zh/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/zh/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/zh/java/import-export/aspose-cells-java-export-excel-html5/)

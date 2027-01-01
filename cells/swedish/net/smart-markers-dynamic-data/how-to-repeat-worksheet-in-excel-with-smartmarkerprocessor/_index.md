@@ -260,6 +260,6 @@ Känn dig fri att anpassa koden till dina egna rapporteringsscenarier, och njut 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man upprepar arbetsblad – Komplett guide för Excel‑automatisering](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Skapa arbetsblad per objekt – Hur man upprepar arbetsblad i C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Hur man expanderar en array i Excel och fyller i en mall](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Hur man upprepar arbetsblad – Komplett guide för Excel‑automatisering](/cells/sv/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Skapa arbetsblad per objekt – Hur man upprepar arbetsblad i C#](/cells/sv/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Hur man expanderar en array i Excel och fyller i en mall](/cells/sv/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

@@ -264,6 +264,6 @@ Als Nächstes könnten Sie erkunden:
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/de/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/de/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/de/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

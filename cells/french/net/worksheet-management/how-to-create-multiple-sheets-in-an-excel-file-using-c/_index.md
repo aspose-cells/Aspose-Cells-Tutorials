@@ -243,6 +243,6 @@ N’hésitez pas à expérimenter avec différentes sources de données (JSON, X
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/fr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/fr/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create excel workbook and save it to file in C#](/cells/fr/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

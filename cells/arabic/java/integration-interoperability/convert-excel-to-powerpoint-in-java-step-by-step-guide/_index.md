@@ -219,6 +219,6 @@ import com.aspose.slides.*;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل Excel إلى PowerPoint باستخدام Aspose.Cells في Java](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
-- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [تحويل Excel إلى PowerPoint باستخدام Aspose.Cells في Java](/cells/ar/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
+- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/ar/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [تحويل Excel إلى PowerPoint باستخدام Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

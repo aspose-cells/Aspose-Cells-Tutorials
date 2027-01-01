@@ -248,6 +248,6 @@ Silakan bereksperimen dengan berbagai string era, tangani input tidak valid, dan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
-- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/id/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [How to Parse Japanese Dates in C# – Complete Guide](/cells/id/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
+- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/id/net/data-validation/implement-date-validation-net-aspose-cells/)

@@ -267,6 +267,6 @@ Most már rendelkezik egy teljes, termelés‑kész megoldással a **aspose cell
 
 Az alábbi tutorialok szorosan kapcsolódnak a jelen útmutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeihez.
 
-- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/hu/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/hu/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/hu/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

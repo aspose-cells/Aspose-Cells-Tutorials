@@ -230,6 +230,6 @@ Happy coding, en geniet van de pixel‑perfecte HTML die je nu rechtstreeks vanu
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel naar HTML converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Excel exporteren naar HTML met Aspose.Cells voor Java: Een complete gids](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Excel exporteren naar HTML met IStreamProvider & Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Excel naar HTML converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/nl/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Excel exporteren naar HTML met Aspose.Cells voor Java: Een complete gids](/cells/nl/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Excel exporteren naar HTML met IStreamProvider & Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

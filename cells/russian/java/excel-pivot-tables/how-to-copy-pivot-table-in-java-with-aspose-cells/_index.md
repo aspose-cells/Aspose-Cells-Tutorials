@@ -183,6 +183,6 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Как скопировать сводную таблицу между листами в Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Как скопировать сводную таблицу в новую книгу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Как скопировать сводную таблицу между листами в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Как скопировать сводную таблицу в новую книгу в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

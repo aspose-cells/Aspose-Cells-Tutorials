@@ -285,6 +285,6 @@ Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Export Excel naar HTML met behoud van randstijlen met Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Export Excel naar HTML met IStreamProvider & Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Hoe Excel‑gegevens naar HTML5 exporteren met Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Export Excel naar HTML met behoud van randstijlen met Aspose.Cells for Java](/cells/nl/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Export Excel naar HTML met IStreamProvider & Aspose.Cells for Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Hoe Excel‑gegevens naar HTML5 exporteren met Aspose.Cells Java](/cells/nl/java/import-export/aspose-cells-java-export-excel-html5/)

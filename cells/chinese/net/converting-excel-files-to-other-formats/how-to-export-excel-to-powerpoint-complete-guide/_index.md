@@ -211,6 +211,6 @@ File saved as PowerPoint: C:\Data\output.pptx
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方案，每篇资源均包含完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [如何在 Excel 中添加和访问文本框（Aspose.Cells .NET）| 步骤指南](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [如何在 .NET 中使用 Aspose.Cells 导出 Excel 文件：综合指南](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [如何在 Excel 中添加和访问文本框（Aspose.Cells .NET）| 步骤指南](/cells/zh/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [如何在 .NET 中使用 Aspose.Cells 导出 Excel 文件：综合指南](/cells/zh/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

@@ -180,6 +180,6 @@ Voel je vrij om te experimenteren met grotere bereiken, meerdere pivots, of deze
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Kopieer Pivot Table in Java – Bewaar het, Exporteer naar PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [Hoe de bron van een Excel Pivot Table bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Excel Pivot Table Manipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Kopieer Pivot Table in Java – Bewaar het, Exporteer naar PPTX](/cells/nl/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- [Hoe de bron van een Excel Pivot Table bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Excel Pivot Table Manipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/nl/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

@@ -313,6 +313,6 @@ Pronto per il prossimo passo? Prova a convertire una cartella di lavoro con graf
 
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
-- [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/it/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/it/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/it/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

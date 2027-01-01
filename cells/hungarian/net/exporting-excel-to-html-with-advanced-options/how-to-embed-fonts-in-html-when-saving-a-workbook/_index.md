@@ -286,6 +286,6 @@ Most már tudja, **hogyan ágyazzuk be a betűtípusokat HTML-be**, amikor **a m
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan ágyazzuk be a betűtípusokat HTML‑ben – Teljes C# útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Hogyan exportáljunk Excel‑t HTML‑be – Lépésről‑lépésre útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Hogyan ágyazzuk be a betűtípusokat PDF‑be – Munkafüzet mentése PDF‑ként C#‑ban](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Hogyan ágyazzuk be a betűtípusokat HTML‑ben – Teljes C# útmutató](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Hogyan exportáljunk Excel‑t HTML‑be – Lépésről‑lépésre útmutató](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Hogyan ágyazzuk be a betűtípusokat PDF‑be – Munkafüzet mentése PDF‑ként C#‑ban](/cells/hu/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

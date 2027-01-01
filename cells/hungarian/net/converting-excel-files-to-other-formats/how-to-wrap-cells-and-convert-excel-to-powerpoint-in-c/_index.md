@@ -191,6 +191,6 @@ Nyugodtan kísérletezzen különböző oszlopszámokkal, forrás tartományokka
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/hu/net/formatting/wrap-text-excel-aspose-cells-net/)
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

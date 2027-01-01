@@ -247,6 +247,6 @@ processor.ApplyJson(flatJson);
 
 ## Σχετικά Tutorials
 
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ολοκληρωμένος Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/el/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ολοκληρωμένος Οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)

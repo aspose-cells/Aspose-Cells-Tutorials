@@ -265,6 +265,6 @@ namespace ExcelReportDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存する方法](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存する方法](/cells/ja/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

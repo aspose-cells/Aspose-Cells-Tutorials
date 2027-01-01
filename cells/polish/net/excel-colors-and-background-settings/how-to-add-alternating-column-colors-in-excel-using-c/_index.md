@@ -248,6 +248,6 @@ Teraz wiesz, jak **alternating column colors excel** poprzez stworzenie pliku Ex
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Set Column Background in Excel with C# – Complete Guide](/cells/pl/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Add background color excel – Alternating Row Styles in C#](/cells/pl/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/pl/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

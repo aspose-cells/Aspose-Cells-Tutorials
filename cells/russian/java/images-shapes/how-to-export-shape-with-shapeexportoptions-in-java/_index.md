@@ -247,6 +247,6 @@ public class ExportShapeExample {
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как настроить отступы фигур в Excel с помощью Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Как применить 3D‑форматирование фигур в Excel с помощью Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Как настроить отступы фигур в Excel с помощью Aspose.Cells for Java](/cells/ru/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Как применить 3D‑форматирование фигур в Excel с помощью Aspose.Cells for Java](/cells/ru/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Руководство по копированию фигур в рабочей книге Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

@@ -224,6 +224,6 @@ Ahora sabes cómo **convertir fechas de era japonesa** a objetos `DateTime` greg
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/es/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/es/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [How to create workbook and convert string to date in C#](/cells/es/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

@@ -244,6 +244,6 @@ Feel free to experiment with larger ranges, different delimiters, or integrate t
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV](/cells/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -262,9 +262,9 @@ Acabamos de mostrarte cómo **convertir columna de Excel a cadena** en Java usan
 
 Después de dominar la conversión de columnas, puedes explorar escenarios de exportación relacionados como renderizar celdas como imágenes, generar informes HTML, o convertir hojas de cálculo a gráficos PNG, cada uno basado en los mismos conceptos centrales de la API.
 
-- [Cómo exportar celdas de Excel como imágenes usando Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cómo exportar una hoja de Excel a PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cómo exportar celdas de Excel como imágenes usando Aspose.Cells for Java](/cells/es/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cómo exportar una hoja de Excel a PNG usando Aspose.Cells Java](/cells/es/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

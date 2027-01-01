@@ -246,9 +246,9 @@ Máte problém s formátem data, který se vám nedaří rozluštit? Zanechte ko
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/cs/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/cs/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/cs/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 --- 
 

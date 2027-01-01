@@ -217,6 +217,6 @@ Miłego kodowania i ciesz się eksportami CSV z kontrolowaną precyzją!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Jak wyeksportować CSV w Javie – Ustaw cyfry znaczące i zakres eksportu do CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Javie](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak wyeksportować CSV w Javie – Ustaw cyfry znaczące i zakres eksportu do CSV](/cells/pl/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Javie](/cells/pl/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

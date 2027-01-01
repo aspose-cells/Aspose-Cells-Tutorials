@@ -212,6 +212,6 @@ public class SequenceDemo {
 
 บทเรียนต่อไปนี้เกี่ยวกับหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/th/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/th/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

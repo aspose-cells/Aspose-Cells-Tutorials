@@ -251,6 +251,6 @@ Bereksperimen dengan nilai `SignificantDigits` yang berbeda, integrasikan kode k
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat HTML ke Excel dengan Aspose.Cells untuk .NET: Panduan Presisi](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cara Memuat HTML ke Excel dengan Aspose.Cells untuk .NET: Panduan Presisi](/cells/id/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

@@ -202,6 +202,6 @@ Feel free to experiment with different ranges, sheet names, and output formats. 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

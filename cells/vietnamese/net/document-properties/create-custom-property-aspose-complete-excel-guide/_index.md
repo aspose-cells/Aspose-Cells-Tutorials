@@ -189,6 +189,6 @@ Hãy thử áp dụng trong dự án báo cáo tiếp theo — bản thân bạn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Quản Lý Thuộc Tính Tùy Chỉnh Workbook Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Lưu Excel dưới dạng Tệp Văn Bản với Dấu Phân Cách Tùy Chỉnh sử dụng Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Quản Lý Thuộc Tính Tùy Chỉnh Workbook Excel Sử Dụng Aspose.Cells .NET](/cells/vi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Lưu Excel dưới dạng Tệp Văn Bản với Dấu Phân Cách Tùy Chỉnh sử dụng Aspose.Cells](/cells/vi/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Quản Lý Thuộc Tính Workbook Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

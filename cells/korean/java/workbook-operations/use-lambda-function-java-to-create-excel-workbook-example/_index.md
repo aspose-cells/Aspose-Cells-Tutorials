@@ -175,6 +175,6 @@ Excel에서 워크북을 열면 `A1:A5` 영역에 다음과 같이 표시됩니�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 보다 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/ko/java/calculation-engine/)
+- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/ko/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/ko/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

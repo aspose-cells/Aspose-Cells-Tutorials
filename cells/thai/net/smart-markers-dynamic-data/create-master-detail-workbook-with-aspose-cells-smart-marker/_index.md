@@ -263,6 +263,6 @@ namespace MasterDetailDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดตัวอย่างเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
 
-- [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอน](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [การจัดการไฟล์ Excel ระดับสูงด้วย Aspose.Cells สำหรับ Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [การทำ Automation ของ Excel ด้วย Aspose.Cells Java: การสร้าง Master Workbook และการควบคุมการมองเห็นของคอลัมน์/แถว](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอน](/cells/th/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [การจัดการไฟล์ Excel ระดับสูงด้วย Aspose.Cells สำหรับ Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [การทำ Automation ของ Excel ด้วย Aspose.Cells Java: การสร้าง Master Workbook และการควบคุมการมองเห็นของคอลัมน์/แถว](/cells/th/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

@@ -223,6 +223,6 @@ Heb je vragen over randgevallen of deployment? Laat een reactie achter hieronder
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe specifieke pagina's van een Excel‑bestand opslaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Excel‑werkboek opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Excel naar PDF converteren met kolommen passend in Java met Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Hoe specifieke pagina's van een Excel‑bestand opslaan als PDF met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel‑werkboek opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Excel naar PDF converteren met kolommen passend in Java met Aspose.Cells](/cells/nl/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

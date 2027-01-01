@@ -257,6 +257,6 @@ Siéntete libre de experimentar con variaciones, como eliminar filtros de múlti
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Limpiar UI de filtro en Excel con C# – Botón Eliminar AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Eliminar AutoFilter de Excel – Guía completa en C#](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
-- [Agregar tabla a Excel con C# – Limpiar Autofilter y guardar archivo](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
+- [Limpiar UI de filtro en Excel con C# – Botón Eliminar AutoFilter](/cells/es/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Eliminar AutoFilter de Excel – Guía completa en C#](/cells/es/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
+- [Agregar tabla a Excel con C# – Limpiar Autofilter y guardar archivo](/cells/es/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)

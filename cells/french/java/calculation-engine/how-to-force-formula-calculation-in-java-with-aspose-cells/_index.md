@@ -172,6 +172,6 @@ N'hésitez pas à adapter le code pour des ensembles de données plus volumineux
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Maîtriser le classeur Aspose Cells Java d'interruption du calcul des formules](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Forcer le calcul des formules en C# – Guide complet de l'automatisation Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implémenter un moteur de calcul personnalisé avec Aspose.Cells pour .NET | Amélioration des formules Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Maîtriser le classeur Aspose Cells Java d'interruption du calcul des formules](/cells/fr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Forcer le calcul des formules en C# – Guide complet de l'automatisation Excel](/cells/fr/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implémenter un moteur de calcul personnalisé avec Aspose.Cells pour .NET | Amélioration des formules Excel](/cells/fr/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

@@ -202,6 +202,6 @@ Experimenteer met verschillende printgebieden, schaalopties en PowerPoint‑them
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel opslaan als PowerPoint met C# en Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Hoe PPTX opslaan vanuit Excel – Complete gids om Excel‑blad naar PowerPoint te exporteren](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Excel naar PowerPoint converteren – Volledige stap‑voor‑stap gids](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Hoe Excel opslaan als PowerPoint met C# en Aspose.Cells](/cells/nl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Hoe PPTX opslaan vanuit Excel – Complete gids om Excel‑blad naar PowerPoint te exporteren](/cells/nl/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Excel naar PowerPoint converteren – Volledige stap‑voor‑stap gids](/cells/nl/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

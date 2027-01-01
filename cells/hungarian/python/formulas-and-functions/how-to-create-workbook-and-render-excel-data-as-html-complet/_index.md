@@ -255,6 +255,6 @@ Próbáld ki, törj be, majd fejleszd tovább. Ez a legjobb módja az Excel‑to
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és exportáljunk Excelt HTML‑re az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan exportáljunk Excel adatokat HTML5‑re az Aspose.Cells Java segítségével](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Hogyan szűrjünk hatékonyan adatokat Excel munkafüzetek betöltésekor az Aspose.Cells Java használatával](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Hogyan hozzunk létre és exportáljunk Excelt HTML‑re az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan exportáljunk Excel adatokat HTML5‑re az Aspose.Cells Java segítségével](/cells/hu/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Hogyan szűrjünk hatékonyan adatokat Excel munkafüzetek betöltésekor az Aspose.Cells Java használatával](/cells/hu/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

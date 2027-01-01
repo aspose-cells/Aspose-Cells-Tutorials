@@ -266,6 +266,6 @@ namespace ExcelReportDemo
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать и сохранить книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Создать и сохранить книгу Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Как создать и сохранить книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Создать и сохранить книгу Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

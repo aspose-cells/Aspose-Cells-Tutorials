@@ -228,6 +228,6 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/th/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/th/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

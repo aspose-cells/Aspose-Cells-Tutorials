@@ -237,6 +237,6 @@ Selanjutnya, jelajahi topik terkait seperti **using other array functions** (`TR
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Cara Merender Lembar Excel menjadi Gambar Menggunakan Aspose.Cells untuk Java (Operasi Workbook)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/id/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Cara Merender Lembar Excel menjadi Gambar Menggunakan Aspose.Cells untuk Java (Operasi Workbook)](/cells/id/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

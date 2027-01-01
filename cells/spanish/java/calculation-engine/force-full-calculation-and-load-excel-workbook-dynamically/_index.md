@@ -189,6 +189,6 @@ Siéntase libre de experimentar con diferentes opciones de cálculo y compartir 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo forzar el cálculo de fórmulas en Java con Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cómo forzar el cálculo de fórmulas y usar lambda en Excel con C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Cómo forzar el cálculo de fórmulas en Java con Aspose.Cells](/cells/es/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cómo forzar el cálculo de fórmulas y usar lambda en Excel con C#](/cells/es/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

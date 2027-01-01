@@ -223,6 +223,6 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/ru/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/ru/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

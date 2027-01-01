@@ -202,6 +202,6 @@ using (var ms = new MemoryStream())
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل مخطط Excel الدائري إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [تصدير المخطط كـ PNG – دليل كامل لتحويل Excel إلى HTML باستخدام Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [تحويل مخطط Excel الدائري إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [تصدير المخطط كـ PNG – دليل كامل لتحويل Excel إلى HTML باستخدام Aspose.Cells](/cells/ar/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

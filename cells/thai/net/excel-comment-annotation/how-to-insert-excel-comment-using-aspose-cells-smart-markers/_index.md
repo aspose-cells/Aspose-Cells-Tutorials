@@ -239,6 +239,6 @@ namespace InsertExcelCommentDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มที่พร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่น ๆ ในโครงการของคุณ
 
-- [เพิ่มคอมเมนต์เซลล์ใน Excel ด้วย Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [เพิ่มคอมเมนต์ให้กับเซลล์ Excel ด้วย Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [วิธีแทรกคอมเมนต์ใน Excel ด้วย Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [เพิ่มคอมเมนต์เซลล์ใน Excel ด้วย Aspose.Cells Smart Marker](/cells/th/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [เพิ่มคอมเมนต์ให้กับเซลล์ Excel ด้วย Aspose.Cells C#](/cells/th/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [วิธีแทรกคอมเมนต์ใน Excel ด้วย Aspose.Cells](/cells/th/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

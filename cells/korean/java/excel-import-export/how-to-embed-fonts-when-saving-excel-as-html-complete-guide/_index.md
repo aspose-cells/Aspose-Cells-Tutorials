@@ -209,6 +209,6 @@ Aspose.Cells는 JVM이 찾을 수 있는 글꼴만 포함할 수 있습니다. *
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for C#를 사용해 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [wrapcols를 사용하고 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [워크북을 저장할 때 HTML에 글꼴을 포함하는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Aspose.Cells for C#를 사용해 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법](/cells/ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [wrapcols를 사용하고 Excel을 HTML로 저장할 때 글꼴을 포함하는 방법](/cells/ko/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [워크북을 저장할 때 HTML에 글꼴을 포함하는 방법](/cells/ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

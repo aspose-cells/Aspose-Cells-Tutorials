@@ -261,6 +261,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как повторять листы — Полное руководство по автоматизации Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Создание листа для каждого элемента — Как повторить лист в C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Как расширить массив в Excel и заполнить шаблон](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Как повторять листы — Полное руководство по автоматизации Excel](/cells/ru/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Создание листа для каждого элемента — Как повторить лист в C#](/cells/ru/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Как расширить массив в Excel и заполнить шаблон](/cells/ru/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

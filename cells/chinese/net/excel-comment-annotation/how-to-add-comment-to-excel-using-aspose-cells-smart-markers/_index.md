@@ -213,6 +213,6 @@ Comment in A1: Reviewed on 9/27/2026
 
 以下教程涵盖与本指南技术密切相关的主题，每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [向 Excel 添加批注 – 如何使用智能标记填充 Excel 模板](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [向 Excel 添加批注 – 如何使用智能标记填充 Excel 模板](/cells/zh/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 自动化 Excel 智能标记批注](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)

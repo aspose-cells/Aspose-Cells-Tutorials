@@ -236,6 +236,6 @@ Vyzkoušejte to, upravte oblast, zkuste jiný cílový list — experimentov
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Mistrovská manipulace s Excel soubory pomocí Aspose.Cells pro Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Jak implementovat pojmenovanou oblast s rozsahem sešitu v Aspose.Cells Java pro lepší správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Kopírování listu z jednoho sešitu do druhého pomocí Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Mistrovská manipulace s Excel soubory pomocí Aspose.Cells pro Java | Průvodce operacemi se sešitem](/cells/cs/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Jak implementovat pojmenovanou oblast s rozsahem sešitu v Aspose.Cells Java pro lepší správu dat v Excelu](/cells/cs/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Kopírování listu z jednoho sešitu do druhého pomocí Aspose.Cells](/cells/cs/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

@@ -185,6 +185,6 @@ System.out.println(sheet.getCells().get("C1").getStringValue());
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式：
 
-- [如何使用 Aspose.Cells for Java 将 Excel 单元格名称转换为索引&#58; 一步步指南](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 选择 Excel 单元格范围（2023 指南）](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [如何使用 Aspose.Cells for Java 设置 Excel 活动单元格&#58; 完整指南](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [如何使用 Aspose.Cells for Java 将 Excel 单元格名称转换为索引&#58; 一步步指南](/cells/zh/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 选择 Excel 单元格范围（2023 指南）](/cells/zh/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [如何使用 Aspose.Cells for Java 设置 Excel 活动单元格&#58; 完整指南](/cells/zh/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

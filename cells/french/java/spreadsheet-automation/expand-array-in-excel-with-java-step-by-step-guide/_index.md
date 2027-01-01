@@ -271,6 +271,6 @@ Des questions ou envie de partager un cas d'utilisation intéressant ? Dépose
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment insérer des lignes dans des classeurs Excel avec Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Comment insérer une colonne dans Excel avec Aspose.Cells for Java – Guide complet](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Comment sélectionner des plages de cellules dans Excel avec Aspose.Cells for Java (Guide 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Comment insérer des lignes dans des classeurs Excel avec Aspose.Cells for Java](/cells/fr/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Comment insérer une colonne dans Excel avec Aspose.Cells for Java – Guide complet](/cells/fr/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Comment sélectionner des plages de cellules dans Excel avec Aspose.Cells for Java (Guide 2023)](/cells/fr/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

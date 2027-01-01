@@ -207,6 +207,6 @@ We’ve covered **how to use WRAPCOLS** in Java, shown you how to **apply array 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for Java：高效创建和格式化 Excel 工作簿](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：一步一步指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 为 Excel 单元格应用样式 - 完整指南](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java：高效创建和格式化 Excel 工作簿](/cells/zh/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：一步一步指南](/cells/zh/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 为 Excel 单元格应用样式 - 完整指南](/cells/zh/java/formatting/apply-styles-excel-aspose-cells-java/)

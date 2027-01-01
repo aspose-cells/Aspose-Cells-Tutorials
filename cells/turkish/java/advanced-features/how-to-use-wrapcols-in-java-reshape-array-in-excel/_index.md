@@ -235,6 +235,6 @@ Sonraki adımda, **using other array functions** (`TRANSPOSE`, `SEQUENCE`) gibi 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java için Aspose.Cells kullanarak Excel Dosyası Açma: Tam Kılavuz](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Java için Aspose.Cells ile Excel Çalışma Kitapları Oluşturma ve Birleştirme | Tam Kılavuz](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Java için Aspose.Cells ile Excel Sayfalarını Görüntü Olarak Render Etme (Çalışma Kitabı İşlemleri)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Java için Aspose.Cells kullanarak Excel Dosyası Açma: Tam Kılavuz](/cells/tr/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Java için Aspose.Cells ile Excel Çalışma Kitapları Oluşturma ve Birleştirme | Tam Kılavuz](/cells/tr/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Java için Aspose.Cells ile Excel Sayfalarını Görüntü Olarak Render Etme (Çalışma Kitabı İşlemleri)](/cells/tr/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

@@ -315,6 +315,6 @@ Vyzkoušejte to, upravte možnosti a nechte knihovnu udělat těžkou práci. Š
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Vytvořit a uložit sešit Excel jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Vytvořit a uložit sešit Excel jako PDF v ASP.NET pomocí Aspose.Cells](/cells/cs/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

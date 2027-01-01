@@ -267,6 +267,6 @@ public class DuplicatePivot {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方案。每个资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何在 Java 中复制数据透视表 – 完整 Aspose.Cells 指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：全面指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：全面指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [如何在 Java 中复制数据透视表 – 完整 Aspose.Cells 指南](/cells/zh/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：全面指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：全面指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

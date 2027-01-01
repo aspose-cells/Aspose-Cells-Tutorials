@@ -312,6 +312,6 @@ Sample Numbers
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/de/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/de/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/de/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)

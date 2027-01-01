@@ -271,6 +271,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれているため、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/ja/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/ja/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

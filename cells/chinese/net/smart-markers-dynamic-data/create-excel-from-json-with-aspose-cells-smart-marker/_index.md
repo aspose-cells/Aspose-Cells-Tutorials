@@ -273,6 +273,6 @@ class Program
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [使用 Aspose.Cells 和 Smart Markers 填充 Excel 数据](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [如何使用 Aspose.Cells for Java 创建和合并 Excel 工作簿 | 完整指南](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/zh/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [使用 Aspose.Cells 和 Smart Markers 填充 Excel 数据](/cells/zh/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [如何使用 Aspose.Cells for Java 创建和合并 Excel 工作簿 | 完整指南](/cells/zh/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

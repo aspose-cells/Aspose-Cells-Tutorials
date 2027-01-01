@@ -205,6 +205,6 @@ Następnie eksploruj tematy pokrewne, takie jak **eksportowanie wykresów Excel 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/pl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/pl/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/pl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

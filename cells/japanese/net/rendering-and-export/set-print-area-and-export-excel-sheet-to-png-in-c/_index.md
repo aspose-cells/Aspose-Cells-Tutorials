@@ -191,6 +191,6 @@ if (worksheet.Pictures.Count == 0)
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Excel を PNG にエクスポートする方法 – 完全ステップバイステップガイド](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [C# と Aspose.Cells を使用して Excel 範囲を画像としてエクスポートする方法](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [Excel シートを PNG に – C# でピボットテーブルを PNG としてエクスポートする方法](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Excel を PNG にエクスポートする方法 – 完全ステップバイステップガイド](/cells/ja/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [C# と Aspose.Cells を使用して Excel 範囲を画像としてエクスポートする方法](/cells/ja/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [Excel シートを PNG に – C# でピボットテーブルを PNG としてエクスポートする方法](/cells/ja/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

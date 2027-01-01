@@ -243,6 +243,6 @@ Vi har just gått igenom ett **create new workbook**-scenario som **copy pivot t
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa en ny pivottabell programatiskt i .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [Hur man ändrar pivottabellens källdata med Aspose.Cells för .NET | Dataanalysguide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Hur man hanterar Excel-pivottabellens kompatibilitet med Aspose.Cells för .NET | Dataanalysguide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Skapa en ny pivottabell programatiskt i .NET](/cells/sv/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Hur man ändrar pivottabellens källdata med Aspose.Cells för .NET | Dataanalysguide](/cells/sv/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Hur man hanterar Excel-pivottabellens kompatibilitet med Aspose.Cells för .NET | Dataanalysguide](/cells/sv/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

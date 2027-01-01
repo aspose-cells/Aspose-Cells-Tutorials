@@ -274,6 +274,6 @@ Poniżej znajduje się kompletny, gotowy do skopiowania program. Uruchom go jako
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny kod oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
 
-- [Ustaw kolor czcionki w komórkach Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/setting-font-color/)
-- [Ustaw kolor czcionki w .NET Excel z Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Ustaw szerokość kolumn Excel w pikselach przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Ustaw kolor czcionki w komórkach Excel przy użyciu Aspose.Cells dla .NET](/cells/pl/net/formatting/setting-font-color/)
+- [Ustaw kolor czcionki w .NET Excel z Aspose.Cells](/cells/pl/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Ustaw szerokość kolumn Excel w pikselach przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/pl/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

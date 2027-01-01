@@ -263,6 +263,6 @@ Ora sai **come copiare un intervallo** in Java usando Aspose.Cells, inclusi come
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiornare la fonte della tabella pivot di Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Ottimizzare il caricamento della tabella pivot in Java usando Aspose.Cells – Guida completa](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Come copiare la tabella pivot in C# – Convertire Excel in PPTX, Copiare intervallo e creare casella di testo](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Come aggiornare la fonte della tabella pivot di Excel con Aspose.Cells per Java: Guida completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Ottimizzare il caricamento della tabella pivot in Java usando Aspose.Cells – Guida completa](/cells/it/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Come copiare la tabella pivot in C# – Convertire Excel in PPTX, Copiare intervallo e creare casella di testo](/cells/it/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

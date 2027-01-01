@@ -237,6 +237,6 @@ Neváhejte přizpůsobit kód pro své vlastní projekty, nahradit ukázková da
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vložit písma do PDF – Uložit sešit jako PDF v C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [jak vložit písma při převodu Excelu do PDF s Javou](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Jak exportovat PDF z Excelu – Kompletní průvodce uložením sešitu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Jak vložit písma do PDF – Uložit sešit jako PDF v C#](/cells/cs/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [jak vložit písma při převodu Excelu do PDF s Javou](/cells/cs/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Jak exportovat PDF z Excelu – Kompletní průvodce uložením sešitu jako PDF](/cells/cs/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

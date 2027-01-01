@@ -227,6 +227,6 @@ Se você quiser confirmar a formatação sem abrir o Excel, pode inspecionar o e
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Criar Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/pt/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Criar Pasta de Trabalho Excel e Adicionar Rótulos com Aspose.Cells para Java](/cells/pt/java/advanced-excel-charts/data-labeling/)
 - [Automação Excel Criar Pasta de Trabalho Adicionar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

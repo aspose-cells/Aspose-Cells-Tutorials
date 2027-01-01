@@ -218,6 +218,6 @@ public class ExcelExportController : ControllerBase
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Πώς να Εξάγετε Παρόμοιες Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Μετατροπή Excel σε HTML με Tooltips Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑βήμα](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Πώς να Εξάγετε Παρόμοιες Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Μετατροπή Excel σε HTML με Tooltips Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑βήμα](/cells/el/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

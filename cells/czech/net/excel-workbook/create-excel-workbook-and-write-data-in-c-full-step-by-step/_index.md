@@ -254,6 +254,6 @@ Každé z těchto témat staví přímo na základech, které jsme právě polo�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak vytvořit a uložit sešit Excel jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Jak vytvořit a uložit sešit Excel jako ODS pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit sešit Excel PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Vytvořit a uložit sešit Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

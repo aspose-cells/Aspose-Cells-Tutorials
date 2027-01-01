@@ -211,6 +211,6 @@ Selamat coding, dan silakan bereksperimen dengan tingkat presisi serta pemisah y
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/id/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/id/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/id/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

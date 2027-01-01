@@ -184,6 +184,6 @@ Sonra, **Excel'i PDF'ye dönüştürme**, **Word belgelerini web uygulamalarına
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edilen yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile C#'ta Excel Dosyalarını DOCX'e Dönüştürme](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Aspose.Cells Kullanarak Java'da Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'den DOCX'e Grafik Dışa Aktarma](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Aspose.Cells for .NET ile C#'ta Excel Dosyalarını DOCX'e Dönüştürme](/cells/tr/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Aspose.Cells Kullanarak Java'da Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'den DOCX'e Grafik Dışa Aktarma](/cells/tr/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

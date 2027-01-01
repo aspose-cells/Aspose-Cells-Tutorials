@@ -264,6 +264,6 @@ Nyní můžete vkládat tabulky do dashboardů, generovat tisknutelné reporty n
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Převod HTML do Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Převod HTML do Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/cs/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

@@ -237,6 +237,6 @@ Có câu hỏi nào thêm về chuyển đổi tệp Excel, nhúng hình ảnh, 
 
 Các tutorial dưới đây liên quan chặt chẽ tới các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/vi/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)
+- [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/vi/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

@@ -218,6 +218,6 @@ Kísérletezzen különböző elnevezési sémákkal, több munkalappal vagy din
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/hu/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Convert Table to Range in Excel](/cells/hu/net/tables-and-lists/converting-table-to-range/)
+- [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -236,6 +236,6 @@ Si prefieres cada objeto en una fila separada, reemplaza el marcador con `&=JSON
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel a partir de JSON – Guía completa de Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Crear libro de Excel C# – Insertar JSON y Guardar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Guardar libro de Excel desde JSON – Guía completa](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Crear libro de Excel a partir de JSON – Guía completa de Aspose.Cells](/cells/es/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Crear libro de Excel C# – Insertar JSON y Guardar como XLSX](/cells/es/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Guardar libro de Excel desde JSON – Guía completa](/cells/es/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

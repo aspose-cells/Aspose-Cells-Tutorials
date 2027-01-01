@@ -192,6 +192,6 @@ Probieren Sie es aus, passen Sie den Bereich an und sehen Sie, wie diese Technik
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Arbeitsblatt von einer Arbeitsmappe in eine andere kopieren mit Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Blätter innerhalb einer Arbeitsmappe mit Aspose.Cells für .NET kopieren – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Daten innerhalb einer Arbeitsmappe kopieren mit Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Arbeitsblatt von einer Arbeitsmappe in eine andere kopieren mit Aspose.Cells](/cells/de/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Blätter innerhalb einer Arbeitsmappe mit Aspose.Cells für .NET kopieren – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Daten innerhalb einer Arbeitsmappe kopieren mit Aspose.Cells](/cells/de/net/worksheet-value-operations/copy-data-within-workbook/)

@@ -244,6 +244,6 @@ Next, explore related topics such as **updating cell values in an Excel table**,
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

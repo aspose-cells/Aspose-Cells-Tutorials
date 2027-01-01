@@ -227,6 +227,6 @@ Powinieneś zobaczyć komunikat potwierdzający i znaleźć `data.csv` obok plik
 
 ## Kolejne kroki i powiązane tematy
 
-* [Jak załadować i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-* [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-* [Konwertuj Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+* [Jak załadować i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+* [Przytnij i zapisz pliki Excel jako CSV przy użyciu Aspose.Cells w Java](/cells/pl/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+* [Konwertuj Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

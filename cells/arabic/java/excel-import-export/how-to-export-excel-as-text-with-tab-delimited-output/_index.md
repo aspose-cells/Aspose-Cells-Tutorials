@@ -195,6 +195,6 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [how to export excel – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [how to export excel – Tab‑Delimited Text Guide](/cells/ar/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/ar/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/ar/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

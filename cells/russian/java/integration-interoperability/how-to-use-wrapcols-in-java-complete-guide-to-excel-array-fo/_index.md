@@ -210,6 +210,6 @@ public class FullWrapExample {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Aspose.Cells for Java: Как эффективно создавать и форматировать Excel Workbook](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Как создать список проверки данных Excel с Aspose.Cells for Java: пошаговое руководство](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Как применять стили к ячейкам Excel с помощью Aspose.Cells for Java — полное руководство](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java: Как эффективно создавать и форматировать Excel Workbook](/cells/ru/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Как создать список проверки данных Excel с Aspose.Cells for Java: пошаговое руководство](/cells/ru/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Как применять стили к ячейкам Excel с помощью Aspose.Cells for Java — полное руководство](/cells/ru/java/formatting/apply-styles-excel-aspose-cells-java/)

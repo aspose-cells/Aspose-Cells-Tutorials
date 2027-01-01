@@ -256,6 +256,6 @@ Si vous rencontrez des problèmes—par exemple le filtre ne s’efface pas ou l
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment implémenter AutoFilter dans Excel avec Aspose.Cells pour .NET (Guide d'analyse de données)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Comment ajouter des segments aux tableaux Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Comment implémenter AutoFilter dans Excel avec Aspose.Cells pour .NET (Guide d'analyse de données)](/cells/fr/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Comment ajouter des segments aux tableaux Excel avec Aspose.Cells pour .NET : Guide complet](/cells/fr/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

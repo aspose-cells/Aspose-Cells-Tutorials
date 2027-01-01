@@ -223,6 +223,6 @@ foreach (var tbl in worksheet.Tables)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีลบ autofilter จากตาราง Excel ด้วย C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [ลบ UI ฟิลเตอร์ใน Excel ด้วย C# – ปุ่ม Remove AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [วิธีใช้ AutoFilter ในการทำ Automation Excel ด้วย C# – คู่มือเต็มขั้นตอน](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [วิธีลบ autofilter จากตาราง Excel ด้วย C#](/cells/th/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [ลบ UI ฟิลเตอร์ใน Excel ด้วย C# – ปุ่ม Remove AutoFilter](/cells/th/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [วิธีใช้ AutoFilter ในการทำ Automation Excel ด้วย C# – คู่มือเต็มขั้นตอน](/cells/th/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

@@ -224,6 +224,6 @@ Silakan bereksperimen dengan tabel tambahan, logika bersyarat, atau pustaka alte
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menghapus autofilter dari tabel Excel menggunakan C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Cara Menggunakan AutoFilter dalam Otomasi Excel C# – Panduan Langkah‑per‑Langkah Lengkap](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [Cara menghapus autofilter dari tabel Excel menggunakan C#](/cells/id/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/id/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Cara Menggunakan AutoFilter dalam Otomasi Excel C# – Panduan Langkah‑per‑Langkah Lengkap](/cells/id/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

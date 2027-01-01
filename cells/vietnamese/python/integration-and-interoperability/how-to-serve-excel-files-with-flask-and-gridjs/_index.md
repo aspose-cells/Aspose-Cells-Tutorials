@@ -267,5 +267,5 @@ Chúc bạn lập trình vui vẻ, và tận hưởng việc biến các tệp E
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tải và chỉnh sửa tệp Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách tải và chỉnh sửa tệp Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/vi/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)

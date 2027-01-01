@@ -291,6 +291,6 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/zh/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/zh/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/zh/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

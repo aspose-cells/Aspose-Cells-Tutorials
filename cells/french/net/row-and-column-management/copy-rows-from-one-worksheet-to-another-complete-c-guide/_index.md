@@ -220,6 +220,6 @@ Feel free to experiment, and if you hit a snag, drop a comment below. Happy codi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.  
 
-- [Comment copier des lignes dans Excel avec Aspose.Cells pour .NET : Guide C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)  
-- [Copier une feuille de calcul d’un classeur à un autre avec Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)  
-- [Comment exporter les lignes visibles d’Excel avec Aspose.Cells pour .NET : Guide pas à pas](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)  
+- [Comment copier des lignes dans Excel avec Aspose.Cells pour .NET : Guide C#](/cells/fr/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)  
+- [Copier une feuille de calcul d’un classeur à un autre avec Aspose.Cells](/cells/fr/net/worksheet-value-operations/copy-worksheet-between-workbooks/)  
+- [Comment exporter les lignes visibles d’Excel avec Aspose.Cells pour .NET : Guide pas à pas](/cells/fr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)  

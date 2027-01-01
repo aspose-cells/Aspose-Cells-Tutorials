@@ -244,6 +244,6 @@ public class ExcelToPowerPointDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε φύλλο Excel σε PowerPoint με το Aspose.Cells σε Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Πώς να εξάγετε γράφημα σε docx από Excel χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Πώς να εξάγετε φύλλο Excel σε PowerPoint με το Aspose.Cells σε Java](/cells/el/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Πώς να μετατρέψετε το Excel σε PDF σε Java χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Πώς να εξάγετε γράφημα σε docx από Excel χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

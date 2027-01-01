@@ -224,6 +224,6 @@ Haben Sie Fragen zu Sonderfällen oder bibliotheksspezifischen Eigenheiten? Hint
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man workbook‑weite benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Wie man workbook‑weite benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/de/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/de/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/de/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

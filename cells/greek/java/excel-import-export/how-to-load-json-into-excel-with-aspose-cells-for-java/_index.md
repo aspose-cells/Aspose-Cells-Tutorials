@@ -234,6 +234,6 @@ public class JsonToExcelDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel Workbook από JSON – Πλήρης Οδηγός Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Δημιουργία Excel Workbook C# – Εισαγωγή JSON και Αποθήκευση ως XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Αποθήκευση Excel Workbook από JSON – Πλήρης Οδηγός](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Δημιουργία Excel Workbook από JSON – Πλήρης Οδηγός Aspose.Cells](/cells/el/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Δημιουργία Excel Workbook C# – Εισαγωγή JSON και Αποθήκευση ως XLSX](/cells/el/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Αποθήκευση Excel Workbook από JSON – Πλήρης Οδηγός](/cells/el/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

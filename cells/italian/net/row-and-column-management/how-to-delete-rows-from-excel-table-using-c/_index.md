@@ -265,6 +265,6 @@ Sentiti libero di sperimentare con diversi intervalli di righe, nomi di tabelle 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Caricare file Excel C# – Come eliminare righe e rimuovere righe specifiche](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Caricare file Excel C# – Come eliminare righe e rimuovere righe specifiche](/cells/it/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/it/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/it/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

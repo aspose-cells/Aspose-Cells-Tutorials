@@ -234,6 +234,6 @@ txtOptions.setEnableMemoryOptimization(true);
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [How to export Excel to TXT with limited significant digits using Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Set Custom Cell Separator – Export Excel Table to TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/ko/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [How to export Excel to TXT with limited significant digits using Java](/cells/ko/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Set Custom Cell Separator – Export Excel Table to TXT](/cells/ko/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

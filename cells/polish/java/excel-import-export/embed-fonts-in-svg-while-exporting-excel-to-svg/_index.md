@@ -218,6 +218,6 @@ Opanowując **embed fonts in SVG**, **export excel to svg**, **set print area**,
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/pl/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

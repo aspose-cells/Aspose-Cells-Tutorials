@@ -227,6 +227,6 @@ Ahora sabe cómo **insertar smart marker placeholder** en una hoja de cálculo d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [How to insert Excel comment using Aspose.Cells smart markers](/cells/es/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/es/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/es/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

@@ -266,6 +266,6 @@ Masz teraz kompletną, gotową do produkcji rozwiązanie dla **aspose cells dele
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excel](/cells/pl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/pl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

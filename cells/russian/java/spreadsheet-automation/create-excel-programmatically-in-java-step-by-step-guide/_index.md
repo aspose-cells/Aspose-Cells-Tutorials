@@ -216,6 +216,6 @@ Excel file created: significant-digits.xlsx
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Как создать файл Excel на Java и оформить его с помощью Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells for Java](/cells/ru/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как создать файл Excel на Java и оформить его с помощью Aspose.Cells](/cells/ru/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

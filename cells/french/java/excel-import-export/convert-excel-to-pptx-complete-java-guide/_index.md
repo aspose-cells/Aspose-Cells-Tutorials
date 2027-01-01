@@ -219,6 +219,6 @@ N'hésitez pas à expérimenter avec différents paramètres de `PptxSaveOptions
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment convertir Excel en PDF en Java avec Aspose.Cells : Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Convertir une feuille de calcul Excel en JPEG en Java avec Aspose.Cells : Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Comment convertir Excel en PDF en Java avec Aspose.Cells : Guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/fr/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Convertir une feuille de calcul Excel en JPEG en Java avec Aspose.Cells : Guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

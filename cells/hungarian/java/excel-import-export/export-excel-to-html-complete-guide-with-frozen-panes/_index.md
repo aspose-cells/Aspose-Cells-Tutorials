@@ -202,6 +202,6 @@ Van kérdésed a export finomhangolásáról, vagy érdekel, hogyan exportálhat
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/hu/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/hu/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

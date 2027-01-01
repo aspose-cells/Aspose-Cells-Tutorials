@@ -137,6 +137,6 @@ foreach (DataRow row in dataTable.Rows)
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้สมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [ส่งออก HTML Strings จาก Excel ไปยัง DataTable ด้วย Aspose.Cells for .NET: คู่มือแบบขั้นตอน](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [ส่งออก HTML Strings จาก Excel ไปยัง DataTable ด้วย Aspose.Cells for .NET: คู่มือแบบขั้นตอน](/cells/th/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [ส่งออก Custom Properties จาก Excel เป็น PDF ด้วย Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters การส่งออก Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

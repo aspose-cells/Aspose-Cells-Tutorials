@@ -273,6 +273,6 @@ Silakan bereksperimen dengan string format yang berbeda, jumlah desimal, atau op
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Excel Workbook C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah dengan Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Buat Excel Workbook C# – Tambahkan Komentar & Simpan sebagai XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Buat Excel Workbook C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/id/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah dengan Conditional Formatting](/cells/id/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Buat Excel Workbook C# – Tambahkan Komentar & Simpan sebagai XLSX](/cells/id/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

@@ -236,6 +236,6 @@ Har du en fråga eller ett coolt användningsfall? Lämna en kommentar nedan, oc
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

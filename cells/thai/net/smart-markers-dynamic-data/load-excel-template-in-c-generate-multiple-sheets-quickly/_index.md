@@ -222,6 +222,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีการรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells for .NET : คู่มือขั้นตอน](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [วิธีการแปลงแผ่นงาน Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอน)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [วิธีการนำเข้าข้อมูล XML ไปยัง Excel ด้วย Aspose.Cells for .NET : คู่มือขั้นตอน](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [วิธีการรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells for .NET : คู่มือขั้นตอน](/cells/th/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [วิธีการแปลงแผ่นงาน Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอน)](/cells/th/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [วิธีการนำเข้าข้อมูล XML ไปยัง Excel ด้วย Aspose.Cells for .NET : คู่มือขั้นตอน](/cells/th/net/import-export/import-xml-data-net-aspose-cells-guide/)

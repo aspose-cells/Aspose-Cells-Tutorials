@@ -293,6 +293,6 @@ Success! Excel file created at 'C:\Path\To\Project\output.xlsx'.
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您在此基础上进一步学习。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Convert markdown to Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [How to Load Markdown into Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Convert markdown to Excel – Complete C# Guide](/cells/zh/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Complete C# Guide](/cells/zh/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/zh/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

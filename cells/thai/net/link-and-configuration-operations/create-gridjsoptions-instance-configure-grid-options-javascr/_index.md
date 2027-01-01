@@ -235,6 +235,6 @@ grid.render(document.getElementById("grid-wrapper"));
 
 ## สิ่งที่คุณควรเรียนต่อ
 
-- [วิธีสร้างและกำหนดค่า Excel Workbooks ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [วิธีสร้างและจัดรูปแบบ Excel Tables ด้วย Aspose.Cells for .NET | คู่มือขั้นตอนโดยละเอียด](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [วิธีสร้างและฟอร์แมต Excel Cells ด้วย Aspose.Cells for Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [วิธีสร้างและกำหนดค่า Excel Workbooks ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [วิธีสร้างและจัดรูปแบบ Excel Tables ด้วย Aspose.Cells for .NET | คู่มือขั้นตอนโดยละเอียด](/cells/th/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [วิธีสร้างและฟอร์แมต Excel Cells ด้วย Aspose.Cells for Java: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/formatting/aspose-cells-java-excel-automation-guide/)

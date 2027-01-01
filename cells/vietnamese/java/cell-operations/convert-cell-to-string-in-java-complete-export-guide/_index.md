@@ -262,9 +262,9 @@ Chúc lập trình vui vẻ!
 
 Sau khi thành thạo việc chuyển đổi cột, bạn có thể khám phá các kịch bản xuất liên quan như hiển thị ô dưới dạng hình ảnh, tạo báo cáo HTML, hoặc chuyển worksheet sang đồ họa PNG, mỗi đều dựa trên các khái niệm API cốt lõi giống nhau.
 
-- [Cách xuất các ô Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cách xuất các ô Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

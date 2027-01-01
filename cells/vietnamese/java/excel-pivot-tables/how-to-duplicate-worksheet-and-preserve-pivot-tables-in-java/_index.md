@@ -180,6 +180,6 @@ Dưới đây là chương trình đầy đủ tích hợp tất cả các bư�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cách cập nhật nguồn dữ liệu của bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Cách triển khai Slicers trong bảng Pivot bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Cách tạo bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cách cập nhật nguồn dữ liệu của bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cách triển khai Slicers trong bảng Pivot bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

@@ -220,6 +220,6 @@ Když potřebujete vygenerovat zprávu s desítkami tisíc řádků, povolte str
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak automatizovat Excel Smart Markers s Aspose.Cells pro Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Mistrovství v Aspose.Cells Java: Implementace Smart Markers a vzorců pro automatizaci Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Vyplnění Excelu daty pomocí Aspose.Cells a Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Jak automatizovat Excel Smart Markers s Aspose.Cells pro Java](/cells/cs/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Mistrovství v Aspose.Cells Java: Implementace Smart Markers a vzorců pro automatizaci Excel](/cells/cs/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Vyplnění Excelu daty pomocí Aspose.Cells a Smart Markers](/cells/cs/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

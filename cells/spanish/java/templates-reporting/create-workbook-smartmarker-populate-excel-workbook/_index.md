@@ -165,6 +165,6 @@ Acabas de aprender cómo **create workbook smartmarker** desde cero y *populate 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/es/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/es/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

@@ -232,6 +232,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook mới trong C# – Thêm công thức và Lưu tệp Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Cách tính Cotangent trong Excel với C# – Tạo Workbook, Sử dụng EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Cách lưu các trang cụ thể của tệp Excel thành PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Tạo Workbook mới trong C# – Thêm công thức và Lưu tệp Excel](/cells/vi/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Cách tính Cotangent trong Excel với C# – Tạo Workbook, Sử dụng EXPAND,](/cells/vi/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Cách lưu các trang cụ thể của tệp Excel thành PDF bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

@@ -269,6 +269,6 @@ Hãy thử ngay—thay thế thuộc tính `Dept` bằng dữ liệu của bạn
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Đối Tượng Danh Sách Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Cách Gộp Các Trang Tính Trong Excel Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Cách Mở Khóa và Bảo Vệ Các Trang Tính Excel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Tạo Đối Tượng Danh Sách Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Từng Bước](/cells/vi/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Cách Gộp Các Trang Tính Trong Excel Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Cách Mở Khóa và Bảo Vệ Các Trang Tính Excel Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

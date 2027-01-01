@@ -262,6 +262,6 @@ Acabamos de completar una guía de **japanese calendar conversion** que muestra 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master HTML to Excel Conversion Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/es/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/es/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master HTML to Excel Conversion Using Aspose.Cells for .NET](/cells/es/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

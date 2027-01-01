@@ -258,6 +258,6 @@ N’hésitez pas à expérimenter différentes résolutions, orientations et ré
 
 ## Que devriez‑vous apprendre ensuite ?
 
-- [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Exporter un classeur Excel en image avec Aspose.Cells pour Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/fr/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Exporter un classeur Excel en image avec Aspose.Cells pour Java](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Comment exporter une feuille de calcul Excel en PNG avec Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

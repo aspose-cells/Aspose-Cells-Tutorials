@@ -289,6 +289,6 @@ Document saved successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [كيفية إزالة أوراق Excel حسب الاسم باستخدام Aspose.Cells في .NET لإدارة ملفات فعّالة](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [كيفية تخصيص اسم علامة تبويب ورقة واحدة في HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [كيفية إزالة أوراق Excel حسب الاسم باستخدام Aspose.Cells في .NET لإدارة ملفات فعّالة](/cells/ar/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [كيفية تخصيص اسم علامة تبويب ورقة واحدة في HTML باستخدام Aspose.Cells لـ .NET](/cells/ar/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

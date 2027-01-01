@@ -184,6 +184,6 @@ class EnableJapaneseEraParsingDemo
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [โหลดเวิร์กบุ๊ก Excel ด้วยวันที่ตามวัฒนธรรมโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [โหลดเวิร์กบุ๊ก Excel ด้วยวันที่ตามวัฒนธรรมโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/th/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [โหลดเวิร์กบุ๊กวันที่ตามวัฒนธรรม Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

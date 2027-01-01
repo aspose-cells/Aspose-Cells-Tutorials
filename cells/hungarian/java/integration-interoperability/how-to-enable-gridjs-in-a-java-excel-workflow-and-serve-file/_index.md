@@ -206,6 +206,6 @@ Most már tudod, hogyan **enable GridJS** egy Java alkalmazásban, hogyan **load
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és felfedezni alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java segítségével | Munkafüzet Műveletek Útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hogyan mentsünk Excel fájlokat különböző formátumokba az Aspose.Cells Java segítségével](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Hogyan töltsünk be és mentsünk Excel-t CSV-ként az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be az Aspose.Cells Java segítségével | Munkafüzet Műveletek Útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hogyan mentsünk Excel fájlokat különböző formátumokba az Aspose.Cells Java segítségével](/cells/hu/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Hogyan töltsünk be és mentsünk Excel-t CSV-ként az Aspose.Cells for Java&#58; Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

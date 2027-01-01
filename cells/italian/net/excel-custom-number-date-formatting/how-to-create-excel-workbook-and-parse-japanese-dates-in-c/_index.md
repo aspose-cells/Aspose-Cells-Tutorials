@@ -191,6 +191,6 @@ Successivamente, esplora argomenti correlati come **formatting multiple date col
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel in C# – Applica formato numerico personalizzato](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Crea cartella di lavoro Excel con formato personalizzato – Guida C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Automazione Excel con Aspose.Cells .NET: Crea cartella di lavoro e imposta collegamenti esterni](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Crea cartella di lavoro Excel in C# – Applica formato numerico personalizzato](/cells/it/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Crea cartella di lavoro Excel con formato personalizzato – Guida C#](/cells/it/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Automazione Excel con Aspose.Cells .NET: Crea cartella di lavoro e imposta collegamenti esterni](/cells/it/net/automation-batch-processing/excel-automation-aspose-cells-net/)

@@ -283,6 +283,6 @@ Destination: YOUR_DIRECTORY/copied-with-pivot.xlsx
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как обновить источник данных сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Как реализовать слайсеры в сводных таблицах с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Как обновить источник данных сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Как реализовать слайсеры в сводных таблицах с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

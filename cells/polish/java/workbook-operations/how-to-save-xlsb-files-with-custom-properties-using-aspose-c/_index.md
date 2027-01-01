@@ -266,6 +266,6 @@ Następnie możesz zbadać:
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zapisywać pliki Excel w różnych formatach przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Jak zapisać XLSB z własną właściwością – przewodnik krok po kroku w C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Jak zapisywać pliki Excel w różnych formatach przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/pl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak zapisać XLSB z własną właściwością – przewodnik krok po kroku w C#](/cells/pl/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

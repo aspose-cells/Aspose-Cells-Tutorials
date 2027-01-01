@@ -236,6 +236,6 @@ Ahora puedes adaptar este patrón para generar informes multilingües, preservar
 
 ## ¿Qué deberías aprender a continuación?
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/es/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

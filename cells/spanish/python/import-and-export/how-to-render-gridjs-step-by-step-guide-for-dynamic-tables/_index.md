@@ -294,6 +294,6 @@ Siéntete libre de experimentar, y si encuentras algún obstáculo, deja un come
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo Renderizar Hojas de Excel como Imágenes Usando Aspose.Cells .NET para una Visualización de Datos Fluida](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
-- [Cómo Renderizar Hojas de Excel como Imágenes Usando Aspose.Cells para Java (Operaciones de Libro de Trabajo)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-- [Cómo Filtrar Datos de Forma Eficiente al Cargar Libros de Excel Usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Cómo Renderizar Hojas de Excel como Imágenes Usando Aspose.Cells .NET para una Visualización de Datos Fluida](/cells/es/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
+- [Cómo Renderizar Hojas de Excel como Imágenes Usando Aspose.Cells para Java (Operaciones de Libro de Trabajo)](/cells/es/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Cómo Filtrar Datos de Forma Eficiente al Cargar Libros de Excel Usando Aspose.Cells en Java](/cells/es/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

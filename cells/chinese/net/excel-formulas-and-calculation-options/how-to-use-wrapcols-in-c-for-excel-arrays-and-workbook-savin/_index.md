@@ -232,6 +232,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步学习。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [如何在 Excel 中使用 C# 计算余切 – 创建工作簿，使用 EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/zh/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [如何在 Excel 中使用 C# 计算余切 – 创建工作簿，使用 EXPAND](/cells/zh/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/zh/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

@@ -284,6 +284,6 @@ Odtud můžete zkoumat pokročilejší stylování – podmíněné formátován
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
-- [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
-- [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
+- [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/cs/net/formatting/excel-automation-aspose-cells-create-format-save/)
+- [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/cs/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
+- [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/cs/net/charts/applying-3d-format/)

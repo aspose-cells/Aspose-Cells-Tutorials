@@ -202,6 +202,6 @@ Prova det, justera referensen, eller mata in namnet i en pivottabell—dina auto
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa och spara Excel-arbetsbok Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Skapa och spara Excel-arbetsbok som PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Skapa och spara Excel-arbetsbok Aspose Cells .NET](/cells/sv/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Skapa och spara Excel-arbetsbok som PDF Aspnet Aspose Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

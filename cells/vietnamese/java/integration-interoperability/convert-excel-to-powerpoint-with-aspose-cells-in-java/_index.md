@@ -209,6 +209,6 @@ Các mở rộng này cho phép bạn xây dựng quy trình báo cáo tự đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo biểu đồ Excel với Trendline và xuất ra hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells trong Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells&#58; Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Cách tạo biểu đồ Excel với Trendline và xuất ra hình ảnh bằng Aspose.Cells cho Java](/cells/vi/java/advanced-excel-charts/trendline-analysis/)
+- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells trong Java](/cells/vi/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells&#58; Hướng dẫn từng bước](/cells/vi/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

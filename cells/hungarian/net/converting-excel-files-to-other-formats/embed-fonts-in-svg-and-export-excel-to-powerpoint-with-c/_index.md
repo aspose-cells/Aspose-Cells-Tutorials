@@ -230,6 +230,6 @@ Az alábbiakban egy minimális konzolalkalmazás látható, amely egyetlen futta
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan ágyazzunk be betűtípusokat SVG‑be Excel‑fájlok SVG‑re és PowerPoint‑ra konvertálásakor](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET‑el](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Betűtípusok beágyazása HTML‑be – Excel munkafüzet exportálása HTML‑re az Aspose.Cells‑szel](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Hogyan ágyazzunk be betűtípusokat SVG‑be Excel‑fájlok SVG‑re és PowerPoint‑ra konvertálásakor](/cells/hu/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET‑el](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Betűtípusok beágyazása HTML‑be – Excel munkafüzet exportálása HTML‑re az Aspose.Cells‑szel](/cells/hu/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

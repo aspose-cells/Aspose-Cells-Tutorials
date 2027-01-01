@@ -209,6 +209,6 @@ Happy coding, and feel free to experiment with different precision levels and de
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/ja/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/ja/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

@@ -290,6 +290,6 @@ Van kérdésed a **create powerpoint from excel** kapcsán?
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan konvertáljuk az Excelt PowerPoint-be az Aspose.Cells for .NET segítségével: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan konvertáljuk az Excelt PowerPoint-be az Aspose.Cells for .NET segítségével: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel konvertálása PowerPoint-be Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel konvertálása PowerPoint-be Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

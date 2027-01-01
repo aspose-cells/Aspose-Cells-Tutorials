@@ -248,6 +248,6 @@ Ada pertanyaan atau ingin berbagi modifikasi Anda? Tinggalkan komentar di bawahâ
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Ditingkatkan](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Ditingkatkan](/cells/id/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Cara Menyalin Beberapa Kolom di Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/id/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Menyalin Data Rentang](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

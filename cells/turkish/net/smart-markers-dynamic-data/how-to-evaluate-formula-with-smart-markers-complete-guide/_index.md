@@ -195,6 +195,6 @@ Kodlamaktan keyif alın ve elektronik tablolarınız her zaman doğru hesaplası
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#'ta Dinamik Excel Raporlaması için Aspose.Cells Akıllı İşaretçilerini Nasıl Uygularsınız](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Akıllı İşaretçileri Aspose.Cells'te Dinamik Formüller Kullanma](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Aspose.Cells'te Akıllı İşaretçileri Kullanarak IsBlank Değerlendirme](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [C#'ta Dinamik Excel Raporlaması için Aspose.Cells Akıllı İşaretçilerini Nasıl Uygularsınız](/cells/tr/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Akıllı İşaretçileri Aspose.Cells'te Dinamik Formüller Kullanma](/cells/tr/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Aspose.Cells'te Akıllı İşaretçileri Kullanarak IsBlank Değerlendirme](/cells/tr/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

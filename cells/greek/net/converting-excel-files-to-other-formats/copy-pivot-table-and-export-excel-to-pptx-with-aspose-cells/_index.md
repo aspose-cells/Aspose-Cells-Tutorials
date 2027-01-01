@@ -189,6 +189,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αντιγράψετε πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή περιοχής & Δημιουργία Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Δημιουργία νέου βιβλίου εργασίας Excel – Αντιγραφή & Διπλασιασμός πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Δημιουργία πίνακα Pivot στο Excel χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Πώς να αντιγράψετε πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή περιοχής & Δημιουργία Textbox](/cells/el/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Δημιουργία νέου βιβλίου εργασίας Excel – Αντιγραφή & Διπλασιασμός πίνακα Pivot](/cells/el/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Δημιουργία πίνακα Pivot στο Excel χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/pivot-tables/create-pivot-table/)

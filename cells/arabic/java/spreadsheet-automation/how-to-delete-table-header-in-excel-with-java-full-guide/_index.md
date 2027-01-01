@@ -231,6 +231,6 @@ Workbook saved as sample_modified.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليم](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [إدارة الصفوف بكفاءة في Excel باستخدام Aspose.Cells for Java: إدراج وحذف الصفوف](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [كيفية إزالة الصفوف الفارغة من ملفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [كيفية حذف الصفوف في Excel باستخدام Aspose.Cells for Java | دليل وتعليم](/cells/ar/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [إدارة الصفوف بكفاءة في Excel باستخدام Aspose.Cells for Java: إدراج وحذف الصفوف](/cells/ar/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [كيفية إزالة الصفوف الفارغة من ملفات Excel باستخدام Aspose.Cells for Java](/cells/ar/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

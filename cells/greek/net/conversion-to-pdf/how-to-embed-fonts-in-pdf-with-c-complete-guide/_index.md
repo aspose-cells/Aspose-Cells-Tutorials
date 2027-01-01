@@ -273,6 +273,6 @@ class Program
 
 ## Σχετικά Μαθήματα
 
-- [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Πώς να Εξάγετε Διαγράμματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Πώς να Εξάγετε Διαγράμματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Αποθήκευση βιβλίου εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

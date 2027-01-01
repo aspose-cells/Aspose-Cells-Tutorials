@@ -227,6 +227,6 @@ C#、Aspose.Cells のスマートマーカー、JSON 形式のデータオブジ
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Create Excel workbook programmatically using Smart Markers](/cells/ja/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/ja/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/ja/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

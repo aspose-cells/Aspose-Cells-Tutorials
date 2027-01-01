@@ -235,6 +235,6 @@ Känn dig fri att experimentera med olika källfiler, justera bladens synlighet 
 
 De följande handledningarna täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar en Excel-arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Ladda Excel-filer utan VBA-makron med Aspose.Cells för .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Hur man laddar en Excel-arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Ladda Excel-filer utan VBA-makron med Aspose.Cells för .NET | Workbook Operations Guide](/cells/sv/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

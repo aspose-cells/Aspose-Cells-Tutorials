@@ -224,6 +224,6 @@ Experimente diferentes intervalos de datas, cores e regras condicionais para ade
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Create Excel Workbook Python with Aspose.Cells](/cells/pt/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/pt/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/pt/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

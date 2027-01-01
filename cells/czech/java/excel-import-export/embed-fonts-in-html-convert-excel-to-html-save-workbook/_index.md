@@ -226,6 +226,6 @@ Klidně experimentujte s podmnožinou písem, selektivním vkládáním nebo dok
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést Excel do HTML v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Exportovat Excel do HTML pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Exportovat Excel do HTML pomocí IStreamProvider a Aspose.Cells pro Java: Obsáhlý průvodce](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Převést Excel do HTML v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Exportovat Excel do HTML pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Exportovat Excel do HTML pomocí IStreamProvider a Aspose.Cells pro Java: Obsáhlý průvodce](/cells/cs/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

@@ -183,6 +183,6 @@ System.out.println("Workbook saved to: " + outputPath);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用したマージされた Excel セルへのカスタムオブジェクトのインポート: 包括的ガイド](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Aspose.Cells for Java で ArrayList データを Excel にインポート](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java 用 Excel データのインポートとエクスポート チュートリアル](/cells/english/java/import-export/)
+- [Aspose.Cells for Java を使用したマージされた Excel セルへのカスタムオブジェクトのインポート: 包括的ガイド](/cells/ja/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Aspose.Cells for Java で ArrayList データを Excel にインポート](/cells/ja/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java 用 Excel データのインポートとエクスポート チュートリアル](/cells/ja/java/import-export/)

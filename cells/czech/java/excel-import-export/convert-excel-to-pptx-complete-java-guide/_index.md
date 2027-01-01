@@ -219,6 +219,6 @@ Neváhejte experimentovat s různými nastaveními `PptxSaveOptions`—k dispozi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Převod Excelu do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Převod listu Excelu do JPEG v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Převod Excelu do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/cs/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Převod listu Excelu do JPEG v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)

@@ -271,6 +271,6 @@ Voel je vrij om te experimenteren met verschillende jaartelling‑strings, grote
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Excel‑werkmap met Japanse kalenderdatums – Volledige gids](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Parse Japanse jaartelling‑datums in Excel – Volledige gids voor C#‑ontwikkelaars](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Hoe een Excel‑werkmap te maken en Japanse datums te parseren in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Maak Excel‑werkmap met Japanse kalenderdatums – Volledige gids](/cells/nl/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Parse Japanse jaartelling‑datums in Excel – Volledige gids voor C#‑ontwikkelaars](/cells/nl/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Hoe een Excel‑werkmap te maken en Japanse datums te parseren in C#](/cells/nl/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

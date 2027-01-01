@@ -259,6 +259,6 @@ foreach (DataRow row in dataTable.Rows)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تعيين لون الخط في خلايا Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/setting-font-color/)
-- [تعيين لون الخط في Excel .NET باستخدام Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET | دليل خطوة بخطوة](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [تعيين لون الخط في خلايا Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/formatting/setting-font-color/)
+- [تعيين لون الخط في Excel .NET باستخدام Aspose.Cells](/cells/ar/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET | دليل خطوة بخطوة](/cells/ar/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

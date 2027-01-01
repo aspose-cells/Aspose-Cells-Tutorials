@@ -192,6 +192,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **export chart to Power
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lưu PPTX từ Excel – Hướng Dẫn Toàn Diện để Xuất Bảng Excel sang PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Cách chuyển đổi Excel sang PowerPoint với Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cách Lưu PPTX từ Excel – Hướng Dẫn Toàn Diện để Xuất Bảng Excel sang PowerPoint](/cells/vi/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Cách chuyển đổi Excel sang PowerPoint với Aspose.Cells for Java](/cells/vi/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/vi/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

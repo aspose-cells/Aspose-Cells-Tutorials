@@ -249,6 +249,6 @@ Vous savez maintenant **comment copier un tableau croisé dynamique** en C# en u
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un nouveau classeur – Comment copier une feuille de calcul avec un tableau croisé dynamique](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Copier un tableau croisé dynamique en C# – Guide complet étape par étape](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Comment copier une plage avec des tableaux croisés dynamiques en C# – Guide complet](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Créer un nouveau classeur – Comment copier une feuille de calcul avec un tableau croisé dynamique](/cells/fr/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Copier un tableau croisé dynamique en C# – Guide complet étape par étape](/cells/fr/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Comment copier une plage avec des tableaux croisés dynamiques en C# – Guide complet](/cells/fr/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

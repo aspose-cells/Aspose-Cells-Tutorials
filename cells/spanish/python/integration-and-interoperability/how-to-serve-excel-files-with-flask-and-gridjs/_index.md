@@ -267,5 +267,5 @@ A continuación, explora temas relacionados como **display excel web** en un fro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar y modificar archivos Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cómo cargar y modificar archivos Excel usando Aspose.Cells para .NET: Guía completa](/cells/es/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)

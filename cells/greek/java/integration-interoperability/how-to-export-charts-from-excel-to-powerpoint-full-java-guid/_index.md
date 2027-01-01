@@ -252,6 +252,6 @@ public class FullExample {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Εξάγετε Διαγράμματα σε Java Χρησιμοποιώντας Aspose.Cells: Πλήρης Οδηγός](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
-- [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Εξαγωγή Διαγραμμάτων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Διαγράμματα σε Java Χρησιμοποιώντας Aspose.Cells: Πλήρης Οδηγός](/cells/el/java/charts-graphs/aspose-cells-java-create-export-charts/)
+- [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/el/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Εξαγωγή Διαγραμμάτων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/el/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)

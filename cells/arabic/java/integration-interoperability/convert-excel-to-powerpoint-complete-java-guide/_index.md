@@ -192,6 +192,6 @@ public class Main {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells في Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells في Java](/cells/ar/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/ar/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/ar/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

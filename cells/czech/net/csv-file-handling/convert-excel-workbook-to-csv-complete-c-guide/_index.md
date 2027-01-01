@@ -229,6 +229,6 @@ Máte otázky nebo jste zaznamenali scénář, který jsme neprobírali? Zanecht
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod Excelu do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Jak převést soubory Excel do MHTML pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Převod Excelu do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Jak převést soubory Excel do MHTML pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/cs/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

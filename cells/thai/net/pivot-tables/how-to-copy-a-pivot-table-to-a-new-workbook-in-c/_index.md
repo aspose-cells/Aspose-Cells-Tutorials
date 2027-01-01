@@ -277,6 +277,6 @@ A: ทำไม่ได้ Pivot จำเป็นต้องมีแคช�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้าง Workbook ใหม่ใน C# – คัดลอก Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [วิธีคัดลอก Pivot Table ใน Excel ด้วย C# และ Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [คัดลอก Pivot Table ไปยัง Workbook ใหม่, ส่งออก Shape ไปยัง PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [สร้าง Workbook ใหม่ใน C# – คัดลอก Pivot Table](/cells/th/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [วิธีคัดลอก Pivot Table ใน Excel ด้วย C# และ Aspose.Cells](/cells/th/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [คัดลอก Pivot Table ไปยัง Workbook ใหม่, ส่งออก Shape ไปยัง PowerPoint](/cells/th/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

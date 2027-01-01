@@ -241,6 +241,6 @@ Jeśli ten przewodnik okazał się przydatny, daj mu gwiazdkę, podziel się z z
 
 Poniższe tutoriale dotyczą blisko powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Generowanie dynamicznych raportów Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Jak scalać i zmieniać nazwy arkuszy Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak scalać arkusze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Generowanie dynamicznych raportów Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/pl/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Jak scalać i zmieniać nazwy arkuszy Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak scalać arkusze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

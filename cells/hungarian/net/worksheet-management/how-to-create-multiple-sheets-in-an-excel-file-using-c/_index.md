@@ -242,6 +242,6 @@ Nyugodtan kísérletezz különböző adatforrásokkal (JSON, XML vagy adatbázi
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy mesteri szintre emeld az API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/hu/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/hu/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create excel workbook and save it to file in C#](/cells/hu/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

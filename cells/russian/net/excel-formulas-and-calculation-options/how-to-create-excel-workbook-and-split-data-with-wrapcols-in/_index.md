@@ -250,6 +250,6 @@ class ExcelWrapColsDemo
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/ru/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/ru/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/ru/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

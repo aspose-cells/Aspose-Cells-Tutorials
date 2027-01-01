@@ -264,6 +264,6 @@ namespace MasterDetailDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας το Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Κύρια Διαχείριση Αρχείου Excel με το Aspose.Cells για Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Αυτοματοποίηση Excel με το Aspose.Cells Java: Δημιουργία Κύριου Βιβλίου Εργασίας και Ορατότητα Στηλών/Γραμμών](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας το Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Κύρια Διαχείριση Αρχείου Excel με το Aspose.Cells για Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/el/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Αυτοματοποίηση Excel με το Aspose.Cells Java: Δημιουργία Κύριου Βιβλίου Εργασίας και Ορατότητα Στηλών/Γραμμών](/cells/el/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

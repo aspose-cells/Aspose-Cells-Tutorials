@@ -287,6 +287,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Excel 全体範囲のアドレス、セル数、オフセットの取得](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Excel 全体範囲のアドレス、セル数、オフセットの取得](/cells/ja/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Excel 全体範囲のアドレス、セル数、オフセットの取得（German）](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Excel 全体範囲のアドレス、セル数、オフセットの取得（French）](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

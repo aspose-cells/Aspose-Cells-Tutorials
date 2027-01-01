@@ -237,6 +237,6 @@ Sinta‑se à vontade para adaptar os caminhos, índices de planilhas e cargas J
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como remover autofilter de uma tabela no Excel usando Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Como copiar intervalo do Excel e exportá‑lo para PowerPoint usando Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Como salvar PPTX a partir do Excel – Guia completo para exportar planilha Excel para PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Como remover autofilter de uma tabela no Excel usando Java](/cells/pt/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Como copiar intervalo do Excel e exportá‑lo para PowerPoint usando Java](/cells/pt/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Como salvar PPTX a partir do Excel – Guia completo para exportar planilha Excel para PowerPoint](/cells/pt/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

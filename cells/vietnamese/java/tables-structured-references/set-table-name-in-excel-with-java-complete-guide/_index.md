@@ -196,6 +196,6 @@ Mỗi chủ đề này dựa trên nền tảng bạn đã có—*đặt tên b�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Triển Khai Phạm Vi Có Tên với Phạm Vi Workbook trong Aspose.Cells Java để Quản Lý Dữ Liệu Excel Nâng Cao](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Cách Đặt Bình Luận trên Đối Tượng Danh Sách Excel bằng Aspose.Cells cho Java \| Hướng Dẫn Từng Bước](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Cách Cập Nhật Nguồn Dữ Liệu Pivot Table Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cách Triển Khai Phạm Vi Có Tên với Phạm Vi Workbook trong Aspose.Cells Java để Quản Lý Dữ Liệu Excel Nâng Cao](/cells/vi/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Cách Đặt Bình Luận trên Đối Tượng Danh Sách Excel bằng Aspose.Cells cho Java \| Hướng Dẫn Từng Bước](/cells/vi/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Cách Cập Nhật Nguồn Dữ Liệu Pivot Table Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

@@ -217,6 +217,6 @@ public class CopyPivotTableExample {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ ทุกแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่น ๆ ในโปรเจกต์ของคุณเอง
 
-- [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/th/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/th/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)

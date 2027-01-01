@@ -203,6 +203,6 @@ Dále prozkoumejte související témata, jako je **exporting Excel charts as hi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/cs/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/cs/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

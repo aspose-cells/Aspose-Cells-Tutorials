@@ -266,6 +266,6 @@ public class CopyPivotTableDemo {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมาพร้อมตัวอย่างโค้ดทำงานเต็มรูปแบบและคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีสร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [วิธีอัปเดตแหล่งข้อมูล Pivot Table ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [การจัดการ Pivot Table ใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [วิธีสร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [วิธีอัปเดตแหล่งข้อมูล Pivot Table ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [การจัดการ Pivot Table ใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

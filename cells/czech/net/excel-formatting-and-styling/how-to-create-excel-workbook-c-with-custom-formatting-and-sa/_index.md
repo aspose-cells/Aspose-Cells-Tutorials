@@ -294,6 +294,6 @@ Každé z těchto témat staví na základních konceptech zde probíraných �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvořit Excel sešit v C# – Použít vlastní číselný formát](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Vytvořit Excel sešit s vlastním formátem – Průvodce pro C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Vytvořit Excel sešit v C# – Krok‑za‑krokem průvodce pro zápis dat a uložení jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Vytvořit Excel sešit v C# – Použít vlastní číselný formát](/cells/cs/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Vytvořit Excel sešit s vlastním formátem – Průvodce pro C#](/cells/cs/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Vytvořit Excel sešit v C# – Krok‑za‑krokem průvodce pro zápis dat a uložení jako XLSX](/cells/cs/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

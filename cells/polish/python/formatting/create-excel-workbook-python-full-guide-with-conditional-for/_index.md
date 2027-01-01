@@ -202,6 +202,6 @@ Masz pytania dotyczące konkretnego przypadku użycia? zostaw komentarz poniżej
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja Excel przy użyciu Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Automatyzacja Excel przy użyciu Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

@@ -272,6 +272,6 @@ Níže je kompletní, připravený k zkopírování program. Spusťte jej jako k
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
-- [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/cs/net/formatting/setting-font-color/)
+- [Set Font Color in .NET Excel with Aspose.Cells](/cells/cs/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/cs/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

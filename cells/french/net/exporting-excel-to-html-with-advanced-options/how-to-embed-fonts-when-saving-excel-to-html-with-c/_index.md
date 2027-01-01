@@ -271,6 +271,6 @@ N’hésitez pas à expérimenter avec différentes polices, des feuilles de cal
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment intégrer des polices lors de l’exportation d’Excel en HTML avec C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [Comment intégrer des polices lors de l’exportation d’Excel en HTML – Guide complet C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [Comment utiliser wrapcols et intégrer des polices lors de l’enregistrement d’Excel en HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Comment intégrer des polices lors de l’exportation d’Excel en HTML avec C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [Comment intégrer des polices lors de l’exportation d’Excel en HTML – Guide complet C#](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [Comment utiliser wrapcols et intégrer des polices lors de l’enregistrement d’Excel en HTML](/cells/fr/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

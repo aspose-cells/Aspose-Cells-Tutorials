@@ -237,6 +237,6 @@ dotnet run --project ExcelToXpsDemo.csproj "C:\Data\input.xlsx" "C:\Data\output.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Convert Excel to XPS Format Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Convert Excel to XPS Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/ru/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Convert Excel to XPS Format Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/ru/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Convert Excel to XPS Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/ru/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

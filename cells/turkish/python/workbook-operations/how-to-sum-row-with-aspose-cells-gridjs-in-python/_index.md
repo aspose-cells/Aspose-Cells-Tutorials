@@ -276,6 +276,6 @@ Denemek istediğiniz bir varyasyon var mı? Belki filtre sonrası yalnızca gör
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/tr/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/tr/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/tr/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

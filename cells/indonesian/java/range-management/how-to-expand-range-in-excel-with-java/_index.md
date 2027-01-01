@@ -171,5 +171,5 @@ Silakan bereksperimen dengan rentang sumber yang berbeda, jumlah kolom, atau bah
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menggunakan fungsi expand dalam pemrosesan Excel Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Cara Menggunakan Expand di Java – Panduan Excel Lengkap](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Cara menggunakan fungsi expand dalam pemrosesan Excel Java](/cells/id/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Cara Menggunakan Expand di Java – Panduan Excel Lengkap](/cells/id/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

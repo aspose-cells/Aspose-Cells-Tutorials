@@ -246,6 +246,6 @@ def apply_yesterday_highlight(worksheet, address):
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells .NET : คู่มือเชิงลึก](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [ทำความเชี่ยวชาญ Aspose.Cells .NET : ใช้การจัดรูปแบบตามเงื่อนไขกับแถวสลับใน Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [ทำความเชี่ยวชาญการจัดรูปแบบตามเงื่อนไขด้วยฟอนต์กำหนดเองใน Excel โดยใช้ Aspose.Cells สำหรับ .NET และ C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [ทำความเข้าใจการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells .NET : คู่มือเชิงลึก](/cells/th/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [ทำความเชี่ยวชาญ Aspose.Cells .NET : ใช้การจัดรูปแบบตามเงื่อนไขกับแถวสลับใน Excel](/cells/th/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [ทำความเชี่ยวชาญการจัดรูปแบบตามเงื่อนไขด้วยฟอนต์กำหนดเองใน Excel โดยใช้ Aspose.Cells สำหรับ .NET และ C#](/cells/th/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

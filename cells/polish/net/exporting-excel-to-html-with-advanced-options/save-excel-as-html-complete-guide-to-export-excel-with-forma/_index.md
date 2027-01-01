@@ -269,6 +269,6 @@ Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Eksportowanie Excela do HTML zachowując style obramowań przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Konwersja HTML do Excela przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Eksportowanie Excela do HTML zachowując style obramowań przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Konwersja HTML do Excela przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/pl/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

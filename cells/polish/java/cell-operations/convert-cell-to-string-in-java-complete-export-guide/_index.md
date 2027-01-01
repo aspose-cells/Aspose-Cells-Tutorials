@@ -261,9 +261,9 @@ Miłego kodowania!
 ## Co warto nauczyć się dalej?
 Po opanowaniu konwersji kolumn możesz zgłębiać powiązane scenariusze eksportu, takie jak renderowanie komórek jako obrazy, generowanie raportów HTML lub konwertowanie arkuszy na grafikę PNG, wszystkie oparte na tych samych podstawowych koncepcjach API.
 
-- [Jak wyeksportować komórki Excela jako obrazy przy użyciu Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak wyeksportować arkusz Excela do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak wyeksportować komórki Excela jako obrazy przy użyciu Aspose.Cells for Java](/cells/pl/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak wyeksportować arkusz Excela do PNG przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

@@ -178,6 +178,6 @@ N’hésitez pas à expérimenter avec différents nombres de chiffres et sépar
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer et exporter Excel vers HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Enregistrer Excel en texte – Guide complet C# pour exporter Excel vers TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Exporter un classeur Excel en image avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Comment créer et exporter Excel vers HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Enregistrer Excel en texte – Guide complet C# pour exporter Excel vers TXT](/cells/fr/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Exporter un classeur Excel en image avec Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

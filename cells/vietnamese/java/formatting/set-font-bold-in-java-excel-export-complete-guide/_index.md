@@ -228,6 +228,6 @@ Nếu bạn muốn làm nổi bật các hàng có điểm số vượt quá 90,
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tự động Định dạng Có Điều kiện trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Cách triển khai Cài đặt Font tùy chỉnh trong Aspose.Cells Java cho Định dạng Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Đặt Kích thước Font trong Excel bằng Aspose.Cells Java - Hướng Dẫn Toàn Diện](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Tự động Định dạng Có Điều kiện trong Excel bằng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/vi/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Cách triển khai Cài đặt Font tùy chỉnh trong Aspose.Cells Java cho Định dạng Excel](/cells/vi/java/formatting/aspose-cells-java-custom-fonts/)
+- [Đặt Kích thước Font trong Excel bằng Aspose.Cells Java - Hướng Dẫn Toàn Diện](/cells/vi/java/formatting/aspose-cells-java-set-font-size-excel/)

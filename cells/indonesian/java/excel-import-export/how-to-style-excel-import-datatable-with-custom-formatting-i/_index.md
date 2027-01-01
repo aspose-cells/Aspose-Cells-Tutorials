@@ -212,6 +212,6 @@ Cobalah: sesuaikan array gaya, tambahkan lebih banyak kolom, atau sambungkan kue
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑Demi‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Cara Menata Sel Excel dan Menambahkan Hyperlink Menggunakan Aspose.Cells untuk Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells untuk Java: Cara Membuat dan Memformat Workbook Excel Secara Efisien](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑Demi‑Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Cara Menata Sel Excel dan Menambahkan Hyperlink Menggunakan Aspose.Cells untuk Java](/cells/id/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells untuk Java: Cara Membuat dan Memformat Workbook Excel Secara Efisien](/cells/id/java/getting-started/aspose-cells-java-workbook-creation-guide/)

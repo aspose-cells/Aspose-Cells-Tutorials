@@ -292,6 +292,6 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel في C# – تطبيق تنسيق رقم مخصص](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [إنشاء مصنف Excel مع تنسيق مخصص – دليل C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [إنشاء مصنف Excel C# – دليل خطوة بخطوة لكتابة التواريخ وحفظه كملف XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [إنشاء مصنف Excel في C# – تطبيق تنسيق رقم مخصص](/cells/ar/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [إنشاء مصنف Excel مع تنسيق مخصص – دليل C#](/cells/ar/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [إنشاء مصنف Excel C# – دليل خطوة بخطوة لكتابة التواريخ وحفظه كملف XLSX](/cells/ar/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)

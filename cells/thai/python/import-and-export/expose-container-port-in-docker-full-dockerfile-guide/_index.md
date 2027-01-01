@@ -285,6 +285,6 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [คัดลอกแผ่นงานภายในเวิร์กบุ๊กโดยใช้ Aspose.Cells สำหรับ .NET - คู่มือขั้นตอน](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [คัดลอกข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-- [วิธีนำเข้า DataTable ไปยัง Excel โดยใช้ Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [คัดลอกแผ่นงานภายในเวิร์กบุ๊กโดยใช้ Aspose.Cells สำหรับ .NET - คู่มือขั้นตอน](/cells/th/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [คัดลอกข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/th/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [วิธีนำเข้า DataTable ไปยัง Excel โดยใช้ Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/th/net/import-export/import-datatable-excel-aspose-cells-net/)

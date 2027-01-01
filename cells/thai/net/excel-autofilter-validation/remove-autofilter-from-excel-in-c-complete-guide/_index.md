@@ -238,6 +238,6 @@ namespace RemoveExcelAutoFilter
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณเอง
 
-- [ลบ UI ตัวกรองใน Excel ด้วย C# – ปุ่ม Remove AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [วิธีใช้ AutoFilter ใน Excel ด้วย Aspose.Cells for .NET (คู่มือการวิเคราะห์ข้อมูล)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [วิธีใช้ Excel Autofilter 'EndsWith' ด้วย Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [ลบ UI ตัวกรองใน Excel ด้วย C# – ปุ่ม Remove AutoFilter](/cells/th/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [วิธีใช้ AutoFilter ใน Excel ด้วย Aspose.Cells for .NET (คู่มือการวิเคราะห์ข้อมูล)](/cells/th/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [วิธีใช้ Excel Autofilter 'EndsWith' ด้วย Aspose.Cells for .NET](/cells/th/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

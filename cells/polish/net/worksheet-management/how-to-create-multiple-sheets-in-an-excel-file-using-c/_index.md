@@ -233,6 +233,6 @@ Teraz wiesz, jak **create multiple sheets** w skoroszycie Excel przy użyciu C#,
 
 ### Co dalej?
 
-* [Utwórz skoroszyt Excel C# – Przewodnik krok po kroku, jak zapisać daty i zapisać jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-* [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-* [Utwórz skoroszyt Excel i zapisz go do pliku w C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+* [Utwórz skoroszyt Excel C# – Przewodnik krok po kroku, jak zapisać daty i zapisać jako XLSX](/cells/pl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+* [Utwórz nowy skoroszyt w C# – Dodaj formułę i zapisz plik Excel](/cells/pl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+* [Utwórz skoroszyt Excel i zapisz go do pliku w C#](/cells/pl/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

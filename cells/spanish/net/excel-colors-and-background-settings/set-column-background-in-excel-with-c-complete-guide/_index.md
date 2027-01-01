@@ -267,6 +267,6 @@ Siéntete libre de ajustar los colores, expandir el array de estilos o conectar 
 
 ## Tutoriales relacionados
 
-- [Cómo establecer el ancho de columna de Excel en píxeles usando Aspose.Cells .NET | Guía para desarrolladores](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Cómo establecer el ancho de columna en Excel usando Aspose.Cells para .NET - Guía completa](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Establecer anchos de columna de Excel en píxeles usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Cómo establecer el ancho de columna de Excel en píxeles usando Aspose.Cells .NET | Guía para desarrolladores](/cells/es/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Cómo establecer el ancho de columna en Excel usando Aspose.Cells para .NET - Guía completa](/cells/es/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Establecer anchos de columna de Excel en píxeles usando Aspose.Cells para .NET | Guía paso a paso](/cells/es/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

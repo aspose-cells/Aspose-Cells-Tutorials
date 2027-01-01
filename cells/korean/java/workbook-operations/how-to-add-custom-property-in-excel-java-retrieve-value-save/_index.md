@@ -210,6 +210,6 @@ Excel에서 `customOut.xlsb` 파일을 열고 **File → Info → Properties →
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고, 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells .NET을 사용한 Excel 워크북 사용자 정의 속성 관리](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Aspose.Cells for Java를 사용하여 사용자 정의 Excel 속성을 PDF로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 사용자 정의 문서 속성에 액세스하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용한 Excel 워크북 사용자 정의 속성 관리](/cells/ko/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Aspose.Cells for Java를 사용하여 사용자 정의 Excel 속성을 PDF로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 사용자 정의 문서 속성에 액세스하는 방법](/cells/ko/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

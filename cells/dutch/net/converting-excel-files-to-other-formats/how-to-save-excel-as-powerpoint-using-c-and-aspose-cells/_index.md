@@ -198,6 +198,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **Excel naar PowerPo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hoe een draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023 gids)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een volledige gids](/cells/nl/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hoe een draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/nl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023 gids)](/cells/nl/net/workbook-operations/aspose-cells-net-save-excel-formats/)

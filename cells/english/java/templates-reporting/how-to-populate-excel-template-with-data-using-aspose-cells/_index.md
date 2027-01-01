@@ -259,6 +259,6 @@ Feel free to experiment with different marker expressions, larger data sets, or 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Template Data Binding in Excel: Populate Templates with C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [repeat data in excel – Populate template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Template Data Binding in Excel: Populate Templates with C#](/cells/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Export Data to Excel: Populate a Template from an Array in C#](/cells/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [repeat data in excel – Populate template with SmartMarker](/cells/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

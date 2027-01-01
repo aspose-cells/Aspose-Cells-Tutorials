@@ -179,6 +179,6 @@ Anda sekarang tahu cara **copy pivot table** dari satu workbook Excel ke workboo
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara menyalin rentang dan mempertahankan tabel pivot di Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Cara menyalin tabel pivot antara lembar kerja di Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Cara menyalin tabel pivot ke workbook baru di Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Cara menyalin rentang dan mempertahankan tabel pivot di Java](/cells/id/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Cara menyalin tabel pivot antara lembar kerja di Java](/cells/id/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Cara menyalin tabel pivot ke workbook baru di Java](/cells/id/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

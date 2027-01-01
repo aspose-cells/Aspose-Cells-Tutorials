@@ -184,6 +184,6 @@ Nyugodtan hagyj megjegyzést, ha bármilyen problémába ütközöl, vagy oszd m
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk képet egy diagramhoz az Aspose.Cells for .NET: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Excel képpé konvertálása Java‑ban: Lépésről‑lépésre útmutató az Aspose.Cells használatával](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Excel munkafüzet exportálása képként az Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hogyan adjunk képet egy diagramhoz az Aspose.Cells for .NET: Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Excel képpé konvertálása Java‑ban: Lépésről‑lépésre útmutató az Aspose.Cells használatával](/cells/hu/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Excel munkafüzet exportálása képként az Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/hu/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

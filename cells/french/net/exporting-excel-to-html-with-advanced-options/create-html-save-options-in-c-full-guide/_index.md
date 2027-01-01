@@ -223,6 +223,6 @@ Prêt pour l’étape suivante ? Essayez d’exporter un classeur contenant de
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Préfixer les styles des éléments de tableau avec les options d’enregistrement HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Définir la police par défaut dans la conversion Excel‑vers‑HTML avec Aspose.Cells pour .NET \| Guide des opérations de classeur](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Préfixer les styles des éléments de tableau avec les options d’enregistrement HTML](/cells/fr/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Définir la police par défaut dans la conversion Excel‑vers‑HTML avec Aspose.Cells pour .NET \| Guide des opérations de classeur](/cells/fr/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

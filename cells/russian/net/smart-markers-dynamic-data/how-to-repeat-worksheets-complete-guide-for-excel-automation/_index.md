@@ -239,6 +239,6 @@ namespace ExcelWorksheetRepeater
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создание динамических Excel‑отчётов с помощью Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Как объединять и переименовывать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Как объединять листы в Excel с помощью Aspose.Cells для .NET: полное руководство](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Создание динамических Excel‑отчётов с помощью Aspose.Cells .NET Smart Markers](/cells/ru/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Как объединять и переименовывать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Как объединять листы в Excel с помощью Aspose.Cells для .NET: полное руководство](/cells/ru/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

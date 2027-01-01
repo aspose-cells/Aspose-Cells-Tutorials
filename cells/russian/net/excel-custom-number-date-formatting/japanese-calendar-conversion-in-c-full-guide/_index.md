@@ -261,6 +261,6 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Преобразование ссылок на ячейки Excel с использованием Aspose.Cells .NET: Полное руководство](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Освойте конвертацию HTML в Excel с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/ru/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Преобразование ссылок на ячейки Excel с использованием Aspose.Cells .NET: Полное руководство](/cells/ru/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Освойте конвертацию HTML в Excel с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

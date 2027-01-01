@@ -241,6 +241,6 @@ Hãy tự do thử nghiệm với các tác giả, nội dung bình luận và v
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm ô bình luận trong Excel bằng Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Thêm bình luận vào ô Excel bằng Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Cách chèn bình luận trong Excel bằng Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Thêm ô bình luận trong Excel bằng Aspose.Cells Smart Marker](/cells/vi/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Thêm bình luận vào ô Excel bằng Aspose.Cells C#](/cells/vi/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Cách chèn bình luận trong Excel bằng Aspose.Cells](/cells/vi/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

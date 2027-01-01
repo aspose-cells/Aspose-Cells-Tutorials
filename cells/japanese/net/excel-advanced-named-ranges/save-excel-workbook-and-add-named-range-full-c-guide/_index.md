@@ -199,6 +199,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Excel ワークブックの作成と保存（Aspose Cells .NET）](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel ワークブックを PDF として作成・保存（Asp.NET Aspose Cells）](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel ワークブックの作成と保存（Aspose Cells .NET）](/cells/ja/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel ワークブックを PDF として作成・保存（Asp.NET Aspose Cells）](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

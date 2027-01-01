@@ -210,6 +210,6 @@ Diese Erweiterungen ermöglichen es Ihnen, vollständig automatisierte Reporting
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und mit Aspose.Cells für Java als Bild exportiert](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Wie man Excel‑Diagramme mit Aspose.Cells in Java nach SVG konvertiert](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Wie man Excel in PDF mit Java und Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und mit Aspose.Cells für Java als Bild exportiert](/cells/de/java/advanced-excel-charts/trendline-analysis/)
+- [Wie man Excel‑Diagramme mit Aspose.Cells in Java nach SVG konvertiert](/cells/de/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Wie man Excel in PDF mit Java und Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

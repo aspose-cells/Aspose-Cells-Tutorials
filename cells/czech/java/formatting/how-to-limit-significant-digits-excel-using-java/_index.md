@@ -230,6 +230,6 @@ Prozkoumání těchto nápadů prohloubí vaše znalosti **Java Excel API** a po
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak otevřít soubor Excel pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak otevřít soubor Excel pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Jak přidat listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

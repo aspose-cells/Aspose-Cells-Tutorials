@@ -214,6 +214,6 @@ public class ExcelExportController : ControllerBase
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [Aspose.Cells for .NET を使用してグリッドライン付きでExcelをHTMLにエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用してExcelからHTMLへ類似した罫線スタイルをエクスポートする方法](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Aspose.Cells for .NET を使用してツールチップ付きでExcelをHTMLに変換するステップバイステップガイド](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してグリッドライン付きでExcelをHTMLにエクスポートする方法](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用してExcelからHTMLへ類似した罫線スタイルをエクスポートする方法](/cells/ja/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Aspose.Cells for .NET を使用してツールチップ付きでExcelをHTMLに変換するステップバイステップガイド](/cells/ja/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

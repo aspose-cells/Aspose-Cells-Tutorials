@@ -233,6 +233,6 @@ Neváhejte experimentovat s různými zdrojovými rozsahy a počty sloupců – 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [jak použít wrapcols v C# – Kompletní průvodce s Excel WRAPROWS a přepočtem vzorců](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [Jak použít WRAPCOLS – Kompletní průvodce pro C# Excel automatizaci](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-- [Jak použít WRAPCOLS v C# – Přetvořit pole na matici v Excelu](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [jak použít wrapcols v C# – Kompletní průvodce s Excel WRAPROWS a přepočtem vzorců](/cells/cs/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [Jak použít WRAPCOLS – Kompletní průvodce pro C# Excel automatizaci](/cells/cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [Jak použít WRAPCOLS v C# – Přetvořit pole na matici v Excelu](/cells/cs/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)

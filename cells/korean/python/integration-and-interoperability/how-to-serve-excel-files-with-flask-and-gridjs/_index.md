@@ -275,5 +275,5 @@ These tweaks let you scale the **load excel workbook** process to production wor
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for .NET을 사용한 Excel 파일 로드 및 수정 방법: 종합 가이드](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-- [Aspose.Cells Java를 사용해 Excel을 HTML로 내보내기 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for .NET을 사용한 Excel 파일 로드 및 수정 방법: 종합 가이드](/cells/ko/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Aspose.Cells Java를 사용해 Excel을 HTML로 내보내기 | Workbook Operations Guide](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -294,6 +294,6 @@ Got a twist
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
-- [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/ar/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/ar/net/formatting/colors-and-background/)
+- [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/ar/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

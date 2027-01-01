@@ -237,6 +237,6 @@ Các mở rộng này cho phép bạn xây dựng quy trình tự động Excel 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Sao chép Worksheet từ Workbook này sang Workbook khác bằng Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Cách sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/vi/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Sao chép Worksheet từ Workbook này sang Workbook khác bằng Aspose.Cells](/cells/vi/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Cách sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/vi/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

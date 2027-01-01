@@ -206,6 +206,6 @@ namespace ExcelToTxtDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [บันทึก Excel เป็นข้อความ – คู่มือ C# ครบถ้วนสำหรับ Export Excel ไปเป็น TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [สร้าง Workbook ใหม่และ Export Excel ไปเป็น TXT ด้วยความแม่นยำ](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [สร้าง Workbook ใหม่ – Export Excel ไปเป็น TXT ด้วยความแม่นยำเต็ม](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [บันทึก Excel เป็นข้อความ – คู่มือ C# ครบถ้วนสำหรับ Export Excel ไปเป็น TXT](/cells/th/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [สร้าง Workbook ใหม่และ Export Excel ไปเป็น TXT ด้วยความแม่นยำ](/cells/th/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [สร้าง Workbook ใหม่ – Export Excel ไปเป็น TXT ด้วยความแม่นยำเต็ม](/cells/th/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

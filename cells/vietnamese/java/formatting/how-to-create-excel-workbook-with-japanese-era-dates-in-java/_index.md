@@ -192,6 +192,6 @@ Bạn có thể thoải mái thử nghiệm với các văn hoá khác nhau, đ�
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ hoạt động kèm giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Khởi tạo Workbook Excel & Định dạng ô bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
-- [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Khởi tạo Workbook Excel & Định dạng ô bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
+- [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -199,6 +199,6 @@ Megtanultad, hogyan kell **custom number format excel**-t alkalmazni a `NumberFo
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Custom Number Format Excel C#‑ban – Teljes útmutató](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Excel munkafüzet létrehozása C#‑ban – Jelentős számjegyek korlátozása Excelben](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Hogyan alkalmazz számformátumot Excelben Aspose.Cells‑szel](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Custom Number Format Excel C#‑ban – Teljes útmutató](/cells/hu/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Excel munkafüzet létrehozása C#‑ban – Jelentős számjegyek korlátozása Excelben](/cells/hu/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Hogyan alkalmazz számformátumot Excelben Aspose.Cells‑szel](/cells/hu/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

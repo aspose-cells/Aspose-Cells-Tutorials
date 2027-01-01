@@ -251,6 +251,6 @@ namespace ExcelDateDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/th/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

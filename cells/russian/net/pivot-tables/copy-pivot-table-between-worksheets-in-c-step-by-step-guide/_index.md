@@ -163,6 +163,6 @@ Sheet1 (original)          Sheet2 (copy)
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/ru/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/ru/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/ru/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

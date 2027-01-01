@@ -243,6 +243,6 @@ Varje ämne bygger på samma grund som vi lagt upp här—så känn dig fri att 
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hur man ställer in Excel‑radhöjder med Aspose.Cells för Java – En komplett guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [Hur man skapar Excel‑fil Java och formaterar den med Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hur man ställer in Excel‑radhöjder med Aspose.Cells för Java – En komplett guide](/cells/sv/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [Hur man skapar Excel‑fil Java och formaterar den med Aspose.Cells](/cells/sv/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

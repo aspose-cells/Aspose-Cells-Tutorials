@@ -337,6 +337,6 @@ Se vuoi approfondire:
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aspose.Cells .NET: Come creare e formattare cartelle di lavoro Excel programmaticamente](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: Come creare e formattare cartelle di lavoro Excel programmaticamente](/cells/it/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/it/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

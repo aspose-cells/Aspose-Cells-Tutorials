@@ -217,6 +217,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [تحديد ارتفاع الصف في ورقة العمل باستخدام Aspose.Cells لـ .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [تحويل أسماء خلايا Excel إلى مؤشرات الصف والعمود باستخدام Aspose.Cells لـ .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [تعيين ألوان علامات تبويب ورقة العمل في Excel باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [تحديد ارتفاع الصف في ورقة العمل باستخدام Aspose.Cells لـ .NET](/cells/ar/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [تحويل أسماء خلايا Excel إلى مؤشرات الصف والعمود باستخدام Aspose.Cells لـ .NET](/cells/ar/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [تعيين ألوان علامات تبويب ورقة العمل في Excel باستخدام Aspose.Cells .NET - دليل شامل](/cells/ar/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

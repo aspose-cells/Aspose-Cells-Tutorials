@@ -264,6 +264,6 @@ Als je ergens tegenaan loopt, laat een reactie achter of raadpleeg de officiële
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een DataTable te importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Hoe lettertype‑stijlen in te stellen in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Hoe tekstschaduw toe te passen in Excel met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Hoe een DataTable te importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Hoe lettertype‑stijlen in te stellen in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Hoe tekstschaduw toe te passen in Excel met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/nl/net/formatting/apply-text-shadow-aspose-cells-net/)

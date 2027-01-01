@@ -235,6 +235,6 @@ Voel je vrij om te experimenteren met andere wiskundige functies (`SIN`, `COS`, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe cotangens te berekenen in Excel met C# – Stapsgewijze gids](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Hoe formules te evalueren in C# – Complete Aspose.Cells‑gids](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Hoe een array uit te breiden in C# met Aspose.Cells – Stapsgewijze gids](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Hoe cotangens te berekenen in Excel met C# – Stapsgewijze gids](/cells/nl/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Hoe formules te evalueren in C# – Complete Aspose.Cells‑gids](/cells/nl/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Hoe een array uit te breiden in C# met Aspose.Cells – Stapsgewijze gids](/cells/nl/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

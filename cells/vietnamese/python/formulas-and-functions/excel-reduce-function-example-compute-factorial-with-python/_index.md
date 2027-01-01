@@ -151,6 +151,6 @@ Có câu hỏi hoặc muốn chia sẻ các biến thể của bạn? Hãy để
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Use Excel IF Function](/cells/vi/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)

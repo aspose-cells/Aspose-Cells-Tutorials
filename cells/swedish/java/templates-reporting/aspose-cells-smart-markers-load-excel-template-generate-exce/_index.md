@@ -189,6 +189,6 @@ Prova det i ditt nästa rapport‑ eller faktureringsprojekt—när du ser hasti
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mästra Aspose.Cells Java&#58; Implementera Smart Markers & Formler för Excel‑automatisering](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Hur man automatiserar Excel Smart Markers med Aspose.Cells för Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Skapa dynamiska Excel‑rapporter med Aspose.Cells Java och Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Mästra Aspose.Cells Java&#58; Implementera Smart Markers & Formler för Excel‑automatisering](/cells/sv/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Hur man automatiserar Excel Smart Markers med Aspose.Cells för Java](/cells/sv/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Skapa dynamiska Excel‑rapporter med Aspose.Cells Java och Smart Markers](/cells/sv/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)

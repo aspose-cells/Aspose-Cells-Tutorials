@@ -217,6 +217,6 @@ Jangan ragu untuk bereksperimen dengan alamat rentang yang berbeda, beberapa tab
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menyalin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Menyalin Pengaturan Penataan Halaman Antara Lembar Kerja di Excel Menggunakan Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Menyalin Lembar Kerja Excel Antara Workbook](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Menyalin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Menyalin Pengaturan Penataan Halaman Antara Lembar Kerja di Excel Menggunakan Aspose.Cells Java](/cells/id/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Menyalin Lembar Kerja Excel Antara Workbook](/cells/id/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

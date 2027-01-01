@@ -191,6 +191,6 @@ Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte koment
 
 ## Související tutoriály
 
-- [Excel Automation: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Tutoriál o validaci dat](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/cs/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Tutoriál o validaci dat](/cells/cs/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/cs/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -205,6 +205,6 @@ Ekstensi ini memperdalam penguasaan Anda tentang **how to use aspose** untuk tug
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat Excel Workbook menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cara membuat Excel workbook dengan tanggal era Jepang di Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Buat Excel Workbook menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cara membuat Excel workbook dengan tanggal era Jepang di Java](/cells/id/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)

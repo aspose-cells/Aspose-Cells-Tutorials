@@ -294,6 +294,6 @@ Probieren Sie gern verschiedene Kommentartexte, mehrere Platzhalter oder sogar d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Kommentar zu Excel hinzufügen – Wie man eine Excel‑Vorlage mit Smart‑Markern befüllt](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Wie man Bilder in Excel einfügt mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Wie man ein verknüpftes Bild in Excel einfügt mit Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Kommentar zu Excel hinzufügen – Wie man eine Excel‑Vorlage mit Smart‑Markern befüllt](/cells/de/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Wie man Bilder in Excel einfügt mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Wie man ein verknüpftes Bild in Excel einfügt mit Aspose.Cells .NET](/cells/de/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

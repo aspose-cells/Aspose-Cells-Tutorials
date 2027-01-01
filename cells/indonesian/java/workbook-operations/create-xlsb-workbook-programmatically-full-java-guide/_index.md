@@ -185,6 +185,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
-- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/id/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
+- [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/id/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)

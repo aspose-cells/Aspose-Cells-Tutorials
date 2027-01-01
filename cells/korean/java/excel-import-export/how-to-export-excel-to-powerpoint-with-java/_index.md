@@ -184,6 +184,6 @@ Microsoft PowerPoint에서 `output.pptx`를 열면 Excel 차트를 그대로 복
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [데이터 프레젠테이션 향상을 위한 Aspose.Cells Java를 사용한 Excel 텍스트 상자 생성 및 구성 방법](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [확장 가능한 벡터 그래픽(SVG)으로 Excel 차트를 내보내는 Aspose.Cells Java 사용 방법](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [데이터 프레젠테이션 향상을 위한 Aspose.Cells Java를 사용한 Excel 텍스트 상자 생성 및 구성 방법](/cells/ko/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [확장 가능한 벡터 그래픽(SVG)으로 Excel 차트를 내보내는 Aspose.Cells Java 사용 방법](/cells/ko/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

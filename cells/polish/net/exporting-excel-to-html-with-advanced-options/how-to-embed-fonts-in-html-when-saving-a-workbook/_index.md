@@ -284,6 +284,6 @@ Teraz wiesz **jak osadzić czcionki w HTML** kiedy **zapisujesz skoroszyt jako
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak osadzić czcionki w HTML – Kompletny przewodnik C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Jak wyeksportować Excel do HTML – Przewodnik krok po kroku](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Jak osadzić czcionki w PDF – Zapisz skoroszyt jako PDF w C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Jak osadzić czcionki w HTML – Kompletny przewodnik C#](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Jak wyeksportować Excel do HTML – Przewodnik krok po kroku](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Jak osadzić czcionki w PDF – Zapisz skoroszyt jako PDF w C#](/cells/pl/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

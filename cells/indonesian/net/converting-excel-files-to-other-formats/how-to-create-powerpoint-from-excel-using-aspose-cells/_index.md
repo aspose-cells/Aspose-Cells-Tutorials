@@ -199,6 +199,6 @@ Selamat coding, dan nikmati mengubah spreadsheet Anda menjadi presentasi yang pr
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menyalin Tabel Pivot di C# – Mengonversi Excel ke PPTX, Menyalin Rentang & Membuat Kotak Teks](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Buat Workbook Baru – Cara Menyalin Worksheet dengan Tabel Pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Cara Membuat dan Menyimpan File Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Cara Menyalin Tabel Pivot di C# – Mengonversi Excel ke PPTX, Menyalin Rentang & Membuat Kotak Teks](/cells/id/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Buat Workbook Baru – Cara Menyalin Worksheet dengan Tabel Pivot](/cells/id/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Cara Membuat dan Menyimpan File Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

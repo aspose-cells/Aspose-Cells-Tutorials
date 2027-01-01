@@ -188,6 +188,6 @@ Most már tudod, **hogyan bővítsünk tömböt** Excelben az Aspose.Cells segí
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat fedezhess fel saját projektjeidben.
 
-- [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
-- [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-- [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [How to create Excel workbook C# with a dynamic array formula](/cells/hu/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [How to expand array in Excel and populate a template](/cells/hu/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/hu/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

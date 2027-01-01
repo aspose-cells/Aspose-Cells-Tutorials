@@ -263,6 +263,6 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε το Σύστημα Ημερομηνίας 1904 στο Excel Χρησιμοποιώντας Aspose.Cells Java για Αποτελεσματικές Λειτουργίες Κελιών](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Μετατροπή Αναφοράς Κελιού Excel Χρησιμοποιώντας Aspose.Cells .NET: Ένας Πλήρης Οδηγός](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Κατακτήστε τη Μετατροπή HTML σε Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Κατακτήστε το Σύστημα Ημερομηνίας 1904 στο Excel Χρησιμοποιώντας Aspose.Cells Java για Αποτελεσματικές Λειτουργίες Κελιών](/cells/el/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Μετατροπή Αναφοράς Κελιού Excel Χρησιμοποιώντας Aspose.Cells .NET: Ένας Πλήρης Οδηγός](/cells/el/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Κατακτήστε τη Μετατροπή HTML σε Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

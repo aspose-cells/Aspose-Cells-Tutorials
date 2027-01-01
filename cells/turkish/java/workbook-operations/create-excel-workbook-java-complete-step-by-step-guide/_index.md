@@ -262,6 +262,6 @@ Bir sorunla karşılaşırsanız, yukarıdaki yaygın tuzaklar tablosuna bakın 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini kavramanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel Çalışma Kitabını Oluştur ve Kaydet Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel Çalışma Kitabını Oluştur ve Kaydet Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

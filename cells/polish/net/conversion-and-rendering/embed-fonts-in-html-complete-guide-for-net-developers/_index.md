@@ -231,6 +231,6 @@ Masz pytania lub natrafiłeś na dziwny błąd przy osadzaniu czcionek? zostaw k
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Efektywne konwertowanie Excela do HTML przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Konwertowanie Excela do HTML z ulepszoną prezentacją przy użyciu Aspose.Cells w .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Konwertowanie Excela do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Efektywne konwertowanie Excela do HTML przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Konwertowanie Excela do HTML z ulepszoną prezentacją przy użyciu Aspose.Cells w .NET](/cells/pl/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Konwertowanie Excela do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-html-aspose-cells-java/)

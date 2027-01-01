@@ -226,6 +226,6 @@ Juntando tudo, aqui está o programa completo que você pode inserir em um aplic
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Salvar Pasta de Trabalho do Excel como PDF com Fontes Personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Como Exportar Gráficos do Excel para PDF Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Como Exportar Segmentações do Excel para PDF Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Salvar Pasta de Trabalho do Excel como PDF com Fontes Personalizadas usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Como Exportar Gráficos do Excel para PDF Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Como Exportar Segmentações do Excel para PDF Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

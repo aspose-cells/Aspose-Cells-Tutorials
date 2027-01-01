@@ -210,6 +210,6 @@ Ezek a kiterjesztések lehetővé teszik teljesen automatizált jelentéscsővez
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről-lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan készítsünk Excel-diagramot trendvonallal és exportáljuk képként az Aspose.Cells for Java használatával](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Hogyan konvertáljuk az Excel-diagramokat SVG-be az Aspose.Cells Java használatával](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Hogyan konvertáljuk az Excelt PDF-be Java-ban az Aspose.Cells használatával: Lépésről-lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hogyan készítsünk Excel-diagramot trendvonallal és exportáljuk képként az Aspose.Cells for Java használatával](/cells/hu/java/advanced-excel-charts/trendline-analysis/)
+- [Hogyan konvertáljuk az Excel-diagramokat SVG-be az Aspose.Cells Java használatával](/cells/hu/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Hogyan konvertáljuk az Excelt PDF-be Java-ban az Aspose.Cells használatával: Lépésről-lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

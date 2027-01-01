@@ -196,6 +196,6 @@ The concepts of **master‑
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Behärska Excel‑filmanipulering med Aspose.Cells för Java \| Arbetsbok‑operationsguide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Arbetsbok‑operationsguide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Behärska Excel‑filmanipulering med Aspose.Cells för Java \| Arbetsbok‑operationsguide](/cells/sv/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Arbetsbok‑operationsguide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)

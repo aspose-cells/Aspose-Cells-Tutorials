@@ -216,6 +216,6 @@ Als je deze gids leuk vond, bekijk dan onze gerelateerde tutorials over **gridjs
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-werkboek te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hoe een Excel-werkboek te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Excel-werkboek en werkblad‑eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Hoe een Excel-werkboek te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hoe een Excel-werkboek te laden & printerformaten in te stellen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Excel-werkboek en werkblad‑eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

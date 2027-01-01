@@ -237,6 +237,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches alternatives dans vos projets.
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/fr/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/fr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/fr/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

@@ -190,6 +190,6 @@ public class CsvExportExample {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [.NET 用 Aspose.Cells を使用した空白行付き Excel の CSV エクスポート](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [.NET 用 Aspose.Cells を使用した空白行付き Excel の CSV エクスポート](/cells/ja/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose Cells .NET で空白行付き Excel CSV エクスポート](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Aspose.Cells for Java を使用してカスタム Excel プロパティを PDF にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java を使用してカスタム Excel プロパティを PDF にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

@@ -236,6 +236,6 @@ Právě jsme **nastavili počet vláken** pro workflow Excelu řízený Pythonem
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/cs/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/cs/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Set Excel First Page Number](/cells/cs/net/excel-page-setup/set-excel-first-page-number/)

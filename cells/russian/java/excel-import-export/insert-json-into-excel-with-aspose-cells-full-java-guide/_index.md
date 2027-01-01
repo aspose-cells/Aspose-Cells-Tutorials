@@ -208,6 +208,6 @@ Aspose.Cells развернёт один уровень вложенности �
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Эффективный импорт JSON в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Как вставлять строки в рабочие книги Excel с помощью Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Эффективный импорт JSON в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Как вставлять строки в рабочие книги Excel с помощью Aspose.Cells for Java](/cells/ru/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

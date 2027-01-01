@@ -221,6 +221,6 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε το Excel σε PowerPoint – Οδηγός βήμα-βήμα](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας Aspose.Cells Java: Πλήρης Οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να εξάγετε το Excel σε PowerPoint – Οδηγός βήμα-βήμα](/cells/el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας Aspose.Cells Java: Πλήρης Οδηγός](/cells/el/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

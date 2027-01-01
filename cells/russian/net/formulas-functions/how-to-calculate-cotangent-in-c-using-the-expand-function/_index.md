@@ -235,6 +235,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 Следующие учебные материалы охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как вычислить котангенс в Excel с C# – пошаговое руководство](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Как выполнять вычисление формул в C# – полное руководство Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Как расширять массив в C# с Aspose.Cells – пошаговое руководство](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Как вычислить котангенс в Excel с C# – пошаговое руководство](/cells/ru/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Как выполнять вычисление формул в C# – полное руководство Aspose.Cells](/cells/ru/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Как расширять массив в C# с Aspose.Cells – пошаговое руководство](/cells/ru/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

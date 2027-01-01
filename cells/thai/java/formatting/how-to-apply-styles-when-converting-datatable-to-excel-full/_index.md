@@ -251,6 +251,6 @@ fc.getStyle().setBackgroundColor(Color.getLightGreen());
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [วิธีการใช้สไตล์กับเซลล์ Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [รวมเซลล์และใช้สไตล์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [วิธีการนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells for .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [วิธีการใช้สไตล์กับเซลล์ Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/th/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [รวมเซลล์และใช้สไตล์ใน Excel ด้วย Aspose.Cells for Java - คู่มือฉบับสมบูรณ์](/cells/th/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [วิธีการนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells for .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/th/net/import-export/import-datatable-excel-aspose-cells-net/)

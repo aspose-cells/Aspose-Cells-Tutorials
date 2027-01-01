@@ -259,6 +259,6 @@ Bon codage, et n'hésitez pas à partager vos propres variantes dans les comment
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Maîtriser le formatage des cellules Excel et la gestion des classeurs avec Aspose.Cells pour .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Comment créer des plages nommées limitées au classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Maîtriser le formatage des cellules Excel et la gestion des classeurs avec Aspose.Cells pour .NET](/cells/fr/net/formatting/excel-formatting-aspose-cells-net/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Comment créer des plages nommées limitées au classeur dans Excel avec Aspose.Cells .NET](/cells/fr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

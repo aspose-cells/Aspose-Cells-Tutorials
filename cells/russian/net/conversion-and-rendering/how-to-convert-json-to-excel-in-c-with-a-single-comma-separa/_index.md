@@ -248,6 +248,6 @@ Happy coding!
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [json data to excel – Full Guide to Convert JSON Array Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data to excel – Full Guide to Convert JSON Array Excel](/cells/ru/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/ru/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/ru/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

@@ -297,6 +297,6 @@ Siéntete libre de experimentar con hojas de cálculo personalizadas, formato co
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convert markdown to Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [How to Load Markdown into Excel – Complete C# Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Convert markdown to Excel – Complete C# Guide](/cells/es/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Complete C# Guide](/cells/es/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/es/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

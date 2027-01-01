@@ -235,6 +235,6 @@ Ha inkább minden objektumot külön sorban szeretnél, cseréld le a markert `&
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Excel munkafüzet létrehozása C# – JSON beszúrása és mentése XLSX‑ként](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Excel munkafüzet mentése JSON-ból – Teljes útmutató](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató](/cells/hu/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel munkafüzet létrehozása C# – JSON beszúrása és mentése XLSX‑ként](/cells/hu/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Excel munkafüzet mentése JSON-ból – Teljes útmutató](/cells/hu/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

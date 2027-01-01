@@ -238,6 +238,6 @@ ValueA1,ValueA2,ValueA3,ValueA4,ValueA5
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [ส่งออก Excel เป็น CSV พร้อมแถวว่างโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [บันทึก Excel เป็น CSV ใน C# – คู่มือครบถ้วนสำหรับการส่งออก Xlsx เป็น CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [ส่งออก Excel เป็น CSV พร้อมแถวว่างโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [บันทึก Excel เป็น CSV ใน C# – คู่มือครบถ้วนสำหรับการส่งออก Xlsx เป็น CSV](/cells/th/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือครบถ้วน](/cells/th/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

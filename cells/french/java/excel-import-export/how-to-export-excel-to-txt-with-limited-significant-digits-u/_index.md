@@ -276,6 +276,6 @@ Bon codage !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment convertir du texte en nombres dans Excel avec Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
-- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Comment exporter des propriétés Excel personnalisées en PDF avec Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Comment convertir du texte en nombres dans Excel avec Aspose.Cells for Java](/cells/fr/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
+- [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Comment exporter des propriétés Excel personnalisées en PDF avec Aspose.Cells for Java](/cells/fr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

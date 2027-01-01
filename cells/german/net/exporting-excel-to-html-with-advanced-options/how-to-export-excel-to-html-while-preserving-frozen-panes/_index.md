@@ -180,6 +180,6 @@ Fühlen Sie sich frei, mit den gezeigten Optionen zu experimentieren und Ihre Er
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel als HTML mit eingefrorenen Bereichen speichern – Vollständige C#‑Anleitung](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Wie man Excel nach HTML exportiert – Eingefrorene Bereiche beibehalten in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel nach HTML exportieren – Eingefrorene Zeilen beibehalten in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Excel als HTML mit eingefrorenen Bereichen speichern – Vollständige C#‑Anleitung](/cells/de/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Wie man Excel nach HTML exportiert – Eingefrorene Bereiche beibehalten in C#](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel nach HTML exportieren – Eingefrorene Zeilen beibehalten in C#](/cells/de/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

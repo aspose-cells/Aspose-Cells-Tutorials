@@ -266,6 +266,6 @@ Exported worksheet with editable shapes.
 
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 작업 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel 셀을 이미지로 내보내는 방법](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel 차트를 SVG(확장 가능한 벡터 그래픽)로 내보내는 방법](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel 셀을 이미지로 내보내는 방법](/cells/ko/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 차트를 SVG(확장 가능한 벡터 그래픽)로 내보내는 방법](/cells/ko/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

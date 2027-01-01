@@ -216,6 +216,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中设置打印区域](/cells/zh/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net（德语）](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net（法语）](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

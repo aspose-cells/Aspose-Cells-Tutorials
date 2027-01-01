@@ -174,6 +174,6 @@ Chúc lập trình vui vẻ, và hy vọng các file Excel xuất ra luôn gọn
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Worksheet Excel vào Workbook hiện có - Hướng dẫn Csharp](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [Tạo Workbook Excel với Biểu đồ bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Tạo và Lưu Workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Thêm Worksheet Excel vào Workbook hiện có - Hướng dẫn Csharp](/cells/vi/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [Tạo Workbook Excel với Biểu đồ bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/vi/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Tạo và Lưu Workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/vi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

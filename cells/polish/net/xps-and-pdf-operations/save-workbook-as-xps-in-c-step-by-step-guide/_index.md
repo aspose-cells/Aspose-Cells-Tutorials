@@ -250,6 +250,6 @@ Omówiliśmy wszystko, co potrzebne, aby **zapisz skoroszyt jako XPS** przy uży
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksportowanie Excel do XPS z Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Eksportowanie Excel do XPS z Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Eksportowanie Excel XPS Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Eksportowanie Excel XPS Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)

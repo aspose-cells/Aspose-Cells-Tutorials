@@ -263,6 +263,6 @@ Tem mais perguntas ou uma pasta de trabalho complicada que está lhe dando traba
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Exportar Excel para JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Importar Dados JSON para Excel Usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Como Filtrar Dados de Forma Eficiente ao Carregar Pastas de Trabalho Excel Usando Aspose.Cells em Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Exportar Excel para JSON](/cells/pt/java/excel-import-export/export-excel-to-json/)
+- [Importar Dados JSON para Excel Usando Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Como Filtrar Dados de Forma Eficiente ao Carregar Pastas de Trabalho Excel Usando Aspose.Cells em Java](/cells/pt/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

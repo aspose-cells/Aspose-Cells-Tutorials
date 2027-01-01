@@ -264,6 +264,6 @@ A: EPPlus などのオープンソースライブラリは Excel の読み取り
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換: 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用した Excel チャートの PDF エクスポート: ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel の HTML エクスポート（グリッドライン付き）](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換: 完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel チャートの PDF エクスポート: ステップバイステップガイド](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel の HTML エクスポート（グリッドライン付き）](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

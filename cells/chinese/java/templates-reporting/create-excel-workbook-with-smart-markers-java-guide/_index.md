@@ -243,6 +243,6 @@ Smart Markers 是处理器识别并替换为真实数据的占位符。这里我
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 导出为 HTML | 工作簿操作指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)

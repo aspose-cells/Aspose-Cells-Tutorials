@@ -267,6 +267,6 @@ Härifrån kan du utforska mer avancerade scenarier: kedja flera dynamiska array
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](/cells/sv/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/sv/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/sv/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

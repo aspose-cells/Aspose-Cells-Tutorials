@@ -219,6 +219,6 @@ Export completed. File saved as shape.pptx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε σ shape με ShapeExportOptions σε Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Πώς να εξάγετε φύλλο Excel σε PowerPoint με Aspose.Cells σε Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Πώς να Εξάγετε Διαγράμματα από το Excel σε PowerPoint – Πλήρης Οδηγός Java](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Πώς να εξάγετε σ shape με ShapeExportOptions σε Java](/cells/el/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Πώς να εξάγετε φύλλο Excel σε PowerPoint με Aspose.Cells σε Java](/cells/el/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Πώς να Εξάγετε Διαγράμματα από το Excel σε PowerPoint – Πλήρης Οδηγός Java](/cells/el/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

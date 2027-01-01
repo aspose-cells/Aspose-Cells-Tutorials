@@ -279,6 +279,6 @@ Experimenta con diferentes diseños de tabla, fórmulas y reglas de validación 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Cómo eliminar una columna en Excel usando Aspose.Cells .NET en C# - Guía completa](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/es/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Cómo eliminar una columna en Excel usando Aspose.Cells .NET en C# - Guía completa](/cells/es/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

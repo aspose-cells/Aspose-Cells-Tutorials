@@ -263,6 +263,6 @@ Hãy thoải mái thử nghiệm, tùy chỉnh bố cục mẫu, hoặc tích h�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với hướng dẫn chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/vi/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/vi/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/vi/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

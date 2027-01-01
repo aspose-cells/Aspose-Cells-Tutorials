@@ -223,6 +223,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在本教程展示的技术基础上进一步深入。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Excel IF 函数](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [如何使用 Aspose.Cells .NET 为多语言支持在 Excel 文件中设置语言](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [如何使用 Excel IF 函数](/cells/zh/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [如何使用 Aspose.Cells for Java 设置 Excel 文档版本](/cells/zh/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [如何使用 Aspose.Cells .NET 为多语言支持在 Excel 文件中设置语言](/cells/zh/net/formulas-functions/specify-language-excel-aspose-cells-net/)

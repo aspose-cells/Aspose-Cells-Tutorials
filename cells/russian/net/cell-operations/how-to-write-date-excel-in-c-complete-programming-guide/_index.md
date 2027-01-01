@@ -265,6 +265,6 @@ namespace ExcelDateDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как загрузить Excel Workbook и установить размеры принтера с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Мастерство операций с Workbook в Aspose.Cells .NET: загрузка Excel файлов и эффективное отслеживание предшествующих ячеек](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Как загрузить Excel Workbook и установить размеры принтера с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Мастерство операций с Workbook в Aspose.Cells .NET: загрузка Excel файлов и эффективное отслеживание предшествующих ячеек](/cells/ru/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

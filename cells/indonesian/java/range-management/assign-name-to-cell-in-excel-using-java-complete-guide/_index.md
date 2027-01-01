@@ -212,6 +212,6 @@ Dalam panduan ini kami
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/id/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/id/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/id/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

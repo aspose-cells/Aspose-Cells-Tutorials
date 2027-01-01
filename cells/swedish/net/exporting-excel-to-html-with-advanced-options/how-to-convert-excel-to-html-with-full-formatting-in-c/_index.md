@@ -191,6 +191,6 @@ Du har lärt dig hur du **konverterar Excel till HTML** med full formatering, st
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man exporterar Excel till HTML – Bevara frysta rutor i C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Spara Excel som HTML – Komplett guide för att exportera Excel med formatering](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Exportera Excel‑arbetsbok och arbetsblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Hur man exporterar Excel till HTML – Bevara frysta rutor i C#](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Spara Excel som HTML – Komplett guide för att exportera Excel med formatering](/cells/sv/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Exportera Excel‑arbetsbok och arbetsblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

@@ -249,6 +249,6 @@ Lazy loading จะข้ามแถวที่ว่างเปล่าท�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโปรเจกต์ของคุณเอง
 
-- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/th/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/th/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/th/net/workbook-operations/load-modify-excel-aspose-cells-net/)

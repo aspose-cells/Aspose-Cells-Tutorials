@@ -167,6 +167,6 @@ Silakan bereksperimen—ganti workbook sumber, coba font yang berbeda, atau inte
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Convert Excel to SVG Using Aspose.Cells for .NET: Panduan Langkah‑demi‑Langkah](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells for .NET (Panduan Langkah‑demi‑Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Convert Excel to SVG Using Aspose.Cells for .NET: Panduan Langkah‑demi‑Langkah](/cells/id/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells for .NET](/cells/id/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells for .NET (Panduan Langkah‑demi‑Langkah)](/cells/id/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

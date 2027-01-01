@@ -189,6 +189,6 @@ Kodu denemekten çekinmeyin, dosya yollarını uyarlayın ve dönüşümü rapor
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'i PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Java'da Aspose.Cells Kullanarak Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG'ye Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel'i PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/tr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Java'da Aspose.Cells Kullanarak Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG'ye Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

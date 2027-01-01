@@ -96,6 +96,6 @@ Med arbetsboken i minnet är nästa logiska steg att **lägga till data i Excel*
 
 ## Relaterade handledningar
 
-- [Hur du infogar bilder i Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hur du infogar bilder i Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Skapa Excel‑arbetsbok med diagram med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Skapa och spara Excel‑arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/sv/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

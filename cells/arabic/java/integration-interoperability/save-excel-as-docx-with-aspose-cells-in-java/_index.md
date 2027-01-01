@@ -186,6 +186,6 @@ Conversion successful: YOUR_DIRECTORY/charts.docx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [How to export chart to docx from excel using Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/ar/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/ar/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [How to export chart to docx from excel using Aspose.Cells for Java](/cells/ar/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

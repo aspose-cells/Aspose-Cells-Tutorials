@@ -211,6 +211,6 @@ Ebben az útmutatóban
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljuk az Excel cellaneveket indexekre Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Mesteri munkafüzet cella manipuláció Aspose.Cells Java-val: Teljes útmutató az Excel automatizáláshoz](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Excel munkafüzet és cella iteráció Aspose.Cells Java-val: Fejlesztői útmutató](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Hogyan konvertáljuk az Excel cellaneveket indexekre Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/hu/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Mesteri munkafüzet cella manipuláció Aspose.Cells Java-val: Teljes útmutató az Excel automatizáláshoz](/cells/hu/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Excel munkafüzet és cella iteráció Aspose.Cells Java-val: Fejlesztői útmutató](/cells/hu/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

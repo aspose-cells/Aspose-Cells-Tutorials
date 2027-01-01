@@ -181,6 +181,6 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานแบบต่าง ๆ ในโครงการของคุณ
 
-- [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือเต็ม](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [วิธีส่งออก PDF จาก Excel – คู่มือเต็มเพื่อบันทึกเวิร์กบุ๊กเป็น PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือเต็ม](/cells/th/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [วิธีส่งออก PDF จาก Excel – คู่มือเต็มเพื่อบันทึกเวิร์กบุ๊กเป็น PDF](/cells/th/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

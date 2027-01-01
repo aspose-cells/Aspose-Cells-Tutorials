@@ -267,6 +267,6 @@ Van kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyzést a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk Excel-t PowerPoint-ba Aspose.Cells for .NET‑el: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hogyan exportáljunk Excel diagramokat PDF-be Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal Aspose.Cells for .NET‑el](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hogyan konvertáljunk Excel-t PowerPoint-ba Aspose.Cells for .NET‑el: Teljes útmutató](/cells/hu/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hogyan exportáljunk Excel diagramokat PDF-be Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal Aspose.Cells for .NET‑el](/cells/hu/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

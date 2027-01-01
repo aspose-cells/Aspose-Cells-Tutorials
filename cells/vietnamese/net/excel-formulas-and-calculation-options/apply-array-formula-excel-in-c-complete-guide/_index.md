@@ -252,6 +252,6 @@ Chúc lập trình vui vẻ! 🚀
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo và Lưu Tệp Excel bằng Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Cách Lưu Các Trang Cụ thể của Tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tạo và Lưu Tệp Excel bằng Aspose Cells .NET](/cells/vi/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Cách Lưu Các Trang Cụ thể của Tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

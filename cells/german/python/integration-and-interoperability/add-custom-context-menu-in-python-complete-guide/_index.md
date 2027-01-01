@@ -262,6 +262,6 @@ if __name__ == "__main__":
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
+- [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/de/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Einzelnes Anführungszeichen‑Präfix des Zellwerts oder Bereichs in Excel erhalten](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)

@@ -186,6 +186,6 @@ Härifrån kan du utforska relaterade ämnen som **Aspose.Cells Java-diagrammani
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar och konfigurerar textrutor i Excel med Aspose.Cells Java för förbättrad datapresentation](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Hur man skapar och konfigurerar textrutor i Excel med Aspose.Cells Java för förbättrad datapresentation](/cells/sv/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/sv/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/sv/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

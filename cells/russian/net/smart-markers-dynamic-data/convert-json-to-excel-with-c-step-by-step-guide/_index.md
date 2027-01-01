@@ -262,6 +262,6 @@ processor.Options.MemoryManagementOptions = MemoryManagementOptions.Auto;
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Легкий импорт JSON в Excel с использованием Aspose.Cells для .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Легкий импорт JSON в Excel с использованием Aspose.Cells для .NET](/cells/ru/net/import-export/import-json-excel-aspose-cells-net/)

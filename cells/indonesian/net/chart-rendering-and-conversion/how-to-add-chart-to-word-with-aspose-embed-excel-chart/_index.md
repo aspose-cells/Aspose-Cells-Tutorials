@@ -263,6 +263,6 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan DOCX dari Excel – Panduan Lengkap Mengekspor Diagram ke Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Membuat Workbook Excel dengan Diagram Pai Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Membuat Diagram Bubble di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Cara Menyimpan DOCX dari Excel – Panduan Lengkap Mengekspor Diagram ke Word](/cells/id/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Membuat Workbook Excel dengan Diagram Pai Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/id/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Membuat Diagram Bubble di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah](/cells/id/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

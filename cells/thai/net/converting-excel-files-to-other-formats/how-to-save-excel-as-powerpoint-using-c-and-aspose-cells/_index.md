@@ -195,6 +195,6 @@ Conversion complete. PPTX saved to: YOUR_DIRECTORY\output.pptx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [วิธีคัดลอก Pivot Table ใน C# – แปลง Excel เป็น PPTX, คัดลอกช่วงและทำกล่องข้อความ](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบด้วย Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีคัดลอก Pivot Table ใน C# – แปลง Excel เป็น PPTX, คัดลอกช่วงและทำกล่องข้อความ](/cells/th/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบด้วย Aspose.Cells .NET (คู่มือ 2023)](/cells/th/net/workbook-operations/aspose-cells-net-save-excel-formats/)

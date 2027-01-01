@@ -171,6 +171,6 @@ Passen Sie den Code gern für größere Datensätze an, integrieren Sie ihn in W
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Master Aspose Cells Java Unterbrechung Formelberechnung Arbeitsmappe](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Formelberechnung in C# erzwingen – Vollständiger Leitfaden zur Excel‑Automatisierung](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementieren einer benutzerdefinierten Berechnungsengine mit Aspose.Cells für .NET \| Excel‑Formel‑Erweiterung](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Master Aspose Cells Java Unterbrechung Formelberechnung Arbeitsmappe](/cells/de/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Formelberechnung in C# erzwingen – Vollständiger Leitfaden zur Excel‑Automatisierung](/cells/de/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementieren einer benutzerdefinierten Berechnungsengine mit Aspose.Cells für .NET \| Excel‑Formel‑Erweiterung](/cells/de/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

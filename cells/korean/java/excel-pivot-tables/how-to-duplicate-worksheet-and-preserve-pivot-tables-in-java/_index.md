@@ -179,6 +179,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Java용 Aspose.Cells를 사용한 Excel 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Java용 Aspose.Cells를 사용한 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Java용 Aspose.Cells를 사용한 피벗 테이블 슬라이서 구현: 종합 가이드](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Java용 Aspose.Cells를 사용한 Excel 피벗 테이블 만들기: 종합 가이드](/cells/ko/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Java용 Aspose.Cells를 사용한 Excel 피벗 테이블 소스 업데이트: 종합 가이드](/cells/ko/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Java용 Aspose.Cells를 사용한 피벗 테이블 슬라이서 구현: 종합 가이드](/cells/ko/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

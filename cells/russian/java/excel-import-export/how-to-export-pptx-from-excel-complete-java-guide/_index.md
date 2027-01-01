@@ -247,6 +247,6 @@ public class ExportShapesToPptx {
 
 Если хотите узнать больше, обратите внимание на эти смежные темы (каждая содержит один из наших вторичных ключевых слов):
 
-- [Экспорт области печати Excel в HTML с Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java \| Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Экспорт области печати Excel в HTML с Aspose.Cells Java](/cells/ru/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java \| Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/ru/java/advanced-excel-charts/trendline-analysis/)

@@ -188,6 +188,6 @@ public class DefineNameConflictDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εφαρμόσετε μια Ονομαστική Περιοχή με Πεδίο Εφαρμογής Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Δημιουργία Στυλ Ονομαστικής Περιοχής Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Πώς να Εφαρμόσετε μια Ονομαστική Περιοχή με Πεδίο Εφαρμογής Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/el/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Δημιουργία Στυλ Ονομαστικής Περιοχής Excel Aspose Cells Java](/cells/el/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

@@ -191,6 +191,6 @@ namespace ExcelToHtmlDemo
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供了完整的可运行代码示例和逐步解释。
 
-- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/zh/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/zh/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

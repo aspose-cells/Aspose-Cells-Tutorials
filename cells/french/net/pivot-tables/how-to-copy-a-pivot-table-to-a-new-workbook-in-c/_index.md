@@ -277,6 +277,6 @@ N’hésitez pas à expérimenter avec différentes plages, ajouter du style per
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code fonctionnels complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [Create New Workbook in C# – Copy Pivot Table](/cells/fr/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/fr/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Copy pivot table to new workbook, export shape to PowerPoint](/cells/fr/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

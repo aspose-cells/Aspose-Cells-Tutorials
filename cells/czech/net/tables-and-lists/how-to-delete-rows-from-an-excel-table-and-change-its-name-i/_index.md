@@ -244,6 +244,6 @@ Dále prozkoumejte související témata, jako je **aktualizace hodnot buněk v 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/cs/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/cs/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/cs/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

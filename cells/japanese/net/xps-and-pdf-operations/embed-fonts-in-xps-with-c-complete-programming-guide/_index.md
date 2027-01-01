@@ -210,6 +210,6 @@ C# と **Aspose.PDF for .NET** を使って **XPS にフォントを埋め込む
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能をマスターしたり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Export Excel to XPS with Aspose.Cells .NET](/cells/ja/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/ja/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/ja/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

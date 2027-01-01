@@ -235,6 +235,6 @@ Si la biblioteca se niega a eliminar el encabezado, verás el mensaje de respald
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo eliminar filas en Excel usando Aspose.Cells para Java | Guía y tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Gestión eficiente de filas en Excel usando Aspose.Cells para Java: Insertar y eliminar filas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Cómo eliminar filas en blanco de archivos Excel usando Aspose.Cells para Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Cómo eliminar filas en Excel usando Aspose.Cells para Java | Guía y tutorial](/cells/es/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Gestión eficiente de filas en Excel usando Aspose.Cells para Java: Insertar y eliminar filas](/cells/es/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Cómo eliminar filas en blanco de archivos Excel usando Aspose.Cells para Java](/cells/es/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

@@ -238,6 +238,6 @@ for (int i = 0; i < 5; i++)
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/zh/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/zh/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/zh/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

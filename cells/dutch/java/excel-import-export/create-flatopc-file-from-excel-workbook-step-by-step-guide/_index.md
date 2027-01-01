@@ -296,6 +296,6 @@ Als je vragen hebt — misschien moet je **excel‑werkmap laden** vanuit een st
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel-werkmap maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hoe een Excel-werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel-werkmap maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/nl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

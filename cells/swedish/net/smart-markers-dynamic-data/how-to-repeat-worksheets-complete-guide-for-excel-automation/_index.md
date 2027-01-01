@@ -239,6 +239,6 @@ Om du fann den här guiden hjälpsam, ge den ett stjärnmärke, dela den med kol
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Hur man slår ihop och byter namn på Excel‑blad med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hur man slår ihop kalkylblad i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Generera dynamiska Excel‑rapporter med Aspose.Cells .NET Smart Markers](/cells/sv/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Hur man slår ihop och byter namn på Excel‑blad med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hur man slår ihop kalkylblad i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/sv/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

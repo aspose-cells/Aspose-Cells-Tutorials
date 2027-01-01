@@ -226,6 +226,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 완전한 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [How to insert Excel comment using Aspose.Cells smart markers](/cells/ko/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/ko/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/ko/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

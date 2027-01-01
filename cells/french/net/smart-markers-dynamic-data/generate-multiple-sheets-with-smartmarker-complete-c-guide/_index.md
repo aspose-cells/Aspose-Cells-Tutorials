@@ -250,6 +250,6 @@ Si vous rencontrez un problème, laissez un commentaire ci‑dessous ou consulte
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Comment combiner des feuilles Excel en un seul fichier texte avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Convertir des feuilles Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Comment combiner des feuilles Excel en un seul fichier texte avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Convertir des feuilles Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/fr/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

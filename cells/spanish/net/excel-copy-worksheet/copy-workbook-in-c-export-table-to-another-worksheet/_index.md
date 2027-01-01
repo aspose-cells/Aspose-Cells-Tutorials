@@ -190,6 +190,6 @@ Pruébalo, ajusta el rango y observa cómo esta técnica simplifica tus flujos d
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/es/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/es/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Copy Data Within Workbook using Aspose.Cells](/cells/es/net/worksheet-value-operations/copy-data-within-workbook/)

@@ -262,6 +262,6 @@ Als je `rowsDesired` naar `3` verandert, stopt de kolom na de derde rij. De `#N/
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/nl/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/nl/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/nl/java/workbook-operations/save-excel-files-aspose-cells-java/)

@@ -214,6 +214,6 @@ Cobalah contoh tersebut, ubah parameter, dan saksikan Excel melakukan pekerjaan 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menyimpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; Cara Menambahkan XML Maps dan Menyimpan sebagai XLSX (Panduan 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Menyimpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/id/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/id/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; Cara Menambahkan XML Maps dan Menyimpan sebagai XLSX (Panduan 2023)](/cells/id/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

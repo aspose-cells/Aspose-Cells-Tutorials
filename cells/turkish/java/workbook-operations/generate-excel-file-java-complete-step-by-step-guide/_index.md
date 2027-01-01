@@ -250,6 +250,6 @@ Give it a spin, tweak the formulas, and watch how quickly you can automate Excel
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java için Aspose.Cells kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel'i HTML'e Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells ile Java’da Excel Dosyasını Kaydetme – Çalışma Kitabı Otomasyonunu Ustalıkla Kullanma](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Java için Aspose.Cells kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/tr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel'i HTML'e Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells ile Java’da Excel Dosyasını Kaydetme – Çalışma Kitabı Otomasyonunu Ustalıkla Kullanma](/cells/tr/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

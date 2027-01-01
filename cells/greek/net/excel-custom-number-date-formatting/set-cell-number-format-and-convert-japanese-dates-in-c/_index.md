@@ -237,6 +237,6 @@ wb.CalculateFormula();
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [ορισμός μορφής ημερομηνίας Excel σε C# – Πλήρης Οδηγός Βήμα-βήμα](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
-- [Πώς να εφαρμόσετε μορφή αριθμού στο Excel με Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-- [Πώς να εφαρμόσετε προσαρμοσμένη μορφή αριθμού στο Excel σε C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
+- [ορισμός μορφής ημερομηνίας Excel σε C# – Πλήρης Οδηγός Βήμα-βήμα](/cells/el/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
+- [Πώς να εφαρμόσετε μορφή αριθμού στο Excel με Aspose.Cells](/cells/el/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Πώς να εφαρμόσετε προσαρμοσμένη μορφή αριθμού στο Excel σε C#](/cells/el/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)

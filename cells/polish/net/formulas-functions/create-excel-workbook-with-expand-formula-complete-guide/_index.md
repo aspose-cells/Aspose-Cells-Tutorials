@@ -205,6 +205,6 @@ Masz pytania dotyczące przypadków brzegowych lub specyficznych dla biblioteki 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć zakresy nazwane scoped w skoroszycie w Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatyzacja Excel z Aspose.Cells .NET: Utwórz skoroszyt i ustaw linki zewnętrzne](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Jak utworzyć zakresy nazwane scoped w skoroszycie w Excel przy użyciu Aspose.Cells .NET](/cells/pl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatyzacja Excel z Aspose.Cells .NET: Utwórz skoroszyt i ustaw linki zewnętrzne](/cells/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

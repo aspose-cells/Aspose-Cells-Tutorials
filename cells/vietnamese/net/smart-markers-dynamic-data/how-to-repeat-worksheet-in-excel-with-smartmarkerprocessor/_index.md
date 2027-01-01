@@ -259,6 +259,6 @@ Hãy tự do điều chỉnh mã cho các kịch bản báo cáo của bạn, v�
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Lặp Lại Worksheets – Hướng Dẫn Toàn Diện cho Tự Động Hóa Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Tạo Worksheet Cho Mỗi Mục – Cách Lặp Lại Worksheet trong C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Cách mở rộng mảng trong Excel và điền vào mẫu](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Cách Lặp Lại Worksheets – Hướng Dẫn Toàn Diện cho Tự Động Hóa Excel](/cells/vi/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Tạo Worksheet Cho Mỗi Mục – Cách Lặp Lại Worksheet trong C#](/cells/vi/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Cách mở rộng mảng trong Excel và điền vào mẫu](/cells/vi/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

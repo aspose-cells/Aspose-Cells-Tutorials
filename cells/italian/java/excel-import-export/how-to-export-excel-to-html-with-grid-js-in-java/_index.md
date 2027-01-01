@@ -251,6 +251,6 @@ Buon coding e divertiti a trasformare i fogli di calcolo in esperienze web‑rea
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta Excel in HTML preservando gli stili dei bordi usando Aspose.Cells per Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Esporta Excel in HTML usando IStreamProvider e Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Come esportare i dati di Excel in HTML5 usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Esporta Excel in HTML preservando gli stili dei bordi usando Aspose.Cells per Java](/cells/it/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Esporta Excel in HTML usando IStreamProvider e Aspose.Cells per Java: Guida completa](/cells/it/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Come esportare i dati di Excel in HTML5 usando Aspose.Cells Java](/cells/it/java/import-export/aspose-cells-java-export-excel-html5/)

@@ -245,6 +245,6 @@ Renkleri, dosya formatını veya veri kaynağını projenizin ihtiyaçlarına g�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile Excel'de Sütun Arka Planını Ayarlama – Tam Kılavuz](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Excel'de arka plan rengi ekle – C#'ta Alternatif Satır Stilleri](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Workbook Oluşturma C# – Stil ile DataTable'ı Excel'e Aktarma](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [C# ile Excel'de Sütun Arka Planını Ayarlama – Tam Kılavuz](/cells/tr/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Excel'de arka plan rengi ekle – C#'ta Alternatif Satır Stilleri](/cells/tr/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Workbook Oluşturma C# – Stil ile DataTable'ı Excel'e Aktarma](/cells/tr/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

@@ -227,6 +227,6 @@ Neváhejte experimentovat s ukázanými možnostmi a přizpůsobit kód tak, aby
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
-- [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-- [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/cs/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
+- [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/cs/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/cs/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)

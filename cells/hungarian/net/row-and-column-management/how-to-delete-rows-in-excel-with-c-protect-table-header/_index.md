@@ -179,6 +179,6 @@ Törlés után exportálhatod a maradék adatot egy `DataTable`‑be. Az `Export
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/hu/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide](/cells/hu/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/hu/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

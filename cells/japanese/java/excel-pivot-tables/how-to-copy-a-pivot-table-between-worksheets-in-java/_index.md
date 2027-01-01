@@ -227,6 +227,6 @@ Pivot table copied successfully.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で範囲をコピーする方法 – Aspose.Cells を使用したピボットテーブルのコピー](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Java でピボットテーブルをコピーする方法 – 完全な Aspose.Cells ガイド](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Excel のピボットテーブルコピー – Java を使用したステップバイステップガイド](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Java で範囲をコピーする方法 – Aspose.Cells を使用したピボットテーブルのコピー](/cells/ja/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Java でピボットテーブルをコピーする方法 – 完全な Aspose.Cells ガイド](/cells/ja/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Excel のピボットテーブルコピー – Java を使用したステップバイステップガイド](/cells/ja/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

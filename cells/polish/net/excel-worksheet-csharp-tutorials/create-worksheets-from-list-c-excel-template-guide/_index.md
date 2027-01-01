@@ -243,6 +243,6 @@ Spróbuj — zamień właściwość `Dept` na własne dane, dopasuj układ szabl
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, pomagając opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz obiekty listy Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Jak scalić arkusze w Excelu przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [Jak odblokować i zabezpieczyć arkusze Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Utwórz obiekty listy Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/pl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Jak scalić arkusze w Excelu przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik](/cells/pl/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Jak odblokować i zabezpieczyć arkusze Excel przy użyciu Aspose.Cells dla .NET](/cells/pl/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

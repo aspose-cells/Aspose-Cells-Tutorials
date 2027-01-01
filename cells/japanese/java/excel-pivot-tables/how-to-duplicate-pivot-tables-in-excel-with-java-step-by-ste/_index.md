@@ -267,6 +267,6 @@ public class DuplicatePivot {
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップの解説と完全なコード例が含まれています。これらを活用して、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求してください。
 
-- [Javaでピボットテーブルをコピーする方法 – 完全な Aspose.Cells ガイド](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Java用 Aspose.Cells で Excel のピボットテーブルを作成する方法 – 包括的ガイド](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Java用 Aspose.Cells で Excel ピボットテーブルのソースを更新する方法 – 包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Javaでピボットテーブルをコピーする方法 – 完全な Aspose.Cells ガイド](/cells/ja/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Java用 Aspose.Cells で Excel のピボットテーブルを作成する方法 – 包括的ガイド](/cells/ja/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Java用 Aspose.Cells で Excel ピボットテーブルのソースを更新する方法 – 包括的ガイド](/cells/ja/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

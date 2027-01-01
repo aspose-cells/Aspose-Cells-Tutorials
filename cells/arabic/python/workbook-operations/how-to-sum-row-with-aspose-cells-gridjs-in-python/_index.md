@@ -275,6 +275,6 @@ print(grid_config_json)   # export GridJs JSON
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية حذف صف إكسل باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [كيفية إخفاء رؤوس الصفوف والأعمدة في إكسل باستخدام Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [كيفية إلغاء تجميع الصفوف والأعمدة في إكسل باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [كيفية حذف صف إكسل باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [كيفية إخفاء رؤوس الصفوف والأعمدة في إكسل باستخدام Aspose.Cells for .NET](/cells/ar/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [كيفية إلغاء تجميع الصفوف والأعمدة في إكسل باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/ar/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

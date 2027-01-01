@@ -247,6 +247,6 @@ Kísérletezz különböző `SignificantDigits` értékekkel, integráld a kódo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töltsünk be HTML‑t Excelbe az Aspose.Cells for .NET segítségével: Precíz útmutató](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hogyan töltsünk be HTML‑t Excelbe az Aspose.Cells for .NET segítségével: Precíz útmutató](/cells/hu/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hogyan töltsünk be egy Excel munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

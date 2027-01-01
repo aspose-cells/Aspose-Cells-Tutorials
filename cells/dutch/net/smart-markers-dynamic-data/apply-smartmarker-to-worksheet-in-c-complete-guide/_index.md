@@ -234,6 +234,6 @@ Voel je vrij om met de code te experimenteren, de gegevensbron te vervangen door
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel‑automatisering in .NET: Aspose.Cells gebruiken voor FileStream‑creatie en werkbladbeveiliging](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Hoe werkblad‑vensters splitsen in Excel met Aspose.Cells .NET voor verbeterde data‑analyse](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Excel‑werkblad‑miniaturen genereren met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel‑automatisering in .NET: Aspose.Cells gebruiken voor FileStream‑creatie en werkbladbeveiliging](/cells/nl/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Hoe werkblad‑vensters splitsen in Excel met Aspose.Cells .NET voor verbeterde data‑analyse](/cells/nl/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Excel‑werkblad‑miniaturen genereren met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/nl/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

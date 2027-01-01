@@ -259,6 +259,6 @@ public class ExcelToHtml {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертировать Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Конвертировать Excel в HTML с подсказками с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Экспорт комментариев при сохранении Excel‑файла в HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Конвертировать Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Конвертировать Excel в HTML с подсказками с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Экспорт комментариев при сохранении Excel‑файла в HTML](/cells/ru/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

@@ -226,6 +226,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak stworzyć listę walidacji danych w Excelu przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Tworzenie i importowanie danych XML do Excela przy użyciu Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Samouczki importu i eksportu danych Excel dla Aspose.Cells Java](/cells/english/java/import-export/)
+- [Jak stworzyć listę walidacji danych w Excelu przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/pl/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Tworzenie i importowanie danych XML do Excela przy użyciu Aspose.Cells for Java](/cells/pl/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Samouczki importu i eksportu danych Excel dla Aspose.Cells Java](/cells/pl/java/import-export/)

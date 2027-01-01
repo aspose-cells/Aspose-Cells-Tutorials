@@ -291,6 +291,6 @@ namespace ExcelRenameDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [为 Excel 表格分配名称并避免命名冲突](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
-- [如何使用 C# 重命名 Excel 表格 – 步骤指南](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [在 C# 中创建 Excel 工作簿 – 添加命名范围并设置表格名称](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
+- [为 Excel 表格分配名称并避免命名冲突](/cells/zh/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
+- [如何使用 C# 重命名 Excel 表格 – 步骤指南](/cells/zh/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [在 C# 中创建 Excel 工作簿 – 添加命名范围并设置表格名称](/cells/zh/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)

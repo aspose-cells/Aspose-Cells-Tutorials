@@ -244,6 +244,6 @@ A: 가능합니다. `pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom` �
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각각 완전한 코드 예제와 단계별 설명을 제공하니 API 기능을 더 깊이 익히고 다양한 구현 방식을 탐색해 보세요.
 
-- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)

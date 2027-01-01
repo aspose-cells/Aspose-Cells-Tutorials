@@ -220,6 +220,6 @@ Tem perguntas sobre licenciamento, otimização de desempenho ou manipulação a
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar e salvar um Workbook Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Como salvar Workbook Excel em Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Como criar e salvar um Workbook Excel como SVG usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Como salvar Workbook Excel em Java usando Aspose.Cells](/cells/pt/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

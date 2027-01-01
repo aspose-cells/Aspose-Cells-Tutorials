@@ -247,6 +247,6 @@ Generated sheets:
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中尝试不同实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 工作表合并为单个文本文件](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作表转换为 PDF：一步步指南](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：一步步指南](/cells/zh/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 工作表合并为单个文本文件](/cells/zh/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作表转换为 PDF：一步步指南](/cells/zh/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

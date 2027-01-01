@@ -248,6 +248,6 @@ class ExportPivotImage
 
 ## 相关教程
 
-- [使用 Aspose.Cells for .NET 在 Excel 中创建数据透视表](/cells/english/net/pivot-tables/create-pivot-table/)
-- [如何使用 Aspose.Cells for .NET 更改数据透视表源数据 | 数据分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [使用 Aspose.Cells 在 .NET 中精通数据透视表格式化](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [使用 Aspose.Cells for .NET 在 Excel 中创建数据透视表](/cells/zh/net/pivot-tables/create-pivot-table/)
+- [如何使用 Aspose.Cells for .NET 更改数据透视表源数据 | 数据分析指南](/cells/zh/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [使用 Aspose.Cells 在 .NET 中精通数据透视表格式化](/cells/zh/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

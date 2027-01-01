@@ -296,6 +296,6 @@ Smart Markers เคารพการจัดรูปแบบของเซ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [เติมข้อมูล Excel ด้วยข้อมูลแบบซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [ส่งออกข้อมูล XML จาก Excel โดยใช้ Aspose.Cells ใน Java: คู่มือแบบขั้นตอน](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells for Java: คู่มือแบบขั้นตอน](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [เติมข้อมูล Excel ด้วยข้อมูลแบบซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [ส่งออกข้อมูล XML จาก Excel โดยใช้ Aspose.Cells ใน Java: คู่มือแบบขั้นตอน](/cells/th/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells for Java: คู่มือแบบขั้นตอน](/cells/th/java/formatting/aspose-cells-java-excel-automation-guide/)

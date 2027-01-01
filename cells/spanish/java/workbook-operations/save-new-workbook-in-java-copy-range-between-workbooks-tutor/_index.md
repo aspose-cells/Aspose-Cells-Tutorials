@@ -206,6 +206,6 @@ Comenzamos con **load excel workbook java**, definimos un **transfer excel range
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar un rango nombrado con alcance de libro de trabajo en Aspose.Cells Java para una mejor gestión de datos Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Guardar libro de trabajo Excel con Aspose.Cells para Java – Guía completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Guardar archivo Excel Java con Aspose.Cells – Dominando la automatización de libros de trabajo](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Cómo implementar un rango nombrado con alcance de libro de trabajo en Aspose.Cells Java para una mejor gestión de datos Excel](/cells/es/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Guardar libro de trabajo Excel con Aspose.Cells para Java – Guía completa](/cells/es/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Guardar archivo Excel Java con Aspose.Cells – Dominando la automatización de libros de trabajo](/cells/es/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

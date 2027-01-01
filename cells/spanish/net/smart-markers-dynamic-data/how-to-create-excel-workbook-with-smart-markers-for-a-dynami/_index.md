@@ -206,6 +206,6 @@ Ahora sabes cómo **crear un libro de Excel**, usar marcadores inteligentes para
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel programáticamente usando Marcadores Inteligentes](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Crear libro de Excel C# – Guía completa para insertar matrices en celdas](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Crear libro de Excel y escribir datos en C# – Guía completa paso a paso](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Crear libro de Excel programáticamente usando Marcadores Inteligentes](/cells/es/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Crear libro de Excel C# – Guía completa para insertar matrices en celdas](/cells/es/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Crear libro de Excel y escribir datos en C# – Guía completa paso a paso](/cells/es/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

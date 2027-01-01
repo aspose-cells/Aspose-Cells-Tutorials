@@ -236,6 +236,6 @@ A: Минимально. Aspose.Cells эффективно обрабатыва�
 
 ## Что стоит изучить дальше?
 
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Создать и сохранить книгу Excel как PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Экспорт книги Excel в изображение с помощью Aspose.Cells для Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Создать и сохранить книгу Excel как PDF в ASP.NET с использованием Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Экспорт книги Excel в изображение с помощью Aspose.Cells для Java: пошаговое руководство](/cells/ru/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

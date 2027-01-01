@@ -227,6 +227,6 @@ Unten finden Sie die **gesamte Quellcodedatei**, die Sie in Ihre IDE kopieren‑
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [How to Use Excel IF Function](/cells/de/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/de/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/de/net/formulas-functions/specify-language-excel-aspose-cells-net/)

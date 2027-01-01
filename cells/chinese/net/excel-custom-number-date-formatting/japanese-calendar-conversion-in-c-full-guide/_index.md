@@ -259,6 +259,6 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [掌握 Excel 中的 1904 日期系统，使用 Aspose.Cells Java 实现高效单元格操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [使用 Aspose.Cells .NET 进行 Excel 单元格引用转换：全面指南](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 精通 HTML 转 Excel 转换](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [掌握 Excel 中的 1904 日期系统，使用 Aspose.Cells Java 实现高效单元格操作](/cells/zh/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [使用 Aspose.Cells .NET 进行 Excel 单元格引用转换：全面指南](/cells/zh/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 精通 HTML 转 Excel 转换](/cells/zh/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

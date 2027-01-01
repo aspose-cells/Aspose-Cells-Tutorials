@@ -194,6 +194,6 @@ Neváhejte přizpůsobit kód vlastní struktuře projektu, experimentovat s rů
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulace s kontingenční tabulkou v Excelu – Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Vytvoření nového sešitu Excel – kopírování a duplikování kontingenční tabulky](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Vytvoření nového sešitu Excel – kopírování a duplikování kontingenční tabulky](/cells/cs/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)

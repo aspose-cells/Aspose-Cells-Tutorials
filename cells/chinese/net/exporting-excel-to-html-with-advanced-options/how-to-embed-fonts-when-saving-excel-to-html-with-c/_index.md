@@ -265,6 +265,6 @@ class Program
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和一步步的说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在将 Excel 导出为 HTML 时嵌入字体（使用 C#）](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-- [如何在将 Excel 导出为 HTML 时嵌入字体 – 完整 C# 指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
-- [如何使用 wrapcols 并在保存 Excel 为 HTML 时嵌入字体](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [如何在将 Excel 导出为 HTML 时嵌入字体（使用 C#）](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
+- [如何在将 Excel 导出为 HTML 时嵌入字体 – 完整 C# 指南](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
+- [如何使用 wrapcols 并在保存 Excel 为 HTML 时嵌入字体](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)

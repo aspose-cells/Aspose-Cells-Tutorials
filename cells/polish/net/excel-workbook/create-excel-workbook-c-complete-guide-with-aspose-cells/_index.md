@@ -245,6 +245,6 @@ Co dalej? Możesz:
 
 ## Co warto nauczyć się dalej?
 
-- [Wyświetlanie formuł w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik po efektywnym zarządzaniu skoroszytami](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Jak tworzyć nazwane zakresy scoped w skoroszycie Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automatyzacja Excela z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Wyświetlanie formuł w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik po efektywnym zarządzaniu skoroszytami](/cells/pl/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Jak tworzyć nazwane zakresy scoped w skoroszycie Excel przy użyciu Aspose.Cells .NET](/cells/pl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automatyzacja Excela z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/)

@@ -244,6 +244,6 @@ Sinta‑se à vontade para experimentar diferentes autores, textos de comentári
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Adicionar Comentário a Célula no Excel com Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Adicionar Comentário a Célula do Excel usando Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Como Inserir Comentário no Excel usando Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Adicionar Comentário a Célula no Excel com Aspose.Cells Smart Marker](/cells/pt/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Adicionar Comentário a Célula do Excel usando Aspose.Cells C#](/cells/pt/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Como Inserir Comentário no Excel usando Aspose.Cells](/cells/pt/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

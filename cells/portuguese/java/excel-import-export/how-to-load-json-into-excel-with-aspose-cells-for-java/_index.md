@@ -234,6 +234,6 @@ Se preferir cada objeto em uma linha separada, substitua o marcador por `&=JSOND
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Pasta de Trabalho Excel a partir de JSON – Guia Completo Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [Salvar Pasta de Trabalho Excel a partir de JSON – Guia Completo](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Criar Pasta de Trabalho Excel a partir de JSON – Guia Completo Aspose.Cells](/cells/pt/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Criar Pasta de Trabalho Excel C# – Inserir JSON e Salvar como XLSX](/cells/pt/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Salvar Pasta de Trabalho Excel a partir de JSON – Guia Completo](/cells/pt/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

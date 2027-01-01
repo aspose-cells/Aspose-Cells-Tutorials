@@ -226,6 +226,6 @@ Si alguna hoja aparece en blanco, verifica que las etiquetas Smart Marker en la 
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/es/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/es/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step-by-Step Guide](/cells/es/net/import-export/import-xml-data-net-aspose-cells-guide/)

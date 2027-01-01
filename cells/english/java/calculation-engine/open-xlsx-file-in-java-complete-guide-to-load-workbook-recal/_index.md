@@ -230,6 +230,6 @@ Give those a try, and you’ll soon be automating Excel‑heavy workflows like a
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Master Excel File Operations in Java Using Aspose.Cells](/cells/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

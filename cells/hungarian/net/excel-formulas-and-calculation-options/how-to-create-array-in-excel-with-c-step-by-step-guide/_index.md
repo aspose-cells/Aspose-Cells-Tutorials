@@ -221,6 +221,6 @@ Nyugodtan kísérletezz, finomítsd a képletet, vagy integráld ezt a kódrész
 
 ## Mit érdemes legközelebb megtanulni?
 
-- [Hogyan hozzunk létre munkafüzet szintű névvel ellátott tartományokat Excelben Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Hogyan hozzunk létre és formázzunk névvel ellátott tartományokat Excelben Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Hogyan hozzunk létre és használjunk unió tartományokat Excelben Aspose.Cells .NET‑tel (C# útmutató)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Hogyan hozzunk létre munkafüzet szintű névvel ellátott tartományokat Excelben Aspose.Cells .NET használatával](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Hogyan hozzunk létre és formázzunk névvel ellátott tartományokat Excelben Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Hogyan hozzunk létre és használjunk unió tartományokat Excelben Aspose.Cells .NET‑tel (C# útmutató)](/cells/hu/net/range-management/excel-union-range-aspose-cells-net/)

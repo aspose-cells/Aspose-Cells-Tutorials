@@ -226,6 +226,6 @@ Bây giờ bạn đã biết cách **lưu workbook dưới dạng CSV** với As
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Cắt và lưu tệp Excel dưới dạng CSV bằng Aspose.Cells trong Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Cách lưu Workbook Excel trong Java bằng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cắt và lưu tệp Excel dưới dạng CSV bằng Aspose.Cells trong Java](/cells/vi/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Cách lưu Workbook Excel trong Java bằng Aspose.Cells](/cells/vi/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

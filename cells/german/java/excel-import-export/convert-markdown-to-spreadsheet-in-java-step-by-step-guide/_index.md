@@ -260,6 +260,6 @@ Durch das Beherrschen dieses Workflows können Sie jede Reporting‑Pipeline, di
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Markdown in Excel lädt – Markdown‑Datei mit Aspose.Cells importieren](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-- [Wie man Excel als Markdown lädt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Wie man Markdown in Excel lädt – Markdown‑Datei mit Aspose.Cells importieren](/cells/de/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Wie man Excel als Markdown lädt und speichert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
+- [Ein Excel‑Arbeitsbuch mit Aspose.Cells in Java erstellen: Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)

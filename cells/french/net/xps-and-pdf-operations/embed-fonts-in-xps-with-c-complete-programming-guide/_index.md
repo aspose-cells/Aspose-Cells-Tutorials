@@ -212,6 +212,6 @@ Des questions sur la licence, le sous‑ensemble ou les performances ? Laissez
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Exporter Excel vers XPS avec Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Comment extraire les polices des fichiers Excel à l'aide d'Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Rendre Excel en PNG, TIFF, PDF avec des polices personnalisées en .NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Exporter Excel vers XPS avec Aspose.Cells .NET](/cells/fr/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Comment extraire les polices des fichiers Excel à l'aide d'Aspose.Cells for .NET](/cells/fr/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Rendre Excel en PNG, TIFF, PDF avec des polices personnalisées en .NET en utilisant Aspose.Cells](/cells/fr/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

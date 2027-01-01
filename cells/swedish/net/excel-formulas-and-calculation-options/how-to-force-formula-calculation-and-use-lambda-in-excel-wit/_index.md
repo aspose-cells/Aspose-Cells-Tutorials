@@ -210,6 +210,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Force Formula Calculation i C# – Komplett guide till Excel‑automatisering](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementera en anpassad beräkningsmotor med Aspose.Cells för .NET \| Excel‑formelförbättring](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Optimera Excel‑arbetsböcker genom att ställa in manuell formelberäkning i Aspose.Cells för .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [Force Formula Calculation i C# – Komplett guide till Excel‑automatisering](/cells/sv/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementera en anpassad beräkningsmotor med Aspose.Cells för .NET \| Excel‑formelförbättring](/cells/sv/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Optimera Excel‑arbetsböcker genom att ställa in manuell formelberäkning i Aspose.Cells för .NET](/cells/sv/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

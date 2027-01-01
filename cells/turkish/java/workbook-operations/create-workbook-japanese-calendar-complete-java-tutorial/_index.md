@@ -180,6 +180,6 @@ Kodlamanız keyifli olsun!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Java'da Aspose.Cells ile Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose Cells Java Görüntü Sürümü – Paylaşımlı Çalışma Kitabı Oluşturma](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
-- [Aspose.Cells for Java ile Düğmeli Excel Çalışma Kitabı Oluşturma: Kapsamlı Rehber](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Java'da Aspose.Cells ile Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/tr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose Cells Java Görüntü Sürümü – Paylaşımlı Çalışma Kitabı Oluşturma](/cells/tr/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
+- [Aspose.Cells for Java ile Düğmeli Excel Çalışma Kitabı Oluşturma: Kapsamlı Rehber](/cells/tr/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

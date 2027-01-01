@@ -183,6 +183,6 @@ Bạn giờ đã biết **cách nhúng phông chữ** khi **xuất Excel sang PD
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn đầy đủ](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn từng bước](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu Workbook dưới dạng PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn đầy đủ](/cells/vi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn từng bước](/cells/vi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu Workbook dưới dạng PDF](/cells/vi/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

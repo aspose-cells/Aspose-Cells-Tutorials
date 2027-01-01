@@ -237,6 +237,6 @@ public class SheetInfo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步说明。
 
-- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [在 C# 中使用智能标记创建 Excel 模板 – 完整指南](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [如何创建智能标记数据并填充 Excel 模板数据](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理](/cells/zh/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [在 C# 中使用智能标记创建 Excel 模板 – 完整指南](/cells/zh/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [如何创建智能标记数据并填充 Excel 模板数据](/cells/zh/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

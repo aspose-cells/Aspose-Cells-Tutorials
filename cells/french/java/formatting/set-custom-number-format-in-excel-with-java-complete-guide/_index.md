@@ -230,6 +230,6 @@ Si vous préférez un seul fichier sans commentaires supplémentaires, voici la 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Maîtriser la présentation des données dans Excel : Formatage des nombres et des dates personnalisées avec Aspose.Cells pour Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : Guide étape par étape](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/fr/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Maîtriser la présentation des données dans Excel : Formatage des nombres et des dates personnalisées avec Aspose.Cells pour Java](/cells/fr/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : Guide étape par étape](/cells/fr/java/formatting/aspose-cells-java-excel-automation-guide/)

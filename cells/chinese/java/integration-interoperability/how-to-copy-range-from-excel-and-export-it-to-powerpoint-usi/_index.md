@@ -219,5 +219,5 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 以下教程涵盖与本指南技术密切相关的主题。每个资源均提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [如何将 Excel 导出到 PowerPoint – 步骤指南](/cells/english/net/converting-excel-files-to-other-forms/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [如何使用 Aspose.Cells Java 复制 Excel 中的多列&#58; 完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint&#58; 完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells Java 复制 Excel 中的多列&#58; 完整指南](/cells/zh/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint&#58; 完整指南](/cells/zh/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

@@ -276,6 +276,6 @@ Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie ihm einen Stern, teilen Sie 
 
 ## Verwandte Tutorials
 
-- [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-- [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/de/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/de/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/de/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)

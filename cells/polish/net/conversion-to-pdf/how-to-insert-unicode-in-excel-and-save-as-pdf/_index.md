@@ -199,6 +199,6 @@ Spróbuj, dostosuj rozmiar czcionki, dodaj obraz i zobacz, jak Twój PDF ożywa.
 
 ## Co warto nauczyć się dalej?
 
-- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/pl/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

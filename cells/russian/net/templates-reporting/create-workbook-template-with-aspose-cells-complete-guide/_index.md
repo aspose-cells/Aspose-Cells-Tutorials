@@ -233,6 +233,6 @@ Department: Finance    Employees: 12
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как загрузить книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Как загрузить книгу Excel и установить размеры печати, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Как загрузить книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Как загрузить книгу Excel и установить размеры печати, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)

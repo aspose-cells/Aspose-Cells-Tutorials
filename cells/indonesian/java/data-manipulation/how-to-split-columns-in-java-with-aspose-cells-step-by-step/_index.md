@@ -215,6 +215,6 @@ Dengan menguasai pola-pola ini Anda dapat membangun alur kerja Excel yang kuat d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [aspose cells java – Memisahkan Nama ke Kolom](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Auto-Fit Kolom Excel di Java Menggunakan Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Cara Menghapus Kolom Kosong di Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Memisahkan Nama ke Kolom](/cells/id/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Auto-Fit Kolom Excel di Java Menggunakan Aspose.Cells](/cells/id/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Cara Menghapus Kolom Kosong di Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/id/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

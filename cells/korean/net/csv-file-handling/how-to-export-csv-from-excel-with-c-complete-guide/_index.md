@@ -270,6 +270,6 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 
 이 튜토리얼이 도움이 되었다면 다음 주제들을 살펴보세요:
 
-- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/ko/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/ko/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/ko/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

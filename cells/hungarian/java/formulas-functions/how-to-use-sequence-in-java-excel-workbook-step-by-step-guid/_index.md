@@ -214,6 +214,6 @@ Próbáld ki a példát, módosítsd a paramétereket, és nézd, ahogy az Excel
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet mentése Aspose.Cells for Java‑val – Teljes útmutató](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Hogyan töltsünk be és mentsünk Excel-t CSV‑ként Aspose.Cells for Java&#58; Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; XML térképek hozzáadása és mentés XLSX‑ként (2023-as útmutató)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Excel munkafüzet mentése Aspose.Cells for Java‑val – Teljes útmutató](/cells/hu/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Hogyan töltsünk be és mentsünk Excel-t CSV‑ként Aspose.Cells for Java&#58; Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; XML térképek hozzáadása és mentés XLSX‑ként (2023-as útmutató)](/cells/hu/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

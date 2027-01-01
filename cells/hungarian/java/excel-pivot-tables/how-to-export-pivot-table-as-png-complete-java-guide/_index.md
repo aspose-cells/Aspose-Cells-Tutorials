@@ -216,6 +216,6 @@ Ha elakadnál, ellenőrizd újra a fájl útvonalakat, győződj meg róla, hogy
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk Excel munkalapot PNG‑ként Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Exportáljunk Excel munkafüzetet képként Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Hogyan hozzunk létre pivot táblákat Excelben Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hogyan exportáljunk Excel munkalapot PNG‑ként Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Exportáljunk Excel munkafüzetet képként Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/hu/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hogyan hozzunk létre pivot táblákat Excelben Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

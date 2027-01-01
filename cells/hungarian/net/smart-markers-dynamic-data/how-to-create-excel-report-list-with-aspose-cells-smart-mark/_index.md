@@ -282,6 +282,6 @@ Kísérletezz különböző jelölő elrendezésekkel, és gyorsan elsajátítod
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel listaobjektumok létrehozása Aspose.Cells .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Excel táblázatok létrehozása és formázása Aspose.Cells for .NET használatával \| Lépésről‑lépésre útmutató](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Látható Excel sorok exportálása Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Excel listaobjektumok létrehozása Aspose.Cells .NET‑vel: Lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Excel táblázatok létrehozása és formázása Aspose.Cells for .NET használatával \| Lépésről‑lépésre útmutató](/cells/hu/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Látható Excel sorok exportálása Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

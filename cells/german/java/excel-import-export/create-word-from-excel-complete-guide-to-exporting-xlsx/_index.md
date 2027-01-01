@@ -207,6 +207,6 @@ Haben Sie Fragen oder stoßen Sie auf einen Sonderfall? Hinterlassen Sie einen K
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel mit Aspose.Cells Java erstellt und nach HTML exportiert | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Wie man Excel in Java mit Aspose.Cells in PDF konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Wie man Excel‑Blätter mit Aspose.Cells Java in das XPS‑Format konvertiert](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Wie man Excel mit Aspose.Cells Java erstellt und nach HTML exportiert | Workbook Operations Guide](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man Excel in Java mit Aspose.Cells in PDF konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Wie man Excel‑Blätter mit Aspose.Cells Java in das XPS‑Format konvertiert](/cells/de/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)

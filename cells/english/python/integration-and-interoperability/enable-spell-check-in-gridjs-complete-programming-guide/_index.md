@@ -281,6 +281,6 @@ If you ran into any snags or have ideas for extending the functionality, drop a 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

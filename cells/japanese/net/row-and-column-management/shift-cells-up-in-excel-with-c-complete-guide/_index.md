@@ -213,6 +213,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel の複数行削除 – データ操作の包括的ガイド](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel の行の挿入と削除 – 包括的ガイド](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells .NET を使用した Excel の空白行削除 – データクリーンアップガイド](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した Excel の複数行削除 – データ操作の包括的ガイド](/cells/ja/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel の行の挿入と削除 – 包括的ガイド](/cells/ja/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells .NET を使用した Excel の空白行削除 – データクリーンアップガイド](/cells/ja/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

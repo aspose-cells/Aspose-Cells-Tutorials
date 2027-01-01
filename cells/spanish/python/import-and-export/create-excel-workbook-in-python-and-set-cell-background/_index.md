@@ -228,6 +228,6 @@ Abre el archivo generado en Excel – las celdas `I19:K20` mostrarán un fondo r
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear libro de Excel Python – Guía completa](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Crear libro de Excel Python – Guía paso a paso completa](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Crear libro de Excel Python – Guía completa con Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Crear libro de Excel Python – Guía completa](/cells/es/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Crear libro de Excel Python – Guía paso a paso completa](/cells/es/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Crear libro de Excel Python – Guía completa con Lambda](/cells/es/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

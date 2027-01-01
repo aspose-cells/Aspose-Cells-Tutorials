@@ -191,6 +191,6 @@ To je vše — kompletní, samostatný **flat opc tutorial aspose**, který mů�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem průvodce](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem průvodce](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)

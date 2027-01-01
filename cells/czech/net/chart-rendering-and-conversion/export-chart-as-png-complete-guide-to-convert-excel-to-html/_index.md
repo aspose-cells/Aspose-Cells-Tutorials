@@ -302,6 +302,6 @@ Neváhejte zanechat komentář, pokud narazíte na potíže, nebo podělit se o 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/cs/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/cs/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

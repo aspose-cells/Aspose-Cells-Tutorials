@@ -210,6 +210,6 @@ public class SequenceDemo {
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式，每篇都包含完整的代码示例和逐步解释。
 
-- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/zh/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/zh/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

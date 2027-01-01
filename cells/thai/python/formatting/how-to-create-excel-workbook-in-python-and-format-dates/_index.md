@@ -221,6 +221,6 @@ def apply_yesterday_highlight(worksheet, address_range):
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [สร้าง Excel Workbook Python ด้วย Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [สร้าง Excel Workbook Python – คู่มือขั้นตอนโดยละเอียดด้วย Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [สร้าง Excel Workbook Python – คู่มือเต็มรูปแบบด้วย Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [สร้าง Excel Workbook Python ด้วย Aspose.Cells](/cells/th/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [สร้าง Excel Workbook Python – คู่มือขั้นตอนโดยละเอียดด้วย Aspose.Cells](/cells/th/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [สร้าง Excel Workbook Python – คู่มือเต็มรูปแบบด้วย Aspose.Cells](/cells/th/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

@@ -238,6 +238,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Smart Markers를 사용한 중첩 객체 처리 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Aspose.Cells for Java를 사용하여 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Smart Markers를 사용한 중첩 객체 처리 Aspose.Cells](/cells/ko/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Aspose.Cells for Java를 사용하여 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/ko/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Excel 중첩 데이터 채우기 Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

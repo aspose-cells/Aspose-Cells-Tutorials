@@ -221,6 +221,6 @@ workbook.Save(saveOptions);
 
 ## 次に学ぶべきこと
 
-- [C# 用 Aspose.Cells で Excel ファイルを DOCX に変換する方法](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Aspose.Cells for .NET を使用して Excel を PDF/A に変換する方法（包括的ガイド）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法（完全ガイド）](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [C# 用 Aspose.Cells で Excel ファイルを DOCX に変換する方法](/cells/ja/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Aspose.Cells for .NET を使用して Excel を PDF/A に変換する方法（包括的ガイド）](/cells/ja/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法（完全ガイド）](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

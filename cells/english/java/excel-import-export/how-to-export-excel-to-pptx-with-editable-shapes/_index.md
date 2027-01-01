@@ -228,6 +228,6 @@ Feel free to experiment with different ranges, multiple worksheets, or custom sl
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to set print area excel and export to PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [Convert Excel to PowerPoint and set print area](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [How to set print area excel and export to PowerPoint](/cells/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [Convert Excel to PowerPoint and set print area](/cells/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

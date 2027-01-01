@@ -228,6 +228,6 @@ Aspose.Words 会遵循字体文件内部的许可标记。如果字体被标记�
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [高效使用 Aspose.Cells for Java 将 Excel 转换为 HTML：完整指南](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [使用 Aspose.Cells 在 .NET 中将 Excel 转换为 HTML 并提升呈现效果](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步指南](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [高效使用 Aspose.Cells for Java 将 Excel 转换为 HTML：完整指南](/cells/zh/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [使用 Aspose.Cells 在 .NET 中将 Excel 转换为 HTML 并提升呈现效果](/cells/zh/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步指南](/cells/zh/java/workbook-operations/convert-excel-html-aspose-cells-java/)

@@ -200,6 +200,6 @@ print(f"Workbook saved to {output_path}")
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
-- [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
-- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
+- [Create Excel workbook Python date conditional formatting](/cells/ko/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
+- [How to apply time period conditional formatting in Excel using Python](/cells/ko/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
+- [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/ko/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)

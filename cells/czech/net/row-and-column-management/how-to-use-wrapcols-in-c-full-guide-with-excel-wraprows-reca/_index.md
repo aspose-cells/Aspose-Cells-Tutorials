@@ -284,6 +284,6 @@ Neváhejte upravit ukázku, přidat stylování nebo ji integrovat do většího
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat Aspose.Cells pro .NET ke skupinování řádků a sloupců v Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Jak skrýt řádky a sloupce v Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: krok za krokem průvodce](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Jak používat Aspose.Cells pro .NET ke skupinování řádků a sloupců v Excelu](/cells/cs/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Jak skrýt řádky a sloupce v Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/cs/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: krok za krokem průvodce](/cells/cs/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

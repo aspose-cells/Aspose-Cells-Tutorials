@@ -234,6 +234,6 @@ Da qui puoi
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea cartella di lavoro Excel C# – Aggiungi commento e salva come XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Crea cartella di lavoro Excel – Avvolgi colonne e salva come XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
+- [Crea cartella di lavoro Excel C# – Aggiungi commento e salva come XLSX](/cells/it/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/it/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Crea cartella di lavoro Excel – Avvolgi colonne e salva come XLSX](/cells/it/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)

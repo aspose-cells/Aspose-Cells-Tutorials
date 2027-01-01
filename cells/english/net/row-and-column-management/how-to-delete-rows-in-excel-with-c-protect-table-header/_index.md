@@ -234,6 +234,6 @@ class ExcelRowDeletion
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide](/cells/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

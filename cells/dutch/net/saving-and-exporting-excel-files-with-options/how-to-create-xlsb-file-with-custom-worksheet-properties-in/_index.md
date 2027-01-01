@@ -175,6 +175,6 @@ Deze uitbreidingen stellen je in staat robuuste Excel‑automatiseringspijplijne
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
-- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/nl/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [How to Save XLSB and Add Custom Document Properties in C#](/cells/nl/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
+- [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/nl/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)

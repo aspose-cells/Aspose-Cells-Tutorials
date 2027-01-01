@@ -264,6 +264,6 @@ Nyugodtan kísérletezz különböző sorintervallumokkal, táblázatnevekkel é
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel fájl betöltése C# – Hogyan töröljünk sorokat és távolítsunk el konkrét sorokat](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Hogyan szúrjunk be és töröljünk sorokat Excelben az Aspose.Cells for .NET‑vel: Átfogó útmutató](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Hogyan töröljünk üres sorokat Excelben az Aspose.Cells .NET‑vel az adat tisztításához](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Excel fájl betöltése C# – Hogyan töröljünk sorokat és távolítsunk el konkrét sorokat](/cells/hu/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Hogyan szúrjunk be és töröljünk sorokat Excelben az Aspose.Cells for .NET‑vel: Átfogó útmutató](/cells/hu/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hogyan töröljünk üres sorokat Excelben az Aspose.Cells .NET‑vel az adat tisztításához](/cells/hu/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

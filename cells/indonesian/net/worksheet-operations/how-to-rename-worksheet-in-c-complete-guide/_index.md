@@ -222,6 +222,6 @@ Jika Anda mengalami kendala—mungkin error “invalid sheet name” atau masala
 
 ## Tutorial Terkait
 
-- [Cara Membagi Panel Worksheet di Excel Menggunakan Aspose.Cells .NET untuk Analisis Data yang Ditingkatkan](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Mengatur Warna Tab Worksheet di Excel Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Cara Memeriksa Perlindungan Kata Sandi Worksheet di Excel menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Cara Membagi Panel Worksheet di Excel Menggunakan Aspose.Cells .NET untuk Analisis Data yang Ditingkatkan](/cells/id/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Mengatur Warna Tab Worksheet di Excel Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/id/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Cara Memeriksa Perlindungan Kata Sandi Worksheet di Excel menggunakan Aspose.Cells untuk .NET](/cells/id/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

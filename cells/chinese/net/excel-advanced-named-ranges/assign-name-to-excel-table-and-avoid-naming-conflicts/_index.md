@@ -218,6 +218,6 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 C# 重命名 Excel 表 – 步骤指南](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [将表转换为范围](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [如何在 C# 中复制透视表 – 将 Excel 转换为 PPTX、复制范围并创建文本框](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [如何使用 C# 重命名 Excel 表 – 步骤指南](/cells/zh/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [将表转换为范围](/cells/zh/net/tables-and-lists/converting-table-to-range/)
+- [如何在 C# 中复制透视表 – 将 Excel 转换为 PPTX、复制范围并创建文本框](/cells/zh/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

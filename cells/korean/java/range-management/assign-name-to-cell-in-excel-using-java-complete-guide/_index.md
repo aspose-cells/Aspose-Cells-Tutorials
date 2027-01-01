@@ -210,6 +210,6 @@ public class NamedCellDemo {
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel 셀 이름을 인덱스로 변환하는 방법: 단계별 가이드](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Aspose.Cells Java로 워크북 셀 조작 마스터하기: Excel 자동화 완전 가이드](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Aspose.Cells Java로 Excel 워크북 및 셀 반복하기: 개발자 가이드](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Aspose.Cells for Java를 사용하여 Excel 셀 이름을 인덱스로 변환하는 방법: 단계별 가이드](/cells/ko/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells Java로 워크북 셀 조작 마스터하기: Excel 자동화 완전 가이드](/cells/ko/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Aspose.Cells Java로 Excel 워크북 및 셀 반복하기: 개발자 가이드](/cells/ko/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

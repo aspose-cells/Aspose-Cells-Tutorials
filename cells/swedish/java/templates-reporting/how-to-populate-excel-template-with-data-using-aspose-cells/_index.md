@@ -257,6 +257,6 @@ Känn dig fri att experimentera med olika marköruttryck, större datamängder e
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mall‑databindning i Excel: Fyll i mallar med C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Exportera data till Excel: Fyll i en mall från en array i C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Upprepa data i Excel – Fyll i mall med SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Mall‑databindning i Excel: Fyll i mallar med C#](/cells/sv/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Exportera data till Excel: Fyll i en mall från en array i C#](/cells/sv/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Upprepa data i Excel – Fyll i mall med SmartMarker](/cells/sv/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

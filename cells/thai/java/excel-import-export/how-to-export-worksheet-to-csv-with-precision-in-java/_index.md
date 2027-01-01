@@ -216,6 +216,6 @@ Aspose.Cells จะประมวลผลไฟล์เป็นชิ้น�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [วิธีส่งออก CSV ด้วย Java – ตั้งค่าหลักสำคัญ & ส่งออกช่วงเป็น CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [ตัดและบันทึกไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [วิธีส่งออก CSV ด้วย Java – ตั้งค่าหลักสำคัญ & ส่งออกช่วงเป็น CSV](/cells/th/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [ตัดและบันทึกไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน Java](/cells/th/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

@@ -210,6 +210,6 @@ File saved as PowerPoint: C:\Data\output.pptx
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือเต็ม](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [วิธีเพิ่มและเข้าถึงกล่องข้อความใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [วิธีส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือเต็ม](/cells/th/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [วิธีเพิ่มและเข้าถึงกล่องข้อความใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/th/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [วิธีส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/th/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

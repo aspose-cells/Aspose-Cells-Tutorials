@@ -206,6 +206,6 @@ Con esta receta en tu caja de herramientas, automatizar pipelines centrados en E
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de libro](/cells/es/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

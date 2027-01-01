@@ -175,6 +175,6 @@ Kodlamanın tadını çıkarın, ve HTML'niz her zaman orijinal Excel sayfası g
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET \| Workbook Operations Guide](/cells/tr/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

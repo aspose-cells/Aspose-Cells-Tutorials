@@ -198,6 +198,6 @@ public class ExportEditableChartToDocx {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し、画像にエクスポートする方法](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Aspose.Cells Java を使用して Excel チャートへのアクセスを自動化するステップバイステップガイド](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel チャートのデータラベルをカスタマイズするステップバイステップガイド](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し、画像にエクスポートする方法](/cells/ja/java/advanced-excel-charts/trendline-analysis/)
+- [Aspose.Cells Java を使用して Excel チャートへのアクセスを自動化するステップバイステップガイド](/cells/ja/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel チャートのデータラベルをカスタマイズするステップバイステップガイド](/cells/ja/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

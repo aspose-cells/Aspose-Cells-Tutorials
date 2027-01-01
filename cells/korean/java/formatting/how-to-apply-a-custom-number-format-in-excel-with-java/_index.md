@@ -264,6 +264,6 @@ public class CustomNumberFormatDemo {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 Excel 숫자 서식 설정 – 완전 가이드](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Java에서 Excel 숫자 서식 적용 – 완전 Aspose.Cells 가이드](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Java에서 통화 서식 및 굵은 글꼴이 적용된 Excel 워크북 만들기](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Java에서 Excel 숫자 서식 설정 – 완전 가이드](/cells/ko/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Java에서 Excel 숫자 서식 적용 – 완전 Aspose.Cells 가이드](/cells/ko/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Java에서 통화 서식 및 굵은 글꼴이 적용된 Excel 워크북 만들기](/cells/ko/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

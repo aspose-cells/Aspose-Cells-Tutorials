@@ -216,6 +216,6 @@ Níže je **celý zdrojový soubor**, který můžete zkopírovat a vložit do s
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak používat funkci IF v Excelu](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Jak nastavit jazyk v Excel souborech pomocí Aspose.Cells .NET pro vícejazyčnou podporu](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Jak používat funkci IF v Excelu](/cells/cs/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Jak nastavit jazyk v Excel souborech pomocí Aspose.Cells .NET pro vícejazyčnou podporu](/cells/cs/net/formulas-functions/specify-language-excel-aspose-cells-net/)

@@ -264,6 +264,6 @@ excelComment.IsVisible = false; // hide by default
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Πώς να Αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells για Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Πώς να Εφαρμόσετε τα Aspose.Cells Smart Markers σε C# για Δυναμική Αναφορά Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/el/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Πώς να Αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells για Java](/cells/el/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Πώς να Εφαρμόσετε τα Aspose.Cells Smart Markers σε C# για Δυναμική Αναφορά Excel](/cells/el/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

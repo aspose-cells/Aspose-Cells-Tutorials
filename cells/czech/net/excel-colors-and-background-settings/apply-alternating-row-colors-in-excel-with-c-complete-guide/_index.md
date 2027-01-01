@@ -294,6 +294,6 @@ Got a twist
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Použití barev a pozadí v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/colors-and-background/)
-- [Automatizace tématických barev v Excelu pomocí Aspose.Cells .NET pro efektivní formátování](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Použití barev a pozadí v Excelu pomocí Aspose.Cells pro .NET](/cells/cs/net/formatting/colors-and-background/)
+- [Automatizace tématických barev v Excelu pomocí Aspose.Cells .NET pro efektivní formátování](/cells/cs/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

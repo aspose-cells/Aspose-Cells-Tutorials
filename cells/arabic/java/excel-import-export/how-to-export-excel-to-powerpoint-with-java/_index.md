@@ -183,6 +183,6 @@ Export completed successfully. Check output.pptx.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وتكوين مربعات النص في Excel باستخدام Aspose.Cells Java لتحسين عرض البيانات](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [كيفية تصدير مخططات Excel كـ SVG باستخدام Aspose.Cells Java للرسومات المتجهة القابلة للتوسيع](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [كيفية إنشاء وتكوين مربعات النص في Excel باستخدام Aspose.Cells Java لتحسين عرض البيانات](/cells/ar/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [كيفية تصدير مخططات Excel كـ SVG باستخدام Aspose.Cells Java للرسومات المتجهة القابلة للتوسيع](/cells/ar/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

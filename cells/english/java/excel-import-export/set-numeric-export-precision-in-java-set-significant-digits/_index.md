@@ -200,6 +200,6 @@ Got a tricky case where precision still misbehaves? Drop a comment below, and we
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/java/headers-footers/master-excel-page-margins-aspose-cells-java/)

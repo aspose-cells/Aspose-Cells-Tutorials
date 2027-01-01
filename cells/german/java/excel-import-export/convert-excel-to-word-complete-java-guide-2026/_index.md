@@ -298,6 +298,6 @@ Probieren Sie es aus, experimentieren Sie mit den optionalen Einstellungen, und 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Excel‑Arbeitsblatt in JPEG in Java mit Aspose.Cells konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-- [Excel nach HTML konvertieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Excel‑Arbeitsblatt in JPEG in Java mit Aspose.Cells konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [Excel nach HTML konvertieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/excel-to-html-aspose-cells-java/)

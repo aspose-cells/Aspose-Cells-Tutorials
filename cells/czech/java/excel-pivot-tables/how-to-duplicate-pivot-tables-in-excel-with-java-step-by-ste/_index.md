@@ -229,6 +229,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok za krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak zkopírovat kontingenční tabulku v Javě – Kompletní průvodce Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu s Aspose.Cells pro Javu: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak zkopírovat kontingenční tabulku v Javě – Kompletní průvodce Aspose.Cells](/cells/cs/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce](/cells/cs/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu s Aspose.Cells pro Javu: Kompletní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

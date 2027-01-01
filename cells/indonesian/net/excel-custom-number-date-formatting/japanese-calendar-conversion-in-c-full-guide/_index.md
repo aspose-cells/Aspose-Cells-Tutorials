@@ -261,6 +261,6 @@ Ada trik yang ingin Anda bagikan? Tinggalkan komentar, dan selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master HTML to Excel Conversion Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/id/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/id/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master HTML to Excel Conversion Using Aspose.Cells for .NET](/cells/id/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

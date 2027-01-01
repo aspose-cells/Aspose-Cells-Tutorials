@@ -244,6 +244,6 @@ Bạn có thể tự do điều chỉnh màu sắc, định dạng tệp hoặc 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã làm việc đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Đặt Nền Cột trong Excel bằng C# – Hướng Dẫn Đầy Đủ](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Thêm màu nền excel – Kiểu Hàng Xen Kẽ trong C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Tạo Workbook C# – Nhập DataTable vào Excel với Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Đặt Nền Cột trong Excel bằng C# – Hướng Dẫn Đầy Đủ](/cells/vi/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Thêm màu nền excel – Kiểu Hàng Xen Kẽ trong C#](/cells/vi/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Tạo Workbook C# – Nhập DataTable vào Excel với Styles](/cells/vi/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

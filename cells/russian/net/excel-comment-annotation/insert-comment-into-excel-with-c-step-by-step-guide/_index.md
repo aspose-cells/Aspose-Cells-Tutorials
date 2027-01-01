@@ -293,6 +293,6 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Добавить комментарий в Excel – Как заполнить шаблон Excel с помощью Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Как вставить изображения в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Как вставить связанное изображение в Excel с использованием Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Добавить комментарий в Excel – Как заполнить шаблон Excel с помощью Smart Markers](/cells/ru/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Как вставить изображения в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Как вставить связанное изображение в Excel с использованием Aspose.Cells .NET](/cells/ru/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

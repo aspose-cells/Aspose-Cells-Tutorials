@@ -200,6 +200,6 @@ Artık herhangi bir uzunluk için **convert 1d to 2d** yaptınız ve aynı temiz
 
 ## İlgili Öğreticiler
 
-- [Aspose.Cells for .NET'i Kullanarak Hücre Aralıklarını Grafiklerde Veri Etiketleri Olarak Gösterme](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Aspose.Cells for .NET'i Kullanarak Excel'de Satır ve Sütunları Gruplama](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Excel IF Fonksiyonunu Kullanma](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Aspose.Cells for .NET'i Kullanarak Hücre Aralıklarını Grafiklerde Veri Etiketleri Olarak Gösterme](/cells/tr/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Aspose.Cells for .NET'i Kullanarak Excel'de Satır ve Sütunları Gruplama](/cells/tr/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Excel IF Fonksiyonunu Kullanma](/cells/tr/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -185,6 +185,6 @@ Workbook saved successfully.
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを活用して、API の追加機能を習得したり、別の実装アプローチを自プロジェクトに取り入れたりしてください。
 
-- [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Export Data to Excel: Populate a Template from an Array in C#](/cells/ja/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [How to create array in Excel with C# – Step-by-Step Guide](/cells/ja/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Processing Data Using Array Function in Excel](/cells/ja/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

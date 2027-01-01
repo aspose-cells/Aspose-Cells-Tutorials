@@ -249,6 +249,6 @@ Farklı JSON yapıları, birden fazla çalışma sayfası veya CSV ya da PDF gib
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Smart Marker ile JSON'dan Excel Oluşturma](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-- [JSON'dan Excel Çalışma Kitabı Oluşturma – Tam Aspose.Cells Kılavuzu](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [JSON'dan Excel Çalışma Kitabını Kaydetme – Tam Kılavuz](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [Aspose.Cells Smart Marker ile JSON'dan Excel Oluşturma](/cells/tr/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [JSON'dan Excel Çalışma Kitabı Oluşturma – Tam Aspose.Cells Kılavuzu](/cells/tr/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [JSON'dan Excel Çalışma Kitabını Kaydetme – Tam Kılavuz](/cells/tr/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

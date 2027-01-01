@@ -262,6 +262,6 @@ Sinta‑se à vontade para adaptar o código aos seus próprios cenários de rel
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Repetir Planilhas – Guia Completo para Automação Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
-- [Criar Planilha Por Item – Como Repetir Planilha em C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
-- [Como expandir array no Excel e preencher um modelo](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
+- [Como Repetir Planilhas – Guia Completo para Automação Excel](/cells/pt/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
+- [Criar Planilha Por Item – Como Repetir Planilha em C#](/cells/pt/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
+- [Como expandir array no Excel e preencher um modelo](/cells/pt/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)

@@ -179,6 +179,6 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 범위를 복사하고 피벗 테이블을 보존하는 방법](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Java에서 워크시트 간 피벗 테이블 복사하는 방법](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Java에서 피벗 테이블을 새 워크북으로 복사하는 방법](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Java에서 범위를 복사하고 피벗 테이블을 보존하는 방법](/cells/ko/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Java에서 워크시트 간 피벗 테이블 복사하는 방법](/cells/ko/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Java에서 피벗 테이블을 새 워크북으로 복사하는 방법](/cells/ko/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

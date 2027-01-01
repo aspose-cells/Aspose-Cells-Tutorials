@@ -264,6 +264,6 @@ Har du en variant du kämpar med? Lägg en kommentar så felsöker vi tillsamman
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man implementerar datumvalidering i .NET med Aspose.Cells: En omfattande guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Ändra Excel-datumsystem till 1904 med Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hur man implementerar datumvalidering i .NET med Aspose.Cells: En omfattande guide](/cells/sv/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Ändra Excel-datumsystem till 1904 med Aspose.Cells .NET](/cells/sv/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Effektiv konvertering av Excel till PDF med anpassade datumformat med Aspose.Cells för Java](/cells/sv/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

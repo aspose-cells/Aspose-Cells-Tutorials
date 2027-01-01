@@ -238,6 +238,6 @@ JSON, XML, 데이터베이스 등 다양한 데이터 소스로 실험해보고,
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#로 Excel 워크북 만들기 – 날짜 쓰기 및 XLSX 저장 단계별 가이드](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [C#로 Excel 워크북 생성 및 파일에 저장](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [C#로 Excel 워크북 만들기 – 날짜 쓰기 및 XLSX 저장 단계별 가이드](/cells/ko/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/ko/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [C#로 Excel 워크북 생성 및 파일에 저장](/cells/ko/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

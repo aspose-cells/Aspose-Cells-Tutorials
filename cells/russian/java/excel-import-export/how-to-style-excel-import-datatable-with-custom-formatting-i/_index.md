@@ -216,6 +216,6 @@ System.out.println("Header bold? " + isBold);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создавать и форматировать ячейки Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Как стилизовать ячейки Excel и добавлять гиперссылки с помощью Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java: как эффективно создавать и форматировать книги Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Как создавать и форматировать ячейки Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/ru/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Как стилизовать ячейки Excel и добавлять гиперссылки с помощью Aspose.Cells for Java](/cells/ru/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java: как эффективно создавать и форматировать книги Excel](/cells/ru/java/getting-started/aspose-cells-java-workbook-creation-guide/)

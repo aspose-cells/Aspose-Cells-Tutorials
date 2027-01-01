@@ -179,6 +179,6 @@ Después de la eliminación, puede que quieras exportar los datos restantes a un
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cómo proteger filas en Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/es/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cómo proteger filas en Excel usando Aspose.Cells para .NET: Guía completa](/cells/es/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/es/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

@@ -213,6 +213,6 @@ Selanjutnya, jelajahi topik terkait seperti **copy range aspose.cells** untuk op
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Salin Bentuk Antara Lembar Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
-- [Salin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Salin Bentuk Antara Lembar Excel Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap](/cells/id/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
+- [Salin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/id/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Salin Data Rentang](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

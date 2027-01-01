@@ -145,6 +145,6 @@ Selanjutnya, Anda dapat menjelajahi topik terkait seperti **cara menyembunyikan 
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Hapus Autofilter dari Excel dengan Java – Panduan Lengkap](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [Cara Menghapus AutoFilter di Excel Menggunakan Java – Panduan Lengkap](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [Cara Mematikan AutoFilter di Excel dengan Java – Panduan Lengkap](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Hapus Autofilter dari Excel dengan Java – Panduan Lengkap](/cells/id/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [Cara Menghapus AutoFilter di Excel Menggunakan Java – Panduan Lengkap](/cells/id/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [Cara Mematikan AutoFilter di Excel dengan Java – Panduan Lengkap](/cells/id/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

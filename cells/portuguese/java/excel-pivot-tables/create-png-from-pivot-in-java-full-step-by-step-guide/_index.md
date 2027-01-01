@@ -206,6 +206,6 @@ Tem dúvidas sobre casos extremos, licenciamento ou otimização de desempenho? 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/pt/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/pt/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/pt/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

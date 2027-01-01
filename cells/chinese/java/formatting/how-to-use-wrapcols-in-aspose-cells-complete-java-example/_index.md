@@ -275,6 +275,6 @@ A: 会。Aspose.Cells 支持超过 500 种函数，包括最新的动态数组�
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的不同实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/zh/java/calculation-engine/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/zh/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

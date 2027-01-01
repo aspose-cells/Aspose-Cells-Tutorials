@@ -275,6 +275,6 @@ A: 네. Aspose.Cells는 500개가 넘는 함수를 지원하며, `FILTER`, `SORT
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/ko/java/calculation-engine/)
+- [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/ko/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/ko/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

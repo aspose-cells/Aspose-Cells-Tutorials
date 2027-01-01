@@ -171,6 +171,6 @@ Voel je vrij de code aan te passen voor grotere datasets, te integreren in webse
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Beheers Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Formuleberekening forceren in C# – Complete gids voor Excel‑automatisering](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementeer een aangepaste berekeningsengine met Aspose.Cells voor .NET | Excel‑formuleverbetering](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Beheers Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/nl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Formuleberekening forceren in C# – Complete gids voor Excel‑automatisering](/cells/nl/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementeer een aangepaste berekeningsengine met Aspose.Cells voor .NET | Excel‑formuleverbetering](/cells/nl/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

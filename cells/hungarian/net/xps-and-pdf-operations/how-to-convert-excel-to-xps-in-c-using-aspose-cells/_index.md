@@ -238,6 +238,6 @@ Nyugodtan kísérletezzen a fenti opciókkal, és engedje, hogy a konverziós lo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan konvertáljunk Excel lapokat XPS formátumba Aspose.Cells Java használatával](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Excel XPS formátumba konvertálása Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Excel XPS-re konvertálása Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Hogyan konvertáljunk Excel lapokat XPS formátumba Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Excel XPS formátumba konvertálása Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/hu/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Excel XPS-re konvertálása Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

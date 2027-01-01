@@ -300,6 +300,6 @@ A: Gyakorlatilag az Excel legfeljebb 32 767 karakteres megjegyzéseket támoga
 
 ## What Should You Learn Next?
 
-- [Megjegyzés hozzáadása képpel Excelben](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
-- [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java‑val: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Megjegyzés hozzáadása képpel Excelben](/cells/hu/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java‑val: Teljes útmutató](/cells/hu/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Megjegyzés képpel Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)

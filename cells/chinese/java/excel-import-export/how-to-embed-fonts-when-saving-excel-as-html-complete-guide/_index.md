@@ -208,6 +208,6 @@ Aspose.Cells 只能嵌入 JVM 能够定位的字体。如果收到类似 *“Fon
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在使用 Aspose.Cells for C# 将 Excel 保存为 HTML 时嵌入字体](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [如何使用 wrapcols 并嵌入字体将 Excel 保存为 HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [在保存工作簿为 HTML 时如何嵌入字体](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [如何在使用 Aspose.Cells for C# 将 Excel 保存为 HTML 时嵌入字体](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [如何使用 wrapcols 并嵌入字体将 Excel 保存为 HTML](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [在保存工作簿为 HTML 时如何嵌入字体](/cells/zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

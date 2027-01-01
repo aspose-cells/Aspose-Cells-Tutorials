@@ -197,6 +197,6 @@ public class ExportEditableChartToDocx {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步学习。每个资源都提供完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [使用 Aspose.Cells Java 自动化 Excel 图表访问：分步指南](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 自定义 Excel 图表数据标签：分步指南](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/zh/java/advanced-excel-charts/trendline-analysis/)
+- [使用 Aspose.Cells Java 自动化 Excel 图表访问：分步指南](/cells/zh/java/charts-graphs/excel-charts-access-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 自定义 Excel 图表数据标签：分步指南](/cells/zh/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)

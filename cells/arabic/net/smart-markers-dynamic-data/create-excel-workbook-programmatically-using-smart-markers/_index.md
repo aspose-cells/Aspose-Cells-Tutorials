@@ -242,6 +242,6 @@ namespace ExcelSmartMarkerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel C# – إضافة تعليق وحفظ كـ XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [إنشاء مصنف Excel C# – إدراج JSON وحفظ كـ XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [إنشاء مصنف Excel C# – إضافة تعليق وحفظ كـ XLSX](/cells/ar/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف Excel](/cells/ar/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [إنشاء مصنف Excel C# – إدراج JSON وحفظ كـ XLSX](/cells/ar/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

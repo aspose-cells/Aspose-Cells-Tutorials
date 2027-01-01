@@ -312,6 +312,6 @@ A: 多くのブラウザの印刷スタイルは `<thead>` の固定表示を無
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。すべて実装可能なコード例とステップバイステップの解説が含まれているので、API のさらなる機能習得や代替実装の検討に役立ちます。
 
-- [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
-- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/ja/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
+- [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

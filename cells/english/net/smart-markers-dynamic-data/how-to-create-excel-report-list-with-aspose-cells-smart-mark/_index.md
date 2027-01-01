@@ -282,6 +282,6 @@ Experiment with different marker layouts, and you’ll quickly master Excel auto
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

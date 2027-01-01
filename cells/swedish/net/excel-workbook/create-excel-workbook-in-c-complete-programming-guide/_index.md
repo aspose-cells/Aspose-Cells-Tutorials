@@ -266,6 +266,6 @@ Har du fler frågor om Excel‑automatisering i C#? Lämna en kommentar, och lyc
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Behärska arbetsboksoperationer i Aspose.Cells .NET: Ladda Excel‑filer och spåra cell‑föregångare effektivt](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Behärska Excel‑cellformatering och arbetsbokshantering med Aspose.Cells för .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Behärska Aspose.Cells för .NET: Avancerad Excel‑arbetsbok och cellhantering](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Behärska arbetsboksoperationer i Aspose.Cells .NET: Ladda Excel‑filer och spåra cell‑föregångare effektivt](/cells/sv/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Behärska Excel‑cellformatering och arbetsbokshantering med Aspose.Cells för .NET](/cells/sv/net/formatting/excel-formatting-aspose-cells-net/)
+- [Behärska Aspose.Cells för .NET: Avancerad Excel‑arbetsbok och cellhantering](/cells/sv/net/advanced-features/excel-aspose-cells-net-create-manage/)

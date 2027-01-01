@@ -205,6 +205,6 @@ Vyzkoušejte to ve svém dalším projektu pro reportování nebo fakturaci – 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Mistrovství Aspose.Cells Java : Implementace Smart Markers & Formulí pro Excel automatizaci](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Jak automatizovat Excel Smart Markery s Aspose.Cells pro Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Mistrovství Aspose.Cells Java : Implementace Smart Markers & Formulí pro Excel automatizaci](/cells/cs/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Jak automatizovat Excel Smart Markery s Aspose.Cells pro Java](/cells/cs/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a Smart Markers](/cells/cs/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)

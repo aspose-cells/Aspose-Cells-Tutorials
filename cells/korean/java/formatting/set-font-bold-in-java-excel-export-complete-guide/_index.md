@@ -322,6 +322,6 @@ public class ExcelExportDemo {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가적인 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [Aspose.Cells for Java를 사용한 Excel 조건부 서식 자동화: 완전 가이드](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Aspose.Cells Java에서 사용자 정의 글꼴 설정 구현하기](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Aspose.Cells Java로 Excel 글꼴 크기 설정하기 - 종합 가이드](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Aspose.Cells for Java를 사용한 Excel 조건부 서식 자동화: 완전 가이드](/cells/ko/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Aspose.Cells Java에서 사용자 정의 글꼴 설정 구현하기](/cells/ko/java/formatting/aspose-cells-java-custom-fonts/)
+- [Aspose.Cells Java로 Excel 글꼴 크기 설정하기 - 종합 가이드](/cells/ko/java/formatting/aspose-cells-java-set-font-size-excel/)

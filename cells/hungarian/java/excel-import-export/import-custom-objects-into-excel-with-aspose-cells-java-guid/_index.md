@@ -186,6 +186,6 @@ Boldog kódolást, és élvezd a Java objektumok közvetlen, stílusos Excel‑m
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Importálj egyedi objektumokat egyesített Excel cellákba Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Importálj ArrayList adatot Excelbe Aspose.Cells for Java‑val](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Excel adat import és export tutorialok Aspose.Cells Java‑hoz](/cells/english/java/import-export/)
+- [Importálj egyedi objektumokat egyesített Excel cellákba Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Importálj ArrayList adatot Excelbe Aspose.Cells for Java‑val](/cells/hu/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Excel adat import és export tutorialok Aspose.Cells Java‑hoz](/cells/hu/java/import-export/)

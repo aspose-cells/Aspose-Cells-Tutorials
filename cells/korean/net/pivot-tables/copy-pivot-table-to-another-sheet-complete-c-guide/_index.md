@@ -189,6 +189,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET를 사용하여 피벗 테이블 소스 데이터를 변경하는 방법 | 데이터 분석 가이드](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [.NET에서 Aspose.Cells를 사용한 피벗 테이블 서식 마스터하기](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [.NET에서 Aspose.Cells를 사용하여 피벗 테이블 외부 데이터 소스에 액세스하기](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 피벗 테이블 소스 데이터를 변경하는 방법 | 데이터 분석 가이드](/cells/ko/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [.NET에서 Aspose.Cells를 사용한 피벗 테이블 서식 마스터하기](/cells/ko/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [.NET에서 Aspose.Cells를 사용하여 피벗 테이블 외부 데이터 소스에 액세스하기](/cells/ko/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

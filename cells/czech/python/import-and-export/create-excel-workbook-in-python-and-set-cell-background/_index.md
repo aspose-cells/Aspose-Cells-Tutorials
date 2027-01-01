@@ -227,6 +227,6 @@ Otevřete vygenerovaný soubor v Excelu – buňky `I19:K20` zobrazí růžové 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními krok za krokem, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Vytvoření Excel sešitu v Pythonu – Kompletní krok‑za‑krokem průvodce](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambdou](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce](/cells/cs/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Vytvoření Excel sešitu v Pythonu – Kompletní krok‑za‑krokem průvodce](/cells/cs/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambdou](/cells/cs/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

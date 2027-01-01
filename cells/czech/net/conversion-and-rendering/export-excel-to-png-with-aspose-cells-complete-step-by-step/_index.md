@@ -250,6 +250,6 @@ Máte otázky nebo zajímavý případ užití, který byste chtěli sdílet? Za
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Převod Excelu do PNG pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Převod Excelu do PNG pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Export Excel do PNG Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

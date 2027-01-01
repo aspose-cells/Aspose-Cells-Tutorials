@@ -275,6 +275,6 @@ Bu **export data to Excel** sürecini yeniden kullanılabilir bir şablonla usta
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Veriyi Excel'e Dışa Aktarma: Dizi Kullanarak Şablonu Doldurma C#'ta](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Veriyi Excel'e Dışa Aktarma – Smart ile Excel Şablonunu Doldurma Tam Kılavuzu](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [Şablonu Yükleme ve SmartMarker ile Excel Raporu Oluşturma](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [Veriyi Excel'e Dışa Aktarma: Dizi Kullanarak Şablonu Doldurma C#'ta](/cells/tr/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Veriyi Excel'e Dışa Aktarma – Smart ile Excel Şablonunu Doldurma Tam Kılavuzu](/cells/tr/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [Şablonu Yükleme ve SmartMarker ile Excel Raporu Oluşturma](/cells/tr/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

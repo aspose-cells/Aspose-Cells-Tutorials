@@ -201,6 +201,6 @@ Teraz **przekształciłeś 1d na 2d** o dowolnej długości i nadal otrzymujesz 
 
 ## Powiązane samouczki
 
-- [Jak używać Aspose.Cells dla .NET do wyświetlania zakresów komórek jako etykiet danych w wykresach](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Jak używać funkcji IF w Excelu](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Jak używać Aspose.Cells dla .NET do wyświetlania zakresów komórek jako etykiet danych w wykresach](/cells/pl/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Jak używać Aspose.Cells dla .NET do grupowania wierszy i kolumn w Excelu](/cells/pl/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Jak używać funkcji IF w Excelu](/cells/pl/java/basic-excel-functions/how-to-use-excel-if-function/)

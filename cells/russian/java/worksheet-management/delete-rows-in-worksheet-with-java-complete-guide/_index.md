@@ -266,6 +266,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 Следующие руководства охватывают близко связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Эффективное управление строками в Excel с помощью Aspose.Cells for Java: вставка и удаление строк](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Как удалить пустые строки из файлов Excel с помощью Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Как удалить строки в Excel с помощью Aspose.Cells for Java | Руководство и учебник](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Эффективное управление строками в Excel с помощью Aspose.Cells for Java: вставка и удаление строк](/cells/ru/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Как удалить пустые строки из файлов Excel с помощью Aspose.Cells for Java](/cells/ru/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Как удалить строки в Excel с помощью Aspose.Cells for Java | Руководство и учебник](/cells/ru/java/worksheet-management/delete-row-excel-aspose-cells-java/)

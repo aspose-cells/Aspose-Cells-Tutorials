@@ -243,6 +243,6 @@ Bạn hiện đã có một giải pháp hoàn chỉnh, sẵn sàng sản xuất
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [chuyển đổi excel sang xps với C# - Hướng dẫn đầy đủ](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [Cách chuyển đổi các sheet Excel sang định dạng XPS bằng Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Chuyển đổi Excel sang XPS bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [chuyển đổi excel sang xps với C# - Hướng dẫn đầy đủ](/cells/vi/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [Cách chuyển đổi các sheet Excel sang định dạng XPS bằng Aspose.Cells Java](/cells/vi/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Chuyển đổi Excel sang XPS bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

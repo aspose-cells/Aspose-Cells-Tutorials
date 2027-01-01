@@ -184,6 +184,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bestanden naar DOCX te converteren met Aspose.Cells voor .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Hoe een grafiek naar docx te exporteren vanuit Excel met Aspose.Cells voor Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Hoe Excel‑bestanden naar DOCX te converteren met Aspose.Cells voor .NET in C#](/cells/nl/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/nl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Hoe een grafiek naar docx te exporteren vanuit Excel met Aspose.Cells voor Java](/cells/nl/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

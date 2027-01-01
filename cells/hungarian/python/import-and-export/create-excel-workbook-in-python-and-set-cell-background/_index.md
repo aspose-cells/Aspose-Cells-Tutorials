@@ -228,6 +228,6 @@ Nyissa meg a generált fájlt Excelben – a `I19:K20` cellák rózsaszín hátt
 
 Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Excel munkafüzet létrehozása Python – Teljes útmutató](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Excel munkafüzet létrehozása Python – Teljes lépésről lépésre útmutató](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Excel munkafüzet létrehozása Python – Teljes útmutató Lambda-val](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Excel munkafüzet létrehozása Python – Teljes útmutató](/cells/hu/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Excel munkafüzet létrehozása Python – Teljes lépésről lépésre útmutató](/cells/hu/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Excel munkafüzet létrehozása Python – Teljes útmutató Lambda-val](/cells/hu/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

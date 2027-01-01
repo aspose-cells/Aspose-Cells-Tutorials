@@ -252,6 +252,6 @@ class ExportPivotImage
 
 ## دروس ذات صلة
 
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/ar/net/pivot-tables/create-pivot-table/)
+- [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/ar/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/ar/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

@@ -228,6 +228,6 @@ ID,NAME,DATE,AMOUNT
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να φορτώσετε και να αποθηκεύσετε το Excel ως CSV χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Κοπή & Αποθήκευση αρχείων Excel ως CSV χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Πώς να αποθηκεύσετε βιβλίο εργασίας Excel σε Java χρησιμοποιώντας Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Πώς να φορτώσετε και να αποθηκεύσετε το Excel ως CSV χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Κοπή & Αποθήκευση αρχείων Excel ως CSV χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Πώς να αποθηκεύσετε βιβλίο εργασίας Excel σε Java χρησιμοποιώντας Aspose.Cells](/cells/el/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

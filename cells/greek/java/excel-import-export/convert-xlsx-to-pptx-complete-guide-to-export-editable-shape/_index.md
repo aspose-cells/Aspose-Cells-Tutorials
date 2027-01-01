@@ -246,6 +246,6 @@ public class ExportEditableShapes {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε το Excel σε PDF σε Java Χρησιμοποιώντας το Aspose.Cells: Ένας Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Μετατροπή SmartArt σε Ομαδικά Σχήματα σε Java χρησιμοποιώντας το Aspose.Cells: Ένας Εκτενής Οδηγός](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Πώς να Προσθέσετε και να Στυλιζάσετε Σχήματα στο Excel Χρησιμοποιώντας το Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Πώς να Μετατρέψετε το Excel σε PDF σε Java Χρησιμοποιώντας το Aspose.Cells: Ένας Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Μετατροπή SmartArt σε Ομαδικά Σχήματα σε Java χρησιμοποιώντας το Aspose.Cells: Ένας Εκτενής Οδηγός](/cells/el/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Πώς να Προσθέσετε και να Στυλιζάσετε Σχήματα στο Excel Χρησιμοποιώντας το Aspose.Cells Java](/cells/el/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

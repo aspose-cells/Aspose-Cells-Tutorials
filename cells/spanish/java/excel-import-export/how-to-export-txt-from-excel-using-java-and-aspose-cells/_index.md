@@ -236,6 +236,6 @@ Siéntete libre de experimentar con diferentes recuentos de dígitos, delimitado
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar Excel como txt – Guía completa en C# para exportar números con dígitos significativos](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Cómo exportar Excel a TXT con dígitos significativos limitados usando Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Establecer separador de celda personalizado – Exportar tabla de Excel a TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Guardar Excel como txt – Guía completa en C# para exportar números con dígitos significativos](/cells/es/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Cómo exportar Excel a TXT con dígitos significativos limitados usando Java](/cells/es/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Establecer separador de celda personalizado – Exportar tabla de Excel a TXT](/cells/es/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

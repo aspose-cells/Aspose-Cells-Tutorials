@@ -248,6 +248,6 @@ Das Ausführen des Programms erzeugt eine Datei namens **DataTableWithNumberForm
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

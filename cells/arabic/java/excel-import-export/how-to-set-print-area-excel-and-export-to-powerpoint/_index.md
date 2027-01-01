@@ -160,6 +160,6 @@ public class ExportEditableShapesToPptx {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تعيين منطقة طباعة في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [كيفية تعيين منطقة طباعة في Excel باستخدام Aspose.Cells for .NET](/cells/ar/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)

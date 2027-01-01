@@ -246,6 +246,6 @@ Lycka till med kodningen!
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [json data till excel – Fullständig guide för att konvertera JSON‑array till Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
-- [Konvertera JSON till Excel med C# – Steg‑för‑steg‑guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Skapa Excel‑arbetsbok C# – Infoga JSON och spara som XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [json data till excel – Fullständig guide för att konvertera JSON‑array till Excel](/cells/sv/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
+- [Konvertera JSON till Excel med C# – Steg‑för‑steg‑guide](/cells/sv/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Skapa Excel‑arbetsbok C# – Infoga JSON och spara som XLSX](/cells/sv/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

@@ -209,6 +209,6 @@ Miłego kodowania, i śmiało eksperymentuj z różnymi poziomami precyzji i sep
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zapisz skoroszyt jako CSV – Kompletny przewodnik Java do eksportu Excel do CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Zapisz skoroszyt jako CSV przy użyciu Aspose.Cells for Java – przewodnik krok po kroku](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells for Java: Kompleksowy przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Zapisz skoroszyt jako CSV – Kompletny przewodnik Java do eksportu Excel do CSV](/cells/pl/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Zapisz skoroszyt jako CSV przy użyciu Aspose.Cells for Java – przewodnik krok po kroku](/cells/pl/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells for Java: Kompleksowy przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

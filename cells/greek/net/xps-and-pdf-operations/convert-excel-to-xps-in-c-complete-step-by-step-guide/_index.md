@@ -206,6 +206,6 @@ A: Αν και το PDF κυριαρχεί, το XPS εξακολουθεί να
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Φύλλα Excel σε Μορφή XPS Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Μετατροπή Excel σε Μορφή XPS Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Μετατροπή Excel σε XPS Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Πώς να Μετατρέψετε Φύλλα Excel σε Μορφή XPS Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Μετατροπή Excel σε Μορφή XPS Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Μετατροπή Excel σε XPS Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/el/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

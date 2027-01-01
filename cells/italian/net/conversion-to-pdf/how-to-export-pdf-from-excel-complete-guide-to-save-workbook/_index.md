@@ -229,6 +229,6 @@ Ricorda, l'idea principale dietro **save excel as pdf** e **convert excel to pdf
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire Excel in PDF/A usando Aspose.Cells per .NET (Guida completa)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Come salvare pagine specifiche di un file Excel come PDF usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Come ottimizzare la dimensione del file PDF da Excel usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
+- [Come convertire Excel in PDF/A usando Aspose.Cells per .NET (Guida completa)](/cells/it/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Come salvare pagine specifiche di un file Excel come PDF usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Come ottimizzare la dimensione del file PDF da Excel usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)

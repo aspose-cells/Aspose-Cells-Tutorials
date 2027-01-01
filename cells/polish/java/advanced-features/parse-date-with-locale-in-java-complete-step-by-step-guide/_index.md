@@ -244,6 +244,6 @@ Masz trudną lokalizację lub nieoczekiwany błąd parsowania? Dodaj komentarz p
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanowanie prezentacji danych w Excelu: formatowanie liczb i niestandardowych dat przy użyciu Aspose.Cells dla Javy](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Efektywne konwertowanie Excela do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Opanuj system dat 1904 w Excelu używając Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Opanowanie prezentacji danych w Excelu: formatowanie liczb i niestandardowych dat przy użyciu Aspose.Cells dla Javy](/cells/pl/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Efektywne konwertowanie Excela do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Javy](/cells/pl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Opanuj system dat 1904 w Excelu używając Aspose.Cells Java dla efektywnych operacji na komórkach](/cells/pl/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

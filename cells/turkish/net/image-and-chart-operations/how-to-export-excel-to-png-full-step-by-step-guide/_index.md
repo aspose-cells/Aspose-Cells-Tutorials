@@ -219,6 +219,6 @@ Bir sonraki adıma hazır mısınız? Yazdırılabilir raporlar için **PNG'yi P
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG'ye Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım‑Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose.Cells for Java Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG'ye Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım‑Adım Kılavuz](/cells/tr/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells for Java Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/tr/java/import-export/export-excel-cells-as-image-aspose-cells-java/)

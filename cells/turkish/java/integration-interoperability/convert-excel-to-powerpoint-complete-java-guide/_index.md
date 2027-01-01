@@ -198,6 +198,6 @@ Aşağıya bir yorum bırakın ya da GitHub'ta bana ulaşın. Kodlamanın tadın
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Kullanarak Java'da Excel Grafiklerini SVG'ye Dönüştürme](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Rehber](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Kılavuz)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells Kullanarak Java'da Excel Grafiklerini SVG'ye Dönüştürme](/cells/tr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Rehber](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini SVG'ye Dönüştürme (Adım Adım Kılavuz)](/cells/tr/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

@@ -181,6 +181,6 @@ Przeszliśmy przez **flat opc tutorial aspose**, który pokazuje, jak **load exc
 
 ## Kolejne kroki i powiązane tematy
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak ładować i zapisywać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak ładować i zapisywać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak tworzyć i eksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/pl/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -279,6 +279,6 @@ Probeer het met je eigen bestanden, pas het bereik aan, en zie hoe de draaitabel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je de bron van een Excel‑draaitabel bijwerkt met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Draaitabel‑laden optimaliseren in Java met Aspose.Cells: Een uitgebreide gids](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Excel‑draaitabelmanipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Hoe je de bron van een Excel‑draaitabel bijwerkt met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Draaitabel‑laden optimaliseren in Java met Aspose.Cells: Een uitgebreide gids](/cells/nl/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Excel‑draaitabelmanipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/nl/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

@@ -268,6 +268,6 @@ Haben Sie Fragen oder ein kniffliges Datenmodell, mit dem Sie kämpfen? Hinterla
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel mit verschachtelten Daten füllen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Excel‑Arbeitsmappen‑Verbindungen für Datenintegration und Analyse meistern](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Wie man einen benannten Bereich mit Arbeitsmappen‑Scope in Aspose.Cells Java für verbessertes Excel‑Datenmanagement implementiert](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Excel mit verschachtelten Daten füllen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/de/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Excel‑Arbeitsmappen‑Verbindungen für Datenintegration und Analyse meistern](/cells/de/java/import-export/aspose-cells-java-excel-connections/)
+- [Wie man einen benannten Bereich mit Arbeitsmappen‑Scope in Aspose.Cells Java für verbessertes Excel‑Datenmanagement implementiert](/cells/de/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

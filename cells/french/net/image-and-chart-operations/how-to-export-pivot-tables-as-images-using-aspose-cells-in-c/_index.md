@@ -206,6 +206,6 @@ N'hésitez pas à expérimenter différents formats d'image, résolutions et sc�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [comment exporter un pivot en png en C# – Guide étape par étape](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Exporter le tableau croisé dynamique en image avec C# – Guide complet](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Rafraîchir le tableau croisé dynamique Excel en C# – Exporter en image PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [comment exporter un pivot en png en C# – Guide étape par étape](/cells/fr/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Exporter le tableau croisé dynamique en image avec C# – Guide complet](/cells/fr/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Rafraîchir le tableau croisé dynamique Excel en C# – Exporter en image PNG](/cells/fr/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

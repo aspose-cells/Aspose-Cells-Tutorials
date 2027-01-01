@@ -187,6 +187,6 @@ N'hésitez pas à expérimenter avec différentes plages, réglages DPI ou forma
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Exporter la zone d'impression Excel vers HTML avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Comment définir une zone d'impression dans Excel en utilisant Aspose.Cells pour .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/fr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Exporter la zone d'impression Excel vers HTML avec Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Comment définir une zone d'impression dans Excel en utilisant Aspose.Cells pour .NET](/cells/fr/net/headers-footers/set-print-area-excel-aspose-cells-net/)

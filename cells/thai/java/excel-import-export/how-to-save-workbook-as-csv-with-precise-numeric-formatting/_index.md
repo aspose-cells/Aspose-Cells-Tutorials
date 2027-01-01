@@ -210,5 +210,5 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [Save Workbook as CSV – Complete Java Guide to Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to-csv/)
-- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide](/cells/th/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

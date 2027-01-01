@@ -283,6 +283,6 @@ Agora você sabe **como incorporar fontes em HTML** quando você **salva a pasta
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como incorporar fontes em HTML – Guia completo em C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Como exportar Excel para HTML – Guia passo a passo](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Como incorporar fontes em PDF – Salvar pasta de trabalho como PDF em C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Como incorporar fontes em HTML – Guia completo em C#](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Como exportar Excel para HTML – Guia passo a passo](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Como incorporar fontes em PDF – Salvar pasta de trabalho como PDF em C#](/cells/pt/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

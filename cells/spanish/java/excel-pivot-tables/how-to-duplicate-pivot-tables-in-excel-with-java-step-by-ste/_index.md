@@ -227,6 +227,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo copiar tabla dinámica en Java – Guía completa de Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Cómo copiar tabla dinámica en Java – Guía completa de Aspose.Cells](/cells/es/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

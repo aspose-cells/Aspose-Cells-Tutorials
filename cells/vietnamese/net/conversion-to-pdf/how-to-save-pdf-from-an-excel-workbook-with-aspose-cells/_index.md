@@ -268,6 +268,6 @@ class Program
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách lưu các trang cụ thể của tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Lưu workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu workbook dưới dạng PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Cách lưu các trang cụ thể của tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Lưu workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu workbook dưới dạng PDF](/cells/vi/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

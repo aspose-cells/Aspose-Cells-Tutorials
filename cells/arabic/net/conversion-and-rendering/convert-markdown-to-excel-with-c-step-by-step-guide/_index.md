@@ -245,6 +245,6 @@ class Program
 
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
-- [تحويل Excel إلى Markdown باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [كيفية استيراد DataTable إلى Excel باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [كيفية استيراد المصفوفات إلى Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [تحويل Excel إلى Markdown باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [كيفية استيراد DataTable إلى Excel باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/ar/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [كيفية استيراد المصفوفات إلى Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/import-arrays-excel-aspose-cells-net/)

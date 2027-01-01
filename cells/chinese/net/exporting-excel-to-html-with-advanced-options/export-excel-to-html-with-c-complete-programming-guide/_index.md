@@ -250,6 +250,6 @@ HTML 中的 CSS 类会以 `excel_` 为前缀，便于在现有页面样式中集
 
 以下教程与本指南紧密相关，基于相同技术进一步扩展。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML：完整指南](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML：完整指南](/cells/zh/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿和工作表属性导出为 HTML](/cells/zh/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

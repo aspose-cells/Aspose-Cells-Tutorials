@@ -217,6 +217,6 @@ Có cách làm nào thú vị muốn chia sẻ? Hãy để lại bình luận, h
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều có ví dụ mã đầy đủ và hướng dẫn chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells trong Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Cách tạo và cấu hình Text Box trong Excel bằng Aspose.Cells Java để nâng cao trình bày dữ liệu](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách chuyển đổi biểu đồ Excel sang SVG bằng Aspose.Cells trong Java](/cells/vi/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Cách tạo và cấu hình Text Box trong Excel bằng Aspose.Cells Java để nâng cao trình bày dữ liệu](/cells/vi/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells for Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

@@ -203,6 +203,6 @@ Probeer ze uit, en je verandert een eenvoudige cel‑export in een veelzijdige d
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe zichtbare Excel‑rijen exporteren met Aspose.Cells voor .NET: een stapsgewijze gids](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Hoe Excel‑bestanden exporteren in .NET met Aspose.Cells: een uitgebreide gids](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Hoe een Excel‑cel op naam benaderen met Aspose.Cells voor .NET: een stapsgewijze gids](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Hoe zichtbare Excel‑rijen exporteren met Aspose.Cells voor .NET: een stapsgewijze gids](/cells/nl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hoe Excel‑bestanden exporteren in .NET met Aspose.Cells: een uitgebreide gids](/cells/nl/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Hoe een Excel‑cel op naam benaderen met Aspose.Cells voor .NET: een stapsgewijze gids](/cells/nl/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -202,6 +202,6 @@ Happy coding!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนเต็ม](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [แปลง Excel เป็น PDF ที่สอดคล้องด้วย Aspose.Cells ใน Java: คู่มือครบวงจร](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: คู่มือครบวงจรสำหรับการแปลงเวิร์กบุ๊ก Excel เป็น PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนเต็ม](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [แปลง Excel เป็น PDF ที่สอดคล้องด้วย Aspose.Cells ใน Java: คู่มือครบวงจร](/cells/th/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: คู่มือครบวงจรสำหรับการแปลงเวิร์กบุ๊ก Excel เป็น PDF](/cells/th/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

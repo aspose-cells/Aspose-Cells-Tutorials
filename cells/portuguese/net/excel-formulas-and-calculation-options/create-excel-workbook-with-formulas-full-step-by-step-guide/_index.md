@@ -230,6 +230,6 @@ Sinta‑se à vontade para experimentar, quebrar coisas e depois voltar com suas
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automação Excel com Aspose.Cells .NET: Dominando Cálculos de Pasta de Trabalho e Fórmulas](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Automação Excel com Aspose.Cells .NET: Criar Pasta de Trabalho e Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Automação Excel com Aspose.Cells .NET: Dominando Cálculos de Pasta de Trabalho e Fórmulas](/cells/pt/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Automação Excel com Aspose.Cells .NET: Criar Pasta de Trabalho e Definir Links Externos](/cells/pt/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

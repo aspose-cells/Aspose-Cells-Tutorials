@@ -196,6 +196,6 @@ Koncepty **master‑
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Manipulace s hlavním Excel souborem pomocí Aspose.Cells pro Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Manipulace s hlavním Excel souborem pomocí Aspose.Cells pro Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)

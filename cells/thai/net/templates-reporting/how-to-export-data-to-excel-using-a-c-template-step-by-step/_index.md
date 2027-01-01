@@ -273,6 +273,6 @@ namespace ExcelExportDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [ส่งออกข้อมูลไปยัง Excel: เติมข้อมูลในเทมเพลตจากอาเรย์ใน C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [ส่งออกข้อมูลไปยัง Excel – คู่มือเต็มสำหรับการเติมเทมเพลต Excel ด้วย Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [วิธีโหลดเทมเพลตและสร้างรายงาน Excel ด้วย SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [ส่งออกข้อมูลไปยัง Excel: เติมข้อมูลในเทมเพลตจากอาเรย์ใน C#](/cells/th/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [ส่งออกข้อมูลไปยัง Excel – คู่มือเต็มสำหรับการเติมเทมเพลต Excel ด้วย Smart](/cells/th/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [วิธีโหลดเทมเพลตและสร้างรายงาน Excel ด้วย SmartMarker](/cells/th/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

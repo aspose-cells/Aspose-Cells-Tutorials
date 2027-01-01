@@ -194,6 +194,6 @@ Ezután fedezze fel a kapcsolódó témákat, például az **Excel dinamikus tö
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Expand Array in Excel with Java – Lépésről‑lépésre útmutató](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Dinamikus tömb képletek Java‑ban: Excel munkafüzet létrehozása és minden képlet kiszámítása](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Hogyan használjuk a SEQUENCE‑t Java Excel munkafüzetben – Lépésről‑lépésre útmutató](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Expand Array in Excel with Java – Lépésről‑lépésre útmutató](/cells/hu/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Dinamikus tömb képletek Java‑ban: Excel munkafüzet létrehozása és minden képlet kiszámítása](/cells/hu/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Hogyan használjuk a SEQUENCE‑t Java Excel munkafüzetben – Lépésről‑lépésre útmutató](/cells/hu/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

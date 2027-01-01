@@ -228,6 +228,6 @@ Silakan bereksperimen dengan berbagai nama tabel, struktur workbook, dan strateg
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Manajemen Tabel Kueri Excel Menggunakan Aspose.Cells di Java: Panduan Komprehensif](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [Cara Memperbarui Sumber Pivot Table Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Menguasai Manajemen Tabel Kueri Excel Menggunakan Aspose.Cells di Java: Panduan Komprehensif](/cells/id/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Cara Memperbarui Sumber Pivot Table Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manajemen Tabel Kueri Excel Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

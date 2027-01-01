@@ -211,6 +211,6 @@ Cobalah, sesuaikan contoh untuk file Anda sendiri, dan biarkan spreadsheet yang 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Otomatisasi Penyaringan Excel dengan Aspose.Cells di Java: Panduan Komprehensif Implementasi AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Cara Memuat File Excel tanpa Grafik Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Otomatisasi Penyaringan Excel dengan Aspose.Cells di Java: Panduan Komprehensif Implementasi AutoFilter](/cells/id/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Cara Memuat File Excel tanpa Grafik Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)

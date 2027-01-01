@@ -241,6 +241,6 @@ namespace ExcelSmartMarkerDemo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step‑by‑Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/fr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/fr/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step‑by‑Step Guide](/cells/fr/net/import-export/import-xml-data-net-aspose-cells-guide/)

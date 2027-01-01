@@ -199,6 +199,6 @@ Setelah menjalankan program:
 
 Tutorial berikut mencakup topik terkait yang erat kaitannya dan membangun atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [cara mengekspor excel – Panduan Teks Ber‑Delimiter Tab](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Simpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Cara menyimpan Excel sebagai teks dengan Aspose.Cells – panduan langkah‑demi‑langkah](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [cara mengekspor excel – Panduan Teks Ber‑Delimiter Tab](/cells/id/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Simpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/id/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Cara menyimpan Excel sebagai teks dengan Aspose.Cells – panduan langkah‑demi‑langkah](/cells/id/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

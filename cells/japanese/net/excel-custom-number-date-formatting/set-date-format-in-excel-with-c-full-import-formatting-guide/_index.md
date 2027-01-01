@@ -263,6 +263,6 @@ foreach (DataRow row in dataTable.Rows)
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
-- [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
-- [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/ja/net/formatting/setting-font-color/)
+- [Set Font Color in .NET Excel with Aspose.Cells](/cells/ja/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/ja/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

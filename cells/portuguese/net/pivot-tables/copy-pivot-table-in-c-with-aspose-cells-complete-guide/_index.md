@@ -199,6 +199,6 @@ Feliz codificação, e sinta‑se à vontade para experimentar o código e adapt
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Alterar Efetivamente Layouts de Tabelas Dinâmicas no Excel Usando Aspose.Cells para .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/pt/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/pt/net/pivot-tables/create-pivot-table/)
+- [Alterar Efetivamente Layouts de Tabelas Dinâmicas no Excel Usando Aspose.Cells para .NET](/cells/pt/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

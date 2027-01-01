@@ -252,6 +252,6 @@ Van kérdésed
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan alkalmazz stílusokat az Excel cellákra az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Cellák egyesítése és stílusok alkalmazása Excelben az Aspose.Cells for Java használatával – Teljes útmutató](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Hogyan importálj DataTable-t Excel-be az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Hogyan alkalmazz stílusokat az Excel cellákra az Aspose.Cells for Java használatával – Teljes útmutató](/cells/hu/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Cellák egyesítése és stílusok alkalmazása Excelben az Aspose.Cells for Java használatával – Teljes útmutató](/cells/hu/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Hogyan importálj DataTable-t Excel-be az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/import-export/import-datatable-excel-aspose-cells-net/)

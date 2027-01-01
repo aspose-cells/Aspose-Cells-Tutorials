@@ -194,6 +194,6 @@ Sonraki adımda, **Excel’i TSV’ye aktarma**, **büyük CSV dosyalarını ak�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım‑adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells for .NET kullanarak Boş Satırlarla Excel'i CSV'ye Aktarma](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Aspose.Cells for .NET kullanarak Boş Satırlarla Excel'i CSV'ye Aktarma](/cells/tr/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Aspose.Cells for Java kullanarak Özel Excel Özelliklerini PDF'ye Aktarma](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java kullanarak Özel Excel Özelliklerini PDF'ye Aktarma](/cells/tr/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

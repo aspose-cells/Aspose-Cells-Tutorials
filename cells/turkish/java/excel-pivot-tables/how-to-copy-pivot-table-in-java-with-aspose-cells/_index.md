@@ -182,6 +182,6 @@ Artık Aspose.Cells for Java kullanarak bir Excel çalışma kitabından diğeri
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini keşfetmenize yardımcı olur.
 
-- [Java’da bir aralığı kopyala ve pivot tabloyu koru](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Java’da bir çalışma sayfası arasında pivot tabloyu kopyala](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Java’da yeni bir çalışma kitabına pivot tablo kopyala](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Java’da bir aralığı kopyala ve pivot tabloyu koru](/cells/tr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Java’da bir çalışma sayfası arasında pivot tabloyu kopyala](/cells/tr/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Java’da yeni bir çalışma kitabına pivot tablo kopyala](/cells/tr/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

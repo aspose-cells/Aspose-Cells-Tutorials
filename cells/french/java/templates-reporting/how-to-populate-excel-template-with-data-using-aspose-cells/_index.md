@@ -259,6 +259,6 @@ N'hésitez pas à expérimenter avec différentes expressions de marqueurs, des 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Liaison de données de modèle dans Excel : remplir les modèles avec C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Exporter des données vers Excel : remplir un modèle à partir d'un tableau en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [répéter des données dans Excel – Remplir le modèle avec SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Liaison de données de modèle dans Excel : remplir les modèles avec C#](/cells/fr/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Exporter des données vers Excel : remplir un modèle à partir d'un tableau en C#](/cells/fr/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [répéter des données dans Excel – Remplir le modèle avec SmartMarker](/cells/fr/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

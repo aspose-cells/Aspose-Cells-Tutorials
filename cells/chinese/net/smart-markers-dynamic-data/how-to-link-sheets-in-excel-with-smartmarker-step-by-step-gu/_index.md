@@ -190,6 +190,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方式。
 
-- [使用 Aspose.Cells for Java 在 Excel 中的外部链接公式](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [使用 Aspose.Cells 的 Java 动态 Excel 工作表：综合指南](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [使用 Aspose.Cells Java 的动态 Excel 报告：命名范围与复杂公式](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 在 Excel 中的外部链接公式](/cells/zh/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [使用 Aspose.Cells 的 Java 动态 Excel 工作表：综合指南](/cells/zh/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [使用 Aspose.Cells Java 的动态 Excel 报告：命名范围与复杂公式](/cells/zh/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

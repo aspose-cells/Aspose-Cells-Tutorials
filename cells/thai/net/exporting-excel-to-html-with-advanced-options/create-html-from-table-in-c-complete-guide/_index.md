@@ -217,6 +217,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [วิธีส่งออกสไตล์เส้นขอบที่คล้ายกันจาก Excel ไปยัง HTML โดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [วิธีแปลงไฟล์ Excel เป็น HTML โดยใช้ Aspose.Cells for .NET: ซ่อนเนื้อหาที่ซ้อนทับ](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [วิธีส่งออกสไตล์เส้นขอบที่คล้ายกันจาก Excel ไปยัง HTML โดยใช้ Aspose.Cells for .NET](/cells/th/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [วิธีแปลงไฟล์ Excel เป็น HTML โดยใช้ Aspose.Cells for .NET: ซ่อนเนื้อหาที่ซ้อนทับ](/cells/th/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

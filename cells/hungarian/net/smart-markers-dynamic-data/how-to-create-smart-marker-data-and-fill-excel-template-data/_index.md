@@ -264,6 +264,6 @@ Boldog kódolást, és élvezd az időmegtakarítást, amit az Excel munkafolyam
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzetek automatizálása Aspose.Cells .NET‑tel: Okos markerek használata a hatékony adatfeldolgozáshoz](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Az Aspose.Cells .NET okos markerek és DataTable integrációjának elsajátítása az Excelben a hatékony adatkezeléshez](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Excel adatösszefésülés C#‑ban – Teljes okos marker útmutató](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Excel munkafüzetek automatizálása Aspose.Cells .NET‑tel: Okos markerek használata a hatékony adatfeldolgozáshoz](/cells/hu/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Az Aspose.Cells .NET okos markerek és DataTable integrációjának elsajátítása az Excelben a hatékony adatkezeléshez](/cells/hu/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Excel adatösszefésülés C#‑ban – Teljes okos marker útmutató](/cells/hu/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

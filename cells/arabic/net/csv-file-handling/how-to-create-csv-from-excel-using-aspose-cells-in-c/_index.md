@@ -221,6 +221,6 @@ class ExcelToCsvDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [حفظ المصنف كـ CSV في C# – تصدير Excel إلى CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [تحويل CSV إلى Excel باستخدام Aspose.Cells للـ Java – دليل عمليات المصنف والخلية](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [حفظ المصنف كـ CSV في C# – تصدير Excel إلى CSV](/cells/ar/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [تحويل CSV إلى Excel باستخدام Aspose.Cells للـ Java – دليل عمليات المصنف والخلية](/cells/ar/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

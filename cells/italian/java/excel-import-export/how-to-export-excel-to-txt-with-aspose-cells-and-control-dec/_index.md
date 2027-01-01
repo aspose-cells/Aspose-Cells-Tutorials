@@ -177,6 +177,6 @@ Sentiti libero di sperimentare con diversi conteggi di cifre e separatori per ad
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java \| Guida alle operazioni su cartelle di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Salva Excel come testo – Guida completa C# per esportare Excel in TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Esporta la cartella di lavoro Excel come immagine usando Aspose.Cells per Java&#58; Guida passo‑passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Come creare ed esportare Excel in HTML usando Aspose.Cells Java \| Guida alle operazioni su cartelle di lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Salva Excel come testo – Guida completa C# per esportare Excel in TXT](/cells/it/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Esporta la cartella di lavoro Excel come immagine usando Aspose.Cells per Java&#58; Guida passo‑passo](/cells/it/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

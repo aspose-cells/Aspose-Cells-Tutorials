@@ -219,6 +219,6 @@ Jste připraveni na další krok? Zkuste přidat vlastní CSS do vygenerovaného
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Jak exportovat podobné styly ohraničení z Excelu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Jak exportovat podobné styly ohraničení z Excelu do HTML pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/cs/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

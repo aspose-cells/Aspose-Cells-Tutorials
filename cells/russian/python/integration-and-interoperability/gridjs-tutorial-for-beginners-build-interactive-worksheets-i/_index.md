@@ -240,5 +240,5 @@ if __name__ == "__main__":
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [Отображение формул Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Как удалить строки в Excel с помощью Aspose.Cells для Java | Руководство и учебник](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Как удалить строки в Excel с помощью Aspose.Cells для Java | Руководство и учебник](/cells/ru/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/ru/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

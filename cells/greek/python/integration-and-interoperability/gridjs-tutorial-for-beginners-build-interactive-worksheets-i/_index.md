@@ -240,5 +240,5 @@ if __name__ == "__main__":
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Εμφάνιση Τύπου Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
-- [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells για Java | Οδηγός & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε Checkboxes σε Excel χρησιμοποιώντας Aspose.Cells για .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells για Java | Οδηγός & Tutorial](/cells/el/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε Checkboxes σε Excel χρησιμοποιώντας Aspose.Cells για .NET | Data Validation Tutorial](/cells/el/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -246,6 +246,6 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thêm mã để tự động là
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Sao chép Pivot Table trong C# – Hướng dẫn chi tiết từng bước](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Sao chép hàng Excel – Bảo tồn Pivot Table khi nhân bản hàng](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Sao chép Pivot Table trong C# – Hướng dẫn chi tiết từng bước](/cells/vi/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/vi/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Sao chép hàng Excel – Bảo tồn Pivot Table khi nhân bản hàng](/cells/vi/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

@@ -207,6 +207,6 @@ System.out.println("Filter present? " + hasFilter); // should print false
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [مسح واجهة الفلتر في Excel باستخدام C# – إزالة زر AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [تنفيذ فلتر 'ينتهي بـ' في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [تنفيذ AutoFilter 'يبدأ بـ' في Excel باستخدام Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [مسح واجهة الفلتر في Excel باستخدام C# – إزالة زر AutoFilter](/cells/ar/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [تنفيذ فلتر 'ينتهي بـ' في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [تنفيذ AutoFilter 'يبدأ بـ' في Excel باستخدام Aspose.Cells Java](/cells/ar/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

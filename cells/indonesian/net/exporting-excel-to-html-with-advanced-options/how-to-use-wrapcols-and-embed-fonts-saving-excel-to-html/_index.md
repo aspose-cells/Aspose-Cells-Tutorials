@@ -137,6 +137,6 @@ Ketika `EmbedFonts` bernilai `true`, Aspose.Cells mengonversi setiap font TrueTy
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Cara Menyematkan Font di HTML – Mengonversi Excel ke HTML dengan C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Cara Mengonversi File Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Menyembunyikan Konten yang Tertindih](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi Wrap](/cells/id/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Cara Menyematkan Font di HTML – Mengonversi Excel ke HTML dengan C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Cara Mengonversi File Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Menyembunyikan Konten yang Tertindih](/cells/id/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

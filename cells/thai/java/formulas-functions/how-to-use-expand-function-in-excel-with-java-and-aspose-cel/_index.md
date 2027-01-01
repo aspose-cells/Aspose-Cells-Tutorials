@@ -191,6 +191,6 @@ A1 = 42
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [ขยายอาร์เรย์ใน Excel ด้วย Java – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [สูตรอาร์เรย์ไดนามิกใน Java: สร้าง Excel Workbook และคำนวณสูตรทั้งหมด](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [วิธีใช้ SEQUENCE ใน Java Excel Workbook – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [ขยายอาร์เรย์ใน Excel ด้วย Java – คู่มือขั้นตอนโดยละเอียด](/cells/th/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [สูตรอาร์เรย์ไดนามิกใน Java: สร้าง Excel Workbook และคำนวณสูตรทั้งหมด](/cells/th/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [วิธีใช้ SEQUENCE ใน Java Excel Workbook – คู่มือขั้นตอนโดยละเอียด](/cells/th/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

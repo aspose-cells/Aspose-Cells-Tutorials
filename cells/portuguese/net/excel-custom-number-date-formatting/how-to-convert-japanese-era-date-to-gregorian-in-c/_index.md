@@ -222,6 +222,6 @@ Boa codificação, e sinta‑se à vontade para adaptar o exemplo ao seu própri
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Analisar data de era japonesa em C# com Aspose.Cells – Guia completo](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
-- [Habilitar análise de era japonesa em C# com Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
-- [Como criar pasta de trabalho e converter string para data em C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
+- [Analisar data de era japonesa em C# com Aspose.Cells – Guia completo](/cells/pt/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
+- [Habilitar análise de era japonesa em C# com Aspose.Cells](/cells/pt/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
+- [Como criar pasta de trabalho e converter string para data em C#](/cells/pt/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)

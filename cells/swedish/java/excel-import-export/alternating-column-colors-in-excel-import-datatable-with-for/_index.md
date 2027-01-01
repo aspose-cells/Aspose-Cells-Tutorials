@@ -265,6 +265,6 @@ Känn dig fri att anpassa mönstret till din egen rapporteringspipeline—när d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man sorterar Excel‑data efter kolumnfärg med Aspose.Cells Java: En komplett guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [Behärska Excel‑kolumnskydd med Aspose.Cells för Java: En omfattande guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [Hur man infogar en kolumn i Excel med Aspose.Cells för Java – En omfattande guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Hur man sorterar Excel‑data efter kolumnfärg med Aspose.Cells Java: En komplett guide](/cells/sv/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [Behärska Excel‑kolumnskydd med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [Hur man infogar en kolumn i Excel med Aspose.Cells för Java – En omfattande guide](/cells/sv/java/worksheet-management/aspose-cells-java-insert-column-excel/)

@@ -279,6 +279,6 @@ public class ExcelToPdfConverter {
 
 以下教程与本指南紧密相关，基于本教程展示的技术进一步扩展。每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Convert Excel to Compliant PDF using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/zh/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Convert Excel to Compliant PDF using Aspose.Cells in Java: A Comprehensive Guide](/cells/zh/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/zh/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

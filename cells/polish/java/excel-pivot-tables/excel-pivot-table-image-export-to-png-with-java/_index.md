@@ -234,6 +234,6 @@ Masz własny twist w workflow lub napotykasz problem? zostaw komentarz, a wspól
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Eksport skoroszytu Excel jako obrazu przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Jak stworzyć wykres Excel z linią trendu i wyeksportować go jako obraz przy użyciu Aspose.Cells dla Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Eksport skoroszytu Excel jako obrazu przy użyciu Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/pl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak stworzyć wykres Excel z linią trendu i wyeksportować go jako obraz przy użyciu Aspose.Cells dla Java](/cells/pl/java/advanced-excel-charts/trendline-analysis/)

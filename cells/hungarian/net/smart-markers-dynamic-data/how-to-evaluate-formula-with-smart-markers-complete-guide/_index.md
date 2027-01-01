@@ -195,6 +195,6 @@ Boldog kódolást, és legyenek a táblázataid mindig helyesen számolóak!
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan valósítsuk meg az Aspose.Cells okos jelölőket C#-ban dinamikus Excel jelentéskészítéshez](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Dinamikus képletek használata az Aspose.Cells okos jelölőkkel](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [IsBlank kiértékelése okos jelölőkkel az Aspose.Cells-ben](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Hogyan valósítsuk meg az Aspose.Cells okos jelölőket C#-ban dinamikus Excel jelentéskészítéshez](/cells/hu/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Dinamikus képletek használata az Aspose.Cells okos jelölőkkel](/cells/hu/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [IsBlank kiértékelése okos jelölőkkel az Aspose.Cells-ben](/cells/hu/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

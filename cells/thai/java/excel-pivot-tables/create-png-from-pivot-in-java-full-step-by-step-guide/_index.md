@@ -204,6 +204,6 @@ Aspose ให้คุณควบคุมอย่างละเอียด�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณ.
 
-- [ส่งออก Excel Workbook เป็นภาพโดยใช้ Aspose.Cells for Java: คู่มือขั้นตอนโดยขั้นตอน](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [ปรับแต่งการแปลภาษาของ Pivot Table & การส่งออก PDF ใน Java ด้วย Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [วิธีจัดการความเข้ากันได้ของ Excel Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [ส่งออก Excel Workbook เป็นภาพโดยใช้ Aspose.Cells for Java: คู่มือขั้นตอนโดยขั้นตอน](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [ปรับแต่งการแปลภาษาของ Pivot Table & การส่งออก PDF ใน Java ด้วย Aspose.Cells](/cells/th/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [วิธีจัดการความเข้ากันได้ของ Excel Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/th/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

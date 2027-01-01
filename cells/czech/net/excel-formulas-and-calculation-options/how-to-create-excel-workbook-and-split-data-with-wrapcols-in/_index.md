@@ -247,6 +247,6 @@ Experimentujte s různými zdroji pole, počty sloupců a dalšími vzorci, abys
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Vytvořit Excel sešit – Převést pole na matici s WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Vytvořit Excel sešit C# – Průvodce krok za krokem](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Jak použít WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/cs/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Vytvořit Excel sešit – Převést pole na matici s WRAPCOLS](/cells/cs/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Vytvořit Excel sešit C# – Průvodce krok za krokem](/cells/cs/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

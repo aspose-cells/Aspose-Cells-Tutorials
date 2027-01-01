@@ -287,6 +287,6 @@ namespace ExcelTemplateDemo
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как сгенерировать Excel‑отчёт, объединяя Excel‑шаблон со Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [Как сгенерировать Excel‑отчёт в C# – Полное руководство с использованием SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers: Генерация Excel из модели в C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Как сгенерировать Excel‑отчёт, объединяя Excel‑шаблон со Smart Markers](/cells/ru/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [Как сгенерировать Excel‑отчёт в C# – Полное руководство с использованием SmartMarker](/cells/ru/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers: Генерация Excel из модели в C#](/cells/ru/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

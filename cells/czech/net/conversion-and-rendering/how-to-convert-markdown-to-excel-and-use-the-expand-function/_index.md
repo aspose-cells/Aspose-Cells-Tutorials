@@ -232,6 +232,6 @@ Spusťte program a poté prohlédněte vygenerované soubory v `YOUR_DIRECTORY`.
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak použít Aspose.Cells ImportFromMarkdown k vytvoření Excelu z Markdownu v C# – krok za krokem průvodce](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
-- [Převod Markdownu do Excelu – Kompletní průvodce s použitím Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
-- [Jak načíst Markdown a převést jej do Excelu – krok za krokem průvodce](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
+- [Jak použít Aspose.Cells ImportFromMarkdown k vytvoření Excelu z Markdownu v C# – krok za krokem průvodce](/cells/cs/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
+- [Převod Markdownu do Excelu – Kompletní průvodce s použitím Aspose.Cells](/cells/cs/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
+- [Jak načíst Markdown a převést jej do Excelu – krok za krokem průvodce](/cells/cs/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)

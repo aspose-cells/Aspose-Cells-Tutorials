@@ -224,6 +224,6 @@ Nyní víte, jak **get custom property java** pomocí Aspose.Cells a jak **retri
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat vlastní Excel vlastnosti do PDF pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Správa vlastních vlastností Excel sešitu pomocí Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Jak vytvořit vlastní statickou hodnotovou funkci v Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Jak exportovat vlastní Excel vlastnosti do PDF pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Správa vlastních vlastností Excel sešitu pomocí Aspose.Cells .NET](/cells/cs/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Jak vytvořit vlastní statickou hodnotovou funkci v Aspose.Cells Java](/cells/cs/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

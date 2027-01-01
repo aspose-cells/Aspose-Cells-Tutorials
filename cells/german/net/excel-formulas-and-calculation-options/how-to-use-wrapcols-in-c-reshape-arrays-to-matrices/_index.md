@@ -201,6 +201,6 @@ Jetzt haben Sie **converted 1d to 2d** für jede Länge durchgeführt und erhalt
 
 ## Verwandte Tutorials
 
-- [Wie man Aspose.Cells für .NET verwendet, um Zellbereiche als Datenbeschriftungen in Diagrammen anzuzeigen](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Wie man die Excel‑IF‑Funktion verwendet](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Wie man Aspose.Cells für .NET verwendet, um Zellbereiche als Datenbeschriftungen in Diagrammen anzuzeigen](/cells/de/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/de/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Wie man die Excel‑IF‑Funktion verwendet](/cells/de/java/basic-excel-functions/how-to-use-excel-if-function/)

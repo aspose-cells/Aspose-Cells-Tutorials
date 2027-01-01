@@ -236,6 +236,6 @@ namespace RemoveExcelAutoFilter
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Aspose.Cells for .NET을 사용해 Excel에서 AutoFilter 구현하기 (데이터 분석 가이드)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용해 Excel 자동 필터 'EndsWith' 구현하기](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [C#로 Excel에서 필터 UI 지우기 – AutoFilter 버튼 제거](/cells/ko/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Aspose.Cells for .NET을 사용해 Excel에서 AutoFilter 구현하기 (데이터 분석 가이드)](/cells/ko/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용해 Excel 자동 필터 'EndsWith' 구현하기](/cells/ko/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

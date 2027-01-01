@@ -235,6 +235,6 @@ Jika library menolak menghapus header, Anda akan melihat pesan fallback sebagai 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Manajemen Baris Efisien di Excel menggunakan Aspose.Cells untuk Java: Menyisipkan dan Menghapus Baris](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Cara Menghapus Baris Kosong dari File Excel menggunakan Aspose.Cells untuk Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/id/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Manajemen Baris Efisien di Excel menggunakan Aspose.Cells untuk Java: Menyisipkan dan Menghapus Baris](/cells/id/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Cara Menghapus Baris Kosong dari File Excel menggunakan Aspose.Cells untuk Java](/cells/id/java/data-manipulation/delete-blank-rows-aspose-cells-java/)

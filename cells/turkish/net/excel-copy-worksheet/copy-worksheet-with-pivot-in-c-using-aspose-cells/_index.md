@@ -239,6 +239,6 @@ Bu uzantılar, karmaşık raporlama senaryolarını yönetebilen sağlam Excel o
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Aspose.Cells kullanarak bir Çalışma Kitabından Diğerine Çalışma Sayfası Kopyalama](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [C# ile Pivot Tablosu Nasıl Kopyalanır – Excel'i PPTX'e Dönüştür, Aralığı Kopyala ve Metin Kutusu Oluştur](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt](/cells/tr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Aspose.Cells kullanarak bir Çalışma Kitabından Diğerine Çalışma Sayfası Kopyalama](/cells/tr/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [C# ile Pivot Tablosu Nasıl Kopyalanır – Excel'i PPTX'e Dönüştür, Aralığı Kopyala ve Metin Kutusu Oluştur](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -202,6 +202,6 @@ Deletion prevented: Cannot delete the header row of a table.
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells .NET 在 Excel 中删除多行：数据操作的完整指南](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [使用 Aspose.Cells .NET 在 Excel 中删除空白行：数据清理指南](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 在 Excel 中删除多行：数据操作的完整指南](/cells/zh/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [使用 Aspose.Cells .NET 在 Excel 中删除空白行：数据清理指南](/cells/zh/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

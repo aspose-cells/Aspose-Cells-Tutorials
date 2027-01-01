@@ -258,6 +258,6 @@ for (int i = 0; i < customerGroups.size(); i++) {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δεσμεύση Δεδομένων Προτύπου σε Excel: Populate Templates with C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [Εξαγωγή Δεδομένων σε Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [επανάληψη δεδομένων σε excel – Populate template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Δεσμεύση Δεδομένων Προτύπου σε Excel: Populate Templates with C#](/cells/el/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [Εξαγωγή Δεδομένων σε Excel: Populate a Template from an Array in C#](/cells/el/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [επανάληψη δεδομένων σε excel – Populate template with SmartMarker](/cells/el/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

@@ -285,6 +285,6 @@ Jste připraveni na další krok? Zkuste přidat obrázky, vzorce nebo dokonce g
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Automatizace Excel sešitů s Aspose.Cells .NET: Využití Smart Markers pro efektivní zpracování dat](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Ovládněte Aspose.Cells .NET Smart Markers a integraci DataTable pro efektivní správu dat v Excelu](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Ovládněte Aspose.Cells .NET Smart Markers pro integraci dat v Excelu](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Automatizace Excel sešitů s Aspose.Cells .NET: Využití Smart Markers pro efektivní zpracování dat](/cells/cs/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Ovládněte Aspose.Cells .NET Smart Markers a integraci DataTable pro efektivní správu dat v Excelu](/cells/cs/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Ovládněte Aspose.Cells .NET Smart Markers pro integraci dat v Excelu](/cells/cs/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

@@ -284,6 +284,6 @@ Experimentieren Sie mit verschiedenen Marker‑Layouts, und Sie werden schnell d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu beherrschen und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Listenobjekte mit Aspose.Cells .NET erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Wie man Excel‑Tabellen mit Aspose.Cells für .NET erstellt und formatiert | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Excel-Listenobjekte mit Aspose.Cells .NET erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Wie man Excel‑Tabellen mit Aspose.Cells für .NET erstellt und formatiert | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

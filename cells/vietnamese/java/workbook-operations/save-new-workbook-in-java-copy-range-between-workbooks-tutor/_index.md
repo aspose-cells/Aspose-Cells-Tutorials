@@ -204,6 +204,6 @@ Hãy thử ngay, điều chỉnh địa chỉ vùng, và xem bạn có thể t�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được minh họa trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thực Hiện Named Range với Phạm Vi Workbook trong Aspose.Cells Java để Quản Lý Dữ Liệu Excel Nâng Cao](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Lưu Excel Workbook với Aspose.Cells cho Java – Hướng Dẫn Toàn Diện](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Lưu Tệp Excel Java với Aspose.Cells – Thành Thạo Tự Động Hóa Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Cách Thực Hiện Named Range với Phạm Vi Workbook trong Aspose.Cells Java để Quản Lý Dữ Liệu Excel Nâng Cao](/cells/vi/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Lưu Excel Workbook với Aspose.Cells cho Java – Hướng Dẫn Toàn Diện](/cells/vi/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Lưu Tệp Excel Java với Aspose.Cells – Thành Thạo Tự Động Hóa Workbook](/cells/vi/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

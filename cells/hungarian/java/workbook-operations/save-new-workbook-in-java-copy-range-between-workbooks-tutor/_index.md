@@ -205,6 +205,6 @@ Próbáld ki, módosítsd a tartománycímét, és figyeld meg, milyen gyorsan a
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan valósítsunk meg egy névvel ellátott tartományt munkafüzet‑szinttel az Aspose.Cells Java‑ban a fejlett Excel‑adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Excel munkafüzet mentése Aspose.Cells for Java‑val – Teljes útmutató](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Excel fájl mentése Java‑ban az Aspose.Cells‑szel – A munkafüzet‑automatizálás mestersége](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Hogyan valósítsunk meg egy névvel ellátott tartományt munkafüzet‑szinttel az Aspose.Cells Java‑ban a fejlett Excel‑adatkezeléshez](/cells/hu/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Excel munkafüzet mentése Aspose.Cells for Java‑val – Teljes útmutató](/cells/hu/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Excel fájl mentése Java‑ban az Aspose.Cells‑szel – A munkafüzet‑automatizálás mestersége](/cells/hu/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

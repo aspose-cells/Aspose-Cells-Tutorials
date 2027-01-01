@@ -238,6 +238,6 @@ Ora sai come **convert Excel to PowerPoint** impostando con precisione **set pri
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come impostare un'area di stampa in Excel usando Aspose.Cells per .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Imposta l'area di stampa in Excel ed esportala in PowerPoint – Guida passo‑per‑passo](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Come impostare un'area di stampa in Excel usando Aspose.Cells per .NET](/cells/it/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Imposta l'area di stampa in Excel ed esportala in PowerPoint – Guida passo‑per‑passo](/cells/it/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)

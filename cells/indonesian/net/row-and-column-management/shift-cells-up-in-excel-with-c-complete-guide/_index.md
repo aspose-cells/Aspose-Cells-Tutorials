@@ -235,6 +235,6 @@ Punya pertanyaan atau contoh penggunaan menarik yang ingin dibagikan? Tinggalkan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Delete Multiple Rows in Excel with Aspose.Cells .NET: Panduan Komprehensif untuk Manipulasi Data](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Delete Multiple Rows in Excel with Aspose.Cells .NET: Panduan Komprehensif untuk Manipulasi Data](/cells/id/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: Panduan Komprehensif](/cells/id/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/id/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

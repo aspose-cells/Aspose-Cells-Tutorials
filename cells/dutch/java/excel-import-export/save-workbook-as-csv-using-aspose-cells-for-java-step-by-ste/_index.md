@@ -225,6 +225,6 @@ Je weet nu hoe je **werkmap opslaan als CSV** kunt doen met Aspose.Cells voor Ja
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Excel‑bestanden trimmen en opslaan als CSV met Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Hoe een Excel‑werkmap op te slaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/nl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Excel‑bestanden trimmen en opslaan als CSV met Aspose.Cells in Java](/cells/nl/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Hoe een Excel‑werkmap op te slaan in Java met Aspose.Cells](/cells/nl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

@@ -251,6 +251,6 @@ Excel에서 파일을 열면 태그가 설명한 대로 정확히 배치된 것�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용해 Excel 셀을 이름으로 접근하는 방법: 단계별 가이드](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 셀에 테두리를 추가하는 방법: 단계별 가이드](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용해 Excel에 페이지 나누기를 추가하는 포괄적 가이드](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Aspose.Cells for .NET을 사용해 Excel 셀을 이름으로 접근하는 방법: 단계별 가이드](/cells/ko/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 셀에 테두리를 추가하는 방법: 단계별 가이드](/cells/ko/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용해 Excel에 페이지 나누기를 추가하는 포괄적 가이드](/cells/ko/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

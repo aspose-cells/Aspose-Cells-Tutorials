@@ -219,6 +219,6 @@ Boldog kódolást, és élvezze a precízió‑vezérelt CSV exportokat!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan töltsön be és mentse az Excelt CSV-be az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Hogyan exportáljon CSV-t Java-val – Jelentős számjegyek beállítása és tartomány exportálása CSV-be](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [Excel fájlok vágása és mentése CSV-be az Aspose.Cells Java használatával](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Hogyan töltsön be és mentse az Excelt CSV-be az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hogyan exportáljon CSV-t Java-val – Jelentős számjegyek beállítása és tartomány exportálása CSV-be](/cells/hu/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [Excel fájlok vágása és mentése CSV-be az Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

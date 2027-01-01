@@ -186,6 +186,6 @@ using (MemoryStream ms = new MemoryStream())
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [บันทึกเวิร์กบุ๊กเป็น CSV – คู่มือครบถ้วนสำหรับการส่งออก Excel เป็น CSV ด้วยการควบคุม](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
-- [บันทึกเวิร์กบุ๊กเป็น CSV ใน C# – ส่งออก Excel เป็น CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [สร้างและบันทึกเวิร์กบุ๊ก Excel เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [บันทึกเวิร์กบุ๊กเป็น CSV – คู่มือครบถ้วนสำหรับการส่งออก Excel เป็น CSV ด้วยการควบคุม](/cells/th/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
+- [บันทึกเวิร์กบุ๊กเป็น CSV ใน C# – ส่งออก Excel เป็น CSV](/cells/th/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [สร้างและบันทึกเวิร์กบุ๊ก Excel เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

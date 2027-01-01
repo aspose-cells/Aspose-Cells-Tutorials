@@ -199,6 +199,6 @@ Heb je een eigen draai die je wilt delen? Laat een reactie achter, experimenteer
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe aangepaste documenteigenschappen in Excel te benaderen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Hoe aangepaste Excel‑eigenschappen naar PDF te exporteren met Aspose.Cells voor Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Aangepaste content‑type‑eigenschappen toevoegen aan Excel‑werkboeken met Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Hoe aangepaste documenteigenschappen in Excel te benaderen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Hoe aangepaste Excel‑eigenschappen naar PDF te exporteren met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Aangepaste content‑type‑eigenschappen toevoegen aan Excel‑werkboeken met Aspose.Cells Java](/cells/nl/java/tables-structured-references/aspose-cells-java-custom-content-types/)

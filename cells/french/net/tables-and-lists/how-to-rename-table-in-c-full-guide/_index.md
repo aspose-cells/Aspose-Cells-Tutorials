@@ -291,6 +291,6 @@ Vous avez d'autres questions ? Laissez un commentaire, ou explorez notre proch
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET&#58; Guide étape par étape](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Comment supprimer des feuilles de calcul Excel par nom avec Aspose.Cells en .NET pour une gestion efficace des fichiers](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Comment personnaliser le nom d'onglet d'une seule feuille en HTML avec Aspose.Cells pour .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET&#58; Guide étape par étape](/cells/fr/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Comment supprimer des feuilles de calcul Excel par nom avec Aspose.Cells en .NET pour une gestion efficace des fichiers](/cells/fr/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Comment personnaliser le nom d'onglet d'une seule feuille en HTML avec Aspose.Cells pour .NET](/cells/fr/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

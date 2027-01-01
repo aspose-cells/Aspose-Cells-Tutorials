@@ -209,6 +209,6 @@ Conversion complete! Check YOUR_DIRECTORY/presentation.pptx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells في Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [كيفية إنشاء وتكوين صناديق النص في Excel باستخدام Aspose.Cells Java لتحسين عرض البيانات](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [كيفية إنشاء وحفظ ملف Excel Workbook كـ SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells في Java](/cells/ar/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [كيفية إنشاء وتكوين صناديق النص في Excel باستخدام Aspose.Cells Java لتحسين عرض البيانات](/cells/ar/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [كيفية إنشاء وحفظ ملف Excel Workbook كـ SVG باستخدام Aspose.Cells for Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

@@ -144,6 +144,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **hoe autofilter in 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Autofilter uit Excel verwijderen met Java – Complete gids](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
-- [Hoe AutoFilter in Excel wissen met Java – Complete gids](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
-- [Hoe AutoFilter in Excel uitschakelen met Java – Complete gids](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
+- [Autofilter uit Excel verwijderen met Java – Complete gids](/cells/nl/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
+- [Hoe AutoFilter in Excel wissen met Java – Complete gids](/cells/nl/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
+- [Hoe AutoFilter in Excel uitschakelen met Java – Complete gids](/cells/nl/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)

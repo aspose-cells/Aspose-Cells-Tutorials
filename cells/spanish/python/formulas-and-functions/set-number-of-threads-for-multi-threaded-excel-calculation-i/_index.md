@@ -237,6 +237,6 @@ Acabamos de **establecer el número de hilos** para un flujo de trabajo de Excel
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Optimizar cálculos de Excel usando Aspose.Cells Java: Dominando cadenas de cálculo para un procesamiento eficiente de libros](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Establecer el número de página inicial en Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimizar cálculos de Excel usando Aspose.Cells Java: Dominando cadenas de cálculo para un procesamiento eficiente de libros](/cells/es/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Establecer el número de página inicial en Excel](/cells/es/net/excel-page-setup/set-excel-first-page-number/)

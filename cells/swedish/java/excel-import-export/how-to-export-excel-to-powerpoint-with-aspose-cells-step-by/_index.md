@@ -281,6 +281,6 @@ Denna handledning demonstrerade **hur man exporterar Excel** till PowerPoint med
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Hur man exporterar Excel till PowerPoint – Steg‑för‑steg‑guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Hur man exporterar Excel till PowerPoint med C# – Komplett guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/sv/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Hur man exporterar Excel till PowerPoint – Steg‑för‑steg‑guide](/cells/sv/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Hur man exporterar Excel till PowerPoint med C# – Komplett guide](/cells/sv/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)

@@ -175,6 +175,6 @@ C2 = 6
 
 以下教程涵盖与本指南紧密相关的主题，基于其中演示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/zh/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/zh/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/zh/net/range-management/excel-union-range-aspose-cells-net/)

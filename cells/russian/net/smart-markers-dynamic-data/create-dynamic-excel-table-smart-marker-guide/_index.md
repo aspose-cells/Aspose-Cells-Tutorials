@@ -219,6 +219,6 @@ namespace DynamicExcelDemo
 
 ## Связанные руководства
 
-- [Создание сводной таблицы в Excel с помощью Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Создание динамических линейных диаграмм в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Как создать флажки в Excel с использованием Aspose.Cells for .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Создание сводной таблицы в Excel с помощью Aspose.Cells for .NET](/cells/ru/net/pivot-tables/create-pivot-table/)
+- [Создание динамических линейных диаграмм в Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/ru/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Как создать флажки в Excel с использованием Aspose.Cells for .NET | Руководство по проверке данных](/cells/ru/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

@@ -136,6 +136,6 @@ Khi `EmbedFonts` được đặt là `true`, Aspose.Cells chuyển đổi mỗi 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Cách nhúng phông chữ trong HTML – Chuyển Excel sang HTML với C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET: Ẩn nội dung chồng lên](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap](/cells/vi/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Cách nhúng phông chữ trong HTML – Chuyển Excel sang HTML với C#](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET: Ẩn nội dung chồng lên](/cells/vi/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

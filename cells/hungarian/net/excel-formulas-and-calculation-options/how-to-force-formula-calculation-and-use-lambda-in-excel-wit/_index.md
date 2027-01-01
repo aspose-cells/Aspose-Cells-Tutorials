@@ -209,6 +209,6 @@ Boldog kódolást!
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Képlet számításának kényszerítése C#-ban – Teljes útmutató az Excel automatizáláshoz](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Egyedi számítási motor megvalósítása Aspose.Cells for .NET használatával | Excel képlet fejlesztés](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-- [Excel munkafüzetek optimalizálása manuális képletszámítás beállításával az Aspose.Cells for .NET-ben](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+- [Képlet számításának kényszerítése C#-ban – Teljes útmutató az Excel automatizáláshoz](/cells/hu/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Egyedi számítási motor megvalósítása Aspose.Cells for .NET használatával | Excel képlet fejlesztés](/cells/hu/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Excel munkafüzetek optimalizálása manuális képletszámítás beállításával az Aspose.Cells for .NET-ben](/cells/hu/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

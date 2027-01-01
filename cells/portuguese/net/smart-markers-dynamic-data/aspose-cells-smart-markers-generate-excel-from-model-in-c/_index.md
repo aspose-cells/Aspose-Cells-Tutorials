@@ -287,6 +287,6 @@ Feliz codificação, e que suas planilhas estejam sempre perfeitamente preenchid
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automatizar Pastas de Trabalho Excel com Aspose.Cells .NET: Utilizar Smart Markers para Processamento Eficiente de Dados](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Dominar Aspose.Cells .NET Smart Markers & Integração DataTable para Gerenciamento Eficiente de Dados no Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Dominar Aspose.Cells .NET Smart Markers para Integração de Dados no Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Automatizar Pastas de Trabalho Excel com Aspose.Cells .NET: Utilizar Smart Markers para Processamento Eficiente de Dados](/cells/pt/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Dominar Aspose.Cells .NET Smart Markers & Integração DataTable para Gerenciamento Eficiente de Dados no Excel](/cells/pt/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Dominar Aspose.Cells .NET Smart Markers para Integração de Dados no Excel](/cells/pt/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

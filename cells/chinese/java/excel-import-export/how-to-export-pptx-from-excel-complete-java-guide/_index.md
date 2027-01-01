@@ -254,6 +254,6 @@ public class ExportShapesToPptx {
 
 以下教程与本指南紧密相关，帮助你在已有技术基础上进一步提升。每篇资源都提供完整的代码示例和逐步解释，助你掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)（将 Excel 打印区域导出为 HTML）
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)（使用 Aspose.Cells Java 创建并导出 Excel 为 HTML）
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)（创建带趋势线的 Excel 图表并导出为图片）
+- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/zh/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)（将 Excel 打印区域导出为 HTML）
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/zh/java/workbook-operations/aspose-cells-java-excel-html-export/)（使用 Aspose.Cells Java 创建并导出 Excel 为 HTML）
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/zh/java/advanced-excel-charts/trendline-analysis/)（创建带趋势线的 Excel 图表并导出为图片）

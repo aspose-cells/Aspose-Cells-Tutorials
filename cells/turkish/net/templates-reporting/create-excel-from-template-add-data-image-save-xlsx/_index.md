@@ -97,6 +97,6 @@ Worksheet sheet = workbook.Worksheets[0];
 
 ## İlgili Eğitimler
 
-- [Aspose.Cells for .NET kullanarak Excel'e Görüntü Ekleme: Adım Adım Rehber](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Aspose.Cells .NET ile Grafikler İçeren Excel Çalışma Kitabı Oluşturma | Adım Adım Rehber](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET kullanarak Excel'e Görüntü Ekleme: Adım Adım Rehber](/cells/tr/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Aspose.Cells .NET ile Grafikler İçeren Excel Çalışma Kitabı Oluşturma | Adım Adım Rehber](/cells/tr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

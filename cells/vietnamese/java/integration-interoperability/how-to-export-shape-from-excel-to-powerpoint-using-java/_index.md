@@ -220,6 +220,6 @@ Bạn có thể tự do điều chỉnh mã cho xử lý hàng loạt hoặc tí
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất shape với ShapeExportOptions trong Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Cách xuất biểu đồ từ Excel sang PowerPoint – Hướng dẫn Java đầy đủ](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Cách xuất shape với ShapeExportOptions trong Java](/cells/vi/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Cách xuất sheet Excel sang PowerPoint với Aspose.Cells trong Java](/cells/vi/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cách xuất biểu đồ từ Excel sang PowerPoint – Hướng dẫn Java đầy đủ](/cells/vi/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

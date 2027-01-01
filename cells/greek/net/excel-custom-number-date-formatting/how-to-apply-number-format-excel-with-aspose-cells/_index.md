@@ -216,6 +216,6 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [εφαρμογή μορφής αριθμού excel – Οδηγός βήμα‑βήμα για τη μορφοποίηση στηλών](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Δημιουργία βιβλίου εργασίας Excel C# – Εφαρμογή μορφής νομίσματος και εισαγωγή DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Ορισμός μορφής ημερομηνίας στο Excel με C# – Πλήρης οδηγός μορφοποίησης εισαγωγής](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [εφαρμογή μορφής αριθμού excel – Οδηγός βήμα‑βήμα για τη μορφοποίηση στηλών](/cells/el/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Δημιουργία βιβλίου εργασίας Excel C# – Εφαρμογή μορφής νομίσματος και εισαγωγή DataTable](/cells/el/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Ορισμός μορφής ημερομηνίας στο Excel με C# – Πλήρης οδηγός μορφοποίησης εισαγωγής](/cells/el/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

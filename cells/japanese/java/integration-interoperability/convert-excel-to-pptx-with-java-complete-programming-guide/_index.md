@@ -213,6 +213,6 @@ Aspose.Cells for Java を使って **Excel を PPTX に変換**するシンプ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。すべて実践的なコード例とステップバイステップの解説が付属しています。
 
-- [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [How to Create and Configure Text Boxes in Excel Using Aspose.Cells Java for Enhanced Data Presentation](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/ja/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [How to Create and Configure Text Boxes in Excel Using Aspose.Cells Java for Enhanced Data Presentation](/cells/ja/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

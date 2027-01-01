@@ -293,6 +293,6 @@ Känn dig fri att experimentera, och om du stöter på problem, lämna en kommen
 
 De följande handledningarna täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man renderar Excel‑ark som bilder med Aspose.Cells .NET för sömlös datavisualisering](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
-- [Hur man renderar Excel‑ark som bilder med Aspose.Cells för Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-- [Hur man effektivt filtrerar data vid inläsning av Excel‑arbetsböcker med Aspose.Cells i Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Hur man renderar Excel‑ark som bilder med Aspose.Cells .NET för sömlös datavisualisering](/cells/sv/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
+- [Hur man renderar Excel‑ark som bilder med Aspose.Cells för Java (Workbook Operations)](/cells/sv/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Hur man effektivt filtrerar data vid inläsning av Excel‑arbetsböcker med Aspose.Cells i Java](/cells/sv/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

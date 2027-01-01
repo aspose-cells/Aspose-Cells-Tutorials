@@ -189,6 +189,6 @@ Van kérdésed vagy szeretnél megosztani egy izgalmas felhasználási esetet? H
 
 ## Kapcsolódó oktatóanyagok
 
-- [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési oktatóanyag](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Hogyan hozzunk létre munkafüzet‑szintű névvel jelölt tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/hu/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési oktatóanyag](/cells/hu/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Hogyan hozzunk létre munkafüzet‑szintű névvel jelölt tartományokat Excelben az Aspose.Cells .NET használatával](/cells/hu/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -216,6 +216,6 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Как создавать и настраивать книги Excel с Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Как создавать и стилизовать таблицы Excel с помощью Aspose.Cells для .NET | пошаговое руководство](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/ru/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Как создавать и настраивать книги Excel с Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Как создавать и стилизовать таблицы Excel с помощью Aspose.Cells для .NET | пошаговое руководство](/cells/ru/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

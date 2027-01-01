@@ -178,6 +178,6 @@ Voel je vrij om te experimenteren met verschillende aantallen cijfers en scheidi
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel opslaan als tekst – Complete C#‑gids voor exporteren van Excel naar TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Excel‑werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java \| Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel opslaan als tekst – Complete C#‑gids voor exporteren van Excel naar TXT](/cells/nl/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Excel‑werkmap exporteren als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap gids](/cells/nl/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

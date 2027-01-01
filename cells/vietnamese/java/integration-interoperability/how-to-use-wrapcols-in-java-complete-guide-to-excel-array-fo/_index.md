@@ -218,6 +218,6 @@ Chúng tôi đã trình bày **cách sử dụng WRAPCOLS** trong Java, cho bạ
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Aspose.Cells cho Java: Cách Tạo và Định Dạng Workbook Excel Hiệu Quả](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-- [Cách Tạo Danh Sách Xác Thực Dữ Liệu Excel với Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Cách Áp Dụng Kiểu Dáng cho Các Ô Excel Sử Dụng Aspose.Cells cho Java - Hướng Dẫn Đầy Đủ](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells cho Java: Cách Tạo và Định Dạng Workbook Excel Hiệu Quả](/cells/vi/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Cách Tạo Danh Sách Xác Thực Dữ Liệu Excel với Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Cách Áp Dụng Kiểu Dáng cho Các Ô Excel Sử Dụng Aspose.Cells cho Java - Hướng Dẫn Đầy Đủ](/cells/vi/java/formatting/apply-styles-excel-aspose-cells-java/)

@@ -194,6 +194,6 @@ Tam biçimlendirme, dondurulmuş bölme desteği ve güvenilir veri temsili ile 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Bölmeleri Korumak](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Excel'i HTML olarak Kaydet – Biçimlendirme ile Excel Dışa Aktarmanın Tam Kılavuzu](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'ye Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Bölmeleri Korumak](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Excel'i HTML olarak Kaydet – Biçimlendirme ile Excel Dışa Aktarmanın Tam Kılavuzu](/cells/tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'ye Dışa Aktarma](/cells/tr/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

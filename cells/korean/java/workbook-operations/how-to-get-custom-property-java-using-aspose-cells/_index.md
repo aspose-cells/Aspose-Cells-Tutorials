@@ -224,6 +224,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/ko/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/ko/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/ko/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

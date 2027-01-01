@@ -255,6 +255,6 @@ for (int i = 0; i < customerGroups.size(); i++) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [ربط البيانات بالقالب في Excel: تعبئة القوالب باستخدام C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [تصدير البيانات إلى Excel: تعبئة قالب من مصفوفة في C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [تكرار البيانات في Excel – تعبئة القالب باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [ربط البيانات بالقالب في Excel: تعبئة القوالب باستخدام C#](/cells/ar/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [تصدير البيانات إلى Excel: تعبئة قالب من مصفوفة في C#](/cells/ar/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [تكرار البيانات في Excel – تعبئة القالب باستخدام SmartMarker](/cells/ar/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

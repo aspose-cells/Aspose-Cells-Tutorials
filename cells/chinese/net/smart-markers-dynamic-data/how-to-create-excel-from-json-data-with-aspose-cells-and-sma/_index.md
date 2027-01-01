@@ -201,6 +201,6 @@ class SmartMarkerJsonDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：综合指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose Cells GridJs 教程 – 使用惰性加载将 Excel 数据导出为 JSON](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
+- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：综合指南](/cells/zh/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose Cells GridJs 教程 – 使用惰性加载将 Excel 数据导出为 JSON](/cells/zh/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [使用 Aspose.Cells Smart Marker 从 JSON 创建 Excel（西班牙语）](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

@@ -265,6 +265,6 @@ Nyugodtan módosítsd a színeket, bővítsd a stílus tömböt, vagy csatlakozt
 
 ## Kapcsolódó útmutatók
 
-- [Hogyan állítsuk be az Excel oszlop szélességét pixelben az Aspose.Cells .NET használatával | Útmutató fejlesztőknek](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Hogyan állítsuk be az oszlopszélességet Excelben az Aspose.Cells for .NET használatával – Teljes útmutató](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Excel oszlopszélességek beállítása pixelben az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Hogyan állítsuk be az Excel oszlop szélességét pixelben az Aspose.Cells .NET használatával | Útmutató fejlesztőknek](/cells/hu/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Hogyan állítsuk be az oszlopszélességet Excelben az Aspose.Cells for .NET használatával – Teljes útmutató](/cells/hu/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Excel oszlopszélességek beállítása pixelben az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

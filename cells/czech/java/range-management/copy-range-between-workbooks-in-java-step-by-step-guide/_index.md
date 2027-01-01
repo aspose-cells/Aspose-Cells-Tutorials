@@ -217,6 +217,6 @@ Neváhejte experimentovat s různými adresami rozsahů, více kontingenčními 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Kopírování obrázků mezi listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Kopírování nastavení rozvržení stránky mezi listy v Excelu pomocí Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Kopírování listů Excelu mezi sešity](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Kopírování obrázků mezi listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Kopírování nastavení rozvržení stránky mezi listy v Excelu pomocí Aspose.Cells Java](/cells/cs/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Kopírování listů Excelu mezi sešity](/cells/cs/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

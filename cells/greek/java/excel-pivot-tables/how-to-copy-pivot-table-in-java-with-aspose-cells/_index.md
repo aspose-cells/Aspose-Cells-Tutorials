@@ -181,6 +181,6 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αντιγράψετε περιοχή και να διατηρήσετε έναν πίνακα pivot σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Πώς να αντιγράψετε έναν πίνακα pivot μεταξύ φύλλων εργασίας σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Πώς να αντιγράψετε πίνακα pivot σε νέο βιβλίο εργασίας σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Πώς να αντιγράψετε περιοχή και να διατηρήσετε έναν πίνακα pivot σε Java](/cells/el/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Πώς να αντιγράψετε έναν πίνακα pivot μεταξύ φύλλων εργασίας σε Java](/cells/el/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Πώς να αντιγράψετε πίνακα pivot σε νέο βιβλίο εργασίας σε Java](/cells/el/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

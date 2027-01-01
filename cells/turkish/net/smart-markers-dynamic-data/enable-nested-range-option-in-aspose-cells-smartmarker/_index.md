@@ -239,6 +239,6 @@ Sorularınız veya zor bir senaryonuz mu var? Aşağıya bir yorum bırakın, iy
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Akıllı İşaretçilerle İç İçe Nesneleri İşleme Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Aspose.Cells for Java ile İç İçe Veri Kullanarak Excel Doldurma: Kapsamlı Rehber](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Akıllı İşaretçilerle İç İçe Nesneleri İşleme Aspose.Cells](/cells/tr/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Aspose.Cells for Java ile İç İçe Veri Kullanarak Excel Doldurma: Kapsamlı Rehber](/cells/tr/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Excel İç İçe Veri Doldurma Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

@@ -185,6 +185,6 @@ fi
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε μια Εικόνα σε Διάγραμμα με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Μετατροπή Excel σε Εικόνα σε Java: Οδηγός Βήμα‑Βήμα Χρησιμοποιώντας Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Εξαγωγή Βιβλίου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Πώς να Προσθέσετε μια Εικόνα σε Διάγραμμα με Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Μετατροπή Excel σε Εικόνα σε Java: Οδηγός Βήμα‑Βήμα Χρησιμοποιώντας Aspose.Cells](/cells/el/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Εξαγωγή Βιβλίου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

@@ -266,6 +266,6 @@ Next, try:
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel számformátum beállítása Java-ban – Teljes útmutató](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Számformátum alkalmazása Excelben Java-val – Teljes Aspose.Cells útmutató](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Hogyan hozzunk létre Excel munkafüzetet valutaformátummal és félkövér betűtípussal Java-ban](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Excel számformátum beállítása Java-ban – Teljes útmutató](/cells/hu/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Számformátum alkalmazása Excelben Java-val – Teljes Aspose.Cells útmutató](/cells/hu/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Hogyan hozzunk létre Excel munkafüzetet valutaformátummal és félkövér betűtípussal Java-ban](/cells/hu/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

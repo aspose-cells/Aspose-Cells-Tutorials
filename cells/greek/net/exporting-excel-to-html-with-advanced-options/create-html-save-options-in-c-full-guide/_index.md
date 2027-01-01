@@ -225,6 +225,6 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πρόσθεση Προθέματος σε Στυλ Στοιχείων Πίνακα με Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Ορισμός Προεπιλεγμένης Γραμματοσειράς στη Μετατροπή Excel‑σε‑HTML με Aspose.Cells για .NET | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Πρόσθεση Προθέματος σε Στυλ Στοιχείων Πίνακα με Html Save Options](/cells/el/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Ορισμός Προεπιλεγμένης Γραμματοσειράς στη Μετατροπή Excel‑σε‑HTML με Aspose.Cells για .NET | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/el/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

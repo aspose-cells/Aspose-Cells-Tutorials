@@ -275,6 +275,6 @@ class SmartMarkerDetailSheetDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία αναφοράς master‑detail σε C# – Γέμισμα προτύπου Excel με SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [Πώς να δημιουργήσετε Excel από πρότυπο με C# και Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Γέμισμα προτύπου Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [Δημιουργία αναφοράς master‑detail σε C# – Γέμισμα προτύπου Excel με SmartMarker](/cells/el/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [Πώς να δημιουργήσετε Excel από πρότυπο με C# και Aspose.Cells](/cells/el/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Γέμισμα προτύπου Excel](/cells/el/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

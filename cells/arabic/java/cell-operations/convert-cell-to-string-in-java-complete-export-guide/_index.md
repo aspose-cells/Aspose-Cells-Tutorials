@@ -257,9 +257,9 @@ Exported display: 1.23E+04
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 بعد إتقان تحويل الأعمدة، يمكنك استكشاف سيناريوهات تصدير ذات صلة مثل تحويل الخلايا إلى صور، إنشاء تقارير HTML، أو تحويل أوراق العمل إلى رسومات PNG، كل ذلك بناءً على مفاهيم API الأساسية نفسها.
 
-- [كيفية تصدير خلايا إكسل كصور باستخدام Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [كيفية تصدير ورقة عمل إكسل إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [كيفية تصدير خلايا إكسل كصور باستخدام Aspose.Cells for Java](/cells/ar/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [كيفية تصدير ورقة عمل إكسل إلى PNG باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

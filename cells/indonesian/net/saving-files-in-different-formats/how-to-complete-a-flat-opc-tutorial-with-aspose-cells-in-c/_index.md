@@ -236,6 +236,6 @@ Silakan bereksperimen dengan file sumber yang berbeda, mengubah visibilitas lemb
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Memuat File Excel Tanpa Makro VBA Menggunakan Aspose.Cells untuk .NET | Panduan Operasi Workbook](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Memuat File Excel Tanpa Makro VBA Menggunakan Aspose.Cells untuk .NET | Panduan Operasi Workbook](/cells/id/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

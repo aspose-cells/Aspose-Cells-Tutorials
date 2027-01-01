@@ -252,6 +252,6 @@ SVG 파일을 열면 세 문자가 깔끔하게 표시됩니다.
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells Java로 Excel 차트를 SVG로 내보내는 방법](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Java에서 Aspose.Cells를 이용해 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java로 Excel 차트를 SVG로 내보내는 방법](/cells/ko/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Java에서 Aspose.Cells를 이용해 Excel 차트를 SVG로 변환하는 방법](/cells/ko/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

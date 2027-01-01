@@ -185,6 +185,6 @@ A1 after calculation: 42
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Java で Aspose.Cells を使用した数式計算の強制方法](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [.NET 用 Aspose.Cells で定義名なしで Excel ワークブックをロードする方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [C# で Excel の数式計算を強制し、ラムダを使用する方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [Java で Aspose.Cells を使用した数式計算の強制方法](/cells/ja/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [.NET 用 Aspose.Cells で定義名なしで Excel ワークブックをロードする方法](/cells/ja/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [C# で Excel の数式計算を強制し、ラムダを使用する方法](/cells/ja/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

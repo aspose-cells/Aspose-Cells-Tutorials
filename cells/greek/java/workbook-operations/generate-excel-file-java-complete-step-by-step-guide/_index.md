@@ -250,6 +250,6 @@ public class NewFunctionsDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML με Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Αποθήκευση αρχείου Excel Java με Aspose.Cells – Κατακτώντας την Αυτοματοποίηση Βιβλίου Εργασίας](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells for Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML με Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Αποθήκευση αρχείου Excel Java με Aspose.Cells – Κατακτώντας την Αυτοματοποίηση Βιβλίου Εργασίας](/cells/el/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

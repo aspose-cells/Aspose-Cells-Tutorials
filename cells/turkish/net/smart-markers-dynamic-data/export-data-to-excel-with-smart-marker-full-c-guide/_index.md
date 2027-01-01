@@ -202,6 +202,6 @@ Kodlamaktan keyif alın ve elektronik tablolarınızın her zaman hatasız olmas
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells Java Kullanarak Excel Verilerini HTML5'e Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Aspose.Cells Java ile Excel'den XML Verisi Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel Hücrelerinden Veri Alma: Kapsamlı Rehber](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Aspose.Cells Java Kullanarak Excel Verilerini HTML5'e Aktarma](/cells/tr/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells Java ile Excel'den XML Verisi Aktarma: Adım Adım Kılavuz](/cells/tr/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel Hücrelerinden Veri Alma: Kapsamlı Rehber](/cells/tr/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

@@ -249,6 +249,6 @@ for (int i = 0; i < 5; i++)
 
 Следующие руководства охватывают смежные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать и настроить Excel‑книги с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Как создать и сохранить Excel‑файлы с помощью Aspose.Cells для .NET: полное руководство](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Как создавать и оформлять Excel‑книги с помощью Aspose.Cells для .NET (руководство 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Как создать и настроить Excel‑книги с помощью Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Как создать и сохранить Excel‑файлы с помощью Aspose.Cells для .NET: полное руководство](/cells/ru/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Как создавать и оформлять Excel‑книги с помощью Aspose.Cells для .NET (руководство 2023)](/cells/ru/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

@@ -218,6 +218,6 @@ Se hai domande su come gestire cartelle di lavoro di grandi dimensioni o preserv
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Manipolazione della Tabella Pivot Excel con Aspose.Cells Java: Guida Completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [Come Aggiornare la Sorgente della Tabella Pivot Excel con Aspose.Cells per Java: Guida Completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Automatizza lo Styling e il Salvataggio della Tabella Pivot Excel con Aspose.Cells per Java: Guida Completa](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Manipolazione della Tabella Pivot Excel con Aspose.Cells Java: Guida Completa](/cells/it/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Come Aggiornare la Sorgente della Tabella Pivot Excel con Aspose.Cells per Java: Guida Completa](/cells/it/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Automatizza lo Styling e il Salvataggio della Tabella Pivot Excel con Aspose.Cells per Java: Guida Completa](/cells/it/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)

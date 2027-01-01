@@ -168,6 +168,6 @@ Si detectas caracteres inesperados, revisa el separador que elegiste. Algunos ca
 
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar Excel como Archivo de Texto con Separador Personalizado usando Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Guardar Excel como Archivo de Texto con Separador Personalizado usando Aspose.Cells](/cells/es/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Guardar Excel como Archivo de Texto con Separador Personalizado usando Aspose.Cells](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Guardar Excel como Archivo de Texto con Separador Personalizado usando Aspose.Cells](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

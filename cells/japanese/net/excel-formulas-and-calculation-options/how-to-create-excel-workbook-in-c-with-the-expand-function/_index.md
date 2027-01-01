@@ -199,6 +199,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [C#でExcelの余接関数を計算する方法 – ワークブック作成、EXPAND使用](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [C#でWRAPCOLSを使用する方法 – ラップ関数でExcelワークブックを作成](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [C#でExcelの余接関数を計算する方法 – ワークブック作成、EXPAND使用](/cells/ja/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [C#でWRAPCOLSを使用する方法 – ラップ関数でExcelワークブックを作成](/cells/ja/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -222,6 +222,6 @@ Jste připraveni na další krok? Zkuste exportovat sešit, který obsahuje graf
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání prefixu stylům tabulkových elementů pomocí Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Nastavení výchozího písma při konverzi Excel do HTML s Aspose.Cells pro .NET \| Průvodce operacemi sešitu](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Export vlastností Excel sešitu a listu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Přidání prefixu stylům tabulkových elementů pomocí Html Save Options](/cells/cs/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Nastavení výchozího písma při konverzi Excel do HTML s Aspose.Cells pro .NET \| Průvodce operacemi sešitu](/cells/cs/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Export vlastností Excel sešitu a listu do HTML pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

@@ -138,6 +138,6 @@ Ha az `EmbedFonts` értéke `true`, az Aspose.Cells minden használt TrueType/Op
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Excel munkafüzet létrehozása wrap függvényekkel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Hogyan ágyazzunk be betűtípusokat HTML-be – Excel konvertálása HTML-be C#‑al](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
-- [Hogyan konvertáljunk Excel fájlokat HTML-be az Aspose.Cells for .NET használatával: átfedő tartalom elrejtése](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Excel munkafüzet létrehozása wrap függvényekkel](/cells/hu/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Hogyan ágyazzunk be betűtípusokat HTML-be – Excel konvertálása HTML-be C#‑al](/cells/hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
+- [Hogyan konvertáljunk Excel fájlokat HTML-be az Aspose.Cells for .NET használatával: átfedő tartalom elrejtése](/cells/hu/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

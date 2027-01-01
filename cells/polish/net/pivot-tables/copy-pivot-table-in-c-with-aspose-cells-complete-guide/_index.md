@@ -199,6 +199,6 @@ Miłego kodowania i zachęcamy do eksperymentowania z kodem, aby dopasować go d
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy skoroszyt Excel – kopiowanie i duplikowanie tabeli przestawnej](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Efektywna zmiana układów tabeli przestawnej w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Utwórz nowy skoroszyt Excel – kopiowanie i duplikowanie tabeli przestawnej](/cells/pl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Utwórz tabelę przestawną w Excelu przy użyciu Aspose.Cells for .NET](/cells/pl/net/pivot-tables/create-pivot-table/)
+- [Efektywna zmiana układów tabeli przestawnej w Excelu przy użyciu Aspose.Cells for .NET](/cells/pl/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

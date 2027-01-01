@@ -258,9 +258,9 @@ A: Ja, en giltig Aspose.Cells‑licens tar bort utvärderingsbegränsningar och 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Behärska 1904-datumsystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Konvertera Excel till PDF effektivt med anpassade datumformat med Aspose.Cells för Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Hur man väljer cellområden i Excel med Aspose.Cells för Java (2023‑guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Behärska 1904-datumsystemet i Excel med Aspose.Cells Java för effektiva celloperationer](/cells/sv/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Konvertera Excel till PDF effektivt med anpassade datumformat med Aspose.Cells för Java](/cells/sv/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hur man väljer cellområden i Excel med Aspose.Cells för Java (2023‑guide)](/cells/sv/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 **Senast uppdaterad:** 2026-10-07  
 **Testat med:** Aspose.Cells 24.12 för Java  

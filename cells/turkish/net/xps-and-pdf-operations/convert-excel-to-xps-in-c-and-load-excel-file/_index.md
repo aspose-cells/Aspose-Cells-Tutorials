@@ -245,6 +245,6 @@ Artık C# içinde **Excel'i XPS'e dönüştürmek** için eksiksiz, üretim‑ha
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [C# ile excel'i xps'e dönüştürme - Tam Kılavuz](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [Aspose.Cells Java Kullanarak Excel Sayfalarını XPS Formatına Dönüştürme](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'i XPS'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [C# ile excel'i xps'e dönüştürme - Tam Kılavuz](/cells/tr/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [Aspose.Cells Java Kullanarak Excel Sayfalarını XPS Formatına Dönüştürme](/cells/tr/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'i XPS'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

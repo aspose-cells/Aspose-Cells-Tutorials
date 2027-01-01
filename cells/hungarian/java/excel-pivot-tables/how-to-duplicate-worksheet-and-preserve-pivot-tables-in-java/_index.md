@@ -179,6 +179,6 @@ Az alábbiakban a teljes program látható, amely tartalmazza az összes megvita
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java használatával: átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Hogyan valósítsuk meg a szeletelőket pivot táblákban az Aspose.Cells for Java használatával: átfogó útmutató](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
+- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java használatával: átfogó útmutató](/cells/hu/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hogyan valósítsuk meg a szeletelőket pivot táblákban az Aspose.Cells for Java használatával: átfogó útmutató](/cells/hu/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)

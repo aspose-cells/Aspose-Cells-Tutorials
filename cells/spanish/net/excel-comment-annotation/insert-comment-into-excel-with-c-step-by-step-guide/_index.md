@@ -286,6 +286,6 @@ Ahora sabe cómo **insert comment into Excel** mediante **populate excel templat
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Agregar comentario en Excel – Cómo poblar una plantilla de Excel con Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Cómo insertar imágenes en Excel usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Cómo insertar una imagen vinculada en Excel usando Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Agregar comentario en Excel – Cómo poblar una plantilla de Excel con Smart Markers](/cells/es/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Cómo insertar imágenes en Excel usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/es/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Cómo insertar una imagen vinculada en Excel usando Aspose.Cells .NET](/cells/es/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

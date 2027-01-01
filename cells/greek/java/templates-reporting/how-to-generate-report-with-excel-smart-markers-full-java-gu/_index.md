@@ -291,6 +291,6 @@ We’ve just demonstrated **how to generate report** by **populating an Excel te
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Συμπλήρωση Excel με δεδομένα χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Πώς να δημιουργήσετε Pivot Tables σε Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/el/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Συμπλήρωση Excel με δεδομένα χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/el/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Πώς να δημιουργήσετε Pivot Tables σε Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

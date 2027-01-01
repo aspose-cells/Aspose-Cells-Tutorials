@@ -206,6 +206,6 @@ Te rozszerzenia pogłębiają Twoją biegłość w **jak używać aspose** do sz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak utworzyć skoroszyt Excel z datami w japońskiej erze w Javie](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
-- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak utworzyć skoroszyt Excel z datami w japońskiej erze w Javie](/cells/pl/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
+- [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)

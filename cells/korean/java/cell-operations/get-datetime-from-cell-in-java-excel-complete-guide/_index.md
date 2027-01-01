@@ -254,9 +254,9 @@ A: 예, 프로덕션 배포에는 유효한 Aspose.Cells 라이선스가 필요�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명이 포함된 완전한 작업 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells Java를 사용한 Excel 1904 날짜 시스템 마스터링 및 효율적인 셀 작업](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Aspose.Cells Java에서 재귀 셀 계산 구현하기 - 향상된 Excel 자동화](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Aspose.Cells for Java를 사용한 Excel 셀 이름을 인덱스로 변환하는 방법: 단계별 가이드](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells Java를 사용한 Excel 1904 날짜 시스템 마스터링 및 효율적인 셀 작업](/cells/ko/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells Java에서 재귀 셀 계산 구현하기 - 향상된 Excel 자동화](/cells/ko/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Aspose.Cells for Java를 사용한 Excel 셀 이름을 인덱스로 변환하는 방법: 단계별 가이드](/cells/ko/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

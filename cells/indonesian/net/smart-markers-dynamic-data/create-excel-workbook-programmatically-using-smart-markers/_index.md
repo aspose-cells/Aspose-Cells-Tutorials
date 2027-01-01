@@ -244,6 +244,6 @@ Silakan bereksperimen dengan skema penamaan, gaya, atau lembar kerja tambahan—
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel C# – Tambahkan Komentar & Simpan sebagai XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Buat Workbook Excel C# – Sisipkan JSON dan Simpan sebagai XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Buat Workbook Excel C# – Tambahkan Komentar & Simpan sebagai XLSX](/cells/id/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel](/cells/id/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Buat Workbook Excel C# – Sisipkan JSON dan Simpan sebagai XLSX](/cells/id/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

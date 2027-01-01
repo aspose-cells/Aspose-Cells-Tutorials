@@ -259,9 +259,9 @@ A: Да, действительная лицензия Aspose.Cells снимае
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Эффективно конвертировать Excel в PDF с пользовательскими форматами дат, используя Aspose.Cells для Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Как выбрать диапазоны ячеек в Excel с помощью Aspose.Cells для Java (руководство 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/ru/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Эффективно конвертировать Excel в PDF с пользовательскими форматами дат, используя Aspose.Cells для Java](/cells/ru/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Как выбрать диапазоны ячеек в Excel с помощью Aspose.Cells для Java (руководство 2023)](/cells/ru/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

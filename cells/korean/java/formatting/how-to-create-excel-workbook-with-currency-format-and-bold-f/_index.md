@@ -247,6 +247,6 @@ public class StyleArrayImportTutorial {
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방법을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for Java를 사용해 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용해 Excel 셀 만들기 및 서식 지정: 단계별 가이드](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Aspose.Cells for Java를 사용해 Excel 셀에 스타일 적용 및 하이퍼링크 추가](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용해 Excel 셀 만들기 및 서식 지정: 단계별 가이드](/cells/ko/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for Java를 사용해 Excel 셀에 스타일 적용 및 하이퍼링크 추가](/cells/ko/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)

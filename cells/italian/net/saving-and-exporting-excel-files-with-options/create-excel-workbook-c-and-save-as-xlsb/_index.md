@@ -215,6 +215,6 @@ Sentiti libero di sperimentare con nomi di proprietà diversi, più fogli di lav
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/it/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/it/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/it/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

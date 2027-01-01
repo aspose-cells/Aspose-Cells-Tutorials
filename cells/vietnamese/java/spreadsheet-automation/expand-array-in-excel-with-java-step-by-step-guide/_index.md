@@ -275,6 +275,6 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chèn Dòng Vào Workbook Excel Bằng Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Cách Chèn Cột Trong Excel Bằng Aspose.Cells for Java - Hướng Dẫn Toàn Diện](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Cách Chọn Dải Ô Trong Excel Bằng Aspose.Cells for Java (Hướng Dẫn 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Cách Chèn Dòng Vào Workbook Excel Bằng Aspose.Cells for Java](/cells/vi/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Cách Chèn Cột Trong Excel Bằng Aspose.Cells for Java - Hướng Dẫn Toàn Diện](/cells/vi/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Cách Chọn Dải Ô Trong Excel Bằng Aspose.Cells for Java (Hướng Dẫn 2023)](/cells/vi/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

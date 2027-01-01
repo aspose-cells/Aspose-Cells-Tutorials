@@ -248,6 +248,6 @@ Hãy thử nghiệm với các nguồn mảng, số cột và công thức bổ 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và các giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Tạo Excel Workbook – Chuyển Mảng thành Ma trận với WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
-- [Tạo Excel Workbook C# – Hướng dẫn từng bước](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
+- [Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap](/cells/vi/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Tạo Excel Workbook – Chuyển Mảng thành Ma trận với WRAPCOLS](/cells/vi/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
+- [Tạo Excel Workbook C# – Hướng dẫn từng bước](/cells/vi/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)

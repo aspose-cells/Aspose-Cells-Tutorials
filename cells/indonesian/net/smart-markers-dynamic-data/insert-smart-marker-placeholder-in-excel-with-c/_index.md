@@ -227,6 +227,6 @@ Silakan bereksperimen dengan berbagai tipe placeholder, struktur data, dan templ
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to insert Excel comment using Aspose.Cells smart markers](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [How to insert Excel comment using Aspose.Cells smart markers](/cells/id/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [How to Insert Images into Excel using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/id/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/id/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

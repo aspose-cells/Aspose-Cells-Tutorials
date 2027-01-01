@@ -277,6 +277,6 @@ Farklı aralıklarla denemeler yapmaktan, özel stil eklemekten veya mantığı 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta Yeni Çalışma Kitabı Oluştur – Pivot Tabloyu Kopyala](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [Excel'de C# ve Aspose.Cells ile pivot tabloyu nasıl kopyalarım](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Pivot tabloyu yeni çalışma kitabına kopyala, şekli PowerPoint'e aktar](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [C#'ta Yeni Çalışma Kitabı Oluştur – Pivot Tabloyu Kopyala](/cells/tr/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Excel'de C# ve Aspose.Cells ile pivot tabloyu nasıl kopyalarım](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Pivot tabloyu yeni çalışma kitabına kopyala, şekli PowerPoint'e aktar](/cells/tr/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

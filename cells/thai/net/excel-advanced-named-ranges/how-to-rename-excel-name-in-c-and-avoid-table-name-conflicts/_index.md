@@ -293,6 +293,6 @@ namespace ExcelRenameDemo
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [กำหนดชื่อให้กับตาราง Excel และหลีกเลี่ยงความขัดแย้งของชื่อ](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
-- [วิธีเปลี่ยนชื่อ Table ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [สร้าง Excel Workbook ใน C# – เพิ่ม Named Range & ตั้งชื่อตาราง](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
+- [กำหนดชื่อให้กับตาราง Excel และหลีกเลี่ยงความขัดแย้งของชื่อ](/cells/th/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
+- [วิธีเปลี่ยนชื่อ Table ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [สร้าง Excel Workbook ใน C# – เพิ่ม Named Range & ตั้งชื่อตาราง](/cells/th/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)

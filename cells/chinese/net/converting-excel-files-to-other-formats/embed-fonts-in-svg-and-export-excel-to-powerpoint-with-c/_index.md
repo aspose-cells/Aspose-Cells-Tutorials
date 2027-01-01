@@ -227,6 +227,6 @@ Smart Marker 会扫描模板中 `${}` 包围的占位符。当 `RepeatWorksheet`
 
 以下教程涵盖了与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [在将 Excel 文件转换为 SVG 和 PowerPoint 时如何在 SVG 中嵌入字体](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [在 HTML 中嵌入字体 – 使用 Aspose.Cells 将 Excel 工作簿导出为 HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [在将 Excel 文件转换为 SVG 和 PowerPoint 时如何在 SVG 中嵌入字体](/cells/zh/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [使用 Aspose.Cells for .NET 将 Excel 工作簿保存为带自定义字体的 PDF](/cells/zh/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [在 HTML 中嵌入字体 – 使用 Aspose.Cells 将 Excel 工作簿导出为 HTML](/cells/zh/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

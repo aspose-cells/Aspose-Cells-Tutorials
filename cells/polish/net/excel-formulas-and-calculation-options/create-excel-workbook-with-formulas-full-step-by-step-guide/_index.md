@@ -232,6 +232,6 @@ Co dalej? Spróbuj zamienić `EXPAND` na `FILTER`, osadzić obrazy za pomocą ob
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja Excel z Aspose.Cells .NET: Opanowanie skoroszytu i obliczeń formuł](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Automatyzacja Excel z Aspose.Cells .NET: Opanowanie skoroszytu i obliczeń formuł](/cells/pl/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

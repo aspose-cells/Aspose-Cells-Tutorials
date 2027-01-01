@@ -204,6 +204,6 @@ Happy coding!
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells를 사용해 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells를 사용해 Java에서 Excel을 규격에 맞는 PDF로 변환하는 포괄적 가이드](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: Excel 워크북을 PDF로 변환하는 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Aspose.Cells를 사용해 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells를 사용해 Java에서 Excel을 규격에 맞는 PDF로 변환하는 포괄적 가이드](/cells/ko/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: Excel 워크북을 PDF로 변환하는 종합 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

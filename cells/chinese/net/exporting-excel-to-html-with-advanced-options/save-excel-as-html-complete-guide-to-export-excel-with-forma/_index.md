@@ -265,6 +265,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索替代实现方式。
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [使用 Aspose.Cells for Java 导出 Excel 为保留边框样式的 HTML](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [使用 Aspose.Cells .NET 将 HTML 转换为 Excel：完整指南](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/zh/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [使用 Aspose.Cells for Java 导出 Excel 为保留边框样式的 HTML](/cells/zh/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [使用 Aspose.Cells .NET 将 HTML 转换为 Excel：完整指南](/cells/zh/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

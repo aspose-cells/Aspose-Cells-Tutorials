@@ -221,6 +221,6 @@ Pronto per il passo successivo? Prova a esportare una cartella di lavoro che con
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Prefissare gli stili degli elementi della tabella con le opzioni di salvataggio HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Imposta il carattere predefinito nella conversione da Excel a HTML con Aspose.Cells per .NET \| Guida alle operazioni sulla cartella di lavoro](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Esporta le proprietà della cartella di lavoro e del foglio di lavoro Excel in HTML usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Prefissare gli stili degli elementi della tabella con le opzioni di salvataggio HTML](/cells/it/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Imposta il carattere predefinito nella conversione da Excel a HTML con Aspose.Cells per .NET \| Guida alle operazioni sulla cartella di lavoro](/cells/it/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Esporta le proprietà della cartella di lavoro e del foglio di lavoro Excel in HTML usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

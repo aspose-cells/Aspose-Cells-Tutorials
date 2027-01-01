@@ -275,6 +275,6 @@ Từ đây bạn có thể khám phá các kịch bản nâng cao hơn—thêm b
 
 ## Các Tutorial Liên Quan
 
-- [Cách Triển Khai Aspose.Cells Smart Markers trong C# cho Báo Cáo Excel Động](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Tạo Báo Cáo Excel Động Sử Dụng Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Thành Thạo Aspose.Cells .NET: Triển Khai Smart Markers và Nhãn Tùy Chỉnh cho Báo Cáo Excel Động](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Cách Triển Khai Aspose.Cells Smart Markers trong C# cho Báo Cáo Excel Động](/cells/vi/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Tạo Báo Cáo Excel Động Sử Dụng Aspose.Cells .NET Smart Markers](/cells/vi/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Thành Thạo Aspose.Cells .NET: Triển Khai Smart Markers và Nhãn Tùy Chỉnh cho Báo Cáo Excel Động](/cells/vi/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

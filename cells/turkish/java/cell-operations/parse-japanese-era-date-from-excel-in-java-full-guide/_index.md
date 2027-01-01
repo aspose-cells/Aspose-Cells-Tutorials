@@ -259,9 +259,9 @@ C: Evet, geçerli bir Aspose.Cells lisansı değerlendirme sınırlamalarını k
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java ile Excel'de 1904 Tarih Sistemini Etkili Hücre İşlemleri İçin Yönetme](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Aspose.Cells for Java Kullanarak Özel Tarih Formatlarıyla Excel'i PDF'ye Verimli Dönüştürme](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'de Hücre Aralıklarını Seçme (2023 Kılavuzu)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Aspose.Cells Java ile Excel'de 1904 Tarih Sistemini Etkili Hücre İşlemleri İçin Yönetme](/cells/tr/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells for Java Kullanarak Özel Tarih Formatlarıyla Excel'i PDF'ye Verimli Dönüştürme](/cells/tr/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'de Hücre Aralıklarını Seçme (2023 Kılavuzu)](/cells/tr/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

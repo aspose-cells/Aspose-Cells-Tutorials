@@ -199,6 +199,6 @@ workbook.CalculateFormula();
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용하여 차트에서 셀 범위를 데이터 레이블로 표시하는 방법](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 행 및 열 그룹화하는 방법](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Excel IF 함수 사용 방법](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Aspose.Cells for .NET을 사용하여 차트에서 셀 범위를 데이터 레이블로 표시하는 방법](/cells/ko/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 행 및 열 그룹화하는 방법](/cells/ko/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Excel IF 함수 사용 방법](/cells/ko/java/basic-excel-functions/how-to-use-excel-if-function/)

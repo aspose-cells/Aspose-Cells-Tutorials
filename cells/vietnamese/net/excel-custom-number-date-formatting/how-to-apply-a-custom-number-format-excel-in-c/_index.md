@@ -199,6 +199,6 @@ Bạn đã học cách **custom number format excel** bằng cách cấu hình `
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Định dạng số tùy chỉnh Excel trong C# – Hướng dẫn đầy đủ](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
-- [Tạo workbook Excel C# – Giới hạn chữ số có nghĩa trong Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
-- [Cách áp dụng định dạng số excel với Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
+- [Định dạng số tùy chỉnh Excel trong C# – Hướng dẫn đầy đủ](/cells/vi/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
+- [Tạo workbook Excel C# – Giới hạn chữ số có nghĩa trong Excel](/cells/vi/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
+- [Cách áp dụng định dạng số excel với Aspose.Cells](/cells/vi/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)

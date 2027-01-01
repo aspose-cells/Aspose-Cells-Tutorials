@@ -239,6 +239,6 @@ public class FullLocaleExample {
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [Aspose Cells 날짜 형식: Java에서 사용자 정의 날짜 형식 설정 방법](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
-- [다국어 지원을 위한 Aspose.Cells .NET을 사용한 Excel 파일 언어 설정 방법](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Aspose.Cells를 사용하여 C#에서 셀 숫자 형식 설정 및 일본 날짜 변환 방법](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
+- [Aspose Cells 날짜 형식: Java에서 사용자 정의 날짜 형식 설정 방법](/cells/ko/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
+- [다국어 지원을 위한 Aspose.Cells .NET을 사용한 Excel 파일 언어 설정 방법](/cells/ko/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Aspose.Cells를 사용하여 C#에서 셀 숫자 형식 설정 및 일본 날짜 변환 방법](/cells/ko/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)

@@ -203,6 +203,6 @@ Agora você **converteu 1d para 2d** para qualquer comprimento, e ainda obtém a
 
 ## Tutoriais Relacionados
 
-- [Como usar Aspose.Cells para .NET para exibir intervalos de células como rótulos de dados em gráficos](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Como usar Aspose.Cells para .NET para agrupar linhas e colunas no Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Como usar a função IF do Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Como usar Aspose.Cells para .NET para exibir intervalos de células como rótulos de dados em gráficos](/cells/pt/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Como usar Aspose.Cells para .NET para agrupar linhas e colunas no Excel](/cells/pt/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Como usar a função IF do Excel](/cells/pt/java/basic-excel-functions/how-to-use-excel-if-function/)

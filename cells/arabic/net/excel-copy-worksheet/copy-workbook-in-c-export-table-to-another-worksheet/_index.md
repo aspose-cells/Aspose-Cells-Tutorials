@@ -190,6 +190,6 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [نسخ ورقة عمل من دفتر عمل إلى آخر باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [نسخ الأوراق داخل دفتر العمل باستخدام Aspose.Cells for .NET - دليل خطوة بخطوة](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [نسخ البيانات داخل دفتر العمل باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [نسخ ورقة عمل من دفتر عمل إلى آخر باستخدام Aspose.Cells](/cells/ar/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [نسخ الأوراق داخل دفتر العمل باستخدام Aspose.Cells for .NET - دليل خطوة بخطوة](/cells/ar/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [نسخ البيانات داخل دفتر العمل باستخدام Aspose.Cells](/cells/ar/net/worksheet-value-operations/copy-data-within-workbook/)

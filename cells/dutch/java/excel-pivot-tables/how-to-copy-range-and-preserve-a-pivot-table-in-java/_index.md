@@ -258,6 +258,6 @@ Volgende stappen die je kunt verkennen zijn onder andere:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
+- [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/nl/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/nl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/nl/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

@@ -189,6 +189,6 @@ class Program
 
 ## Σχετικά Tutorials
 
-- [Excel Automation&#58; Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Πώς να Δημιουργήσετε Checkboxes στο Excel χρησιμοποιώντας Aspose.Cells για .NET | Tutorial Επικύρωσης Δεδομένων](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Πώς να Δημιουργήσετε Named Ranges με Πεδίο Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation&#58; Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Πώς να Δημιουργήσετε Checkboxes στο Excel χρησιμοποιώντας Aspose.Cells για .NET | Tutorial Επικύρωσης Δεδομένων](/cells/el/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Πώς να Δημιουργήσετε Named Ranges με Πεδίο Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/el/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -226,6 +226,6 @@ Nyugodtan kísérletezzen a beállításokkal, tesztelje a szélsőséges esetek
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Excel munkafüzet létrehozása és mentése PDF-ként ASP.NET-ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel munkafüzet mentése PDF-ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Munkafüzet mentése PDF-ként C#‑ban – Excel exportálása PDF/A‑3b formátumba](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Excel munkafüzet létrehozása és mentése PDF-ként ASP.NET-ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel munkafüzet mentése PDF-ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Munkafüzet mentése PDF-ként C#‑ban – Excel exportálása PDF/A‑3b formátumba](/cells/hu/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

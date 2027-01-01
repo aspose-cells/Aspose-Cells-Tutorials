@@ -265,6 +265,6 @@ Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazio
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Master Workbook Operations in Aspose.Cells .NET: Caricare file Excel e tracciare i precedenti delle celle in modo efficace](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Master Workbook Operations in Aspose.Cells .NET: Caricare file Excel e tracciare i precedenti delle celle in modo efficace](/cells/it/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

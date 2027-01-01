@@ -211,6 +211,6 @@ Feel free to experiment with different property names and values to see how Exce
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose Cells Java로 Excel 워크북 생성 및 저장](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells로 Java Excel 파일 생성 및 스타일 적용 방법](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Aspose Cells Java로 Excel 워크북 생성 및 저장](/cells/ko/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells로 Java Excel 파일 생성 및 스타일 적용 방법](/cells/ko/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

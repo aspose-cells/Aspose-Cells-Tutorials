@@ -233,6 +233,6 @@ foreach (var sheetInfo in data.Sheets)
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 Excel 中使用 Aspose.Cells .NET 拆分工作表窗格以增强数据分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 工作簿（2023 指南）](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [使用 Aspose.Cells for .NET 生成 Excel 工作表缩略图 | 步骤指南](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [如何在 Excel 中使用 Aspose.Cells .NET 拆分工作表窗格以增强数据分析](/cells/zh/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 工作簿（2023 指南）](/cells/zh/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [使用 Aspose.Cells for .NET 生成 Excel 工作表缩略图 | 步骤指南](/cells/zh/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

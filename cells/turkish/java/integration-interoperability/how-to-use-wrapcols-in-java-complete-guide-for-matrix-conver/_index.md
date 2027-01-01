@@ -187,6 +187,6 @@ Kodlamaktan keyif alın, ve matrisleriniz her zaman beklediğiniz yerde tam olar
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java ile Excel Hücre Adlarını İndekslerine Dönüştürme&#58; Adım Adım Kılavuz](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'de Hücre Aralıklarını Seçme (2023 Kılavuzu)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Aspose.Cells for Java ile Excel'de Aktif Hücre Ayarlama&#58; Tam Kılavuz](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Aspose.Cells for Java ile Excel Hücre Adlarını İndekslerine Dönüştürme&#58; Adım Adım Kılavuz](/cells/tr/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'de Hücre Aralıklarını Seçme (2023 Kılavuzu)](/cells/tr/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Aspose.Cells for Java ile Excel'de Aktif Hücre Ayarlama&#58; Tam Kılavuz](/cells/tr/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

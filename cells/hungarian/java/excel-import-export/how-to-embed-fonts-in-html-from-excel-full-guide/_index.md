@@ -208,6 +208,6 @@ Van még kérdésed a betűtípusok beágyazásával vagy az Excel fájlok expor
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan töltsünk be és nyerjünk ki betűtípusokat Excel fájlokból az Aspose.Cells Java segítségével: Teljes útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Excel exportálása HTML-be az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Hogyan tiltsuk le a keret szkripteket és a dokumentum tulajdonságokat a HTML exportálás során az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Hogyan töltsünk be és nyerjünk ki betűtípusokat Excel fájlokból az Aspose.Cells Java segítségével: Teljes útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Excel exportálása HTML-be az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/hu/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Hogyan tiltsuk le a keret szkripteket és a dokumentum tulajdonságokat a HTML exportálás során az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

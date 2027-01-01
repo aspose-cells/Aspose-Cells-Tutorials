@@ -236,6 +236,6 @@ Queste estensioni ti consentono di costruire pipeline di automazione Excel robus
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea nuovo Excel Workbook – Copia & Duplica Tabella Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Copia foglio di lavoro da una cartella all'altra usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Come copiare tabella pivot in C# – Converti Excel in PPTX, copia intervallo e crea casella di testo](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Crea nuovo Excel Workbook – Copia & Duplica Tabella Pivot](/cells/it/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Copia foglio di lavoro da una cartella all'altra usando Aspose.Cells](/cells/it/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Come copiare tabella pivot in C# – Converti Excel in PPTX, copia intervallo e crea casella di testo](/cells/it/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

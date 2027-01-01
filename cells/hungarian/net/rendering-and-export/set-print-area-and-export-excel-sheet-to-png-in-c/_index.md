@@ -197,6 +197,6 @@ Most már tudja, hogyan kell **set print area** és exportálni egy Excel
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportáljunk Excel-t PNG‑ként – teljes lépésről‑lépésre útmutató](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Hogyan exportáljunk Excel tartományt képként C#‑val és Aspose.Cells‑szel](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel munkalap png‑be – Pivot tábla exportálása PNG‑ként C#‑ban](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Hogyan exportáljunk Excel-t PNG‑ként – teljes lépésről‑lépésre útmutató](/cells/hu/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Hogyan exportáljunk Excel tartományt képként C#‑val és Aspose.Cells‑szel](/cells/hu/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel munkalap png‑be – Pivot tábla exportálása PNG‑ként C#‑ban](/cells/hu/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

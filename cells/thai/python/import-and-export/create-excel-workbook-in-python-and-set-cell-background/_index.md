@@ -227,6 +227,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณเอง
 
-- [สร้าง Excel Workbook ด้วย Python – คู่มือเต็ม](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [สร้าง Excel Workbook ด้วย Python – คู่มือขั้นตอนเต็ม](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [สร้าง Excel Workbook ด้วย Python – คู่มือเต็มพร้อม Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [สร้าง Excel Workbook ด้วย Python – คู่มือเต็ม](/cells/th/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [สร้าง Excel Workbook ด้วย Python – คู่มือขั้นตอนเต็ม](/cells/th/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [สร้าง Excel Workbook ด้วย Python – คู่มือเต็มพร้อม Lambda](/cells/th/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

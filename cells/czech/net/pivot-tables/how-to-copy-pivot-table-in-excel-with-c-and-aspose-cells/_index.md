@@ -246,6 +246,6 @@ Jste připraveni na další krok? Zkuste přidat kód, který programově obnov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [Kopírovat kontingenční tabulku v C# – Kompletní průvodce krok za krokem](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Vytvořit nový Excel sešit – Kopírovat a duplikovat kontingenční tabulku](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [kopírovat řádky excel – Zachovat kontingenční tabulku při duplikaci řádků](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Kopírovat kontingenční tabulku v C# – Kompletní průvodce krok za krokem](/cells/cs/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Vytvořit nový Excel sešit – Kopírovat a duplikovat kontingenční tabulku](/cells/cs/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [kopírovat řádky excel – Zachovat kontingenční tabulku při duplikaci řádků](/cells/cs/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

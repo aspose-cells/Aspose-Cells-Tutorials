@@ -254,6 +254,6 @@ Deneyin, kırın ve ardından geliştirin. Bu, Excel‑to‑HTML boru hatların�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java Kullanarak Excel'i HTML'e Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java Kullanarak Excel Verilerini HTML5'e Dışa Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Aspose.Cells Java ile Excel Çalışma Kitaplarını Yüklerken Verileri Verimli Şekilde Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'e Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java Kullanarak Excel Verilerini HTML5'e Dışa Aktarma](/cells/tr/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells Java ile Excel Çalışma Kitaplarını Yüklerken Verileri Verimli Şekilde Filtreleme](/cells/tr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

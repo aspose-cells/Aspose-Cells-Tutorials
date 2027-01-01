@@ -224,6 +224,6 @@ V tomto průvodci jsme přesně ukázali, jak **create Excel workbook Java**,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořte Excel sešit pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Vypočítejte Excel vzorce v Javě: optimalizace s Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Mistrovství Excel pole vzorců s Aspose.Cells Java: zjednodušte výpočty a formátování](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Vytvořte Excel sešit pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Vypočítejte Excel vzorce v Javě: optimalizace s Aspose.Cells](/cells/cs/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Mistrovství Excel pole vzorců s Aspose.Cells Java: zjednodušte výpočty a formátování](/cells/cs/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)

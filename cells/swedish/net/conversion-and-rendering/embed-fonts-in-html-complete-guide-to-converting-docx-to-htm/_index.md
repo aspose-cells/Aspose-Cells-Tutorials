@@ -288,6 +288,6 @@ Lycklig kodning, och må din HTML alltid renderas med perfekt typografi!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konfigurerar HTML cross‑type‑inställningar i Aspose.Cells .NET för Excel‑till‑HTML‑konvertering](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
-- [Hur man styr kommentarer i .NET HTML‑export med Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
-- [Hur man implementerar en anpassad strömleverantör för HTML‑export i Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
+- [Hur man konfigurerar HTML cross‑type‑inställningar i Aspose.Cells .NET för Excel‑till‑HTML‑konvertering](/cells/sv/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
+- [Hur man styr kommentarer i .NET HTML‑export med Aspose.Cells](/cells/sv/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
+- [Hur man implementerar en anpassad strömleverantör för HTML‑export i Aspose.Cells .NET](/cells/sv/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)

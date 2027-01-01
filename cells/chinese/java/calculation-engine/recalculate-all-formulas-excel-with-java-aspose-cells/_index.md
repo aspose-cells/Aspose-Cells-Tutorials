@@ -251,6 +251,6 @@ public class ExcelFormulaRefresher {
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您在项目中进一步扩展 API 功能并探索替代实现方案，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/zh/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/zh/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/zh/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

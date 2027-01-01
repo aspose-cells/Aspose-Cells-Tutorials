@@ -240,6 +240,6 @@ Excel でファイルを開くと、各従業員がそれぞれのシートに�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel ワークブック作成 C# – コメント追加 & XLSX として保存](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-- [C# で新しいワークブック作成 – 数式追加と Excel ファイルとして保存](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Excel ワークブック作成 C# – JSON 挿入と XLSX として保存](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [Excel ワークブック作成 C# – コメント追加 & XLSX として保存](/cells/ja/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [C# で新しいワークブック作成 – 数式追加と Excel ファイルとして保存](/cells/ja/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Excel ワークブック作成 C# – JSON 挿入と XLSX として保存](/cells/ja/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

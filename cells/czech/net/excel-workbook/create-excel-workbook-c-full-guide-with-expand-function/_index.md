@@ -230,6 +230,6 @@ Nyní máte pevný základ pro jakýkoli automatizační úkol, který zahrnuje 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Jak vytvořit a použít sjednocené rozsahy v Excelu s Aspose.Cells .NET (průvodce pro C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | Krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/cs/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Jak vytvořit a použít sjednocené rozsahy v Excelu s Aspose.Cells .NET (průvodce pro C#)](/cells/cs/net/range-management/excel-union-range-aspose-cells-net/)
+- [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | Krok za krokem](/cells/cs/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

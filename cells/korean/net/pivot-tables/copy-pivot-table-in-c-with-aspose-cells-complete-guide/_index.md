@@ -195,6 +195,6 @@ Excel에서 `CopyPivot.xlsx`를 엽니다. 원본 피벗 테이블은 그대로 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블 레이아웃 효율적으로 변경하기](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제](/cells/ko/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/ko/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블 레이아웃 효율적으로 변경하기](/cells/ko/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

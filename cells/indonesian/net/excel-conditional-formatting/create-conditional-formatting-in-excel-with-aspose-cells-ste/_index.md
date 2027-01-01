@@ -234,6 +234,6 @@ Jalankan kode tersebut, sesuaikan ambang batas, dan lihat seberapa cepat Anda da
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Otomatisasi Pemformatan Bersyarat Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Otomatisasi Pemformatan Bersyarat Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/id/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)

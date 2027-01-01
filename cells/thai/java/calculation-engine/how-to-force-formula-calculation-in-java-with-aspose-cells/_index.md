@@ -170,6 +170,6 @@ Aspose.Cells คำนวณสูตรแบบขี้เกียจเพ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณสมบัติ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [ทำความเข้าใจ Aspose Cells Java การขัดจังหวะการคำนวณสูตรในเวิร์กบุ๊ก](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [บังคับการคำนวณสูตรใน C# – คู่มือเต็มสำหรับการอัตโนมัติ Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [สร้างเครื่องมือคำนวณแบบกำหนดเองด้วย Aspose.Cells สำหรับ .NET | การปรับปรุงสูตร Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [ทำความเข้าใจ Aspose Cells Java การขัดจังหวะการคำนวณสูตรในเวิร์กบุ๊ก](/cells/th/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [บังคับการคำนวณสูตรใน C# – คู่มือเต็มสำหรับการอัตโนมัติ Excel](/cells/th/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [สร้างเครื่องมือคำนวณแบบกำหนดเองด้วย Aspose.Cells สำหรับ .NET | การปรับปรุงสูตร Excel](/cells/th/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

@@ -293,6 +293,6 @@ The following tutorials cover closely related topics that build on the technique
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells .NET를 사용한 Excel 자동화&#58; 워크북 효율적으로 만들기, 포맷 지정 및 저장](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
-- [Aspose.Cells를 사용한 Excel 97-2003 형식 워크북 만들기 및 저장](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET를 사용한 Excel에서 3D 차트 만들기 및 포맷 지정](/cells/english/net/charts/applying-3d-format/)
+- [Aspose.Cells .NET를 사용한 Excel 자동화&#58; 워크북 효율적으로 만들기, 포맷 지정 및 저장](/cells/ko/net/formatting/excel-automation-aspose-cells-create-format-save/)
+- [Aspose.Cells를 사용한 Excel 97-2003 형식 워크북 만들기 및 저장](/cells/ko/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용한 Excel에서 3D 차트 만들기 및 포맷 지정](/cells/ko/net/charts/applying-3d-format/)

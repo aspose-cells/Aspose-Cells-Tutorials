@@ -290,6 +290,6 @@ class ExcelTemplateProcessor
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [สร้าง Excel จากเทมเพลต – คู่มือขั้นตอนโดยละเอียดสำหรับนักพัฒนา .NET](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
-- [วิธีรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [วิธีเชื่อมโยงแผ่นงานใน Excel ด้วย SmartMarker – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
+- [สร้าง Excel จากเทมเพลต – คู่มือขั้นตอนโดยละเอียดสำหรับนักพัฒนา .NET](/cells/th/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
+- [วิธีรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [วิธีเชื่อมโยงแผ่นงานใน Excel ด้วย SmartMarker – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)

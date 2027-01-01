@@ -248,6 +248,6 @@ namespace PivotCopyUtility
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [สร้าง Pivot Table ใหม่โดยโปรแกรมใน .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [วิธีเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [วิธีจัดการความเข้ากันได้ของ Excel Pivot Table กับ Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [สร้าง Pivot Table ใหม่โดยโปรแกรมใน .NET](/cells/th/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [วิธีเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/th/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [วิธีจัดการความเข้ากันได้ของ Excel Pivot Table กับ Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/th/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

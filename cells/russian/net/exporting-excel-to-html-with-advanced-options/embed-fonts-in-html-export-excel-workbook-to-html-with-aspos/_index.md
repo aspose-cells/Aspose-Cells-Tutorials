@@ -174,6 +174,6 @@ saveOptions.CssClassPrefix = "myExcel_";
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Установка шрифта по умолчанию при конвертации Excel в HTML с Aspose.Cells для .NET | Руководство по операциям с книгой](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Как экспортировать Excel в HTML с линиями сетки, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Установка шрифта по умолчанию при конвертации Excel в HTML с Aspose.Cells для .NET | Руководство по операциям с книгой](/cells/ru/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Как экспортировать Excel в HTML с линиями сетки, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

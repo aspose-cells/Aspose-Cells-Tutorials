@@ -264,6 +264,6 @@ public class DeleteRowsInWorksheetFullDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、独自の実装アプローチを探求したりするのに役立ちます。
 
-- [Java用Aspose.CellsによるExcelの効率的な行管理：行の挿入と削除](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-- [Java用Aspose.CellsでExcelファイルから空白行を削除する方法](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-- [Java用Aspose.CellsでExcelの行を削除する方法 | ガイド＆チュートリアル](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Java用Aspose.CellsによるExcelの効率的な行管理：行の挿入と削除](/cells/ja/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Java用Aspose.CellsでExcelファイルから空白行を削除する方法](/cells/ja/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
+- [Java用Aspose.CellsでExcelの行を削除する方法 | ガイド＆チュートリアル](/cells/ja/java/worksheet-management/delete-row-excel-aspose-cells-java/)

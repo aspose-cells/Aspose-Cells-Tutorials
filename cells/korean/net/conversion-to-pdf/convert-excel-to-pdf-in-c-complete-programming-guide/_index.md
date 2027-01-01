@@ -227,6 +227,6 @@ pdfOptions.ImageQuality = 80; // reduces size while keeping decent quality
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel을 PDF/A로 변환하는 방법 (포괄 가이드)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel 슬라이서를 PDF로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel을 PDF/A로 변환하는 방법 (포괄 가이드)](/cells/ko/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/ko/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 슬라이서를 PDF로 내보내는 방법](/cells/ko/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

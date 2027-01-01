@@ -234,6 +234,6 @@ Cobalah hal‑hal tersebut, dan Anda akan segera mengotomatisasi alur kerja bera
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menguasai Manipulasi File Excel Menggunakan Aspose.Cells untuk Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Menguasai Operasi File Excel di Java Menggunakan Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Menguasai Manajemen File XLSB Excel di Java dengan Aspose.Cells: Memuat dan Memodifikasi Koneksi DB](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Menguasai Manipulasi File Excel Menggunakan Aspose.Cells untuk Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Menguasai Operasi File Excel di Java Menggunakan Aspose.Cells](/cells/id/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Menguasai Manajemen File XLSB Excel di Java dengan Aspose.Cells: Memuat dan Memodifikasi Koneksi DB](/cells/id/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

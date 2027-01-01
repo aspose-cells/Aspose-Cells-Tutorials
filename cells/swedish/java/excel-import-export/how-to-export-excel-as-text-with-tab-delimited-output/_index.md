@@ -199,6 +199,6 @@ Efter att programmet har körts:
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [hur man exporterar excel – guide för tab‑avgränsad text](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Hur man sparar Excel som text med Aspose.Cells – steg‑för‑steg guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [hur man exporterar excel – guide för tab‑avgränsad text](/cells/sv/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/sv/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Hur man sparar Excel som text med Aspose.Cells – steg‑för‑steg guide](/cells/sv/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

@@ -202,6 +202,6 @@ Tem alguma variação que gostaria de compartilhar? Deixe um comentário, experi
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como acessar propriedades de documento personalizadas no Excel usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Como exportar propriedades personalizadas do Excel para PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Adicionar propriedades de tipo de conteúdo personalizadas a workbooks Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Como acessar propriedades de documento personalizadas no Excel usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Como exportar propriedades personalizadas do Excel para PDF usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Adicionar propriedades de tipo de conteúdo personalizadas a workbooks Excel usando Aspose.Cells Java](/cells/pt/java/tables-structured-references/aspose-cells-java-custom-content-types/)

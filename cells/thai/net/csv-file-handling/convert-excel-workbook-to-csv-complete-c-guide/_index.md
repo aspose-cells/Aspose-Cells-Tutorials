@@ -229,6 +229,6 @@ ID,Amount
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [วิธีแปลงไฟล์ Excel เป็น MHTML ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [วิธีแปลงแผ่น Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [แปลง Excel เป็น CSV ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [วิธีแปลงไฟล์ Excel เป็น MHTML ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [วิธีแปลงแผ่น Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/th/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

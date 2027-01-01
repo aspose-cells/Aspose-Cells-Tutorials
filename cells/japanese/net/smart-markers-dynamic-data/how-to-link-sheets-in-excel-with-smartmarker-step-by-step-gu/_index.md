@@ -197,6 +197,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用した Excel の外部リンク数式のマスター](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Aspose.Cells を使用した Java の動的 Excel シートのマスター：包括的ガイド](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Aspose.Cells Java を使用した動的 Excel レポートのマスター：名前付き範囲と複雑な数式](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel の外部リンク数式のマスター](/cells/ja/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Aspose.Cells を使用した Java の動的 Excel シートのマスター：包括的ガイド](/cells/ja/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Aspose.Cells Java を使用した動的 Excel レポートのマスター：名前付き範囲と複雑な数式](/cells/ja/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

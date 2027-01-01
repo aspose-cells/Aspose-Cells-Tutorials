@@ -235,6 +235,6 @@ Tiếp theo, hãy khám phá các chủ đề liên quan như **using other arra
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cách tạo và hợp nhất Excel Workbooks bằng Aspose.Cells cho Java | Hướng dẫn đầy đủ](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Cách render các sheet Excel thành hình ảnh bằng Aspose.Cells cho Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/vi/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cách tạo và hợp nhất Excel Workbooks bằng Aspose.Cells cho Java | Hướng dẫn đầy đủ](/cells/vi/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Cách render các sheet Excel thành hình ảnh bằng Aspose.Cells cho Java (Workbook Operations)](/cells/vi/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

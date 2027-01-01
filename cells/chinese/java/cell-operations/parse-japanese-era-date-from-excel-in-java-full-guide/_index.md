@@ -257,9 +257,9 @@ A: 需要，合法的 Aspose.Cells 许可证可去除评估限制并提供完整
 
 以下教程涵盖与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [掌握 Excel 中的 1904 日期系统，使用 Aspose.Cells Java 实现高效单元格操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [使用 Aspose.Cells for Java 将 Excel 高效转换为 PDF 并自定义日期格式](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 在 Excel 中选择单元格范围（2023 指南）](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [掌握 Excel 中的 1904 日期系统，使用 Aspose.Cells Java 实现高效单元格操作](/cells/zh/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [使用 Aspose.Cells for Java 将 Excel 高效转换为 PDF 并自定义日期格式](/cells/zh/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 在 Excel 中选择单元格范围（2023 指南）](/cells/zh/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

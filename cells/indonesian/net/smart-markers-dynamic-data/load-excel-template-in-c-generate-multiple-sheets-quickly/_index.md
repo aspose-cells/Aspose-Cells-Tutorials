@@ -240,6 +240,6 @@ namespace ExcelSmartMarkerDemo
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menggabungkan dan Mengganti Nama Lembar Excel Menggunakan Aspose.Cells untuk .NET : Panduan Langkah demi Langkah](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Cara Mengonversi Lembar Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah demi Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET : Panduan Langkah demi Langkah](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Cara Menggabungkan dan Mengganti Nama Lembar Excel Menggunakan Aspose.Cells untuk .NET : Panduan Langkah demi Langkah](/cells/id/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Cara Mengonversi Lembar Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah demi Langkah)](/cells/id/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET : Panduan Langkah demi Langkah](/cells/id/net/import-export/import-xml-data-net-aspose-cells-guide/)

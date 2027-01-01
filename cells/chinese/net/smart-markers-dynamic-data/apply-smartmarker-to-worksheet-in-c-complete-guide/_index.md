@@ -233,6 +233,6 @@ Feel free to experiment with the code, swap out the data source for a database q
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [在 .NET 中的 Excel 自动化：使用 Aspose.Cells 创建 FileStream 并保护工作表](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [如何使用 Aspose.Cells .NET 在 Excel 中拆分工作表窗格以增强数据分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [使用 Aspose.Cells for .NET 生成 Excel 工作表缩略图 | 步骤指南](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [在 .NET 中的 Excel 自动化：使用 Aspose.Cells 创建 FileStream 并保护工作表](/cells/zh/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [如何使用 Aspose.Cells .NET 在 Excel 中拆分工作表窗格以增强数据分析](/cells/zh/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [使用 Aspose.Cells for .NET 生成 Excel 工作表缩略图 | 步骤指南](/cells/zh/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

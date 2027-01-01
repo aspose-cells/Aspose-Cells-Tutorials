@@ -214,6 +214,6 @@ public class ExportEditableShapes {
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用できる関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells .NET で Excel にテキストボックスを追加・アクセスする手順別ガイド](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Aspose.Cells .NET を使用して Excel シートを画像に変換する手順別ガイド](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells .NET で Excel にテキストボックスを追加・アクセスする手順別ガイド](/cells/ja/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Aspose.Cells .NET を使用して Excel シートを画像に変換する手順別ガイド](/cells/ja/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

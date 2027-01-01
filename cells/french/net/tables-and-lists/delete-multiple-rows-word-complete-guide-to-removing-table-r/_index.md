@@ -200,6 +200,6 @@ Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous—bon c
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET : guide complet pour la manipulation de données](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Supprimer plusieurs lignes dans Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/fr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET : guide complet pour la manipulation de données](/cells/fr/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Supprimer plusieurs lignes dans Aspose.Cells .NET](/cells/fr/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

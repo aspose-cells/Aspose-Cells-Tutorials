@@ -241,6 +241,6 @@ Bir sonraki zorluğa hazır mısınız? CSV dışa aktarımı, koşullu biçimle
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Excel Otomasyonu: Aspose.Cells for .NET ile Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Nasıl Oluşturur ve Dışa Aktarırız | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel Otomasyonu: Aspose.Cells for .NET ile Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Nasıl Oluşturur ve Dışa Aktarırız | Çalışma Kitabı İşlemleri Rehberi](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Otomasyonu Çalışma Kitabı Oluşturma ListBox Ekleme Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

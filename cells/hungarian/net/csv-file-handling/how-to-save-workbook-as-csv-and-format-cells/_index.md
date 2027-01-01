@@ -263,5 +263,5 @@ Nyugodtan kísérletezzen ezekkel a technikákkal saját projektjeiben, és ossz
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan mentse a munkafüzetet CSV-be pontos formázással az Aspose.Cells használatával](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Hogyan exportálja az Excel munkafüzetet CSV-be az Aspose.Cells segítségével C#-ban](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Hogyan mentse a munkafüzetet CSV-be pontos formázással az Aspose.Cells használatával](/cells/hu/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Hogyan exportálja az Excel munkafüzetet CSV-be az Aspose.Cells segítségével C#-ban](/cells/hu/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

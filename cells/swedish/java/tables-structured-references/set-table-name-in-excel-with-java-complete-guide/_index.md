@@ -206,6 +206,6 @@ Varje av dessa ämnen bygger på den grund du nu har – *ange tabellnamn* och *
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man implementerar ett namngivet område med arbetsboksomfång i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Hur man sätter kommentarer på Excel‑listobjekt med Aspose.Cells för Java | Steg‑för‑steg‑guide](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Hur man uppdaterar källdatan för en Excel‑pivottabell med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Hur man implementerar ett namngivet område med arbetsboksomfång i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/sv/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Hur man sätter kommentarer på Excel‑listobjekt med Aspose.Cells för Java | Steg‑för‑steg‑guide](/cells/sv/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Hur man uppdaterar källdatan för en Excel‑pivottabell med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

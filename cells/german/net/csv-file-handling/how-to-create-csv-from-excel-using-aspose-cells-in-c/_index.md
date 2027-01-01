@@ -222,6 +222,6 @@ Experimentieren Sie gern mit verschiedenen Trennzeichen, Ländereinstellungen un
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/de/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/de/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/de/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

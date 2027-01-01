@@ -232,6 +232,6 @@ txtOptions.setEnableMemoryOptimization(true);
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Excelをtxtとして保存 – 有意数字で数値をエクスポートする完全なC#ガイド](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Javaで有意数字を制限してExcelをTXTにエクスポートする方法](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [カスタムセル区切り文字の設定 – ExcelテーブルをTXTにエクスポート](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Excelをtxtとして保存 – 有意数字で数値をエクスポートする完全なC#ガイド](/cells/ja/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Javaで有意数字を制限してExcelをTXTにエクスポートする方法](/cells/ja/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [カスタムセル区切り文字の設定 – ExcelテーブルをTXTにエクスポート](/cells/ja/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

@@ -206,6 +206,6 @@ Neváhejte experimentovat s různými formáty obrázků, rozlišeními a automa
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [jak exportovat kontingenční tabulku do png v C# – krok za krokem](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Export kontingenční tabulky jako obrázku s C# – kompletní průvodce](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Obnovit Excel kontingenční tabulku v C# – export jako PNG obrázek](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [jak exportovat kontingenční tabulku do png v C# – krok za krokem](/cells/cs/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Export kontingenční tabulky jako obrázku s C# – kompletní průvodce](/cells/cs/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Obnovit Excel kontingenční tabulku v C# – export jako PNG obrázek](/cells/cs/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

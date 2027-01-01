@@ -249,6 +249,6 @@ Máte otázky nebo chcete sdílet své úpravy? Zanechte komentář níže – �
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak implementovat pojmenovanou oblast s rozsahem sešitu v Aspose.Cells Java pro pokročilou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Jak zkopírovat více sloupců v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Jak implementovat pojmenovanou oblast s rozsahem sešitu v Aspose.Cells Java pro pokročilou správu dat v Excelu](/cells/cs/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Jak zkopírovat více sloupců v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Kopírování dat v rozsahu](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

@@ -228,6 +228,6 @@ A: 可能です。シートオブジェクトに対して `evaluator.evaluateAll
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Master Excel File Operations in Java Using Aspose.Cells](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
-- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
+- [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/ja/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Master Excel File Operations in Java Using Aspose.Cells](/cells/ja/java/workbook-operations/excel-file-operations-aspose-cells-java/)
+- [Master Excel XLSB File Management in Java with Aspose.Cells: Load and Modify DB Connections](/cells/ja/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)

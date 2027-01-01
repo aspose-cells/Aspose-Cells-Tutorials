@@ -214,6 +214,6 @@ Hãy thử, thay đổi số bit dịch, hoặc thay `BITLSHIFT` bằng `BITRSHI
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Truy Cập Ô Excel Theo Tên Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Bước‑Bước](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Chuyển Đổi Tham Chiếu Ô Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Thành Thạo Thao Tác Ô Workbook với Aspose.Cells trong Java: Hướng Dẫn Toàn Diện về Tự Động Hóa Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Cách Truy Cập Ô Excel Theo Tên Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Bước‑Bước](/cells/vi/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Chuyển Đổi Tham Chiếu Ô Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Thành Thạo Thao Tác Ô Workbook với Aspose.Cells trong Java: Hướng Dẫn Toàn Diện về Tự Động Hóa Excel](/cells/vi/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

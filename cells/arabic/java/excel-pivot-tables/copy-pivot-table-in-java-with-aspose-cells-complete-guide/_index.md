@@ -277,6 +277,6 @@ Workbook sourceWorkbook = new Workbook("bigfile.xlsx", loadOptions);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [تحسين تحميل جدول Pivot في Java باستخدام Aspose.Cells: دليل شامل](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [معالجة جدول Pivot في Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [تحسين تحميل جدول Pivot في Java باستخدام Aspose.Cells: دليل شامل](/cells/ar/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [معالجة جدول Pivot في Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

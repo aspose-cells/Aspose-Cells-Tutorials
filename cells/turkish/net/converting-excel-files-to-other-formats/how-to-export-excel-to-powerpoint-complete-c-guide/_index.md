@@ -266,6 +266,6 @@ Sorularınız veya ilginç bir kullanım senaryonuz mu var? Aşağıya bir yorum
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'e Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET Kullanarak Excel'i Izgara Çizgileriyle HTML'e Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'e Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET Kullanarak Excel'i Izgara Çizgileriyle HTML'e Aktarma](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

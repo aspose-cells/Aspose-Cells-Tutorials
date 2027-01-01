@@ -245,6 +245,6 @@ Sentiti libero di sperimentare e non esitare a lasciare un commento se incontri 
 
 ## Cosa dovresti imparare dopo?
 
-- [Visualizzare le formule in Excel usando Aspose.Cells .NET: Guida completa per una gestione efficiente delle cartelle di lavoro](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
-- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automazione Excel con Aspose.Cells .NET: Creare cartella di lavoro e impostare collegamenti esterni](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Visualizzare le formule in Excel usando Aspose.Cells .NET: Guida completa per una gestione efficiente delle cartelle di lavoro](/cells/it/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
+- [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/it/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automazione Excel con Aspose.Cells .NET: Creare cartella di lavoro e impostare collegamenti esterni](/cells/it/net/automation-batch-processing/excel-automation-aspose-cells-net/)

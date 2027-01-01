@@ -311,6 +311,6 @@ Experimenteer met verschillende marker‑lay-outs, en je zult snel Excel‑autom
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende codevoorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak Excel-lijstobjecten met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Hoe Excel-tabellen maken en opmaken met Aspose.Cells voor .NET | Stapsgewijze handleiding](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Hoe zichtbare Excel-rijen exporteren met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Maak Excel-lijstobjecten met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/nl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Hoe Excel-tabellen maken en opmaken met Aspose.Cells voor .NET | Stapsgewijze handleiding](/cells/nl/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hoe zichtbare Excel-rijen exporteren met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/nl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

@@ -204,6 +204,6 @@ Aspose는 DPI, 스케일링, 테두리 및 파일 형식 등 출력 이미지에
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
-- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/ko/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/ko/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
+- [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/ko/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

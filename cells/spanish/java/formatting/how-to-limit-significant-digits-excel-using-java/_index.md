@@ -231,6 +231,6 @@ Explorar estas ideas profundizará su dominio de la **Java Excel API** y le ayud
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo abrir un archivo Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cómo agregar hojas de cálculo en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Cómo abrir un archivo Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cómo agregar hojas de cálculo en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

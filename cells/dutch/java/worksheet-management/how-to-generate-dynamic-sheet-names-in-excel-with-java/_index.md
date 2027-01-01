@@ -210,6 +210,6 @@ Klaar om deze oplossing uit te breiden? Probeer diagrammen toe te voegen aan elk
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Meester dynamische Excel-werkbladen in Java met Aspose.Cells: Een uitgebreide gids](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Meester dynamische Excel-werkbladen in Java met Aspose.Cells: Een uitgebreide gids](/cells/nl/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamische Excel-werkbladen Aspose Cells Java-gids](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamische Excel-werkbladen Aspose Cells Java-gids](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)

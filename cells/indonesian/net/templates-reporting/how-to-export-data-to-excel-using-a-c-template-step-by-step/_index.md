@@ -275,6 +275,6 @@ Dengan menguasai **export data to Excel** menggunakan template yang dapat diguna
 
 Tutorial berikut mencakup topik terkait erat yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Ekspor Data ke Excel – Panduan Lengkap Mengisi Template Excel dengan Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
-- [Cara Memuat Template dan Membuat Laporan Excel dengan SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
+- [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/id/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Ekspor Data ke Excel – Panduan Lengkap Mengisi Template Excel dengan Smart](/cells/id/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
+- [Cara Memuat Template dan Membuat Laporan Excel dengan SmartMarker](/cells/id/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)

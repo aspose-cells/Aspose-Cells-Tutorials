@@ -217,6 +217,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [كيفية تصدير أنماط الحدود المتشابهة من Excel إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [كيفية تحويل ملفات Excel إلى HTML باستخدام Aspose.Cells لـ .NET: إخفاء المحتوى المتراكب](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [كيفية تصدير أنماط الحدود المتشابهة من Excel إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [كيفية تحويل ملفات Excel إلى HTML باستخدام Aspose.Cells لـ .NET: إخفاء المحتوى المتراكب](/cells/ar/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

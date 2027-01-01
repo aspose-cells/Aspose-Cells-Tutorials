@@ -259,6 +259,6 @@ Con este conocimiento, puedes integrar la conversión de Excel a PowerPoint en c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir Excel a PDF en Java usando Aspose.Cells&#58; Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Convertir Excel a formato XPS usando Aspose.Cells for Java&#58; Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Convertir Excel a HTML usando Aspose.Cells Java&#58; Guía paso a paso](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Cómo convertir Excel a PDF en Java usando Aspose.Cells&#58; Guía paso a paso](/cells/es/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Convertir Excel a formato XPS usando Aspose.Cells for Java&#58; Guía paso a paso](/cells/es/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Convertir Excel a HTML usando Aspose.Cells Java&#58; Guía paso a paso](/cells/es/java/workbook-operations/excel-to-html-aspose-cells-java/)

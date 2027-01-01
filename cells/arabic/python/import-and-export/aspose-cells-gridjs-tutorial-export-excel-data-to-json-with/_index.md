@@ -255,6 +255,6 @@ grid_options.ExportFormulas = True
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java&#58; دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [تحميل CSV وتصديره إلى JSON باستخدام Aspose.Cells لـ .NET&#58; دليل شامل](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [تصدير بيانات Excel باستخدام Aspose.Cells .NET&#58; دليل كامل لتصدير البيانات بسلاسة](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java&#58; دليل شامل](/cells/ar/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [تحميل CSV وتصديره إلى JSON باستخدام Aspose.Cells لـ .NET&#58; دليل شامل](/cells/ar/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [تصدير بيانات Excel باستخدام Aspose.Cells .NET&#58; دليل كامل لتصدير البيانات بسلاسة](/cells/ar/net/import-export/export-excel-data-aspose-cells-net-guide/)

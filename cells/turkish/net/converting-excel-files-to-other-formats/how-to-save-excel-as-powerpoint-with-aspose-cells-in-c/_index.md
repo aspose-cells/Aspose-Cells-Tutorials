@@ -202,6 +202,6 @@ Farklı yazdırma alanları, ölçekleme seçenekleri ve PowerPoint temalarıyla
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ve Aspose.Cells kullanarak Excel'i PowerPoint olarak kaydetme](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Excel'den PPTX Kaydetme – Excel Sayfasını PowerPoint'e Dışa Aktarma Tam Kılavuzu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Excel'i PowerPoint'e Dönüştür – Tam Adım Adım Kılavuz](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [C# ve Aspose.Cells kullanarak Excel'i PowerPoint olarak kaydetme](/cells/tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Excel'den PPTX Kaydetme – Excel Sayfasını PowerPoint'e Dışa Aktarma Tam Kılavuzu](/cells/tr/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Excel'i PowerPoint'e Dönüştür – Tam Adım Adım Kılavuz](/cells/tr/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

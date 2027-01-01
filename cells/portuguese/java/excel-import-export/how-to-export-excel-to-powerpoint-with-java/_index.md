@@ -185,6 +185,6 @@ A partir daqui você pode explorar tópicos relacionados, como **manipulação d
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar e configurar caixas de texto no Excel usando Aspose.Cells Java para apresentação de dados aprimorada](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Como exportar gráficos Excel como SVG usando Aspose.Cells Java para gráficos vetoriais escaláveis](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Como exportar uma planilha Excel para PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Como criar e configurar caixas de texto no Excel usando Aspose.Cells Java para apresentação de dados aprimorada](/cells/pt/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Como exportar gráficos Excel como SVG usando Aspose.Cells Java para gráficos vetoriais escaláveis](/cells/pt/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Como exportar uma planilha Excel para PNG usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

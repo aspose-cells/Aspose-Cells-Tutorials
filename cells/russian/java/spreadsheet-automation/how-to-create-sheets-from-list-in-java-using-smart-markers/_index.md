@@ -282,6 +282,6 @@ Smart Markers поддерживают вложенные повторы. Есл
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создание детальных листов в Java с помощью Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Создание нескольких листов в Excel с Java – Полное руководство на основе шаблонов](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Создание книги Excel с помощью Smart Markers – Руководство для Java](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Создание детальных листов в Java с помощью Aspose.Cells smart markers](/cells/ru/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Создание нескольких листов в Excel с Java – Полное руководство на основе шаблонов](/cells/ru/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Создание книги Excel с помощью Smart Markers – Руководство для Java](/cells/ru/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

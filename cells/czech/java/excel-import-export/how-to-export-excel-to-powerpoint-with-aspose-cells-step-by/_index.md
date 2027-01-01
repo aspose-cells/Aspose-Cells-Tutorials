@@ -283,6 +283,6 @@ Tento tutoriál ukázal **jak exportovat Excel** do PowerPointu pomocí Aspose.C
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Jak exportovat Excel do PowerPointu – krok za krokem průvodce](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Jak exportovat Excel do PowerPointu s C# – kompletní průvodce](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Jak exportovat Excel do PowerPointu – krok za krokem průvodce](/cells/cs/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Jak exportovat Excel do PowerPointu s C# – kompletní průvodce](/cells/cs/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)

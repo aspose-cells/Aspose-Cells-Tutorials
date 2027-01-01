@@ -217,6 +217,6 @@ Pivot table image saved to: YOUR_DIRECTORY\PivotImage.png
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースは、ステップバイステップの解説と完全な動作コード例を含み、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel ワークブックを画像としてエクスポートする方法：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Aspose.Cells for Java を使用して Excel のセルを画像としてエクスポートする方法](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを画像としてエクスポートする方法：ステップバイステップガイド](/cells/ja/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Aspose.Cells for Java を使用して Excel のセルを画像としてエクスポートする方法](/cells/ja/java/import-export/export-excel-cells-as-image-aspose-cells-java/)

@@ -216,6 +216,6 @@ Om du gillade den här guiden, kolla in våra relaterade handledningar om **grid
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hur man laddar en Excel‑arbetsbok & ställer in skrivstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Exportera Excel‑arbetsbok och kalkylblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hur man laddar en Excel‑arbetsbok & ställer in skrivstorlekar med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Exportera Excel‑arbetsbok och kalkylblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

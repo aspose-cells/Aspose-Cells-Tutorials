@@ -204,6 +204,6 @@ Con esta base puedes integrar la exportación de gráficos en informes automatiz
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir gráfico de pastel de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [Exportar gráfico como PNG – Guía completa para convertir Excel a HTML con Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Convertir gráfico de pastel de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/es/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Exportar gráfico como PNG – Guía completa para convertir Excel a HTML con Aspose.Cells](/cells/es/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/es/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

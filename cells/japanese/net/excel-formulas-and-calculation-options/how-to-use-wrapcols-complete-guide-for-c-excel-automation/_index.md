@@ -311,6 +311,6 @@ namespace WrapColsDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells .NET: プログラムで Excel ワークブックを作成・スタイル設定する方法](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: プログラムで Excel ワークブックを作成・スタイル設定する方法](/cells/ja/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/ja/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/ja/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

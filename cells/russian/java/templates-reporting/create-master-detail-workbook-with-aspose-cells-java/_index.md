@@ -198,6 +198,6 @@ public class MasterDetailExample {
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создание рабочей книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Мастер‑управление файлами Excel с Aspose.Cells для Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Создание рабочей книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Мастер‑управление файлами Excel с Aspose.Cells для Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -223,6 +223,6 @@ We hebben zojuist **een Excel-werkmap gemaakt** vanaf nul, **een aangepast getal
 
 ## Gerelateerde tutorials
 
-- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells for .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel-werkmap maken en opslaan Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Excel-werkmap maken en opslaan als PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

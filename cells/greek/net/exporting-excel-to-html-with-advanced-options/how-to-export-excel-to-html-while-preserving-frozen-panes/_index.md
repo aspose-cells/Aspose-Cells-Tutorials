@@ -180,6 +180,6 @@ class Program
 
 Οι παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Excel ως HTML με Παγωμένες Περιοχές – Πλήρης Οδηγός C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Πώς να Εξάγετε Excel σε HTML – Διατήρηση Παγωμένων Περιοχών σε C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Εξαγωγή Excel σε HTML – Διατήρηση Παγωμένων Γραμμών σε C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Αποθήκευση Excel ως HTML με Παγωμένες Περιοχές – Πλήρης Οδηγός C#](/cells/el/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Πώς να Εξάγετε Excel σε HTML – Διατήρηση Παγωμένων Περιοχών σε C#](/cells/el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Εξαγωγή Excel σε HTML – Διατήρηση Παγωμένων Γραμμών σε C#](/cells/el/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

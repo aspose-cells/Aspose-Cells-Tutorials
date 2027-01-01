@@ -192,6 +192,6 @@ Lycka till med kodandet, och må dina CSV‑filer alltid vara perfekt formaterad
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Hur man exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Hur man laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Hur man exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/sv/java/import-export/aspose-cells-java-export-excel-html5/)

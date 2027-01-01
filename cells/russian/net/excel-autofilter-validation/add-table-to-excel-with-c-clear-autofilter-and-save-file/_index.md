@@ -255,6 +255,6 @@ If you hit any snags—maybe the filter isn’t clearing or the file won’t sav
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Как реализовать AutoFilter в Excel с помощью Aspose.Cells для .NET (Руководство по анализу данных)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Как добавить срезы к таблицам Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [Как добавить границы к ячейкам Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Как реализовать AutoFilter в Excel с помощью Aspose.Cells для .NET (Руководство по анализу данных)](/cells/ru/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Как добавить срезы к таблицам Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [Как добавить границы к ячейкам Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/ru/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

@@ -219,6 +219,6 @@ Próbáld ki a következő exportfolyamatodban – a felhasználóid hálásak l
 
 ## Mit tanulj meg legközelebb?
 
-- [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/hu/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/hu/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/hu/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

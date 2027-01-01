@@ -221,6 +221,6 @@ def apply_yesterday_highlight(worksheet, address_range):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία βιβλίου εργασίας Excel Python με Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Δημιουργία βιβλίου εργασίας Excel Python – Οδηγός βήμα‑βήμα με Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Δημιουργία βιβλίου εργασίας Excel Python – Πλήρης οδηγός με Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Δημιουργία βιβλίου εργασίας Excel Python με Aspose.Cells](/cells/el/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Δημιουργία βιβλίου εργασίας Excel Python – Οδηγός βήμα‑βήμα με Aspose.Cells](/cells/el/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Δημιουργία βιβλίου εργασίας Excel Python – Πλήρης οδηγός με Aspose.Cells](/cells/el/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

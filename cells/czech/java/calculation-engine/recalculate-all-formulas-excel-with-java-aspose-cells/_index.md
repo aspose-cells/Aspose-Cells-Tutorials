@@ -253,6 +253,6 @@ Dále prozkoumejte související témata jako **load excel file java** pro čten
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vypočítat Excel vzorce v Javě: optimalizace s Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Automatizace Excel v Javě: načíst sešity a použít sdílené vzorce s Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Detekce a vyhledání vzorců v Excelu pomocí Aspose.Cells pro Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Vypočítat Excel vzorce v Javě: optimalizace s Aspose.Cells](/cells/cs/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Automatizace Excel v Javě: načíst sešity a použít sdílené vzorce s Aspose.Cells](/cells/cs/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Detekce a vyhledání vzorců v Excelu pomocí Aspose.Cells pro Java](/cells/cs/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

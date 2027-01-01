@@ -200,6 +200,6 @@ Buon coding e divertiti a trasformare i tuoi fogli di calcolo in presentazioni c
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come copiare una tabella pivot in C# – Convertire Excel in PPTX, copiare intervallo e creare casella di testo](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Creare nuovo workbook – Come copiare un foglio di lavoro con una tabella pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Come creare e salvare file Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Come copiare una tabella pivot in C# – Convertire Excel in PPTX, copiare intervallo e creare casella di testo](/cells/it/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Creare nuovo workbook – Come copiare un foglio di lavoro con una tabella pivot](/cells/it/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Come creare e salvare file Excel con Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

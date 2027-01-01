@@ -225,6 +225,6 @@ Nếu ô hiển thị văn bản marker thô (`{{jsonArray:ArrayAsSingle}}`), h�
 
 Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Xuất workbook Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cách tạo và lưu workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Xuất workbook Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/vi/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cách tạo và lưu workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

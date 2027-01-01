@@ -180,6 +180,6 @@ Känn dig fri att experimentera med de visade alternativen och dela dina resulta
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Spara Excel som HTML med frysta rutor – Komplett C#‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Hur man exporterar Excel till HTML – Bevara frysta rutor i C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Exportera Excel till HTML – Bevara frysta rader i C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Spara Excel som HTML med frysta rutor – Komplett C#‑guide](/cells/sv/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Hur man exporterar Excel till HTML – Bevara frysta rutor i C#](/cells/sv/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Exportera Excel till HTML – Bevara frysta rader i C#](/cells/sv/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

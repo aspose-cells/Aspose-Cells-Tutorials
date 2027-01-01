@@ -192,6 +192,6 @@ Ensuite, explorez des sujets connexes tels que les techniques de **tableaux dyna
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Tableau étendu dans Excel avec Java – Guide étape par étape](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Formules de tableau dynamique en Java : créer un classeur Excel et calculer toutes les formules](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Comment utiliser SEQUENCE dans un classeur Excel Java – Guide étape par étape](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Tableau étendu dans Excel avec Java – Guide étape par étape](/cells/fr/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Formules de tableau dynamique en Java : créer un classeur Excel et calculer toutes les formules](/cells/fr/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Comment utiliser SEQUENCE dans un classeur Excel Java – Guide étape par étape](/cells/fr/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

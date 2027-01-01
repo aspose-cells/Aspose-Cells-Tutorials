@@ -191,6 +191,6 @@ Excel ファイルのスクリーンショットとレンダリングされた H
 
 このガイドで示した手法を基に、以下のチュートリアルで関連トピックをさらに深掘りできます。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能や代替実装アプローチをマスターするのに役立ちます。
 
-- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Save Excel as HTML – Complete Guide to Export Excel with Formatting](/cells/ja/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/ja/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

@@ -216,6 +216,6 @@ workbook.save("largeFile.csv", SaveFormat.CSV, exportOptions);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل وحفظ Excel كـ CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [كيفية تصدير CSV باستخدام Java – ضبط الأرقام ذات الدلالة وتصدير نطاق إلى CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [تقليم وحفظ ملفات Excel كـ CSV باستخدام Aspose.Cells في Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [كيفية تحميل وحفظ Excel كـ CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [كيفية تصدير CSV باستخدام Java – ضبط الأرقام ذات الدلالة وتصدير نطاق إلى CSV](/cells/ar/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [تقليم وحفظ ملفات Excel كـ CSV باستخدام Aspose.Cells في Java](/cells/ar/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

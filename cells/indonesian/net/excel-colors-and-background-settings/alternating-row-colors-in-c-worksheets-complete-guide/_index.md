@@ -219,6 +219,6 @@ Cobalah dalam rutinitas ekspor berikutnya—pengguna Anda akan berterima kasih a
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Atur Tinggi Baris di Worksheet dengan Aspose.Cells untuk .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Konversi Nama Sel Excel ke Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Atur Warna Tab Worksheet di Excel Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Atur Tinggi Baris di Worksheet dengan Aspose.Cells untuk .NET](/cells/id/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Konversi Nama Sel Excel ke Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET](/cells/id/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Atur Warna Tab Worksheet di Excel Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/id/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

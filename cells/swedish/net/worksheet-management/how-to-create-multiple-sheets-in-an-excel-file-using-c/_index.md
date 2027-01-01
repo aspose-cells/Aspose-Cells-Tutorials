@@ -238,6 +238,6 @@ Känn dig fri att experimentera med olika datakällor (JSON, XML eller en databa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel-arbetsbok C# – Steg‑för‑steg‑guide för att skriva datum & spara som XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Skapa excel‑arbetsbok och spara den till fil i C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Skapa Excel-arbetsbok C# – Steg‑för‑steg‑guide för att skriva datum & spara som XLSX](/cells/sv/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil](/cells/sv/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Skapa excel‑arbetsbok och spara den till fil i C#](/cells/sv/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

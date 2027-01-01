@@ -314,6 +314,6 @@ The following tutorials cover closely related topics that build on the technique
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java'da Ustalık: Excel Çalışma Kitaplarında Formül Hesaplamasını Kesmek](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Aspose.Cells for Java Kullanarak Excel Hücre Adlarını İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel Hücreleri Oluşturma ve Biçimlendirme: Adım Adım Kılavuz](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells Java'da Ustalık: Excel Çalışma Kitaplarında Formül Hesaplamasını Kesmek](/cells/tr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Aspose.Cells for Java Kullanarak Excel Hücre Adlarını İndekslerine Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel Hücreleri Oluşturma ve Biçimlendirme: Adım Adım Kılavuz](/cells/tr/java/formatting/aspose-cells-java-excel-automation-guide/)

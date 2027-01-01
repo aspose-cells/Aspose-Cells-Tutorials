@@ -170,6 +170,6 @@ Känn dig fri att anpassa koden för större datamängder, integrera den i webbt
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mästra Aspose Cells Java Interruption av Formelberäkning i Arbetsbok](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Tvinga Formelberäkning i C# – Komplett Guide till Excel‑automatisering](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Implementera en Anpassad Beräkningsmotor med Aspose.Cells för .NET | Förbättring av Excel‑formler](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Mästra Aspose Cells Java Interruption av Formelberäkning i Arbetsbok](/cells/sv/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Tvinga Formelberäkning i C# – Komplett Guide till Excel‑automatisering](/cells/sv/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Implementera en Anpassad Beräkningsmotor med Aspose.Cells för .NET | Förbättring av Excel‑formler](/cells/sv/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

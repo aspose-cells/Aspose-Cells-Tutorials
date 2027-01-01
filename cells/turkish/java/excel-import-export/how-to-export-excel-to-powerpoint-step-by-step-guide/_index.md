@@ -198,6 +198,6 @@ Farklı yazdırma alanları, sayfa yönlendirmeleri ve dışa aktarma seçenekle
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla birlikte tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Cells for .NET ile Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'i PowerPoint'e Nasıl Dönüştürürsünüz&#58; Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [C#'ta Pivot Tablo Nasıl Kopyalanır – Excel'i PPTX'e Dönüştür, Aralığı Kopyala & Metin Kutusu Oluştur](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Aspose.Cells for .NET ile Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/tr/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'i PowerPoint'e Nasıl Dönüştürürsünüz&#58; Tam Kılavuz](/cells/tr/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [C#'ta Pivot Tablo Nasıl Kopyalanır – Excel'i PPTX'e Dönüştür, Aralığı Kopyala & Metin Kutusu Oluştur](/cells/tr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

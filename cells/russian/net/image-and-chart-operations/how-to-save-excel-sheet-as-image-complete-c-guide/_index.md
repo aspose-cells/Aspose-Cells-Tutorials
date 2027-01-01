@@ -282,6 +282,6 @@ class Program
 
 Следующие руководства охватывают близкие темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells для Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Экспорт книги Excel в изображение с использованием Aspose.Cells для Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells для Java](/cells/ru/java/advanced-excel-charts/trendline-analysis/)
+- [Экспорт книги Excel в изображение с использованием Aspose.Cells для Java: пошаговое руководство](/cells/ru/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Экспорт книги Excel в изображение с использованием Aspose Cells для Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

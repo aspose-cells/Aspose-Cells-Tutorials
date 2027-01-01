@@ -254,6 +254,6 @@ Pronto para o próximo passo? Tente adicionar ordenação de colunas, renderizad
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Importar Dados JSON para Excel Usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Carregar CSV e Exportar para JSON Usando Aspose.Cells para .NET: Um Guia Abrangente](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [Exportar Dados do Excel Usando Aspose.Cells .NET: Um Guia Completo para Exportação de Dados Sem Falhas](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [Importar Dados JSON para Excel Usando Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Carregar CSV e Exportar para JSON Usando Aspose.Cells para .NET: Um Guia Abrangente](/cells/pt/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Exportar Dados do Excel Usando Aspose.Cells .NET: Um Guia Completo para Exportação de Dados Sem Falhas](/cells/pt/net/import-export/export-excel-data-aspose-cells-net-guide/)

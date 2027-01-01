@@ -285,6 +285,6 @@ class Item
 
 Οι παρακάτω οδηγοί καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία αντικειμένων λίστας Excel χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα-βήμα](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Πώς να δημιουργήσετε και να μορφοποιήσετε πίνακες Excel χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός βήμα-βήμα](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Πώς να εξάγετε ορατές γραμμές Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα-βήμα](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Δημιουργία αντικειμένων λίστας Excel χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα-βήμα](/cells/el/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Πώς να δημιουργήσετε και να μορφοποιήσετε πίνακες Excel χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός βήμα-βήμα](/cells/el/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Πώς να εξάγετε ορατές γραμμές Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα-βήμα](/cells/el/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

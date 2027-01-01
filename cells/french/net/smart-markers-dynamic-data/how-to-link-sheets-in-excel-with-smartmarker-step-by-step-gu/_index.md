@@ -216,6 +216,6 @@ En réunissant tous les éléments, voici un programme complet, prêt à copier�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Formules de liens externes maîtres dans Excel avec Aspose.Cells pour Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Feuilles Excel dynamiques maîtres en Java avec Aspose.Cells&#58; Guide complet](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Rapports Excel dynamiques maîtres avec Aspose.Cells Java&#58; Plages nommées & Formules complexes](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Formules de liens externes maîtres dans Excel avec Aspose.Cells pour Java](/cells/fr/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Feuilles Excel dynamiques maîtres en Java avec Aspose.Cells&#58; Guide complet](/cells/fr/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Rapports Excel dynamiques maîtres avec Aspose.Cells Java&#58; Plages nommées & Formules complexes](/cells/fr/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

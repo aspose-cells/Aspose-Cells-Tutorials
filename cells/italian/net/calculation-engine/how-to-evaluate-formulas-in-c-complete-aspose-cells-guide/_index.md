@@ -305,6 +305,6 @@ Abbiamo percorso **how to evaluate formulas** in C# usando Aspose.Cells, esplora
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come implementare le formule di intervallo nominato in .NET usando Aspose.Cells per l'automazione di Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Come creare e configurare workbook Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Come creare e formattare intervalli nominati in Excel usando Aspose.Cells .NET | Guida passo‑passo](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Come implementare le formule di intervallo nominato in .NET usando Aspose.Cells per l'automazione di Excel](/cells/it/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Come creare e configurare workbook Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/it/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Come creare e formattare intervalli nominati in Excel usando Aspose.Cells .NET | Guida passo‑passo](/cells/it/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

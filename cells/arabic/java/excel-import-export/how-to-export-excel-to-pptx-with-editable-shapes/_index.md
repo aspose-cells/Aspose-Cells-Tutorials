@@ -228,6 +228,6 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحديد نطاق الطباعة في Excel وتصديره إلى PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [تحويل Excel إلى PowerPoint وتحديد نطاق الطباعة](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [تحديد نطاق الطباعة في Excel وتصديره إلى PowerPoint – دليل خطوة بخطوة](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [كيفية تحديد نطاق الطباعة في Excel وتصديره إلى PowerPoint](/cells/ar/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [تحويل Excel إلى PowerPoint وتحديد نطاق الطباعة](/cells/ar/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [تحديد نطاق الطباعة في Excel وتصديره إلى PowerPoint – دليل خطوة بخطوة](/cells/ar/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

@@ -165,6 +165,6 @@ Banana|5|0.30|1.50
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells 将 Excel 保存为带自定义分隔符的文本文件](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [使用 Aspose.Cells 将 Excel 保存为带自定义分隔符的文本文件](/cells/zh/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)

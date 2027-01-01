@@ -255,6 +255,6 @@ Ha még többet szeretnél, nézd meg az alábbi kapcsolódó témákat (mindegy
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak ehhez a kézikönyvhöz, és a bemutatott technikákra építenek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
 
-- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/hu/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/hu/java/advanced-excel-charts/trendline-analysis/)

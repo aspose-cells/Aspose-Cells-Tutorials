@@ -241,6 +241,6 @@ Aspose.Cells를 활용해 C#에서 **Excel을 HTML로 변환**하는 방법을 �
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용해 Excel 파일을 HTML로 변환하기: 겹쳐진 콘텐츠 숨기기](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Aspose.Cells for .NET을 사용해 툴팁이 포함된 Excel을 HTML로 변환하기: 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용해 HTML을 Excel로 변환하기: 종합 가이드](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 파일을 HTML로 변환하기: 겹쳐진 콘텐츠 숨기기](/cells/ko/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Aspose.Cells for .NET을 사용해 툴팁이 포함된 Excel을 HTML로 변환하기: 단계별 가이드](/cells/ko/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용해 HTML을 Excel로 변환하기: 종합 가이드](/cells/ko/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

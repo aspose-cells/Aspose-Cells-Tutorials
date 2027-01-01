@@ -200,6 +200,6 @@ Destination workbook saved successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南展示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Aspose.Cells Java 中使用工作簿范围实现命名范围，以增强 Excel 数据管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 保存 Excel 工作簿 – 完整指南](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [使用 Aspose.Cells 的 Java 保存 Excel 文件 – 精通工作簿自动化](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [如何在 Aspose.Cells Java 中使用工作簿范围实现命名范围，以增强 Excel 数据管理](/cells/zh/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 保存 Excel 工作簿 – 完整指南](/cells/zh/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [使用 Aspose.Cells 的 Java 保存 Excel 文件 – 精通工作簿自动化](/cells/zh/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

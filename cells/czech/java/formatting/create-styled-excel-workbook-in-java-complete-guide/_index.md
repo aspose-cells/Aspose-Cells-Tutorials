@@ -248,6 +248,6 @@ Aspose.Cells handles millions of rows efficiently, but you might want to increas
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak vytvořit excel sešit s Aspose.Cells pro Java – přidání tvaru popisku](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Vytvoření Excel sešitu s tlačítkem pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak vytvořit excel sešit s Aspose.Cells pro Java – přidání tvaru popisku](/cells/cs/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Vytvoření Excel sešitu s tlačítkem pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

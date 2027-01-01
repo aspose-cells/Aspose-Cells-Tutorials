@@ -210,6 +210,6 @@ Prova det, justera radantalet eller experimentera med kolumnfrysning. API:et är
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man fryser rutor i Excel med Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Hur man fryser rutor i Excel med Java – Aspose.Cells](/cells/sv/java/advanced-features/)
+- [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/sv/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/excel-to-html-aspose-cells-java/)

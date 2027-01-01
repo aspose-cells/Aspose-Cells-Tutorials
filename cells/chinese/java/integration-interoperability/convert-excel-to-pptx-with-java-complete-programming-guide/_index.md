@@ -210,6 +210,6 @@ Conversion complete! Check YOUR_DIRECTORY/presentation.pptx
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 将 Excel 图表转换为 SVG](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 在 Excel 中创建和配置文本框以增强数据展示](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将 Excel 图表转换为 SVG](/cells/zh/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 在 Excel 中创建和配置文本框以增强数据展示](/cells/zh/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

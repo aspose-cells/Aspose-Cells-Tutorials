@@ -171,6 +171,6 @@ public class RemoveTableAutoFilter {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εφαρμογή AutoFilter 'Αρχίζει Με' στο Excel χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Εφαρμογή Autofilter 'Τελειώνει Με' στο Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Εργασίας Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Εφαρμογή AutoFilter 'Αρχίζει Με' στο Excel χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Εφαρμογή Autofilter 'Τελειώνει Με' στο Excel χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/el/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Εργασίας Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/el/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

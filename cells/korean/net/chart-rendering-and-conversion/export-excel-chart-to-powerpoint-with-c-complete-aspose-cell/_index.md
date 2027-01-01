@@ -267,6 +267,6 @@ license.SetLicense("Aspose.Cells.lic");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET를 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells .NET를 사용하여 Excel 셀을 이미지로 내보내는 방법: 단계별 가이드](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/ko/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/ko/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells .NET를 사용하여 Excel 셀을 이미지로 내보내는 방법: 단계별 가이드](/cells/ko/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

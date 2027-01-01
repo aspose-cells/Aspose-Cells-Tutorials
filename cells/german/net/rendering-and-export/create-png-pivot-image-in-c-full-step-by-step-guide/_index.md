@@ -247,6 +247,6 @@ Viel Spaß beim Coden und beim Umwandeln Ihrer datenintensiven Pivots in leichte
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Pivot‑Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Slicer für Pivot‑Tabelle in Aspose.Cells .NET erstellen](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Neue Pivot‑Tabelle programmgesteuert in .NET erstellen](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Pivot‑Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/de/net/pivot-tables/create-pivot-table/)
+- [Slicer für Pivot‑Tabelle in Aspose.Cells .NET erstellen](/cells/de/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Neue Pivot‑Tabelle programmgesteuert in .NET erstellen](/cells/de/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

@@ -267,6 +267,6 @@ Passen Sie die Farben nach Belieben an, erweitern Sie das Stil‑Array oder bind
 
 ## Verwandte Tutorials
 
-- [Wie man die Excel-Spaltenbreite in Pixeln mit Aspose.Cells .NET festlegt | Leitfaden für Entwickler](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Wie man die Spaltenbreite in Excel mit Aspose.Cells für .NET festlegt – Eine vollständige Anleitung](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Excel-Spaltenbreiten in Pixeln mit Aspose.Cells für .NET festlegen | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Wie man die Excel-Spaltenbreite in Pixeln mit Aspose.Cells .NET festlegt | Leitfaden für Entwickler](/cells/de/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Wie man die Spaltenbreite in Excel mit Aspose.Cells für .NET festlegt – Eine vollständige Anleitung](/cells/de/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Excel-Spaltenbreiten in Pixeln mit Aspose.Cells für .NET festlegen | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

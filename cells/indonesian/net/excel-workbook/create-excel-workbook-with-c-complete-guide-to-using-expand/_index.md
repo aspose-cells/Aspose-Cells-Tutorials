@@ -188,6 +188,6 @@ Ada pertanyaan atau ingin berbagi kasus penggunaan yang menarik? Tinggalkan kome
 
 ## Tutorial Terkait
 
-- [Excel Automation: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Cara Membuat Checkbox di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Cara Membuat Named Ranges yang Terbatas pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Membuat Workbook dan Menambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/id/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Cara Membuat Checkbox di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/id/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Cara Membuat Named Ranges yang Terbatas pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/id/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

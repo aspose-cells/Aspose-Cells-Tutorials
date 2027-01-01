@@ -217,6 +217,6 @@ Excel file created: significant-digits.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Πώς να Δημιουργήσετε Αρχείο Excel σε Java και να Το Στυλιζάσετε με το Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/el/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Πώς να Δημιουργήσετε Αρχείο Excel σε Java και να Το Στυλιζάσετε με το Aspose.Cells](/cells/el/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

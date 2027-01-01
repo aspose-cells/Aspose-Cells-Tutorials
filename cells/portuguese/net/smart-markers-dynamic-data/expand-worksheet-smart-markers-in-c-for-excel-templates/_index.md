@@ -242,6 +242,6 @@ Em seguida, passe uma lista de objetos `SheetInfo`. A tipagem forte fornece segu
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automatizar pastas de trabalho Excel com Aspose.Cells .NET: Utilizar Marcadores Inteligentes para Processamento Eficiente de Dados](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Criar Modelo Excel com Marcadores Inteligentes em C# – Guia Completo](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Como criar dados de marcador inteligente e preencher modelo Excel](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Automatizar pastas de trabalho Excel com Aspose.Cells .NET: Utilizar Marcadores Inteligentes para Processamento Eficiente de Dados](/cells/pt/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Criar Modelo Excel com Marcadores Inteligentes em C# – Guia Completo](/cells/pt/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Como criar dados de marcador inteligente e preencher modelo Excel](/cells/pt/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

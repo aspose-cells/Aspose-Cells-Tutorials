@@ -264,6 +264,6 @@ excelComment.IsVisible = false; // hide by default
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/ru/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/ru/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/ru/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

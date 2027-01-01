@@ -290,6 +290,6 @@ Heb je meer vragen? Laat een reactie achter, of bekijk onze volgende tutorial ov
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Hoe Excel‑werkbladen op naam verwijderen met Aspose.Cells in .NET voor efficiënt bestandsbeheer](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Hoe een enkele blad‑tabnaam in HTML aanpassen met Aspose.Cells voor .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Hoe Excel‑werkbladen op naam verwijderen met Aspose.Cells in .NET voor efficiënt bestandsbeheer](/cells/nl/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Hoe een enkele blad‑tabnaam in HTML aanpassen met Aspose.Cells voor .NET](/cells/nl/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

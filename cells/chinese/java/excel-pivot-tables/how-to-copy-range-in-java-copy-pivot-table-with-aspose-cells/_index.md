@@ -247,6 +247,6 @@ public class CopyPivotDemo {
 
 以下教程与本指南紧密相关，进一步扩展了本篇演示的技术。每篇资源都提供完整的代码示例和逐步说明，帮助你掌握更多 API 功能并探索在项目中的替代实现方案。
 
-- [如何在 Aspose.Cells Java 中实现工作簿范围的命名范围，以提升 Excel 数据管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 复制 Excel 中的多列：完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [如何在 Aspose.Cells Java 中实现工作簿范围的命名范围，以提升 Excel 数据管理](/cells/zh/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 复制 Excel 中的多列：完整指南](/cells/zh/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet 复制范围数据](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

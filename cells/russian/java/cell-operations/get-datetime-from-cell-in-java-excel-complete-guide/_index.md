@@ -261,6 +261,6 @@ settings.setUseJapaneseEraCalendar(false);
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Как реализовать рекурсивные вычисления ячеек в Aspose.Cells Java для расширенной автоматизации Excel](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Как преобразовать имена ячеек Excel в индексы с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Освойте систему дат 1904 в Excel с помощью Aspose.Cells Java для эффективных операций с ячейками](/cells/ru/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Как реализовать рекурсивные вычисления ячеек в Aspose.Cells Java для расширенной автоматизации Excel](/cells/ru/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Как преобразовать имена ячеек Excel в индексы с помощью Aspose.Cells for Java: пошаговое руководство](/cells/ru/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)

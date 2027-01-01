@@ -227,6 +227,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for Java를 사용한 Excel 파일 조작 마스터 | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Aspose.Cells Java에서 Workbook 범위 명명된 범위 구현하기 – 향상된 Excel 데이터 관리](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells를 사용해 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Aspose.Cells for Java를 사용한 Excel 파일 조작 마스터 | Workbook Operations Guide](/cells/ko/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Aspose.Cells Java에서 Workbook 범위 명명된 범위 구현하기 – 향상된 Excel 데이터 관리](/cells/ko/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells를 사용해 한 워크북에서 다른 워크북으로 워크시트 복사](/cells/ko/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

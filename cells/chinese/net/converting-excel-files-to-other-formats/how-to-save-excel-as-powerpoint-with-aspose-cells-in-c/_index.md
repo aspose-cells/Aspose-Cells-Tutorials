@@ -202,6 +202,6 @@ namespace ExcelToPowerPointDemo
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 C# 和 Aspose.Cells 将 Excel 保存为 PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [如何从 Excel 保存 PPTX – 导出 Excel 工作表为 PowerPoint 的完整指南](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [将 Excel 转换为 PowerPoint – 完整分步指南](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [如何使用 C# 和 Aspose.Cells 将 Excel 保存为 PowerPoint](/cells/zh/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [如何从 Excel 保存 PPTX – 导出 Excel 工作表为 PowerPoint 的完整指南](/cells/zh/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [将 Excel 转换为 PowerPoint – 完整分步指南](/cells/zh/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

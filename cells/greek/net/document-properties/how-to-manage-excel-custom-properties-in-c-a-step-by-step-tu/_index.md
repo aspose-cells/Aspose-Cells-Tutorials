@@ -252,6 +252,6 @@ namespace ExcelCustomPropertiesDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία βιβλίου εργασίας Excel – Προσθήκη προσαρμοσμένων ιδιοτήτων και αποθήκευση ως XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Πώς να προσπελάσετε προσαρμοσμένες ιδιότητες εγγράφου σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Κατακτήστε τις προσαρμοσμένες ιδιότητες Excel χρησιμοποιώντας Aspose.Cells .NET για βελτιωμένη διαχείριση δεδομένων](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Δημιουργία βιβλίου εργασίας Excel – Προσθήκη προσαρμοσμένων ιδιοτήτων και αποθήκευση ως XLSB](/cells/el/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Πώς να προσπελάσετε προσαρμοσμένες ιδιότητες εγγράφου σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Κατακτήστε τις προσαρμοσμένες ιδιότητες Excel χρησιμοποιώντας Aspose.Cells .NET για βελτιωμένη διαχείριση δεδομένων](/cells/el/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

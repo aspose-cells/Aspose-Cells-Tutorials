@@ -260,9 +260,9 @@ A: はい。有効な Aspose.Cells ライセンスを取得すれば、評価版
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.Cells Java を使用した Excel の 1904 日付システムのマスターと効果的なセル操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Aspose.Cells for Java を使用したカスタム日付形式で Excel を PDF に効率的に変換](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel のセル範囲選択方法（2023 年ガイド）](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Aspose.Cells Java を使用した Excel の 1904 日付システムのマスターと効果的なセル操作](/cells/ja/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells for Java を使用したカスタム日付形式で Excel を PDF に効率的に変換](/cells/ja/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel のセル範囲選択方法（2023 年ガイド）](/cells/ja/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

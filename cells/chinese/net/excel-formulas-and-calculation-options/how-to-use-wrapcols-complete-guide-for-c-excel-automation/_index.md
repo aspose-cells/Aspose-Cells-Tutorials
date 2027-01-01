@@ -309,6 +309,6 @@ namespace WrapColsDemo
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [Aspose.Cells .NET：如何以编程方式创建和样式化 Excel 工作簿](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿范围的命名范围](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET：如何以编程方式创建和样式化 Excel 工作簿](/cells/zh/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿范围的命名范围](/cells/zh/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

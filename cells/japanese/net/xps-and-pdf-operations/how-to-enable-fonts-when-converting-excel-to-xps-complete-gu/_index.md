@@ -177,6 +177,6 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel のフォントスタイル設定方法（ステップバイステップガイド）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Aspose.Cells for .NET を使用した Excel ファイルからのフォント抽出方法](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Aspose.Cells .NET を使用した Excel シートの画像変換方法（ステップバイステップガイド）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel のフォントスタイル設定方法（ステップバイステップガイド）](/cells/ja/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Aspose.Cells for .NET を使用した Excel ファイルからのフォント抽出方法](/cells/ja/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Aspose.Cells .NET を使用した Excel シートの画像変換方法（ステップバイステップガイド）](/cells/ja/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

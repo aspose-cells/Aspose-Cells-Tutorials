@@ -201,6 +201,6 @@ Les deux approches renvoient la même liste `[6, 15, 24]`, confirmant que **how 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un classeur Excel avec Aspose.Cells Java – Guide complet](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Créer un classeur Excel & automatiser les rapports avec Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer un classeur Excel avec Aspose.Cells Java – Guide complet](/cells/fr/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Créer un classeur Excel & automatiser les rapports avec Aspose.Cells](/cells/fr/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

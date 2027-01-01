@@ -230,6 +230,6 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη Εικόνας σε Σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Πώς να Προσθέσετε Γραμμή Υπογραφής σε Εικόνα σε Excel Χρησιμοποιώντας Java και Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Πώς να Προσθέσετε HTML‑Rich Text σε Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Προσθήκη Εικόνας σε Σχόλιο Excel με Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Πώς να Προσθέσετε Γραμμή Υπογραφής σε Εικόνα σε Excel Χρησιμοποιώντας Java και Aspose.Cells](/cells/el/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Πώς να Προσθέσετε HTML‑Rich Text σε Excel Χρησιμοποιώντας Aspose.Cells για Java: Πλήρης Οδηγός](/cells/el/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

@@ -241,6 +241,6 @@ Silakan bereksperimen dengan penulis, teks komentar, dan lokasi sel yang berbeda
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menambahkan Sel Komentar di Excel dengan Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Menambahkan Komentar ke Sel Excel menggunakan Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Cara Menyisipkan Komentar di Excel menggunakan Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Menambahkan Sel Komentar di Excel dengan Aspose.Cells Smart Marker](/cells/id/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Menambahkan Komentar ke Sel Excel menggunakan Aspose.Cells C#](/cells/id/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Cara Menyisipkan Komentar di Excel menggunakan Aspose.Cells](/cells/id/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

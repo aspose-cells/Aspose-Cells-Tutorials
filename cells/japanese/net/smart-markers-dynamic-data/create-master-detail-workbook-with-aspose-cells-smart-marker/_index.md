@@ -261,6 +261,6 @@ namespace MasterDetailDemo
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作サンプルが含まれており、API の追加機能習得や別実装アプローチの検討に役立ちます。
 
-- [Aspose.Cells を使用した Excel ワークブックの作成（Java）: ステップバイステップ ガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java によるマスタ Excel ファイル操作 | ワークブック操作ガイド](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Aspose.Cells Java での Excel 自動化: マスタ ワークブック作成と列/行の表示/非表示](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Aspose.Cells を使用した Excel ワークブックの作成（Java）: ステップバイステップ ガイド](/cells/ja/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java によるマスタ Excel ファイル操作 | ワークブック操作ガイド](/cells/ja/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Aspose.Cells Java での Excel 自動化: マスタ ワークブック作成と列/行の表示/非表示](/cells/ja/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

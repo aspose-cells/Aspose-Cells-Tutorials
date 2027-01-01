@@ -180,6 +180,6 @@ Silakan bereksperimen dengan opsi yang ditunjukkan, dan bagikan hasil Anda di ko
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Simpan Excel sebagai HTML dengan Frozen Panes – Panduan C# Lengkap](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
-- [Cara Mengekspor Excel ke HTML – Pertahankan Frozen Panes di C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Ekspor Excel ke HTML – Pertahankan Baris Frozen di C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
+- [Simpan Excel sebagai HTML dengan Frozen Panes – Panduan C# Lengkap](/cells/id/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
+- [Cara Mengekspor Excel ke HTML – Pertahankan Frozen Panes di C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Ekspor Excel ke HTML – Pertahankan Baris Frozen di C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)

@@ -237,6 +237,6 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何使用 Java 在 Excel 中生成动态工作表名称](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [如何从模板创建 Excel 并生成重复工作表](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [如何使用 Excel Smart Markers 生成报告 – 完整 Java 指南](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [如何使用 Java 在 Excel 中生成动态工作表名称](/cells/zh/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [如何从模板创建 Excel 并生成重复工作表](/cells/zh/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [如何使用 Excel Smart Markers 生成报告 – 完整 Java 指南](/cells/zh/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

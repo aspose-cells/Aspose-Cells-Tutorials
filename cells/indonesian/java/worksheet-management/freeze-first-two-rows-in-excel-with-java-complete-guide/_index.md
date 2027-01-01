@@ -198,6 +198,6 @@ Cobalah, ubah jumlah baris, atau bereksperimen dengan pembekuan kolom. API cukup
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membekukan Pane di Excel menggunakan Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Cara Membekukan Pane di Excel menggunakan Java – Aspose.Cells](/cells/id/java/advanced-features/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/excel-to-html-aspose-cells-java/)

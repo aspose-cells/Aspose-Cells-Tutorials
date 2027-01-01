@@ -262,6 +262,6 @@ processor.Options.MemoryManagementOptions = MemoryManagementOptions.Auto;
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [高效使用 Aspose.Cells for Java 将 JSON 导入 Excel：完整指南](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [轻松使用 Aspose.Cells for .NET 将 JSON 导入 Excel](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [高效使用 Aspose.Cells for Java 将 JSON 导入 Excel：完整指南](/cells/zh/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/zh/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [轻松使用 Aspose.Cells for .NET 将 JSON 导入 Excel](/cells/zh/net/import-export/import-json-excel-aspose-cells-net/)

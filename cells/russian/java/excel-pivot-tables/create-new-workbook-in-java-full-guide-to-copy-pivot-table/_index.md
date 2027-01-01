@@ -241,6 +241,6 @@ Pivot table copied successfully!
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гайде. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Как обновлять источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Как создавать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгами](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Как обновлять источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Как создавать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгами](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)

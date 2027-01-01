@@ -246,6 +246,6 @@ Neváhejte experimentovat s různými tvary, výstupními formáty a nastavením
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy v vašich projektech.
 
-- [Jak upravit okraje tvaru v Excelu pomocí Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Jak použít 3D formátování tvaru v Excelu pomocí Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Jak upravit okraje tvaru v Excelu pomocí Aspose.Cells for Java](/cells/cs/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Jak použít 3D formátování tvaru v Excelu pomocí Aspose.Cells for Java](/cells/cs/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java průvodce kopírováním tvarů v sešitu](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

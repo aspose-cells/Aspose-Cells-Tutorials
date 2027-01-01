@@ -272,6 +272,6 @@ Pokud narazíte na problémy nebo máte nápady, jak tento tutoriál rozšířit
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Manipulace s kontingenčními tabulkami v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Manipulace s kontingenčními tabulkami v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

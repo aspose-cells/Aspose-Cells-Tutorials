@@ -289,6 +289,6 @@ We hebben **how to evaluate formulas** in C# met Aspose.Cells doorgenomen, verke
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Named Range Formules te Implementeren in .NET met Aspose.Cells voor Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Hoe Excel‑workbooks te Maken en Configureren met Aspose.Cells .NET: Een Stap‑Voor‑Stap Gids](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hoe Named Ranges te Maken en Stijlen in Excel met Aspose.Cells .NET | Stap‑Voor‑Stap Gids](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Hoe Named Range Formules te Implementeren in .NET met Aspose.Cells voor Excel‑automatisering](/cells/nl/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Hoe Excel‑workbooks te Maken en Configureren met Aspose.Cells .NET: Een Stap‑Voor‑Stap Gids](/cells/nl/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hoe Named Ranges te Maken en Stijlen in Excel met Aspose.Cells .NET | Stap‑Voor‑Stap Gids](/cells/nl/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

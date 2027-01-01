@@ -236,6 +236,6 @@ We’ve just **set number of threads** for a Python‑driven Excel workflow, **e
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Set Excel First Page Number](/cells/net/excel-page-setup/set-excel-first-page-number/)

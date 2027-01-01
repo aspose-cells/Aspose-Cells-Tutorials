@@ -229,6 +229,6 @@ namespace ExcelToPdfDemo
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать и сохранить книгу Excel в PDF в ASP.NET с помощью Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Сохранить книгу в PDF на C# – экспорт Excel в PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Создать и сохранить книгу Excel в PDF в ASP.NET с помощью Aspose.Cells](/cells/ru/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/ru/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Сохранить книгу в PDF на C# – экспорт Excel в PDF/A‑3b](/cells/ru/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

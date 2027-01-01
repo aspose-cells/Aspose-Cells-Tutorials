@@ -246,6 +246,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Set Column Background in Excel with C# – Complete Guide](/cells/ar/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Add background color excel – Alternating Row Styles in C#](/cells/ar/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/ar/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

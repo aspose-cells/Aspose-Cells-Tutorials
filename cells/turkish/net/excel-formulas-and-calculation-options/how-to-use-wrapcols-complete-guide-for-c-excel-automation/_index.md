@@ -318,6 +318,6 @@ If you’re hungry for more:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells .NET: Excel Çalışma Kitaplarını Programlı Olarak Oluşturma ve Stil Verme](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET: Excel Çalışma Kitaplarını Programlı Olarak Oluşturma ve Stil Verme](/cells/tr/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

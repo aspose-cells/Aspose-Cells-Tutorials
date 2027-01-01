@@ -230,6 +230,6 @@ Converted ISO date: 2021-04-01
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εφαρμόσετε Επικύρωση Ημερομηνίας σε .NET Χρησιμοποιώντας Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Αλλαγή Συστήματος Ημερομηνίας Excel σε 1904 χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Πώς να Εφαρμόσετε και Μορφοποιήσετε Σχόλια Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Οδηγός Βήμα‑Βήμα](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Πώς να Εφαρμόσετε Επικύρωση Ημερομηνίας σε .NET Χρησιμοποιώντας Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/el/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Αλλαγή Συστήματος Ημερομηνίας Excel σε 1904 χρησιμοποιώντας Aspose.Cells .NET](/cells/el/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Πώς να Εφαρμόσετε και Μορφοποιήσετε Σχόλια Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Οδηγός Βήμα‑Βήμα](/cells/el/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

@@ -217,6 +217,6 @@ Recorrimos un método sencillo para **convertir Excel a PPTX** usando Aspose.Cel
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir gráficos de Excel a SVG usando Aspose.Cells en Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Cómo crear y configurar cuadros de texto en Excel usando Aspose.Cells Java para una mejor presentación de datos](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cómo convertir gráficos de Excel a SVG usando Aspose.Cells en Java](/cells/es/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Cómo crear y configurar cuadros de texto en Excel usando Aspose.Cells Java para una mejor presentación de datos](/cells/es/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells for Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

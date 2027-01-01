@@ -227,6 +227,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować Excel do HTML – zachować zamrożone panele w C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Eksport Excel do HTML przy użyciu Aspose.Cells dla .NET: kompletny przewodnik](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Jak wyeksportować Excel do HTML – zachować zamrożone panele w C#](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Eksport Excel do HTML przy użyciu Aspose.Cells dla .NET: kompletny przewodnik](/cells/pl/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

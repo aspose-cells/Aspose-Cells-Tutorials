@@ -229,6 +229,6 @@ Open the file and you’ll see "High" in cell A1.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel Automation&#58; Aspose.Cells for .NET を使用したブック作成と ListBox の追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Aspose.Cells を使用した ASP.NET での Excel ブックの PDF への作成と保存](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells と Smart Markers を使用した Excel のデータ埋め込み](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel Automation&#58; Aspose.Cells for .NET を使用したブック作成と ListBox の追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells を使用した ASP.NET での Excel ブックの PDF への作成と保存](/cells/ja/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells と Smart Markers を使用した Excel のデータ埋め込み](/cells/ja/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

@@ -244,6 +244,6 @@ def apply_yesterday_highlight(worksheet, address):
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するトピックを深く掘り下げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells .NET を使用した Excel の条件付き書式マスターガイド](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Aspose.Cells .NET で Excel の交互行に条件付き書式を適用する方法](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Aspose.Cells for .NET と C# を使用したカスタムフォントによる条件付き書式のマスター](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Aspose.Cells .NET を使用した Excel の条件付き書式マスターガイド](/cells/ja/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Aspose.Cells .NET で Excel の交互行に条件付き書式を適用する方法](/cells/ja/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Aspose.Cells for .NET と C# を使用したカスタムフォントによる条件付き書式のマスター](/cells/ja/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

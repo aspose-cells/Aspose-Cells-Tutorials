@@ -284,6 +284,6 @@ Experimente diferentes layouts de marcadores e você dominará rapidamente a aut
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar objetos de lista Excel usando Aspose.Cells .NET: Um guia passo a passo](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Como criar e estilizar tabelas Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Como exportar linhas Excel visíveis usando Aspose.Cells para .NET: Um guia passo a passo](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Criar objetos de lista Excel usando Aspose.Cells .NET: Um guia passo a passo](/cells/pt/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Como criar e estilizar tabelas Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/pt/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Como exportar linhas Excel visíveis usando Aspose.Cells para .NET: Um guia passo a passo](/cells/pt/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

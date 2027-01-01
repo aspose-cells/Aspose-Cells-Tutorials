@@ -235,6 +235,6 @@ Silakan bereksperimen, dan jika Anda mengalami kendala, tinggalkan komentar di b
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Cara Memuat Workbook Excel & Menetapkan Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Cara Memuat Workbook Excel & Menetapkan Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)

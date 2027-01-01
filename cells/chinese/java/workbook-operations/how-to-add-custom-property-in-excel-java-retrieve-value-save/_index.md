@@ -210,6 +210,6 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 
 以下教程与本指南紧密相关，进一步扩展了本章节演示的技术。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells .NET 的 Excel 工作簿自定义属性管理](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [如何使用 Aspose.Cells for .NET 访问 Excel 中的自定义文档属性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 的 Excel 工作簿自定义属性管理](/cells/zh/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/zh/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [如何使用 Aspose.Cells for .NET 访问 Excel 中的自定义文档属性](/cells/zh/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

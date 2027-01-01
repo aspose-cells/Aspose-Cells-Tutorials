@@ -267,6 +267,6 @@ Aspose.Cells for Java を使用して Excel ブックから **pptx を保存** �
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法&#58; 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells Java で Excel ファイルをさまざまな形式に保存する方法](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Aspose.Cells を使用して Java で Excel を PDF に変換する方法&#58; ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法&#58; 完全ガイド](/cells/ja/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells Java で Excel ファイルをさまざまな形式に保存する方法](/cells/ja/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Aspose.Cells を使用して Java で Excel を PDF に変換する方法&#58; ステップバイステップガイド](/cells/ja/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

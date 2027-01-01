@@ -198,6 +198,6 @@ Nyní máte pevný základ pro tvorbu pokročilé automatizace tabulek, která v
 
 **Další kroky**
 
-* [Vynutit výpočet vzorce v C# – Kompletní průvodce automatizací Excelu](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-* [Implementace vlastního výpočetního enginu pomocí Aspose.Cells pro .NET \| Vylepšení vzorců Excelu](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-* [Optimalizace Excel sešitů nastavením manuálního výpočtu vzorců v Aspose.Cells pro .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
+* [Vynutit výpočet vzorce v C# – Kompletní průvodce automatizací Excelu](/cells/cs/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+* [Implementace vlastního výpočetního enginu pomocí Aspose.Cells pro .NET \| Vylepšení vzorců Excelu](/cells/cs/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+* [Optimalizace Excel sešitů nastavením manuálního výpočtu vzorců v Aspose.Cells pro .NET](/cells/cs/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)

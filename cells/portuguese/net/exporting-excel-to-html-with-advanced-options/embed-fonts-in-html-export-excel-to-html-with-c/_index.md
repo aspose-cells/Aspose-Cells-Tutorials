@@ -236,6 +236,6 @@ Bom código, e que suas planilhas sempre apareçam exatamente como você pretend
 
 ## Tutoriais Relacionados
 
-- [Converter Excel para HTML em Java usando Aspose.Cells: Um Guia Passo a Passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Exportar Excel para HTML usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Converter Excel para HTML com Dicas de Ferramentas usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Converter Excel para HTML em Java usando Aspose.Cells: Um Guia Passo a Passo](/cells/pt/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Exportar Excel para HTML usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/pt/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Converter Excel para HTML com Dicas de Ferramentas usando Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

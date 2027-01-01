@@ -205,6 +205,6 @@ Probieren Sie es aus, ändern Sie die Verschiebungsmenge oder ersetzen Sie `BITL
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man eine Excel‑Zelle per Name mit Aspose.Cells für .NET zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Excel‑Zellreferenz‑Konvertierung mit Aspose.Cells .NET: Ein umfassender Leitfaden](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Meistern Sie die Arbeitsmappen‑Zellenmanipulation mit Aspose.Cells in Java: Ein vollständiger Leitfaden zur Excel‑Automatisierung](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Wie man eine Excel‑Zelle per Name mit Aspose.Cells für .NET zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Excel‑Zellreferenz‑Konvertierung mit Aspose.Cells .NET: Ein umfassender Leitfaden](/cells/de/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Meistern Sie die Arbeitsmappen‑Zellenmanipulation mit Aspose.Cells in Java: Ein vollständiger Leitfaden zur Excel‑Automatisierung](/cells/de/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

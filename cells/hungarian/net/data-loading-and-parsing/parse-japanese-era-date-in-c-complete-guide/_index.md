@@ -230,6 +230,6 @@ Nyugodtan kísérletezz—cseréld ki a korszak karakterláncot, teszteld a szé
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan valósítsunk meg dátumvalidálást .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Excel dátumrendszer 1904‑re módosítása Aspose.Cells .NET‑tel](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Hogyan valósítsunk meg és formázzunk Excel megjegyzéseket Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Hogyan valósítsunk meg dátumvalidálást .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/hu/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel dátumrendszer 1904‑re módosítása Aspose.Cells .NET‑tel](/cells/hu/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Hogyan valósítsunk meg és formázzunk Excel megjegyzéseket Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

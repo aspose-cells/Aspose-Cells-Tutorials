@@ -187,6 +187,6 @@ Nästa steg är att utforska relaterade ämnen som **formatting multiple date co
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel-arbetsbok i C# – Applicera anpassat talformat](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Skapa Excel-arbetsbok med anpassat format – C#‑guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Excel‑automatisering med Aspose.Cells .NET: Skapa arbetsbok & sätt externa länkar](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Skapa Excel-arbetsbok i C# – Applicera anpassat talformat](/cells/sv/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Skapa Excel-arbetsbok med anpassat format – C#‑guide](/cells/sv/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Excel‑automatisering med Aspose.Cells .NET: Skapa arbetsbok & sätt externa länkar](/cells/sv/net/automation-batch-processing/excel-automation-aspose-cells-net/)

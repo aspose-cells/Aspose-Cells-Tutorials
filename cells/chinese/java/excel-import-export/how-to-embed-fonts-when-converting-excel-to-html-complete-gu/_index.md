@@ -196,6 +196,6 @@ import java.io.IOException;
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
 
-- [如何使用 Aspose.Cells Java 加载并提取 Excel 文件中的字体：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步教程](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java：如何为 Excel 文件的 HTML 转换设置图像首选项](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [如何使用 Aspose.Cells Java 加载并提取 Excel 文件中的字体：完整指南](/cells/zh/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步教程](/cells/zh/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java：如何为 Excel 文件的 HTML 转换设置图像首选项](/cells/zh/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

@@ -281,6 +281,6 @@ Nyní, když jste zvládli základní kroky **jak generovat fakturu**, zvažte p
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit a uložit Excel soubory pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Jak vytvořit a uložit Excel soubory pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

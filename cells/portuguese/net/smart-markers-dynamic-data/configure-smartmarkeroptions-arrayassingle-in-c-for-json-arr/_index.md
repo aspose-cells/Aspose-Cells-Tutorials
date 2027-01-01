@@ -223,6 +223,6 @@ Sinta‑se à vontade para experimentar diferentes estruturas de dados e compart
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar pasta de trabalho Excel a partir de JSON – Guia completo do Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Criar pasta de trabalho Excel a partir de JSON – Guia completo do Aspose.Cells](/cells/pt/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Criar e Configurar Pasta de Trabalho Excel Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Criar e Configurar Pasta de Trabalho Excel Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

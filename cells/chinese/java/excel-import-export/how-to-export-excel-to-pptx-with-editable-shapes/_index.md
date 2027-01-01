@@ -226,6 +226,6 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何设置 Excel 打印区域并导出到 PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
-- [将 Excel 转换为 PowerPoint 并设置打印区域](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
-- [在 Excel 中设置打印区域并导出到 PowerPoint – 步骤指南](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [如何设置 Excel 打印区域并导出到 PowerPoint](/cells/zh/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
+- [将 Excel 转换为 PowerPoint 并设置打印区域](/cells/zh/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
+- [在 Excel 中设置打印区域并导出到 PowerPoint – 步骤指南](/cells/zh/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)

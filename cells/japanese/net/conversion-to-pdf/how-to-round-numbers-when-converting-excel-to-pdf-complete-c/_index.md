@@ -213,6 +213,6 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 
 ### Next Steps
 
-- [Excel を PDF/A に変換する方法（Aspose.Cells for .NET 完全ガイド）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする手順](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel の特定ページだけを PDF に保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel を PDF/A に変換する方法（Aspose.Cells for .NET 完全ガイド）](/cells/ja/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする手順](/cells/ja/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel の特定ページだけを PDF に保存する方法](/cells/ja/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

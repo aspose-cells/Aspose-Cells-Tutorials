@@ -215,6 +215,6 @@ public class ExcelToSvg {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ขนาดปรับขนาดได้](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [วิธีแปลง SVG จากแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/th/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ขนาดปรับขนาดได้](/cells/th/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [วิธีแปลง SVG จากแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/th/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

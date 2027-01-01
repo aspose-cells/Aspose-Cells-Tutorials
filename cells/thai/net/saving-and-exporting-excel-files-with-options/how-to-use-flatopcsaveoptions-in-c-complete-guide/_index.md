@@ -283,6 +283,6 @@ A: แน่นอน เพราะเป็นข้อความธรร�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีบันทึก .NET Workbooks เป็น Strict Open XML ด้วย Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
-- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [วิธีนำเข้าข้อมูล XML ไปยัง Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [วิธีบันทึก .NET Workbooks เป็น Strict Open XML ด้วย Aspose.Cells](/cells/th/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
+- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/th/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [วิธีนำเข้าข้อมูล XML ไปยัง Excel ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/import-export/import-xml-data-net-aspose-cells-guide/)

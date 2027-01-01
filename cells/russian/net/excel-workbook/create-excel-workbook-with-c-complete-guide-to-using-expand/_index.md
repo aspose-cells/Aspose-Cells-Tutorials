@@ -192,6 +192,6 @@ class Program
 
 ## Похожие руководства
 
-- [Excel Automation: Создание книги и добавление ListBox с помощью Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Как создать флажки в Excel с помощью Aspose.Cells for .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Как создать именованные диапазоны, ограниченные книгой, в Excel с использованием Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Создание книги и добавление ListBox с помощью Aspose.Cells for .NET](/cells/ru/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Как создать флажки в Excel с помощью Aspose.Cells for .NET | Руководство по проверке данных](/cells/ru/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Как создать именованные диапазоны, ограниченные книгой, в Excel с использованием Aspose.Cells .NET](/cells/ru/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -325,6 +325,6 @@ public class ExcelExportDemo {
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja formatowania warunkowego w Excelu przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Jak zaimplementować niestandardowe ustawienia czcionki w Aspose.Cells Java dla formatowania Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Ustaw rozmiar czcionki w Excelu przy użyciu Aspose.Cells Java – Kompleksowy przewodnik](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Automatyzacja formatowania warunkowego w Excelu przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Jak zaimplementować niestandardowe ustawienia czcionki w Aspose.Cells Java dla formatowania Excel](/cells/pl/java/formatting/aspose-cells-java-custom-fonts/)
+- [Ustaw rozmiar czcionki w Excelu przy użyciu Aspose.Cells Java – Kompleksowy przewodnik](/cells/pl/java/formatting/aspose-cells-java-set-font-size-excel/)

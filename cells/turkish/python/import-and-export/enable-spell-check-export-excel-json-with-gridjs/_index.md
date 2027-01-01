@@ -263,6 +263,6 @@ Daha fazla sorunuz veya zorlandığınız bir çalışma kitabınız mı var? A�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Excel'i JSON'a Dışa Aktar](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Aspose.Cells Java Kullanarak JSON Verisini Excel'e İçe Aktarma: Kapsamlı Rehber](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel Çalışma Kitaplarını Yüklerken Veriyi Verimli Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Excel'i JSON'a Dışa Aktar](/cells/tr/java/excel-import-export/export-excel-to-json/)
+- [Aspose.Cells Java Kullanarak JSON Verisini Excel'e İçe Aktarma: Kapsamlı Rehber](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Çalışma Kitaplarını Yüklerken Veriyi Verimli Filtreleme](/cells/tr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

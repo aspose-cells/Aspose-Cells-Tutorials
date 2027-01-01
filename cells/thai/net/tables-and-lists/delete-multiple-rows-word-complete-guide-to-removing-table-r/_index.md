@@ -197,6 +197,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [ลบหลายแถวใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์สำหรับการจัดการข้อมูล](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [ลบหลายแถวใน Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [ลบหลายแถวใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์สำหรับการจัดการข้อมูล](/cells/th/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [ลบหลายแถวใน Aspose.Cells .NET](/cells/th/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

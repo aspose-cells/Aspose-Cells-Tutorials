@@ -193,6 +193,6 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在项目中探索替代实现方式。
 
-- [如何导出 Excel – 制表符分隔文本指南](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [使用 Aspose.Cells 将 Excel 保存为自定义分隔符的文本文件](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [如何使用 Aspose.Cells 将 Excel 保存为文本 – 步骤指南](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [如何导出 Excel – 制表符分隔文本指南](/cells/zh/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [使用 Aspose.Cells 将 Excel 保存为自定义分隔符的文本文件](/cells/zh/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [如何使用 Aspose.Cells 将 Excel 保存为文本 – 步骤指南](/cells/zh/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

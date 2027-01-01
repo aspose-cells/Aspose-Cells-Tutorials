@@ -281,6 +281,6 @@ Temel **fatura nasıl oluşturulur** adımlarını kavradığınıza göre şu e
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalar sunar.
 
-- [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Tanımlı Adlar Olmadan Excel Çalışma Kitabı Yükleme](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/tr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Tanımlı Adlar Olmadan Excel Çalışma Kitabı Yükleme](/cells/tr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama](/cells/tr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

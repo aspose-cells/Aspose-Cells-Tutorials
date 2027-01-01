@@ -273,6 +273,6 @@ A: 默认情况下，源工作簿以读写模式打开。如果只需要读取�
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [使用 Aspose.Cells 在 Java 中优化数据透视表加载：完整指南](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [使用 Aspose.Cells Java 操作 Excel 数据透视表：完整指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：完整指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [使用 Aspose.Cells 在 Java 中优化数据透视表加载：完整指南](/cells/zh/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [使用 Aspose.Cells Java 操作 Excel 数据透视表：完整指南](/cells/zh/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

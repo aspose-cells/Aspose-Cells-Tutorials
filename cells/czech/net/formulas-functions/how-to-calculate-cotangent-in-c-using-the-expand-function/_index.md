@@ -234,6 +234,6 @@ Neváhejte experimentovat s dalšími matematickými funkcemi (`SIN`, `COS`, `TA
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vypočítat kotangens v Excelu s C# – krok za krokem průvodce](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [Jak vyhodnotit vzorce v C# – kompletní průvodce Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [Jak rozšířit pole v C# s Aspose.Cells – krok za krokem průvodce](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [Jak vypočítat kotangens v Excelu s C# – krok za krokem průvodce](/cells/cs/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [Jak vyhodnotit vzorce v C# – kompletní průvodce Aspose.Cells](/cells/cs/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [Jak rozšířit pole v C# s Aspose.Cells – krok za krokem průvodce](/cells/cs/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

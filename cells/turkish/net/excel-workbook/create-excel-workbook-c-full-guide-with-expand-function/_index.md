@@ -231,6 +231,6 @@ Artık .NET üzerinden Excel dosyaları üretmek için sağlam bir temele sahips
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ek API özelliklerini keşfetmenize yardımcı olacak tam çalışan kod örnekleri içerir.
 
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/tr/net/range-management/excel-union-range-aspose-cells-net/)
+- [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/tr/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

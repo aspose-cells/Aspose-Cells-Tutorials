@@ -215,6 +215,6 @@ Experimentieren Sie gern mit unterschiedlichen Bereichsadressen, mehreren Pivot�
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Bilder zwischen Arbeitsblättern in Excel mit Aspose.Cells für Java kopieren: Ein umfassender Leitfaden](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Seitenlayout‑Einstellungen zwischen Arbeitsblättern in Excel mit Aspose.Cells Java kopieren](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel‑Arbeitsblätter zwischen Arbeitsmappen kopieren](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Bilder zwischen Arbeitsblättern in Excel mit Aspose.Cells für Java kopieren: Ein umfassender Leitfaden](/cells/de/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Seitenlayout‑Einstellungen zwischen Arbeitsblättern in Excel mit Aspose.Cells Java kopieren](/cells/de/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel‑Arbeitsblätter zwischen Arbeitsmappen kopieren](/cells/de/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

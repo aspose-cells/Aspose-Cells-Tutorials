@@ -252,6 +252,6 @@ Bon codage ! 🚀
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer et enregistrer un fichier Excel avec Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Comment enregistrer des pages spécifiques d'un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Créer et enregistrer un fichier Excel avec Aspose Cells .NET](/cells/fr/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Comment enregistrer des pages spécifiques d'un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/fr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

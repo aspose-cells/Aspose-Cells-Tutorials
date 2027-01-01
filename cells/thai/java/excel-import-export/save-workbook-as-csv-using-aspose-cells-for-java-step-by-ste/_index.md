@@ -223,6 +223,6 @@ ID,NAME,DATE,AMOUNT
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [ตัดและบันทึกไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/th/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [ตัดและบันทึกไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน Java](/cells/th/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/th/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

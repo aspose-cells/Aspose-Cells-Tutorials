@@ -227,6 +227,6 @@ Converted ISO date: 2021-04-01
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API 機能の習得や代替実装アプローチの探求に役立ちます。
 
-- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/ja/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/ja/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/ja/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

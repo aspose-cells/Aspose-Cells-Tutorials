@@ -189,6 +189,6 @@ Sinta‑se à vontade para experimentar diferentes intervalos, configurações d
 
 Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Definir Área de Impressão no Excel e Exportar para PowerPoint – Guia Passo a Passo](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Exportar Área de Impressão do Excel para HTML com Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Como Definir uma Área de Impressão no Excel Usando Aspose.Cells para .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Definir Área de Impressão no Excel e Exportar para PowerPoint – Guia Passo a Passo](/cells/pt/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Exportar Área de Impressão do Excel para HTML com Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Como Definir uma Área de Impressão no Excel Usando Aspose.Cells para .NET](/cells/pt/net/headers-footers/set-print-area-excel-aspose-cells-net/)

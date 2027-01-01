@@ -203,6 +203,6 @@ print(f"Workbook saved to: {output_path}")
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Автоматизация Excel с Aspose.Cells .NET: создание рабочей книги и установка внешних ссылок](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Автоматизация Excel с Aspose.Cells .NET: создание рабочей книги и установка внешних ссылок](/cells/ru/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Создание и сохранение Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Создание и сохранение Excel Workbook Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

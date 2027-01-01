@@ -225,6 +225,6 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 
 以下教程涵盖了与本指南技术密切相关的主题，每篇资源都提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在 Java 中复制范围并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [在 Java 中创建新工作簿 – 完整的复制数据透视表指南](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [在工作簿之间复制数据透视表 – 步骤指南（Java）](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [在 Java 中复制范围并保留数据透视表](/cells/zh/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [在 Java 中创建新工作簿 – 完整的复制数据透视表指南](/cells/zh/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [在工作簿之间复制数据透视表 – 步骤指南（Java）](/cells/zh/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

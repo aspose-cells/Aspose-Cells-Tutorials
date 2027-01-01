@@ -208,6 +208,6 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية حذف صف Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells حذف الصفوف – حماية صف الرأس في Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [إدارة الصفوف بكفاءة في Excel باستخدام Aspose.Cells للـ Java: إدراج وحذف الصفوف](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [كيفية حذف صف Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells حذف الصفوف – حماية صف الرأس في Excel](/cells/ar/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [إدارة الصفوف بكفاءة في Excel باستخدام Aspose.Cells للـ Java: إدراج وحذف الصفوف](/cells/ar/java/worksheet-management/aspose-cells-java-row-operations-excel/)

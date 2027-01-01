@@ -317,6 +317,6 @@ Jalankan kelas, temukan `
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Simpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Simpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/id/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

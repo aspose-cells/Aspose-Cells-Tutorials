@@ -313,6 +313,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Java のマスタリング: Excel ワークブックでの数式計算の中断方法](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Aspose.Cells for Java を使用して Excel セル名をインデックスに変換する方法: ステップバイステップガイド](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel セルを作成・書式設定する方法: ステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells Java のマスタリング: Excel ワークブックでの数式計算の中断方法](/cells/ja/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Aspose.Cells for Java を使用して Excel セル名をインデックスに変換する方法: ステップバイステップガイド](/cells/ja/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel セルを作成・書式設定する方法: ステップバイステップガイド](/cells/ja/java/formatting/aspose-cells-java-excel-automation-guide/)

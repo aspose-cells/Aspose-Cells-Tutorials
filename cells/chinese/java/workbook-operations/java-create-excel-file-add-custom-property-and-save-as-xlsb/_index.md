@@ -211,6 +211,6 @@ if (!projectId.equals(expectedId)) {
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [创建并保存 Excel 工作簿 Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 将 Excel 工作簿保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [使用 Aspose.Cells 在 Java 中创建 Excel 文件并进行样式设置](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [创建并保存 Excel 工作簿 Aspose Cells Java](/cells/zh/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 将 Excel 工作簿保存为 SVG](/cells/zh/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 文件并进行样式设置](/cells/zh/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

@@ -222,6 +222,6 @@ Silakan ubah kode, coba font berbeda, atau integrasikan potongan kode ke dalam l
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Simpan Workbook Excel sebagai PDF dengan Font Kustom menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Simpan Workbook Excel sebagai PDF dengan Font Kustom menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/id/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

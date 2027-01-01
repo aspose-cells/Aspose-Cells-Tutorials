@@ -227,6 +227,6 @@ Wenn wir alles zusammenfügen, erhalten Sie das vollständige Programm, das Sie 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Wie man Excel‑Slicer mit Aspose.Cells für .NET nach PDF exportiert](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Wie man Excel‑Slicer mit Aspose.Cells für .NET nach PDF exportiert](/cells/de/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

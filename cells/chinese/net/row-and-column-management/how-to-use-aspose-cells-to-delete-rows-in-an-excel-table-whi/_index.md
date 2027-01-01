@@ -261,6 +261,6 @@ Modified workbook saved to: YOUR_DIRECTORY/TableProtection_Modified.xlsx
 
 以下教程与本指南紧密相关，进一步扩展了本教程中展示的技术。每篇资源均提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/zh/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/zh/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/zh/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

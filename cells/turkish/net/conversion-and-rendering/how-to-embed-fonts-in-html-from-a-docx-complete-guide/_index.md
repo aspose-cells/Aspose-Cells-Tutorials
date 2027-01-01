@@ -258,6 +258,6 @@ Kodlamanın tadını çıkarın, ve HTML'iniz her zaman Word belgeleriniz kadar 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve projelerinizde ek API özelliklerini keşfetmenize yardımcı olacak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Java ile Excel Dosyalarından Yazı Tipi Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java ile Excel'i HTML'e Oluşturma ve Dışa Aktarma | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells for .NET ile Excel Dosyalarından Yazı Tipi Çıkarma](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Aspose.Cells Java ile Excel Dosyalarından Yazı Tipi Yükleme ve Çıkarma: Tam Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java ile Excel'i HTML'e Oluşturma ve Dışa Aktarma | Workbook Operations Guide](/cells/tr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells for .NET ile Excel Dosyalarından Yazı Tipi Çıkarma](/cells/tr/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)

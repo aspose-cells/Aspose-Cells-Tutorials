@@ -226,6 +226,6 @@ worksheet.getCells().replace("\\$A\\$1", "$A$31", new ReplaceOptions(ReplaceOpti
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的代码示例和逐步解释。
 
-- [使用 Aspose.Cells Java 复制数据透视表的分步指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [在 Java 中跨 Excel 工作簿复制数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：全面指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [使用 Aspose.Cells Java 复制数据透视表的分步指南](/cells/zh/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [在 Java 中跨 Excel 工作簿复制数据透视表](/cells/zh/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：全面指南](/cells/zh/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

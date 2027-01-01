@@ -198,6 +198,6 @@ import java.io.IOException;
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل واستخراج الخطوط من ملفات Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java: كيفية ضبط تفضيلات الصور لتحويل Excel إلى HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [كيفية تحميل واستخراج الخطوط من ملفات Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java: كيفية ضبط تفضيلات الصور لتحويل Excel إلى HTML](/cells/ar/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)

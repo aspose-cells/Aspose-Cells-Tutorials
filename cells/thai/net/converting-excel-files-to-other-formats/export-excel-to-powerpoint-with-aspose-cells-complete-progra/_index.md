@@ -217,6 +217,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
 
-- [อัตโนมัติการส่งออกข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [วิธีส่งออกแผนภูมิ Excel ไปยัง PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [ส่งออกเซลล์ Excel เป็นภาพด้วย Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [อัตโนมัติการส่งออกข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/th/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [วิธีส่งออกแผนภูมิ Excel ไปยัง PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละเอียด](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [ส่งออกเซลล์ Excel เป็นภาพด้วย Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/th/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

@@ -222,6 +222,6 @@ Si vous avez rencontré des problèmes — par exemple une erreur « nom de feui
 
 ## Tutoriels associés
 
-- [Comment diviser les volets d'une feuille de calcul dans Excel avec Aspose.Cells .NET pour une analyse de données améliorée](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Définir les couleurs des onglets de feuille dans Excel avec Aspose.Cells .NET - Guide complet](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Comment vérifier la protection par mot de passe d'une feuille de calcul dans Excel avec Aspose.Cells pour .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Comment diviser les volets d'une feuille de calcul dans Excel avec Aspose.Cells .NET pour une analyse de données améliorée](/cells/fr/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Définir les couleurs des onglets de feuille dans Excel avec Aspose.Cells .NET - Guide complet](/cells/fr/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Comment vérifier la protection par mot de passe d'une feuille de calcul dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

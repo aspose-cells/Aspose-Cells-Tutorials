@@ -281,6 +281,6 @@ Bu uzantıların tümü, oluşturduğumuz aynı **Aspose Cells PDF conversion** 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java ile Optimize PDF'ye Excel Dönüştürme: Adım Adım Rehber](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-- [Aspose.Cells ile Java'da Uyumlu PDF'ye Excel Dönüştürme: Kapsamlı Rehber](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells kullanarak Java'da Sütunları Sığdırarak Excel'i PDF'ye Dönüştürme](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [Aspose.Cells Java ile Optimize PDF'ye Excel Dönüştürme: Adım Adım Rehber](/cells/tr/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
+- [Aspose.Cells ile Java'da Uyumlu PDF'ye Excel Dönüştürme: Kapsamlı Rehber](/cells/tr/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells kullanarak Java'da Sütunları Sığdırarak Excel'i PDF'ye Dönüştürme](/cells/tr/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

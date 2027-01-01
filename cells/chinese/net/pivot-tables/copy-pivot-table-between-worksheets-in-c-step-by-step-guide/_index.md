@@ -159,6 +159,6 @@ Sheet1 (original)          Sheet2 (copy)
 
 以下教程涵盖了与本指南技术紧密相关的主题，可帮助你进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/zh/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/zh/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [How to copy range with pivot tables in C# – Complete Guide](/cells/zh/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

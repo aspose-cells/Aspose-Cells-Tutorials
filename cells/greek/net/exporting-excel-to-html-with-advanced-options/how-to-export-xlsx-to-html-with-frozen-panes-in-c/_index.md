@@ -227,6 +227,6 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε Excel σε HTML – Διατήρηση παγωμένων πλαισίων σε C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Πώς να εξάγετε Excel σε HTML με γραμμές πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET: Ένας πλήρης οδηγός](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Πώς να εξάγετε Excel σε HTML – Διατήρηση παγωμένων πλαισίων σε C#](/cells/el/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Πώς να εξάγετε Excel σε HTML με γραμμές πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET: Ένας πλήρης οδηγός](/cells/el/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

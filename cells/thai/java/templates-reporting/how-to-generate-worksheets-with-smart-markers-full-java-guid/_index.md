@@ -214,6 +214,6 @@ for (Worksheet ws : workbook.getWorksheets()) {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีอัตโนมัติ Smart Markers ใน Excel ด้วย Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [วิธีเพิ่ม Worksheets ใน Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [วิธีอัตโนมัติ Smart Markers ใน Excel ด้วย Aspose.Cells for Java](/cells/th/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [วิธีเพิ่ม Worksheets ใน Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/th/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

@@ -241,6 +241,6 @@ namespace ExcelWorksheetRepeater
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία Δυναμικών Εκθέσεων Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Πώς να Συγχωνεύσετε Φύλλα Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [Δημιουργία Δυναμικών Εκθέσεων Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/el/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Πώς να Συγχωνεύσετε Φύλλα Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)

@@ -234,6 +234,6 @@ Haben Sie ein kniffliges Locale oder einen unerwarteten Parsing‑Fehler? Hinter
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern der Datenpräsentation in Excel: Zahlen- und benutzerdefinierte Datumsformatierung mit Aspose.Cells für Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Effizientes Konvertieren von Excel zu PDF mit benutzerdefinierten Datumsformaten mittels Aspose.Cells für Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Meistern des 1904‑Datumsystems in Excel mit Aspose.Cells Java für effektive Zelloperationen](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Meistern der Datenpräsentation in Excel: Zahlen- und benutzerdefinierte Datumsformatierung mit Aspose.Cells für Java](/cells/de/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Effizientes Konvertieren von Excel zu PDF mit benutzerdefinierten Datumsformaten mittels Aspose.Cells für Java](/cells/de/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Meistern des 1904‑Datumsystems in Excel mit Aspose.Cells Java für effektive Zelloperationen](/cells/de/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

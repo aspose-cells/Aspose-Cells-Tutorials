@@ -272,6 +272,6 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, oder teil
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [XLSX-Dateien mit Aspose.Cells Java erstellen: Ein vollständiger Leitfaden für Entwickler](/cells/english/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
-- [Aspose.Cells Java: Wie man Bildpräferenzen für die HTML‑Konvertierung von Excel‑Dateien festlegt](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Wie man eine aktive Zelle in Excel mit Aspose.Cells für Java setzt: Ein vollständiger Leitfaden](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [XLSX-Dateien mit Aspose.Cells Java erstellen: Ein vollständiger Leitfaden für Entwickler](/cells/de/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
+- [Aspose.Cells Java: Wie man Bildpräferenzen für die HTML‑Konvertierung von Excel‑Dateien festlegt](/cells/de/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Wie man eine aktive Zelle in Excel mit Aspose.Cells für Java setzt: Ein vollständiger Leitfaden](/cells/de/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

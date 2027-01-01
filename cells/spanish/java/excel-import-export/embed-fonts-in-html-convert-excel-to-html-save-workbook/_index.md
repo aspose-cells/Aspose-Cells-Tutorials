@@ -229,6 +229,6 @@ Siéntete libre de experimentar con la subconfiguración de fuentes, la incrusta
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir Excel a HTML en Java usando Aspose.Cells: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Exportar Excel a HTML usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
-- [Exportar Excel a HTML usando IStreamProvider & Aspose.Cells para Java: Guía exhaustiva](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Convertir Excel a HTML en Java usando Aspose.Cells: Guía paso a paso](/cells/es/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Exportar Excel a HTML usando Aspose.Cells para Java: Guía completa](/cells/es/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
+- [Exportar Excel a HTML usando IStreamProvider & Aspose.Cells para Java: Guía exhaustiva](/cells/es/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)

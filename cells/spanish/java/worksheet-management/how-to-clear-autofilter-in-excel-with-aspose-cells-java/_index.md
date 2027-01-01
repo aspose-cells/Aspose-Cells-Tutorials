@@ -225,6 +225,6 @@ Ahora sabes **cómo eliminar el autofiltro** en Excel usando Aspose.Cells para J
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Automatizar el filtrado de Excel con Aspose.Cells en Java: Guía completa para la implementación de AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Implementar AutoFilter 'Comienza con' en Excel usando Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Implementar AutoFilter 'Termina con' en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Automatizar el filtrado de Excel con Aspose.Cells en Java: Guía completa para la implementación de AutoFilter](/cells/es/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Implementar AutoFilter 'Comienza con' en Excel usando Aspose.Cells Java](/cells/es/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Implementar AutoFilter 'Termina con' en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/data-analysis/aspose-cells-java-autofilter-ends-with/)

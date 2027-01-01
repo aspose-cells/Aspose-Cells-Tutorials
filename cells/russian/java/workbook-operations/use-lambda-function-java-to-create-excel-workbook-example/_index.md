@@ -172,6 +172,6 @@ public class Office365FunctionsDemo {
 
 ## Что следует изучить дальше?
 
-- [Как использовать Aspose Cells – учебники по Excel Engine для Java](/cells/english/java/calculation-engine/)
-- [Пользовательская функция SUM в Excel с использованием Aspose.Cells Java&#58; улучшите свои вычисления](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [Как использовать Aspose.Cells для автоматизации Excel Slicer в Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Как использовать Aspose Cells – учебники по Excel Engine для Java](/cells/ru/java/calculation-engine/)
+- [Пользовательская функция SUM в Excel с использованием Aspose.Cells Java&#58; улучшите свои вычисления](/cells/ru/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [Как использовать Aspose.Cells для автоматизации Excel Slicer в Java](/cells/ru/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

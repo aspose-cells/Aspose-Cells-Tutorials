@@ -279,6 +279,6 @@ Hãy thử với các tệp của bạn, điều chỉnh phạm vi và xem pivot
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách cập nhật nguồn Bảng Pivot Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Tối ưu tải Bảng Pivot trong Java sử dụng Aspose.Cells: Hướng dẫn toàn diện](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [Thao tác Bảng Pivot Excel với Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Cách cập nhật nguồn Bảng Pivot Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Tối ưu tải Bảng Pivot trong Java sử dụng Aspose.Cells: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [Thao tác Bảng Pivot Excel với Aspose.Cells Java: Hướng dẫn toàn diện](/cells/vi/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

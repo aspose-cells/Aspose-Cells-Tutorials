@@ -236,6 +236,6 @@ Aspose.Cells สามารถฝังฟอนต์ได้เฉพาะ�
 
 ## บทเรียนที่เกี่ยวข้อง
 
-- [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/th/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/th/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/th/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

@@ -240,6 +240,6 @@ Kör koden, justera tröskelvärdena, och se hur snabbt du kan generera polerade
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Automatisera Excel villkorsstyrd formatering med Aspose.Cells för Java: En komplett guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatisera Excel villkorsstyrd formatering med Aspose.Cells för Java: En komplett guide](/cells/sv/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)

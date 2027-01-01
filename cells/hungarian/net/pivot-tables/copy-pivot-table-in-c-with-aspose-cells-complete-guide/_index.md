@@ -197,6 +197,6 @@ Boldog kódolást, és nyugodtan kísérletezz a kóddal, hogy megfeleljen a kon
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és megkettőzése](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Hatékonyan módosítsd az Excel pivot tábla elrendezéseit az Aspose.Cells for .NET használatával](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és megkettőzése](/cells/hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/pivot-tables/create-pivot-table/)
+- [Hatékonyan módosítsd az Excel pivot tábla elrendezéseit az Aspose.Cells for .NET használatával](/cells/hu/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

@@ -211,6 +211,6 @@ Pronto per il passo successivo? Esplora argomenti correlati come **salvare Excel
 
 Le seguenti guide trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come incorporare i font durante il salvataggio di Excel in HTML con Aspose.Cells per C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Come usare wrapcols e incorporare i font salvando Excel in HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Come incorporare i font in HTML quando si salva una cartella di lavoro](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Come incorporare i font durante il salvataggio di Excel in HTML con Aspose.Cells per C#](/cells/it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Come usare wrapcols e incorporare i font salvando Excel in HTML](/cells/it/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Come incorporare i font in HTML quando si salva una cartella di lavoro](/cells/it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

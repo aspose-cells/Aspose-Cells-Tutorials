@@ -219,6 +219,6 @@ Provalo nella tua prossima routine di esportazione—i tuoi utenti ti ringrazier
 
 ## Cosa dovresti imparare dopo?
 
-- [Imposta l'altezza delle righe nel foglio di lavoro con Aspose.Cells per .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Converti i nomi delle celle Excel in indici di riga e colonna usando Aspose.Cells per .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Imposta i colori delle schede del foglio di lavoro in Excel usando Aspose.Cells .NET - Guida completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Imposta l'altezza delle righe nel foglio di lavoro con Aspose.Cells per .NET](/cells/it/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Converti i nomi delle celle Excel in indici di riga e colonna usando Aspose.Cells per .NET](/cells/it/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Imposta i colori delle schede del foglio di lavoro in Excel usando Aspose.Cells .NET - Guida completa](/cells/it/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

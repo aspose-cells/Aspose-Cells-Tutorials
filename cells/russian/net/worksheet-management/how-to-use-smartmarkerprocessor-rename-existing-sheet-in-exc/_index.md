@@ -278,6 +278,6 @@ Worksheets after processing:
 
 ## Что вам стоит изучить дальше?
 
-- [Как объединять и переименовывать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Как изменить идентификаторы листов Excel в .NET с помощью Aspose.Cells: подробное руководство](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
-- [Как использовать Aspose.Cells для .NET для группировки строк и столбцов в Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Как объединять и переименовывать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Как изменить идентификаторы листов Excel в .NET с помощью Aspose.Cells: подробное руководство](/cells/ru/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
+- [Как использовать Aspose.Cells для .NET для группировки строк и столбцов в Excel](/cells/ru/net/data-analysis/excel-grouping-aspose-cells-net/)

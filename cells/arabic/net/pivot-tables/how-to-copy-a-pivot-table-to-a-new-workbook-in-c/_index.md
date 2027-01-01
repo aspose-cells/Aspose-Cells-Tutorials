@@ -275,6 +275,6 @@ class PivotCopyDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف جديد في C# – نسخ جدول محوري](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-- [كيفية نسخ جدول محوري في Excel باستخدام C# و Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [نسخ جدول محوري إلى مصنف جديد، تصدير الشكل إلى PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
+- [إنشاء مصنف جديد في C# – نسخ جدول محوري](/cells/ar/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [كيفية نسخ جدول محوري في Excel باستخدام C# و Aspose.Cells](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [نسخ جدول محوري إلى مصنف جديد، تصدير الشكل إلى PowerPoint](/cells/ar/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)

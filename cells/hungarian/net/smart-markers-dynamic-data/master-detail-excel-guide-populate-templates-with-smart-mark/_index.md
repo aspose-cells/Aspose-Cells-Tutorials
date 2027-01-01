@@ -235,6 +235,6 @@ Van egy ötleted, amit megosztanál? Írj egy megjegyzést, és jó kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a bemutatóban bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeidben.
 
-- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerekkel](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Mesteri dinamikus Excel jelentés: Smart Markerek és diagramok Aspose.Cells for .NET használatával](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
-- [Mesteri Aspose.Cells .NET Smart Markerek adatintegrációhoz Excelben](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerekkel](/cells/hu/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Mesteri dinamikus Excel jelentés: Smart Markerek és diagramok Aspose.Cells for .NET használatával](/cells/hu/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
+- [Mesteri Aspose.Cells .NET Smart Markerek adatintegrációhoz Excelben](/cells/hu/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

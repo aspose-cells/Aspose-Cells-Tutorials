@@ -236,6 +236,6 @@ Diese Erweiterungen ermöglichen es Ihnen, robuste Excel‑Automatisierungspipel
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Excel‑Arbeitsbuch erstellen – Kopieren & Duplizieren von Pivot‑Tabellen](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Arbeitsblatt von einer Arbeitsmappe in eine andere mit Aspose.Cells kopieren](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Wie man Pivot‑Tabelle in C# kopiert – Excel nach PPTX konvertieren, Bereich kopieren & Textfeld erstellen](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Neues Excel‑Arbeitsbuch erstellen – Kopieren & Duplizieren von Pivot‑Tabellen](/cells/de/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Arbeitsblatt von einer Arbeitsmappe in eine andere mit Aspose.Cells kopieren](/cells/de/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Wie man Pivot‑Tabelle in C# kopiert – Excel nach PPTX konvertieren, Bereich kopieren & Textfeld erstellen](/cells/de/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -239,6 +239,6 @@ Az Aspose.Cells hatékonyan kezeli a millió sorokat, de előfordulhat, hogy nö
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hogyan hozzunk létre excel munkafüzetet Aspose.Cells for Java-val – Címke alakzat hozzáadása](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Excel munkafüzet létrehozása gombbal Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/hu/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hogyan hozzunk létre excel munkafüzetet Aspose.Cells for Java-val – Címke alakzat hozzáadása](/cells/hu/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Excel munkafüzet létrehozása gombbal Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

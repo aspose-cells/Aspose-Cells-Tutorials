@@ -225,6 +225,6 @@ Vervolgens kun je verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Nieuw Werkboek maken – Hoe een werkblad met een draaitabel kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Draaitabel kopiëren en Excel exporteren naar PPTX met Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
-- [Nieuw Werkboek maken in C# – Draaitabel kopiëren](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
+- [Nieuw Werkboek maken – Hoe een werkblad met een draaitabel kopiëren](/cells/nl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Draaitabel kopiëren en Excel exporteren naar PPTX met Aspose.Cells](/cells/nl/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
+- [Nieuw Werkboek maken in C# – Draaitabel kopiëren](/cells/nl/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)

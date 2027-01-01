@@ -281,6 +281,6 @@ Klaar voor de volgende uitdaging? Probeer:
 
 ## Wat moet je hierna leren?
 
-- [Hoe AutoFilter te implementeren in Excel met Aspose.Cells voor .NET (Data‑analysegids)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Hoe Autofilter Niet Bevat te gebruiken in Aspose.Cells .NET voor Excel Data‑analyse](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [Hoe Excel Autofilter 'EndsWith' te implementeren met Aspose.Cells voor .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Hoe AutoFilter te implementeren in Excel met Aspose.Cells voor .NET (Data‑analysegids)](/cells/nl/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Hoe Autofilter Niet Bevat te gebruiken in Aspose.Cells .NET voor Excel Data‑analyse](/cells/nl/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Hoe Excel Autofilter 'EndsWith' te implementeren met Aspose.Cells voor .NET](/cells/nl/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

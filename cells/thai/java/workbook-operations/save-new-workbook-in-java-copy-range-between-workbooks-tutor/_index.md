@@ -203,6 +203,6 @@ Destination workbook saved successfully.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีการสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดีขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [บันทึก Excel Workbook ด้วย Aspose.Cells for Java – คู่มือฉบับสมบูรณ์](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [บันทึกไฟล์ Excel ด้วย Java และ Aspose.Cells – การทำ Automation ของ Workbook อย่างเชี่ยวชาญ](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [วิธีการสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดีขึ้น](/cells/th/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [บันทึก Excel Workbook ด้วย Aspose.Cells for Java – คู่มือฉบับสมบูรณ์](/cells/th/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [บันทึกไฟล์ Excel ด้วย Java และ Aspose.Cells – การทำ Automation ของ Workbook อย่างเชี่ยวชาญ](/cells/th/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

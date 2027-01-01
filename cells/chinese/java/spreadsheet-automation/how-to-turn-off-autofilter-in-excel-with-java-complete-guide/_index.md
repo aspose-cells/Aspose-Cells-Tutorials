@@ -251,6 +251,6 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中使用 Aspose.Cells 高效过滤数据并加载 Excel 工作簿](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [如何在 Java 中使用 Aspose.Cells 加载不含图表的 Excel 文件：全面指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [如何在 Java 中使用 Aspose.Cells 将 Excel 加载并保存为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [如何在 Java 中使用 Aspose.Cells 高效过滤数据并加载 Excel 工作簿](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [如何在 Java 中使用 Aspose.Cells 加载不含图表的 Excel 文件：全面指南](/cells/zh/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [如何在 Java 中使用 Aspose.Cells 将 Excel 加载并保存为 CSV：全面指南](/cells/zh/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

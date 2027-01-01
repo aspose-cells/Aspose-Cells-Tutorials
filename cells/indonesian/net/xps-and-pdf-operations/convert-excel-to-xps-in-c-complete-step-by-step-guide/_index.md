@@ -206,6 +206,6 @@ Masing‑masing hal ini dibangun di atas konsep inti yang sama yang telah kami b
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi Lembar Excel ke Format XPS Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Mengonversi Excel ke Format XPS Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Mengonversi Excel ke XPS Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah‑per‑Langkah](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Cara Mengonversi Lembar Excel ke Format XPS Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Mengonversi Excel ke Format XPS Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah‑per‑Langkah](/cells/id/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Mengonversi Excel ke XPS Menggunakan Aspose.Cells untuk Java&#58; Panduan Langkah‑per‑Langkah](/cells/id/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

@@ -217,6 +217,6 @@ Cobalah, ubah jumlah kolom, sambungkan data Anda sendiri, dan biarkan Excel mela
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Menguasai Formula Array Excel dengan Aspose.Cells Java: Mempercepat Perhitungan dan Pemformatan](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Membuat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Menguasai Formula Array Excel dengan Aspose.Cells Java: Mempercepat Perhitungan dan Pemformatan](/cells/id/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Membuat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/id/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Mengimpor Array Multi Dimensi Excel dengan Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

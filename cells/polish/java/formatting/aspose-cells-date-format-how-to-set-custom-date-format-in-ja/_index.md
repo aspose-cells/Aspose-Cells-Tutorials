@@ -312,6 +312,6 @@ Miłego kodowania i śmiało eksperymentuj z innymi lokalizacjami — Twoi użyt
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Efektywne konwertowanie Excela do PDF z własnymi formatami dat przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Mistrzostwo prezentacji danych w Excelu: formatowanie liczb i własnych dat przy użyciu Aspose.Cells dla Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Jak tworzyć i formatować komórki Excela przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Efektywne konwertowanie Excela do PDF z własnymi formatami dat przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Mistrzostwo prezentacji danych w Excelu: formatowanie liczb i własnych dat przy użyciu Aspose.Cells dla Java](/cells/pl/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Jak tworzyć i formatować komórki Excela przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/pl/java/formatting/aspose-cells-java-excel-automation-guide/)

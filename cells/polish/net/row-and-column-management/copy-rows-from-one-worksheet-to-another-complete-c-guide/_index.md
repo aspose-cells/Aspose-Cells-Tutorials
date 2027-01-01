@@ -219,6 +219,6 @@ Co dalej? Spróbuj rozbudować fragment kodu, aby:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak kopiować wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Przewodnik C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Kopiowanie arkusza z jednego skoroszytu do drugiego przy użyciu Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Jak eksportować widoczne wiersze Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Jak kopiować wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Przewodnik C#](/cells/pl/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Kopiowanie arkusza z jednego skoroszytu do drugiego przy użyciu Aspose.Cells](/cells/pl/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Jak eksportować widoczne wiersze Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

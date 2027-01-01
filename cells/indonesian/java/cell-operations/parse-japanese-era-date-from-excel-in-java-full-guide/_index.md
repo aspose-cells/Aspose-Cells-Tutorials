@@ -257,9 +257,9 @@ J: Ya, lisensi Aspose.Cells yang valid menghapus batasan evaluasi dan mengaktifk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menguasai Sistem Tanggal 1904 di Excel Menggunakan Aspose.Cells Java untuk Operasi Sel Efektif](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Efisien Mengonversi Excel ke PDF dengan Format Tanggal Kustom Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Menguasai Sistem Tanggal 1904 di Excel Menggunakan Aspose.Cells Java untuk Operasi Sel Efektif](/cells/id/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Efisien Mengonversi Excel ke PDF dengan Format Tanggal Kustom Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/id/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

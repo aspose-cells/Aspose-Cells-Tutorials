@@ -219,6 +219,6 @@ C# で **ワークシートの名前を変更する方法** を基礎からカ�
 
 ## 関連チュートリアル
 
-- [Aspose.Cells .NET を使用した Excel のワークシートペイン分割方法（データ分析強化）](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Aspose.Cells .NET を使用した Excel のワークシートタブ色設定 - 包括的ガイド](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用した Excel のワークシートパスワード保護チェック方法](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Aspose.Cells .NET を使用した Excel のワークシートペイン分割方法（データ分析強化）](/cells/ja/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Aspose.Cells .NET を使用した Excel のワークシートタブ色設定 - 包括的ガイド](/cells/ja/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel のワークシートパスワード保護チェック方法](/cells/ja/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

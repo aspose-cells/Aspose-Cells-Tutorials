@@ -203,6 +203,6 @@ Siéntete libre de ajustar la lógica de fechas, cambiar la paleta de colores o 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Automatización de Excel con Aspose.Cells .NET: Crear libro de trabajo y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Automatización de Excel con Aspose.Cells .NET: Crear libro de trabajo y establecer enlaces externos](/cells/es/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Crear y guardar libro de Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crear y guardar libro de Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

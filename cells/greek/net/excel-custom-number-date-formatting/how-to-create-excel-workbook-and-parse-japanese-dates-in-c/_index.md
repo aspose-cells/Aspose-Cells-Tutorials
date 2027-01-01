@@ -191,6 +191,6 @@ class JapaneseDateExample
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel Workbook σε C# – Εφαρμογή Προσαρμοσμένης Μορφής Αριθμού](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Δημιουργία Excel Workbook με Προσαρμοσμένη Μορφή – Οδηγός C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Δημιουργία Excel Workbook σε C# – Εφαρμογή Προσαρμοσμένης Μορφής Αριθμού](/cells/el/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Δημιουργία Excel Workbook με Προσαρμοσμένη Μορφή – Οδηγός C#](/cells/el/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/el/net/automation-batch-processing/excel-automation-aspose-cells-net/)

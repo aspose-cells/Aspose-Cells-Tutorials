@@ -321,6 +321,6 @@ N'hésitez pas à expérimenter avec différentes plages, plusieurs feuilles de 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un nouveau classeur – Comment copier une feuille de calcul avec un tableau croisé dynamique](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier une plage et créer une zone de texte](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Copier des feuilles au sein d'un classeur avec Aspose.Cells pour .NET – Guide étape par étape](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Créer un nouveau classeur – Comment copier une feuille de calcul avec un tableau croisé dynamique](/cells/fr/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier une plage et créer une zone de texte](/cells/fr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Copier des feuilles au sein d'un classeur avec Aspose.Cells pour .NET – Guide étape par étape](/cells/fr/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)

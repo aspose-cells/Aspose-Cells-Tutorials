@@ -259,9 +259,9 @@ R: Sì, una licenza valida di Aspose.Cells rimuove le limitazioni di valutazione
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Padroneggia il sistema di data 1904 in Excel usando Aspose.Cells Java per operazioni di cella efficaci](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Converti efficientemente Excel in PDF con formati di data personalizzati usando Aspose.Cells per Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Padroneggia il sistema di data 1904 in Excel usando Aspose.Cells Java per operazioni di cella efficaci](/cells/it/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Converti efficientemente Excel in PDF con formati di data personalizzati usando Aspose.Cells per Java](/cells/it/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/it/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

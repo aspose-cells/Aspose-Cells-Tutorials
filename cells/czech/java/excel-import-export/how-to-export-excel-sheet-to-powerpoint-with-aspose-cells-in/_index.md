@@ -188,6 +188,6 @@ Neváhejte experimentovat s kódem, upravit cesty k souborům a integrovat konve
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat Excel do PowerPoint – krok za krokem průvodce](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak exportovat Excel do PowerPoint – krok za krokem průvodce](/cells/cs/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem průvodce](/cells/cs/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

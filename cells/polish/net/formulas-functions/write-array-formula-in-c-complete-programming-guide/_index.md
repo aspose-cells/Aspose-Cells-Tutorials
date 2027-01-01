@@ -217,6 +217,6 @@ Spróbuj, zmień liczbę kolumn, podłącz własne dane i obserwuj, jak Excel wy
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-- [Utwórz obiekty list w Excelu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/pl/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
+- [Utwórz obiekty list w Excelu przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/pl/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Importuj wielowymiarową tablicę Excel przy użyciu Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)

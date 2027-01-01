@@ -250,6 +250,6 @@ Masz to — pełny, działający przykład, który demonstruje **jak używać Ex
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak uzyskać dostęp do komórki Excela po nazwie przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Jak dodać obramowania do komórek Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Jak dodać podziały stron w Excelu przy użyciu Aspose.Cells dla .NET – Kompletny przewodnik](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Jak uzyskać dostęp do komórki Excela po nazwie przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Jak dodać obramowania do komórek Excela przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Jak dodać podziały stron w Excelu przy użyciu Aspose.Cells dla .NET – Kompletny przewodnik](/cells/pl/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

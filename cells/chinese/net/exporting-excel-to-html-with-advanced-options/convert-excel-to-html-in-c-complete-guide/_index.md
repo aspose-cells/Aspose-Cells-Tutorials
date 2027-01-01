@@ -240,6 +240,6 @@ Workbook successfully converted to HTML at: YOUR_DIRECTORY\output.html
 
 ## 相关教程
 
-- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏覆盖内容](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：一步步指南](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 将 HTML 转换为 Excel：完整指南](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏覆盖内容](/cells/zh/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：一步步指南](/cells/zh/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 将 HTML 转换为 Excel：完整指南](/cells/zh/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

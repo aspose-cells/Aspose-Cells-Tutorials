@@ -184,6 +184,6 @@ Da qui puoi esplorare argomenti correlati come **manipolazione dei grafici Aspos
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare e configurare caselle di testo in Excel usando Aspose.Cells Java per una presentazione dati migliorata](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Come esportare i grafici Excel come SVG usando Aspose.Cells Java per grafica vettoriale scalabile](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Come creare e configurare caselle di testo in Excel usando Aspose.Cells Java per una presentazione dati migliorata](/cells/it/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Come esportare i grafici Excel come SVG usando Aspose.Cells Java per grafica vettoriale scalabile](/cells/it/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/it/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -256,6 +256,6 @@ Tem alguma variação que gostaria de compartilhar? Deixe um comentário, e feli
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Domine o Sistema de Data 1904 no Excel Usando Aspose.Cells Java para Operações de Célula Eficazes](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Conversão de Referência de Célula do Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Domine a Conversão de HTML para Excel Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Domine o Sistema de Data 1904 no Excel Usando Aspose.Cells Java para Operações de Célula Eficazes](/cells/pt/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Conversão de Referência de Célula do Excel Usando Aspose.Cells .NET: Um Guia Abrangente](/cells/pt/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Domine a Conversão de HTML para Excel Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

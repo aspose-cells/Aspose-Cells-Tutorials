@@ -265,6 +265,6 @@ Dále vyzkoušejte:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Nastavení formátu čísel v Excelu v Javě – Kompletní průvodce](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Aplikace formátu čísel v Excelu v Javě – Kompletní průvodce Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Jak vytvořit Excel sešit s formátem měny a tučným písmem v Javě](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Nastavení formátu čísel v Excelu v Javě – Kompletní průvodce](/cells/cs/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Aplikace formátu čísel v Excelu v Javě – Kompletní průvodce Aspose.Cells](/cells/cs/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Jak vytvořit Excel sešit s formátem měny a tučným písmem v Javě](/cells/cs/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

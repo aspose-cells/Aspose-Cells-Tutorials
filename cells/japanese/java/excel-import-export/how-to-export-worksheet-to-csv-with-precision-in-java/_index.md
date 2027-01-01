@@ -215,6 +215,6 @@ Aspose.Cells はファイルをチャンク単位で処理し、メモリ使用�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel を CSV としてロード・保存する方法：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Java で CSV をエクスポートする方法 – 有意数字の設定と範囲の CSV エクスポート](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
-- [Aspose.Cells for Java で Excel ファイルをトリムして CSV として保存する](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Aspose.Cells for Java を使用して Excel を CSV としてロード・保存する方法：包括的ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Java で CSV をエクスポートする方法 – 有意数字の設定と範囲の CSV エクスポート](/cells/ja/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
+- [Aspose.Cells for Java で Excel ファイルをトリムして CSV として保存する](/cells/ja/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

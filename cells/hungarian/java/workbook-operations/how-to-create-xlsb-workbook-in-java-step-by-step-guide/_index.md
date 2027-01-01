@@ -183,6 +183,6 @@ Most már tudod, hogyan **hozz létre XLSB munkafüzetet Java‑ban** és **ment
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan mentsünk xlsb fájlokat egyéni tulajdonságokkal az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Új munkafüzet létrehozása Aspose‑val – egyéni tulajdonság hozzáadása Excelhez és mentés XLSB‑ként](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Excel munkafüzet létrehozása Java‑ban az Aspose.Cells segítségével – Teljes útmutató](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Hogyan mentsünk xlsb fájlokat egyéni tulajdonságokkal az Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Új munkafüzet létrehozása Aspose‑val – egyéni tulajdonság hozzáadása Excelhez és mentés XLSB‑ként](/cells/hu/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Excel munkafüzet létrehozása Java‑ban az Aspose.Cells segítségével – Teljes útmutató](/cells/hu/java/automation-batch-processing/automate-excel-aspose-cells-java/)

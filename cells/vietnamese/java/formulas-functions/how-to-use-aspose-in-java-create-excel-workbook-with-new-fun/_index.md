@@ -219,6 +219,6 @@ Bạn có thể tự do chỉnh sửa các công thức, thêm nhiều worksheet
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
-- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/vi/java/calculation-engine/)
+- [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/vi/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/vi/java/getting-started/aspose-cells-java-workbook-creation-guide/)

@@ -229,6 +229,6 @@ Converted ISO date: 2021-04-01
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีการตรวจสอบความถูกต้องของวันที่ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [เปลี่ยนระบบวันที่ของ Excel เป็น 1904 ด้วย Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [วิธีการสร้างและจัดรูปแบบคอมเมนต์ใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [วิธีการตรวจสอบความถูกต้องของวันที่ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/th/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [เปลี่ยนระบบวันที่ของ Excel เป็น 1904 ด้วย Aspose.Cells .NET](/cells/th/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [วิธีการสร้างและจัดรูปแบบคอมเมนต์ใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/th/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

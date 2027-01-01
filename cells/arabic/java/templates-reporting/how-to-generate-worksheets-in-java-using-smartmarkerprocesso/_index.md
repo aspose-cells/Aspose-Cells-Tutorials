@@ -234,6 +234,6 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء أسماء أوراق ديناميكية في Excel باستخدام Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [كيفية إنشاء Excel من قالب وتوليد أوراق مكررة](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [كيفية إنشاء تقرير باستخدام Smart Markers في Excel – دليل Java كامل](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [كيفية إنشاء أسماء أوراق ديناميكية في Excel باستخدام Java](/cells/ar/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [كيفية إنشاء Excel من قالب وتوليد أوراق مكررة](/cells/ar/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [كيفية إنشاء تقرير باستخدام Smart Markers في Excel – دليل Java كامل](/cells/ar/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

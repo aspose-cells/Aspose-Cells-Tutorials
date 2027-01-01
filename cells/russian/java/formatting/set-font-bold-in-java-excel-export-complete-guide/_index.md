@@ -220,6 +220,6 @@ Aspose.Cells создаёт лист по умолчанию, но хороша�
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Автоматизация условного форматирования Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Как реализовать пользовательские настройки шрифта в Aspose.Cells Java для форматирования Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Установка размера шрифта в Excel с помощью Aspose.Cells Java – Подробное руководство](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Автоматизация условного форматирования Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Как реализовать пользовательские настройки шрифта в Aspose.Cells Java для форматирования Excel](/cells/ru/java/formatting/aspose-cells-java-custom-fonts/)
+- [Установка размера шрифта в Excel с помощью Aspose.Cells Java – Подробное руководство](/cells/ru/java/formatting/aspose-cells-java-set-font-size-excel/)

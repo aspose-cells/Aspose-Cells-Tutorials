@@ -210,6 +210,6 @@ Feel free to adapt the example to your own projects, and let the `EXPAND` functi
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีใช้ SEQUENCE ใน Java Excel Workbook – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-- [วิธีใช้ WRAPCOLS ใน Java – ตัวอย่าง Excel WRAPCOLS ครบถ้วน](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [วิธีใช้ Reduce ใน Excel ด้วย Java – คู่มือสูตร Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [วิธีใช้ SEQUENCE ใน Java Excel Workbook – คู่มือขั้นตอนโดยละเอียด](/cells/th/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [วิธีใช้ WRAPCOLS ใน Java – ตัวอย่าง Excel WRAPCOLS ครบถ้วน](/cells/th/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [วิธีใช้ Reduce ใน Excel ด้วย Java – คู่มือสูตร Lambda](/cells/th/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

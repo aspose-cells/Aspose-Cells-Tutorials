@@ -234,6 +234,6 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 제공되어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java를 사용하여 Excel에서 테이블의 자동 필터 제거 방법](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Java를 사용하여 Excel에서 범위를 복사하고 PowerPoint로 내보내는 방법](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Excel에서 PPTX 저장 – Excel 시트를 PowerPoint로 내보내는 완전 가이드](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Java를 사용하여 Excel에서 테이블의 자동 필터 제거 방법](/cells/ko/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Java를 사용하여 Excel에서 범위를 복사하고 PowerPoint로 내보내는 방법](/cells/ko/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Excel에서 PPTX 저장 – Excel 시트를 PowerPoint로 내보내는 완전 가이드](/cells/ko/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

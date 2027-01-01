@@ -259,6 +259,6 @@ Als je tegen problemen aanloopt — misschien wordt de filter niet gewist of sla
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe AutoFilter in Excel te implementeren met Aspose.Cells voor .NET (Data‑analyse gids)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Hoe Slicers toe te voegen aan Excel‑tabellen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [Hoe randen toe te voegen aan Excel‑cellen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Hoe AutoFilter in Excel te implementeren met Aspose.Cells voor .NET (Data‑analyse gids)](/cells/nl/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Hoe Slicers toe te voegen aan Excel‑tabellen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [Hoe randen toe te voegen aan Excel‑cellen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/nl/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

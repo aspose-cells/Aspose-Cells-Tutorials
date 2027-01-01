@@ -234,6 +234,6 @@ public class JsonToExcelDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [从 JSON 创建 Excel 工作簿 – 完整 Aspose.Cells 指南](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [创建 Excel 工作簿 C# – 插入 JSON 并保存为 XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [从 JSON 保存 Excel 工作簿 – 完整指南](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [从 JSON 创建 Excel 工作簿 – 完整 Aspose.Cells 指南](/cells/zh/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [创建 Excel 工作簿 C# – 插入 JSON 并保存为 XLSX](/cells/zh/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [从 JSON 保存 Excel 工作簿 – 完整指南](/cells/zh/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

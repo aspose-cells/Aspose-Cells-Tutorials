@@ -225,6 +225,6 @@ Pronto para o próximo passo? Experimente exportar uma pasta de trabalho que con
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Prefixando Estilos de Elementos de Tabela com Opções de Salvamento HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
-- [Definir Fonte Padrão na Conversão de Excel para HTML com Aspose.Cells para .NET \| Guia de Operações de Pasta de Trabalho](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Exportar Pasta de Trabalho Excel e Propriedades da Planilha para HTML Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Prefixando Estilos de Elementos de Tabela com Opções de Salvamento HTML](/cells/pt/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
+- [Definir Fonte Padrão na Conversão de Excel para HTML com Aspose.Cells para .NET \| Guia de Operações de Pasta de Trabalho](/cells/pt/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Exportar Pasta de Trabalho Excel e Propriedades da Planilha para HTML Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

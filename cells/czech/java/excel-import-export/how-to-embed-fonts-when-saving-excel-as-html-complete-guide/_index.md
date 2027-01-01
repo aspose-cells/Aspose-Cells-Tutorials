@@ -211,6 +211,6 @@ Jste připraveni na další krok? Prozkoumejte související témata, jako je **
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak vložit písma při ukládání Excelu do HTML s Aspose.Cells pro C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Jak použít wrapcols a vložit písma při ukládání Excelu do HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Jak vložit písma do HTML při ukládání sešitu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Jak vložit písma při ukládání Excelu do HTML s Aspose.Cells pro C#](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Jak použít wrapcols a vložit písma při ukládání Excelu do HTML](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Jak vložit písma do HTML při ukládání sešitu](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

@@ -239,6 +239,6 @@ Farklı kaynak aralıkları ve sütun sayılarıyla denemeler yapmaktan çekinme
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [C#’ta wrapcols kullanımı – Excel WRAPROWS & Formülleri Yeniden Hesaplama ile Tam Kılavuz](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [WRAPCOLS Kullanımı – C# Excel Otomasyonu için Tam Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-- [C#’ta WRAPCOLS – Excel’de Bir Diziyi Matrise Dönüştürme](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [C#’ta wrapcols kullanımı – Excel WRAPROWS & Formülleri Yeniden Hesaplama ile Tam Kılavuz](/cells/tr/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [WRAPCOLS Kullanımı – C# Excel Otomasyonu için Tam Kılavuz](/cells/tr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [C#’ta WRAPCOLS – Excel’de Bir Diziyi Matrise Dönüştürme](/cells/tr/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)

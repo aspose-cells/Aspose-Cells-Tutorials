@@ -186,6 +186,6 @@ Neváhejte upravit příklad podle svých datových modelů a experimentovat s d
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak implementovat pojmenovaný rozsah s rozsahem sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak implementovat pojmenovaný rozsah s rozsahem sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/cs/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/cs/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

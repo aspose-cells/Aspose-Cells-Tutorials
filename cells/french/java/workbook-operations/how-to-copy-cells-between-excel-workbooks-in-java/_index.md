@@ -271,6 +271,6 @@ Vous savez maintenant **comment copier des cellules** entre classeurs Excel en J
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Enregistrer un nouveau classeur en Java – Tutoriel Copier une plage entre classeurs](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [Comment copier des tableaux croisés dynamiques entre classeurs Excel en Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Comment copier une plage en Java – Copier un tableau croisé dynamique avec Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Enregistrer un nouveau classeur en Java – Tutoriel Copier une plage entre classeurs](/cells/fr/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [Comment copier des tableaux croisés dynamiques entre classeurs Excel en Java](/cells/fr/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Comment copier une plage en Java – Copier un tableau croisé dynamique avec Aspose.Cells](/cells/fr/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

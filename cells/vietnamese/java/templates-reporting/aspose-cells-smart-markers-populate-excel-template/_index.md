@@ -218,6 +218,6 @@ Khi bạn cần tạo báo cáo với hàng chục ngàn dòng, hãy bật strea
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tự động hoá Excel Smart Markers với Aspose.Cells cho Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Làm chủ Aspose.Cells Java: Triển khai Smart Markers & Công thức cho Tự động hoá Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Điền dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Cách Tự động hoá Excel Smart Markers với Aspose.Cells cho Java](/cells/vi/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Làm chủ Aspose.Cells Java: Triển khai Smart Markers & Công thức cho Tự động hoá Excel](/cells/vi/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Điền dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/vi/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

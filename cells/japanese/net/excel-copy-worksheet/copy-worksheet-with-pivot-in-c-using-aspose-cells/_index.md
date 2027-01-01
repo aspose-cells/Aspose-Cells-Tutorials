@@ -236,6 +236,6 @@ Copy completed. Open the file to verify the pivot table.
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [新しい Excel ブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Aspose.Cells を使用したブック間のワークシートコピー](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [新しい Excel ブックの作成 – ピボットテーブルのコピーと複製](/cells/ja/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Aspose.Cells を使用したブック間のワークシートコピー](/cells/ja/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/ja/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

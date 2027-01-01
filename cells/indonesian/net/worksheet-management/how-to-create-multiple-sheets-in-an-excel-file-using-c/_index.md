@@ -240,6 +240,6 @@ Silakan bereksperimen dengan berbagai sumber data (JSON, XML, atau basis data) d
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah untuk Menulis Tanggal & Menyimpan sebagai XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-- [Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Buat workbook excel dan simpan ke file di C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
+- [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah untuk Menulis Tanggal & Menyimpan sebagai XLSX](/cells/id/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Buat Workbook Baru di C# – Tambahkan Rumus dan Simpan File Excel](/cells/id/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Buat workbook excel dan simpan ke file di C#](/cells/id/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

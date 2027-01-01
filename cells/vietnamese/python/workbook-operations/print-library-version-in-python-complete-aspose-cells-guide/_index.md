@@ -218,6 +218,6 @@ Có câu hỏi nào về việc quản lý phiên bản hoặc các khả năng 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
-- [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/vi/java/getting-started/retrieve-aspose-cells-version-java-guide/)
+- [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/vi/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/vi/java/workbook-operations/set-excel-version-aspose-cells-java/)

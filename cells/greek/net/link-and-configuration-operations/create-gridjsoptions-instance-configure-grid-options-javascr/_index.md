@@ -239,6 +239,6 @@ Got a use‑case you’re unsure about? Drop a comment, and we’ll explore it t
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Πώς να Δημιουργήσετε και Διαμορφώσετε Excel Workbooks με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Πώς να Δημιουργήσετε και Στυλιζάρετε Excel Πίνακες Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Πώς να Δημιουργήσετε & Διαμορφώσετε Excel Κελιά Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Πώς να Δημιουργήσετε και Διαμορφώσετε Excel Workbooks με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε και Στυλιζάρετε Excel Πίνακες Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Βήμα‑Βήμα](/cells/el/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Πώς να Δημιουργήσετε & Διαμορφώσετε Excel Κελιά Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/formatting/aspose-cells-java-excel-automation-guide/)

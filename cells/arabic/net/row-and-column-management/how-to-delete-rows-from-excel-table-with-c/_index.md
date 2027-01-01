@@ -220,6 +220,6 @@ class SheetRowDeletion
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية حذف الصفوف في Excel باستخدام C# – حماية رأس الجدول](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [كيفية استخدام Aspose.Cells لحذف الصفوف في جدول Excel مع الحفاظ على](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
-- [تحميل ملف Excel C# – كيفية حذف الصفوف وإزالة صفوف محددة](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [كيفية حذف الصفوف في Excel باستخدام C# – حماية رأس الجدول](/cells/ar/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [كيفية استخدام Aspose.Cells لحذف الصفوف في جدول Excel مع الحفاظ على](/cells/ar/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
+- [تحميل ملف Excel C# – كيفية حذف الصفوف وإزالة صفوف محددة](/cells/ar/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

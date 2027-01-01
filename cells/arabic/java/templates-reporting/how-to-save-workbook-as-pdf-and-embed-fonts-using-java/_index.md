@@ -236,6 +236,6 @@ public class SaveWorkbookAsPdf {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تضمين الخطوط في PDF – حفظ المصنف كملف PDF في C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [كيفية تضمين الخطوط عند تحويل Excel إلى PDF باستخدام Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [كيفية تصدير PDF من Excel – دليل كامل لحفظ المصنف كملف PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [كيفية تضمين الخطوط في PDF – حفظ المصنف كملف PDF في C#](/cells/ar/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [كيفية تضمين الخطوط عند تحويل Excel إلى PDF باستخدام Java](/cells/ar/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [كيفية تصدير PDF من Excel – دليل كامل لحفظ المصنف كملف PDF](/cells/ar/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

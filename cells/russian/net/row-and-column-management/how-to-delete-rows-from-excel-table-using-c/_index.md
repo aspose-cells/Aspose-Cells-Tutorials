@@ -263,6 +263,6 @@ foreach (int rowIdx in rowsToRemove)
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Загрузить файл Excel C# – Как удалить строки и удалить конкретные строки](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Как вставлять и удалять строки в Excel с Aspose.Cells для .NET: Полное руководство](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Как удалить пустые строки в Excel с помощью Aspose.Cells .NET для очистки данных](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Загрузить файл Excel C# – Как удалить строки и удалить конкретные строки](/cells/ru/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Как вставлять и удалять строки в Excel с Aspose.Cells для .NET: Полное руководство](/cells/ru/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Как удалить пустые строки в Excel с помощью Aspose.Cells .NET для очистки данных](/cells/ru/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

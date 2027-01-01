@@ -200,6 +200,6 @@ namespace ExcelToPowerPointDemo
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# と Aspose.Cells を使用して Excel を PowerPoint に保存する方法](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Excel から PPTX を保存する方法 – Excel シートを PowerPoint にエクスポートする完全ガイド](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Excel を PowerPoint に変換する方法 – 完全ステップバイステップガイド](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [C# と Aspose.Cells を使用して Excel を PowerPoint に保存する方法](/cells/ja/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Excel から PPTX を保存する方法 – Excel シートを PowerPoint にエクスポートする完全ガイド](/cells/ja/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Excel を PowerPoint に変換する方法 – 完全ステップバイステップガイド](/cells/ja/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

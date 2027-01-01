@@ -199,6 +199,6 @@ Buona programmazione, e sentiti libero di sperimentare con il codice per adattar
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Efficiently Change Excel Pivot Table Layouts Using Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
+- [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/it/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/it/net/pivot-tables/create-pivot-table/)
+- [Efficiently Change Excel Pivot Table Layouts Using Aspose.Cells for .NET](/cells/it/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)

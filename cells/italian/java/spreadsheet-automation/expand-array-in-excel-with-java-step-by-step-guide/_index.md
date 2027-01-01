@@ -273,6 +273,6 @@ Hai domande o vuoi condividere un caso d'uso interessante? Lascia un
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come inserire righe nei workbook Excel usando Aspose.Cells per Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Come inserire una colonna in Excel usando Aspose.Cells per Java - Guida completa](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Come inserire righe nei workbook Excel usando Aspose.Cells per Java](/cells/it/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Come inserire una colonna in Excel usando Aspose.Cells per Java - Guida completa](/cells/it/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/it/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

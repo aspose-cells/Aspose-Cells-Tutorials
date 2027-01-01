@@ -225,6 +225,6 @@ Farklı başlangıç hücreleri, değişken boyutlar veya adlandırılmış aral
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları ayrıntılı bir şekilde ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
-- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/tr/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/tr/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
+- [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/tr/java/workbook-operations/set-excel-version-aspose-cells-java/)

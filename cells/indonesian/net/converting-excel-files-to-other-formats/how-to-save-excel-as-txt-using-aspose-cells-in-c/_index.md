@@ -211,6 +211,6 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Excel sebagai Teks – Panduan C# Lengkap untuk Mengekspor Excel ke TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Buat Workbook Baru dan Ekspor Excel ke TXT dengan Presisi](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [Buat workbook baru – Ekspor Excel ke TXT dengan Presisi Penuh](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [Simpan Excel sebagai Teks – Panduan C# Lengkap untuk Mengekspor Excel ke TXT](/cells/id/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Buat Workbook Baru dan Ekspor Excel ke TXT dengan Presisi](/cells/id/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [Buat workbook baru – Ekspor Excel ke TXT dengan Presisi Penuh](/cells/id/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

@@ -221,6 +221,6 @@ if os.path.exists(tmp_file):
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑προς‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Μετατροπή Αναφοράς Κελιού Excel Χρησιμοποιώντας Aspose.Cells .NET: Αναλυτικός Οδηγός](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Πώς να Πρόσβαση σε Κελί Excel με Όνομα Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Μετατροπή Αναφοράς Κελιού Excel Χρησιμοποιώντας Aspose.Cells .NET: Αναλυτικός Οδηγός](/cells/el/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/el/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)

@@ -287,6 +287,6 @@ Desde aquí puedes explorar estilos más avanzados—formato condicional, bordes
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Automatización de Excel con Aspose.Cells .NET: Crear, Formatear y Guardar Libros de Trabajo de Forma Eficiente](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
-- [Crear y Guardar Libros de Trabajo en Formato Excel 97-2003 Usando Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
-- [Crear y Formatear Gráficos 3D en Excel Usando Aspose.Cells para .NET](/cells/english/net/charts/applying-3d-format/)
+- [Automatización de Excel con Aspose.Cells .NET: Crear, Formatear y Guardar Libros de Trabajo de Forma Eficiente](/cells/es/net/formatting/excel-automation-aspose-cells-create-format-save/)
+- [Crear y Guardar Libros de Trabajo en Formato Excel 97-2003 Usando Aspose.Cells](/cells/es/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
+- [Crear y Formatear Gráficos 3D en Excel Usando Aspose.Cells para .NET](/cells/es/net/charts/applying-3d-format/)

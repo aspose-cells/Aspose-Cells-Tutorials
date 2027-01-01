@@ -227,6 +227,6 @@ public class ImportListToExcelFull {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать список проверки данных Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Создание и импорт XML‑данных в Excel с использованием Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Учебники по импорту и экспорту данных Excel для Aspose.Cells Java](/cells/english/java/import-export/)
+- [Как создать список проверки данных Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/ru/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Создание и импорт XML‑данных в Excel с использованием Aspose.Cells for Java](/cells/ru/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Учебники по импорту и экспорту данных Excel для Aspose.Cells Java](/cells/ru/java/import-export/)

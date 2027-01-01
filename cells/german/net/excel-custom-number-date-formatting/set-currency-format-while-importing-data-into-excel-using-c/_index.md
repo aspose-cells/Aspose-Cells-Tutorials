@@ -213,6 +213,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Datei mit C# erstellen – Zellen formatieren und Währungsformat festlegen](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Wie man Excel‑Spalten in C# formatiert – Vollständiger Leitfaden](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Excel‑Arbeitsmappe mit C# erstellen – Währungsformat anwenden und DataTable importieren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Excel-Datei mit C# erstellen – Zellen formatieren und Währungsformat festlegen](/cells/de/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Wie man Excel‑Spalten in C# formatiert – Vollständiger Leitfaden](/cells/de/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Excel‑Arbeitsmappe mit C# erstellen – Währungsformat anwenden und DataTable importieren](/cells/de/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

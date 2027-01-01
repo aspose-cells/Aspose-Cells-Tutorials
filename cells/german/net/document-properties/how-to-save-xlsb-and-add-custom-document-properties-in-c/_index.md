@@ -202,6 +202,6 @@ Haben Sie eine eigene Variante, die Sie teilen möchten? Hinterlassen Sie einen 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man benutzerdefinierte Dokumenteigenschaften in Excel mit Aspose.Cells für .NET verwendet](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Wie man benutzerdefinierte Excel‑Eigenschaften nach PDF exportiert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Benutzerdefinierte Content‑Type‑Eigenschaften zu Excel‑Workbooks mit Aspose.Cells Java hinzufügen](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Wie man benutzerdefinierte Dokumenteigenschaften in Excel mit Aspose.Cells für .NET verwendet](/cells/de/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Wie man benutzerdefinierte Excel‑Eigenschaften nach PDF exportiert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Benutzerdefinierte Content‑Type‑Eigenschaften zu Excel‑Workbooks mit Aspose.Cells Java hinzufügen](/cells/de/java/tables-structured-references/aspose-cells-java-custom-content-types/)

@@ -248,6 +248,6 @@ Sie wissen jetzt, **wie man eine Pivot‑Tabelle** in C# kopiert, indem man
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Neues Workbook erstellen – Wie man ein Arbeitsblatt mit einer Pivot‑Tabelle kopiert](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Pivot‑Tabelle in C# kopieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Wie man einen Bereich mit Pivot‑Tabellen in C# kopiert – Vollständiger Leitfaden](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Neues Workbook erstellen – Wie man ein Arbeitsblatt mit einer Pivot‑Tabelle kopiert](/cells/de/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Pivot‑Tabelle in C# kopieren – Vollständige Schritt‑für‑Schritt‑Anleitung](/cells/de/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Wie man einen Bereich mit Pivot‑Tabellen in C# kopiert – Vollständiger Leitfaden](/cells/de/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

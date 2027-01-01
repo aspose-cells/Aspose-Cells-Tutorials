@@ -266,6 +266,6 @@ Sinta‑se à vontade para experimentar diferentes intervalos de linhas, nomes d
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Carregar arquivo Excel C# – Como excluir linhas e remover linhas específicas](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Como inserir e excluir linhas no Excel com Aspose.Cells para .NET: Um guia abrangente](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Como excluir linhas em branco no Excel usando Aspose.Cells .NET para limpeza de dados](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Carregar arquivo Excel C# – Como excluir linhas e remover linhas específicas](/cells/pt/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Como inserir e excluir linhas no Excel com Aspose.Cells para .NET: Um guia abrangente](/cells/pt/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Como excluir linhas em branco no Excel usando Aspose.Cells .NET para limpeza de dados](/cells/pt/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

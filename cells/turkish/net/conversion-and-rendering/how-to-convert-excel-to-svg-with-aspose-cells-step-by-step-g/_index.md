@@ -294,6 +294,6 @@ Sonraki adımda şunları keşfedebilirsiniz:
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java ile Excel Sayfalarını SVG'ye Dönüştürme: Kapsamlı Bir Rehber](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [Aspose.Cells for .NET ile Excel'i SVG'ye Dönüştürme: Adım Adım Rehber](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Aspose.Cells Java ile Excel Grafiklerini SVG'ye Dönüştürme](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Sayfalarını SVG'ye Dönüştürme: Kapsamlı Bir Rehber](/cells/tr/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET ile Excel'i SVG'ye Dönüştürme: Adım Adım Rehber](/cells/tr/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Aspose.Cells Java ile Excel Grafiklerini SVG'ye Dönüştürme](/cells/tr/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

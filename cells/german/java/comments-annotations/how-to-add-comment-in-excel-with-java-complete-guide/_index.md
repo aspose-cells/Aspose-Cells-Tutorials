@@ -248,6 +248,6 @@ Haben Sie Fragen oder ein cooles Anwendungsbeispiel, das Sie teilen möchten? Hi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Bild zu Excel‑Kommentar mit Aspose.Cells für Java hinzufügen: Ein kompletter Leitfaden](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Wie man eine Signaturzeile zu einem Bild in Excel mit Java und Aspose.Cells hinzufügt](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Wie man HTML‑Rich‑Text in Excel mit Aspose.Cells für Java verwendet: Ein kompletter Leitfaden](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Bild zu Excel‑Kommentar mit Aspose.Cells für Java hinzufügen: Ein kompletter Leitfaden](/cells/de/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Wie man eine Signaturzeile zu einem Bild in Excel mit Java und Aspose.Cells hinzufügt](/cells/de/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Wie man HTML‑Rich‑Text in Excel mit Aspose.Cells für Java verwendet: Ein kompletter Leitfaden](/cells/de/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

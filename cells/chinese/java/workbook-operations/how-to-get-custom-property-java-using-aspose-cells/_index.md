@@ -222,6 +222,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中尝试不同的实现方式。
 
-- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells .NET 管理 Excel 工作簿自定义属性](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [如何在 Aspose.Cells Java 中创建自定义静态值函数](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/zh/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells .NET 管理 Excel 工作簿自定义属性](/cells/zh/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [如何在 Aspose.Cells Java 中创建自定义静态值函数](/cells/zh/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

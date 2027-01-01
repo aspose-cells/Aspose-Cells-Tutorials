@@ -155,6 +155,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [إنشاء مصنف Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [كيفية إنشاء وحفظ مصنف Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [إنشاء مصنف Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/ar/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

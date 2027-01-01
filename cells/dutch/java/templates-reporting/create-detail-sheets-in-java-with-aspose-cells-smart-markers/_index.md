@@ -255,6 +255,6 @@ public class DuplicateDetailSheets {
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak dynamische grafieken met Smart Markers in Aspose.Cells voor Java | Stapsgewijze gids](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
-- [Maak & toegang tot Excel‑bladen, voeg PDF‑bladwijzers toe met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-- [Hoe Excel‑werkboeken te maken en samen te voegen met Aspose.Cells voor Java | Complete gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Maak dynamische grafieken met Smart Markers in Aspose.Cells voor Java | Stapsgewijze gids](/cells/nl/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
+- [Maak & toegang tot Excel‑bladen, voeg PDF‑bladwijzers toe met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
+- [Hoe Excel‑werkboeken te maken en samen te voegen met Aspose.Cells voor Java | Complete gids](/cells/nl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

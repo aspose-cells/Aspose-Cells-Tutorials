@@ -209,6 +209,6 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Сохранить рабочую книгу как CSV – Полное руководство Java по экспорту Excel в CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Сохранить рабочую книгу как CSV с помощью Aspose.Cells for Java – пошаговое руководство](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Сохранить рабочую книгу как CSV – Полное руководство Java по экспорту Excel в CSV](/cells/ru/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Сохранить рабочую книгу как CSV с помощью Aspose.Cells for Java – пошаговое руководство](/cells/ru/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells for Java: Полное руководство](/cells/ru/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

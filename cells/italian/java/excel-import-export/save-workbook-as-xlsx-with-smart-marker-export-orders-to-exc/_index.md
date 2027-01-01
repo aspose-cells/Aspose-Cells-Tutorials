@@ -317,6 +317,6 @@ Esegui la classe, individua `
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Salva una cartella di lavoro Excel con Aspose.Cells per Java – Guida completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Salva una cartella di lavoro Excel con Aspose.Cells per Java – Guida completa](/cells/it/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/it/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

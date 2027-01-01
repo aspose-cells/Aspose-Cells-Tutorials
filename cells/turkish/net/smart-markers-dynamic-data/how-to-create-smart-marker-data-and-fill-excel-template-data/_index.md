@@ -264,6 +264,6 @@ Kodlamaktan keyif alın ve Excel iş akışlarınızı otomatikleştirerek kazan
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirme: Verimli Veri İşleme için Smart Marker Kullanımı](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Aspose.Cells .NET Smart Marker'ları ve DataTable Entegrasyonunu Excel'de Verimli Veri Yönetimi için Ustalıkla Kullanma](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [C#'ta Excel veri birleştirme – Tam Smart Marker Rehberi](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirme: Verimli Veri İşleme için Smart Marker Kullanımı](/cells/tr/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Aspose.Cells .NET Smart Marker'ları ve DataTable Entegrasyonunu Excel'de Verimli Veri Yönetimi için Ustalıkla Kullanma](/cells/tr/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [C#'ta Excel veri birleştirme – Tam Smart Marker Rehberi](/cells/tr/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

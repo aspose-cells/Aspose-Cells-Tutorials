@@ -260,6 +260,6 @@ public class ExportToPptx {
 
 아래 튜토리얼은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Java에서 Aspose.Cells를 사용해 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Java용 Aspose.Cells로 Excel을 XPS 형식으로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Java용 Aspose.Cells로 Excel을 HTML로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Java에서 Aspose.Cells를 사용해 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Java용 Aspose.Cells로 Excel을 XPS 형식으로 변환하는 방법: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Java용 Aspose.Cells로 Excel을 HTML로 변환하는 방법: 단계별 가이드](/cells/ko/java/workbook-operations/excel-to-html-aspose-cells-java/)

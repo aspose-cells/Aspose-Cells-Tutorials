@@ -266,6 +266,6 @@ Hãy tự do điều chỉnh màu sắc, mở rộng mảng kiểu, hoặc kết
 
 ## Các Tutorial Liên quan
 
-- [Cách Đặt Độ Rộng Cột Excel theo Pixel Sử dụng Aspose.Cells .NET | Hướng dẫn cho Nhà phát triển](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Cách Đặt Độ Rộng Cột trong Excel Sử dụng Aspose.Cells cho .NET - Hướng dẫn đầy đủ](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Đặt Độ Rộng Cột Excel theo Pixel Sử dụng Aspose.Cells cho .NET | Hướng dẫn Từng Bước](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Cách Đặt Độ Rộng Cột Excel theo Pixel Sử dụng Aspose.Cells .NET | Hướng dẫn cho Nhà phát triển](/cells/vi/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Cách Đặt Độ Rộng Cột trong Excel Sử dụng Aspose.Cells cho .NET - Hướng dẫn đầy đủ](/cells/vi/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Đặt Độ Rộng Cột Excel theo Pixel Sử dụng Aspose.Cells cho .NET | Hướng dẫn Từng Bước](/cells/vi/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

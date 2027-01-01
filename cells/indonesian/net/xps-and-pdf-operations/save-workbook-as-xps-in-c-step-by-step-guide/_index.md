@@ -250,6 +250,6 @@ Silakan bereksperimen, pecahkan masalah, dan ajukan pertanyaan di kolom komentar
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Export Excel ke XPS dengan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
+- [Export Excel ke XPS dengan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)

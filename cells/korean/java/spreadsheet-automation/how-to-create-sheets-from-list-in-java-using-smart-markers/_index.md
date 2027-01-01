@@ -278,6 +278,6 @@ Smart Markers는 중첩 repeat를 지원합니다. 각 `Employee` 가 `Project` 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells 스마트 마커를 사용한 Java 상세 시트 생성](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Java로 Excel에서 다중 시트 생성 – 완전 템플릿 기반 가이드](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Smart Markers로 Excel 워크북 생성 – Java 가이드](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Aspose.Cells 스마트 마커를 사용한 Java 상세 시트 생성](/cells/ko/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Java로 Excel에서 다중 시트 생성 – 완전 템플릿 기반 가이드](/cells/ko/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Smart Markers로 Excel 워크북 생성 – Java 가이드](/cells/ko/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

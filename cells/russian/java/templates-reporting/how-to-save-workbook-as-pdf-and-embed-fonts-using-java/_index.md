@@ -238,6 +238,6 @@ public class SaveWorkbookAsPdf {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как внедрить шрифты в PDF — сохранить рабочую книгу в PDF на C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-- [как внедрять шрифты при конвертации Excel в PDF с помощью Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
-- [Как экспортировать PDF из Excel — Полное руководство по сохранению рабочей книги в PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Как внедрить шрифты в PDF — сохранить рабочую книгу в PDF на C#](/cells/ru/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [как внедрять шрифты при конвертации Excel в PDF с помощью Java](/cells/ru/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
+- [Как экспортировать PDF из Excel — Полное руководство по сохранению рабочей книги в PDF](/cells/ru/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

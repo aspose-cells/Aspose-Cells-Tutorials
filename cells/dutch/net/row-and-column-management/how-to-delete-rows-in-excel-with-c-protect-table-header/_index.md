@@ -179,6 +179,6 @@ Na het verwijderen wil je misschien de resterende gegevens exporteren naar een `
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe rijen in Excel in te voegen en te verwijderen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Hoe rijen in Excel te beschermen met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Hoe lege rijen in Excel te verwijderen met Aspose.Cells .NET voor gegevensopschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Hoe rijen in Excel in te voegen en te verwijderen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/nl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hoe rijen in Excel te beschermen met Aspose.Cells voor .NET: Een volledige gids](/cells/nl/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Hoe lege rijen in Excel te verwijderen met Aspose.Cells .NET voor gegevensopschoning](/cells/nl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

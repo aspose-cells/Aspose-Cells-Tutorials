@@ -247,6 +247,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء Excel من JSON باستخدام Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-- [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [حفظ مصنف Excel من JSON – دليل كامل](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [إنشاء Excel من JSON باستخدام Aspose.Cells Smart Marker](/cells/ar/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/ar/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [حفظ مصنف Excel من JSON – دليل كامل](/cells/ar/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

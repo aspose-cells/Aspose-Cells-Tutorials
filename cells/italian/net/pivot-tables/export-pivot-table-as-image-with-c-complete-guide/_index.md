@@ -252,6 +252,6 @@ Hai altre domande o uno scenario complicato? Lascia un commento qui sotto, e buo
 
 ## Tutorial Correlati
 
-- [Crea una Tabella Pivot in Excel Usando Aspose.Cells per .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Come Modificare i Dati di Origine di una Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Padroneggia la Formattazione delle Tabelle Pivot in .NET Usando Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Crea una Tabella Pivot in Excel Usando Aspose.Cells per .NET](/cells/it/net/pivot-tables/create-pivot-table/)
+- [Come Modificare i Dati di Origine di una Tabella Pivot Usando Aspose.Cells per .NET | Guida all'Analisi dei Dati](/cells/it/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Padroneggia la Formattazione delle Tabelle Pivot in .NET Usando Aspose.Cells](/cells/it/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

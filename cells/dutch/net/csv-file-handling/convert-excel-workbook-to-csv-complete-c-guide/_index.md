@@ -231,6 +231,6 @@ Heb je vragen of zie je een scenario dat we niet hebben behandeld? Laat een reac
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/nl/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/nl/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/nl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

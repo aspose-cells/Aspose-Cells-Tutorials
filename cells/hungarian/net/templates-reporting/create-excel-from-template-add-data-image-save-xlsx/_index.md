@@ -98,6 +98,6 @@ Miután a munkafüzet a memóriában van, a következő logikus lépés a **adat
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan illesszünk képeket Excelbe az Aspose.Cells for .NET használatával: Lépés‑ről‑lépésre útmutató](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépés‑ről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel munkafüzet létrehozása és mentése PDF-ként ASP.NET-ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Hogyan illesszünk képeket Excelbe az Aspose.Cells for .NET használatával: Lépés‑ről‑lépésre útmutató](/cells/hu/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépés‑ről‑lépésre útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel munkafüzet létrehozása és mentése PDF-ként ASP.NET-ben az Aspose.Cells használatával](/cells/hu/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

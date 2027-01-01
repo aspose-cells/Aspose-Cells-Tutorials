@@ -267,6 +267,6 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Cara Membuka dan Membersihkan File CSV Menggunakan Aspose.Cells untuk .NET (Tutorial Manipulasi Data)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Cara Membuka dan Membersihkan File CSV Menggunakan Aspose.Cells untuk .NET (Tutorial Manipulasi Data)](/cells/id/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [Muat CSV & Ekspor ke JSON Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

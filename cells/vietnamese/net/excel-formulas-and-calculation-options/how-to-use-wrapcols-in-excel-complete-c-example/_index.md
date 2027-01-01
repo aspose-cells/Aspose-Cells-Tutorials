@@ -177,6 +177,6 @@ Chúc lập trình vui vẻ, và chúc các worksheet của bạn luôn tính to
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Làm Chủ Aspose.Cells Java: Cách Ngắt Quá Trình Tính Toán Công Thức trong Workbook Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cách Tạo và Sử Dụng Union Ranges trong Excel với Aspose.Cells .NET (Hướng Dẫn C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Làm Chủ Aspose.Cells Java: Cách Ngắt Quá Trình Tính Toán Công Thức trong Workbook Excel](/cells/vi/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/vi/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cách Tạo và Sử Dụng Union Ranges trong Excel với Aspose.Cells .NET (Hướng Dẫn C#)](/cells/vi/net/range-management/excel-union-range-aspose-cells-net/)

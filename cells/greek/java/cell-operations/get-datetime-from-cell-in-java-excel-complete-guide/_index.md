@@ -248,9 +248,9 @@ settings.setUseJapaneseEraCalendar(false);
 
 Τα παρακάτω μαθήματα καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατακτήστε το σύστημα ημερομηνιών 1904 στο Excel χρησιμοποιώντας το Aspose.Cells Java για αποδοτικές λειτουργίες κελιών](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Πώς να υλοποιήσετε αναδρομικό υπολογισμό κελιών στο Aspose.Cells Java για βελτιωμένο αυτοματισμό Excel](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Πώς να μετατρέψετε ονόματα κελιών Excel σε δείκτες χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Κατακτήστε το σύστημα ημερομηνιών 1904 στο Excel χρησιμοποιώντας το Aspose.Cells Java για αποδοτικές λειτουργίες κελιών](/cells/el/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Πώς να υλοποιήσετε αναδρομικό υπολογισμό κελιών στο Aspose.Cells Java για βελτιωμένο αυτοματισμό Excel](/cells/el/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Πώς να μετατρέψετε ονόματα κελιών Excel σε δείκτες χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 --- 
 

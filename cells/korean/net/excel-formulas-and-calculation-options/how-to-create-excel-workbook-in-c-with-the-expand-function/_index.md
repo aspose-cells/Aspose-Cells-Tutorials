@@ -201,6 +201,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#로 Excel에서 코탄젠트 계산하기 – 워크북 만들기, EXPAND 사용,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [C#에서 WRAPCOLS 사용하기 – 랩 함수와 함께 Excel 워크북 만들기](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [C#로 Excel에서 코탄젠트 계산하기 – 워크북 만들기, EXPAND 사용,](/cells/ko/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [C#에서 WRAPCOLS 사용하기 – 랩 함수와 함께 Excel 워크북 만들기](/cells/ko/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -239,6 +239,6 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau jelajahi dokumentas
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Cara Menetapkan Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-- [Cara Menyisipkan Baris ke dalam Workbook Excel Menggunakan Aspose.Cells untuk Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/id/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Cara Menetapkan Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Cara Menyisipkan Baris ke dalam Workbook Excel Menggunakan Aspose.Cells untuk Java](/cells/id/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

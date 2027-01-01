@@ -221,6 +221,6 @@ namespace ExcelMetadataDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [إضافة ورقة عمل Excel إلى دفتر عمل موجود – دليل C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
-- [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [إضافة ورقة عمل Excel إلى دفتر عمل موجود – دليل C#](/cells/ar/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
+- [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

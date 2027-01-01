@@ -222,6 +222,6 @@ Se hai incontrato problemi—ad esempio un errore “nome foglio non valido” o
 
 ## Tutorial correlati
 
-- [Come dividere i riquadri di un foglio di lavoro in Excel usando Aspose.Cells .NET per un'analisi dati avanzata](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Impostare i colori delle linguette dei fogli di lavoro in Excel usando Aspose.Cells .NET - Guida completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Come verificare la protezione con password di un foglio di lavoro in Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Come dividere i riquadri di un foglio di lavoro in Excel usando Aspose.Cells .NET per un'analisi dati avanzata](/cells/it/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Impostare i colori delle linguette dei fogli di lavoro in Excel usando Aspose.Cells .NET - Guida completa](/cells/it/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Come verificare la protezione con password di un foglio di lavoro in Excel usando Aspose.Cells per .NET](/cells/it/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

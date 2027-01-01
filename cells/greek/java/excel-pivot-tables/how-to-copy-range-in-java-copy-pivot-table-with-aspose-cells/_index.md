@@ -249,6 +249,6 @@ Got questions or want to share your own tweaks? Drop a comment below—happy cod
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Πώς να Εφαρμόσετε μια Ονομασμένη Περιοχή με Εμβέλεια Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Πώς να Αντιγράψετε Πολλαπλές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Πώς να Εφαρμόσετε μια Ονομασμένη Περιοχή με Εμβέλεια Βιβλίου Εργασίας στο Aspose.Cells Java για Βελτιωμένη Διαχείριση Δεδομένων Excel](/cells/el/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Πώς να Αντιγράψετε Πολλαπλές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Αντιγραφή Δεδομένων Περιοχής](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)

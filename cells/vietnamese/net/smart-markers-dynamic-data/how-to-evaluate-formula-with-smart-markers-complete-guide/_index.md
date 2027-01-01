@@ -195,6 +195,6 @@ Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn tính 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Triển Khai Aspose.Cells Smart Markers trong C# cho Báo Cáo Excel Động](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Sử Dụng Công Thức Động trong Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Đánh Giá IsBlank với Smart Markers trong Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Cách Triển Khai Aspose.Cells Smart Markers trong C# cho Báo Cáo Excel Động](/cells/vi/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Sử Dụng Công Thức Động trong Smart Markers Aspose.Cells](/cells/vi/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Đánh Giá IsBlank với Smart Markers trong Aspose.Cells](/cells/vi/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

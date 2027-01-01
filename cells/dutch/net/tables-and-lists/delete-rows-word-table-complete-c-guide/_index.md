@@ -226,6 +226,6 @@ Happy coding, and may your Word tables stay tidy!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Hoe rijen te verwijderen in Excel met Aspose.Cells voor Java | Gids & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-- [Hoe lege rijen te verwijderen in Excel met Aspose.Cells .NET voor data‑opschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Hoe rijen in te voegen en te verwijderen in Excel met Aspose.Cells voor .NET&#58; Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hoe rijen te verwijderen in Excel met Aspose.Cells voor Java | Gids & Tutorial](/cells/nl/java/worksheet-management/delete-row-excel-aspose-cells-java/)
+- [Hoe lege rijen te verwijderen in Excel met Aspose.Cells .NET voor data‑opschoning](/cells/nl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Hoe rijen in te voegen en te verwijderen in Excel met Aspose.Cells voor .NET&#58; Een uitgebreide gids](/cells/nl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)

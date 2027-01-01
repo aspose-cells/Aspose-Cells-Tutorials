@@ -262,9 +262,9 @@ A: Определённо. Примените условное форматир�
 
 После освоения преобразования столбцов вы можете изучить связанные сценарии экспорта, такие как рендеринг ячеек в виде изображений, генерация HTML‑отчётов или преобразование листов в графику PNG, каждый из которых опирается на те же базовые концепции API.
 
-- [Как экспортировать ячейки Excel как изображения с помощью Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Как экспортировать лист Excel в PNG с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Как экспортировать ячейки Excel как изображения с помощью Aspose.Cells for Java](/cells/ru/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как экспортировать лист Excel в PNG с помощью Aspose.Cells Java](/cells/ru/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

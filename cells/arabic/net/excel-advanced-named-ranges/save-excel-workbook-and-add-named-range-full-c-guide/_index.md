@@ -201,6 +201,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء وحفظ دفتر عمل Excel Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [إنشاء وحفظ دفتر عمل Excel بصيغة PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [إنشاء وحفظ دفتر عمل Excel Aspose Cells Dotnet](/cells/ar/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [كيفية إنشاء وحفظ دفتر عمل Excel كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [إنشاء وحفظ دفتر عمل Excel بصيغة PDF Aspnet Aspose Cells](/cells/ar/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

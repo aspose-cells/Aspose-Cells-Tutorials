@@ -262,6 +262,6 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สร้าง Excel จาก JSON – คู่มือ Java เต็มรูปแบบกับ Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [วิธีใช้ Aspose Smart Markers แปลง JSON เป็น Excel ใน Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [โหลดไฟล์ JSON ด้วย Java – คู่มือเต็มรูปแบบแปลง JSON เป็น Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [สร้าง Excel จาก JSON – คู่มือ Java เต็มรูปแบบกับ Aspose.Cells](/cells/th/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [วิธีใช้ Aspose Smart Markers แปลง JSON เป็น Excel ใน Java](/cells/th/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [โหลดไฟล์ JSON ด้วย Java – คู่มือเต็มรูปแบบแปลง JSON เป็น Excel](/cells/th/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

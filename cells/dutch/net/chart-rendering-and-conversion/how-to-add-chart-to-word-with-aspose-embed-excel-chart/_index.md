@@ -263,6 +263,6 @@ Volgende stappen die je kunt verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe DOCX op te slaan vanuit Excel – Complete gids voor het exporteren van grafieken naar Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Excel-werkmap maken met taartgrafiek met Aspose.Cells .NET – Uitgebreide gids](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Een bubbelgrafiek maken in Excel met Aspose.Cells .NET&#58; Een stapsgewijze gids](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Hoe DOCX op te slaan vanuit Excel – Complete gids voor het exporteren van grafieken naar Word](/cells/nl/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Excel-werkmap maken met taartgrafiek met Aspose.Cells .NET – Uitgebreide gids](/cells/nl/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Een bubbelgrafiek maken in Excel met Aspose.Cells .NET&#58; Een stapsgewijze gids](/cells/nl/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

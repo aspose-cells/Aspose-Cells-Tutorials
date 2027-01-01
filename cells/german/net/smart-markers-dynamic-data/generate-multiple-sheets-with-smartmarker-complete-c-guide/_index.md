@@ -251,6 +251,6 @@ Falls Sie auf ein Problem stoßen, hinterlassen Sie einen Kommentar unten oder s
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt : Ein Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Wie man Excel‑Blätter zu einer einzigen Textdatei kombiniert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Excel‑Blätter in PDFs konvertieren mit Aspose.Cells für .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt : Ein Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Wie man Excel‑Blätter zu einer einzigen Textdatei kombiniert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Excel‑Blätter in PDFs konvertieren mit Aspose.Cells für .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/cells/de/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

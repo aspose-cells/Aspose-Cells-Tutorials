@@ -274,6 +274,6 @@ Neváhejte experimentovat s různými rozvrženími šablon, vlastními vzory po
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit master detail report v C# – Naplnit šablonu Excel pomocí SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [Jak generovat Excel ze šablony pomocí C# a Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Naplnit šablonu Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [Vytvořit master detail report v C# – Naplnit šablonu Excel pomocí SmartMarker](/cells/cs/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [Jak generovat Excel ze šablony pomocí C# a Aspose.Cells](/cells/cs/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Naplnit šablonu Excel](/cells/cs/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

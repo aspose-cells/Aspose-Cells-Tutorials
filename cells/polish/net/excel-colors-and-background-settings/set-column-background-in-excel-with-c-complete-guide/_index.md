@@ -267,6 +267,6 @@ Następnie możesz rozważyć:
 
 ## Powiązane samouczki
 
-- [Jak ustawić szerokość kolumny w Excelu w pikselach przy użyciu Aspose.Cells .NET | Przewodnik dla programistów](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Jak ustawić szerokość kolumny w Excelu przy użyciu Aspose.Cells dla .NET — Kompletny przewodnik](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Ustaw szerokości kolumn w Excelu w pikselach przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Jak ustawić szerokość kolumny w Excelu w pikselach przy użyciu Aspose.Cells .NET | Przewodnik dla programistów](/cells/pl/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Jak ustawić szerokość kolumny w Excelu przy użyciu Aspose.Cells dla .NET — Kompletny przewodnik](/cells/pl/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Ustaw szerokości kolumn w Excelu w pikselach przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/pl/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

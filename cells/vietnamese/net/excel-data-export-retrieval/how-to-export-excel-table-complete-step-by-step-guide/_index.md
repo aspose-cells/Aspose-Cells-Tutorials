@@ -227,6 +227,6 @@ Có câu hỏi hoặc gặp khó khăn? Để lại bình luận, và chúc bạ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xuất tệp Excel trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Cách xuất các hàng Excel hiển thị bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Cách kết hợp các sheet Excel thành một tệp văn bản duy nhất bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Cách xuất tệp Excel trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/vi/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Cách xuất các hàng Excel hiển thị bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/vi/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Cách kết hợp các sheet Excel thành một tệp văn bản duy nhất bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

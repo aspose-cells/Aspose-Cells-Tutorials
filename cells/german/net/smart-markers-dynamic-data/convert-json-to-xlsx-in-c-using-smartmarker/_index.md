@@ -196,6 +196,6 @@ Experimentieren Sie gern mit komplexeren JSON‑Strukturen, fügen Sie Formeln h
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Handbuch gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [JSON nach Excel mit C# – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [Wie man JSON in Excel‑Vorlage einfügt – Schritt‑für‑Schritt](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [Excel‑Arbeitsbuch in C# erstellen – JSON einfügen und als XLSX speichern](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [JSON nach Excel mit C# – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [Wie man JSON in Excel‑Vorlage einfügt – Schritt‑für‑Schritt](/cells/de/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [Excel‑Arbeitsbuch in C# erstellen – JSON einfügen und als XLSX speichern](/cells/de/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

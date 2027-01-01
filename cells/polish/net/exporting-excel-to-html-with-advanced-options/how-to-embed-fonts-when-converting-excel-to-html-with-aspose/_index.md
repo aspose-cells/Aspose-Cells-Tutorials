@@ -232,6 +232,6 @@ Happy coding!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak wyeksportować Excel do HTML – przewodnik krok po kroku](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Jak osadzić czcionki w HTML – kompletny przewodnik C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Jak osadzić czcionki przy konwertowaniu Excela do PDF – przewodnik krok po kroku](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Jak wyeksportować Excel do HTML – przewodnik krok po kroku](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Jak osadzić czcionki w HTML – kompletny przewodnik C#](/cells/pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Jak osadzić czcionki przy konwertowaniu Excela do PDF – przewodnik krok po kroku](/cells/pl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)

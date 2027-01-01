@@ -221,6 +221,6 @@ Amikor egy jelentést kell generálni tízezrek sorával, engedélyezd a streami
 
 A következő útmutatók olyan szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan automatizáljuk az Excel Smart Markereket az Aspose.Cells for Java segítségével](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Az Aspose.Cells Java elsajátítása: Smart Markerek és képletek implementálása az Excel automatizáláshoz](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Excel feltöltése adatokkal az Aspose.Cells és Smart Markerek használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hogyan automatizáljuk az Excel Smart Markereket az Aspose.Cells for Java segítségével](/cells/hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Az Aspose.Cells Java elsajátítása: Smart Markerek és képletek implementálása az Excel automatizáláshoz](/cells/hu/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Excel feltöltése adatokkal az Aspose.Cells és Smart Markerek használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

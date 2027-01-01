@@ -232,6 +232,6 @@ Sorularınız mı var ya da kapsamadığımız bir senaryo mı gördünüz? Aşa
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
-- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/tr/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/tr/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
+- [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/tr/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

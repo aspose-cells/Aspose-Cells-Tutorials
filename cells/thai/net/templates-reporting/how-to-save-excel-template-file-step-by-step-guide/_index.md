@@ -251,6 +251,6 @@ class ExcelTemplateDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานแบบทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [วิธีสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/th/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/th/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

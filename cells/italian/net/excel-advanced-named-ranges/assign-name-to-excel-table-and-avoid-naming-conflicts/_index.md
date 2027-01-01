@@ -221,6 +221,6 @@ Sperimenta con diversi schemi di denominazione, più worksheet o intervalli dina
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Converti tabella in intervallo in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [Come copiare una tabella pivot in C# – Converti Excel in PPTX, copia intervallo e crea casella di testo](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/it/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Converti tabella in intervallo in Excel](/cells/it/net/tables-and-lists/converting-table-to-range/)
+- [Come copiare una tabella pivot in C# – Converti Excel in PPTX, copia intervallo e crea casella di testo](/cells/it/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

@@ -204,6 +204,6 @@ Teraz wiesz, jak bezpiecznie **delete rows from Excel table** przy użyciu C#. P
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Usuwanie wielu wierszy w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik po manipulacji danymi](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Usuwanie wielu wierszy w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik po manipulacji danymi](/cells/pl/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/pl/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Jak usuwać puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/pl/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

@@ -212,6 +212,6 @@ namespace ExcelAutomation
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/ja/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/ja/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/ja/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

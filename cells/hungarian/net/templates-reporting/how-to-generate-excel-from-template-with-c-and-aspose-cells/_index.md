@@ -290,6 +290,6 @@ Próbálja ki a kódot, módosítsa a sablont a saját márkájához, és hagyja
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan generáljunk Excel jelentést egy Excel sablon Smart Markerekkel való egyesítésével](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
-- [Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató SmartMarker használatával](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-- [Aspose Cells Smart Markers: Excel generálása modellből C#‑ban](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
+- [Hogyan generáljunk Excel jelentést egy Excel sablon Smart Markerekkel való egyesítésével](/cells/hu/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
+- [Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató SmartMarker használatával](/cells/hu/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Aspose Cells Smart Markers: Excel generálása modellből C#‑ban](/cells/hu/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)

@@ -241,6 +241,6 @@ Then pass a list of `SheetInfo` objects. Strong typing gives compile‑time safe
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Автоматизация книг Excel с помощью Aspose.Cells .NET: использование умных маркеров для эффективной обработки данных](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Создание шаблона Excel с умными маркерами в C# – Полное руководство](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Как создать данные умного маркера и заполнить шаблон Excel данными](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Автоматизация книг Excel с помощью Aspose.Cells .NET: использование умных маркеров для эффективной обработки данных](/cells/ru/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Создание шаблона Excel с умными маркерами в C# – Полное руководство](/cells/ru/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Как создать данные умного маркера и заполнить шаблон Excel данными](/cells/ru/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

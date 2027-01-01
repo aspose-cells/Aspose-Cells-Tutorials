@@ -192,6 +192,6 @@ Excel でファイルを確認したい場合は、ディスクに保存しま�
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Java で Excel の配列を拡張する – ステップバイステップガイド](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Java の動的配列数式: Excel ワークブック作成とすべての数式計算](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Java Excel ワークブックで SEQUENCE を使用する – ステップバイステップガイド](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Java で Excel の配列を拡張する – ステップバイステップガイド](/cells/ja/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Java の動的配列数式: Excel ワークブック作成とすべての数式計算](/cells/ja/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Java Excel ワークブックで SEQUENCE を使用する – ステップバイステップガイド](/cells/ja/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

@@ -232,6 +232,6 @@ Pivot table copied successfully.
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как скопировать диапазон в Java – копировать сводную таблицу с Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Как скопировать сводную таблицу в Java – полное руководство по Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Копирование сводной таблицы Excel – пошаговое руководство с использованием Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Как скопировать диапазон в Java – копировать сводную таблицу с Aspose.Cells](/cells/ru/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Как скопировать сводную таблицу в Java – полное руководство по Aspose.Cells](/cells/ru/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Копирование сводной таблицы Excel – пошаговое руководство с использованием Java](/cells/ru/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

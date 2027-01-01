@@ -241,6 +241,6 @@ fc.setStyle(conditionStyle);
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 동작 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java를 이용한 Excel 행 높이 설정 방법 - 완전 가이드](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
-- [Aspose.Cells로 Excel 파일 Java 생성 및 스타일링 방법](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
+- [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java를 이용한 Excel 행 높이 설정 방법 - 완전 가이드](/cells/ko/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
+- [Aspose.Cells로 Excel 파일 Java 생성 및 스타일링 방법](/cells/ko/java/advanced-features/excel-master-aspose-cells-java-tutorial/)

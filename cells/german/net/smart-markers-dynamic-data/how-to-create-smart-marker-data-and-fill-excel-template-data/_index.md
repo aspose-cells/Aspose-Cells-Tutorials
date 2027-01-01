@@ -264,6 +264,6 @@ Viel Spaß beim Programmieren und genießen Sie die Zeitersparnis durch die Auto
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Arbeitsmappen mit Aspose.Cells .NET automatisieren: Smart Marker für effiziente Datenverarbeitung nutzen](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Aspose.Cells .NET Smart Marker & DataTable-Integration meistern für effizientes Datenmanagement in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Excel-Datenzusammenführung in C# – Vollständiger Smart Marker Leitfaden](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Excel-Arbeitsmappen mit Aspose.Cells .NET automatisieren: Smart Marker für effiziente Datenverarbeitung nutzen](/cells/de/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Aspose.Cells .NET Smart Marker & DataTable-Integration meistern für effizientes Datenmanagement in Excel](/cells/de/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Excel-Datenzusammenführung in C# – Vollständiger Smart Marker Leitfaden](/cells/de/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

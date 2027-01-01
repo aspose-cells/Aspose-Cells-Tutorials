@@ -236,6 +236,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 프로젝트에 적용할 수 있는 대체 구현 방법을 제공하는 내용들입니다.
 
-- [Aspose.Cells for .NET을 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 툴팁과 함께 Excel을 HTML로 변환하기: 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/ko/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/ko/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 툴팁과 함께 Excel을 HTML로 변환하기: 단계별 가이드](/cells/ko/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

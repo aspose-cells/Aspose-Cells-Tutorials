@@ -253,6 +253,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Bereken Excel-formules Java: optimaliseren met Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Excel-automatisering in Java: werkmappen laden & gedeelde formules toepassen met Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
-- [Formules detecteren en vinden in Excel met Aspose.Cells voor Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
+- [Bereken Excel-formules Java: optimaliseren met Aspose.Cells](/cells/nl/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Excel-automatisering in Java: werkmappen laden & gedeelde formules toepassen met Aspose.Cells](/cells/nl/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
+- [Formules detecteren en vinden in Excel met Aspose.Cells voor Java](/cells/nl/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)

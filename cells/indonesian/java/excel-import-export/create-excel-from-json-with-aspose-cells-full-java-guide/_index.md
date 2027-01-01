@@ -277,6 +277,6 @@ Kami baru saja **membuat Excel dari JSON** menggunakan Aspose.Cells, membahas ca
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Impor JSON ke Excel Secara Efisien Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Impor Data JSON ke Excel Menggunakan Aspose.Cells Java&#58; Panduan Komprehensif](/cells/id/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Impor JSON ke Excel Secara Efisien Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/id/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)

@@ -199,6 +199,6 @@ Dopo aver eseguito il programma:
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [come esportare excel – Guida al testo delimitato da tabulazioni](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Salva Excel come file di testo con separatore personalizzato usando Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Come salvare Excel come testo con Aspose.Cells – guida passo‑passo](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [come esportare excel – Guida al testo delimitato da tabulazioni](/cells/it/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Salva Excel come file di testo con separatore personalizzato usando Aspose.Cells](/cells/it/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Come salvare Excel come testo con Aspose.Cells – guida passo‑passo](/cells/it/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

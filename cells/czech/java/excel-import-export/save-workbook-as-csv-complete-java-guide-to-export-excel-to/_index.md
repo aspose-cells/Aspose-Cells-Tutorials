@@ -265,6 +265,6 @@ Vyzkoušejte to a rychle se stanete osobou, na kterou se tým obrací při čist
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Uložení sešitu do textového CSV formátu](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)

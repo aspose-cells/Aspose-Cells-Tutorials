@@ -237,6 +237,6 @@ Haben Sie weitere Fragen zum Konvertieren von Excel‑Dateien, Einbetten von Bil
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel-Diagramm in Bild konvertieren mit Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
-- [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und als Bild exportiert mit Aspose.Cells für Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Excel‑Kreisdiagramm in Bild konvertieren mit Aspose.Cells .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [Excel-Diagramm in Bild konvertieren mit Aspose.Cells .NET](/cells/de/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
+- [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und als Bild exportiert mit Aspose.Cells für Java](/cells/de/java/advanced-excel-charts/trendline-analysis/)
+- [Excel‑Kreisdiagramm in Bild konvertieren mit Aspose.Cells .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)

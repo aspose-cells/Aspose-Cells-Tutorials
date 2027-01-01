@@ -217,6 +217,6 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
 
-- [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
-- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/ko/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
+- [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/ko/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/ko/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

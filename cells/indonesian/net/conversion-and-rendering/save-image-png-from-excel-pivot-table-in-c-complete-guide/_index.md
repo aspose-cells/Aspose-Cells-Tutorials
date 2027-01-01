@@ -238,6 +238,6 @@ Semua ide ini melibatkan langkah inti yang sama—**read xlsx file c#**, **expor
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengelola Kompatibilitas Tabel Pivot Excel dengan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Mengonversi Excel ke PNG Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Cara Mengelola Kompatibilitas Tabel Pivot Excel dengan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/id/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/id/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Mengonversi Excel ke PNG Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

@@ -259,6 +259,6 @@ for (int i = 0; i < customerGroups.size(); i++) {
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하거나 프로젝트에 적용할 수 있는 대체 구현 방법을 제공합니다.
 
-- [Excel에서 템플릿 데이터 바인딩: C#으로 템플릿 채우기](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [데이터를 Excel로 내보내기: C# 배열에서 템플릿 채우기](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Excel에서 데이터 반복 – SmartMarker 로 템플릿 채우기](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Excel에서 템플릿 데이터 바인딩: C#으로 템플릿 채우기](/cells/ko/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [데이터를 Excel로 내보내기: C# 배열에서 템플릿 채우기](/cells/ko/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Excel에서 데이터 반복 – SmartMarker 로 템플릿 채우기](/cells/ko/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

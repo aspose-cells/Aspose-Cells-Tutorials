@@ -236,6 +236,6 @@ if __name__ == "__main__":
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [Excel 公式和计算选项](/cells/english/net/excel-formulas-and-calculation-options/)
+- [Excel 公式和计算选项](/cells/zh/net/excel-formulas-and-calculation-options/)
 - [Excel 公式和计算选项（德语）](/cells/german/net/excel-formulas-and-calculation-options/)
-- [使用 Aspose.Cells for .NET 在 Excel 中进行直接计算公式：综合指南](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
+- [使用 Aspose.Cells for .NET 在 Excel 中进行直接计算公式：综合指南](/cells/zh/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)

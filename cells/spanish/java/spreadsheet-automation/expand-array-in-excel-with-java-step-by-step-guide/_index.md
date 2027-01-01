@@ -275,6 +275,6 @@ Acabas de aprender cómo **expandir una matriz en Excel** usando Java, **cómo u
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [Cómo insertar una columna en Excel usando Aspose.Cells para Java - Guía completa](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [Cómo seleccionar rangos de celdas en Excel usando Aspose.Cells para Java (Guía 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/es/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Cómo insertar una columna en Excel usando Aspose.Cells para Java - Guía completa](/cells/es/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Cómo seleccionar rangos de celdas en Excel usando Aspose.Cells para Java (Guía 2023)](/cells/es/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

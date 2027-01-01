@@ -223,6 +223,6 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excelブック作成 Python – 完全ガイド](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
-- [Excelブック作成 Python – 完全ステップバイステップガイド](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
-- [Excelブック作成 Python – Lambda を使用した完全ガイド](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
+- [Excelブック作成 Python – 完全ガイド](/cells/ja/python/import-and-export/create-excel-workbook-python-full-guide/)
+- [Excelブック作成 Python – 完全ステップバイステップガイド](/cells/ja/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
+- [Excelブック作成 Python – Lambda を使用した完全ガイド](/cells/ja/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)

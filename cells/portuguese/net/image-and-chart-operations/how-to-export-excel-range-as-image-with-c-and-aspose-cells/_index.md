@@ -262,6 +262,6 @@ Sinta‑se à vontade para experimentar diferentes resoluções, orientações e
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Exportar Células do Excel para Imagem Usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Exportar Pasta de Trabalho do Excel como Imagem Usando Aspose.Cells para Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Como Exportar uma Planilha do Excel para PNG Usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Exportar Células do Excel para Imagem Usando Aspose.Cells .NET: Um Guia Passo a Passo](/cells/pt/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Exportar Pasta de Trabalho do Excel como Imagem Usando Aspose.Cells para Java](/cells/pt/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Como Exportar uma Planilha do Excel para PNG Usando Aspose.Cells Java](/cells/pt/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

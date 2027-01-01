@@ -240,6 +240,6 @@ C#에서 **Excel을 CSV로 내보내기** 위한 완전하고 프로덕션 수�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 자료에는 완전한 코드 예시와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Blank 행이 있는 Excel을 CSV로 내보내기 (Aspose.Cells for .NET 사용)](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [C#에서 Excel을 CSV로 저장 – Xlsx를 CSV로 내보내는 완전 가이드](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Aspose.Cells .NET 로 Excel을 CSV로 변환하기: 완전 가이드](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Blank 행이 있는 Excel을 CSV로 내보내기 (Aspose.Cells for .NET 사용)](/cells/ko/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [C#에서 Excel을 CSV로 저장 – Xlsx를 CSV로 내보내는 완전 가이드](/cells/ko/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Aspose.Cells .NET 로 Excel을 CSV로 변환하기: 완전 가이드](/cells/ko/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

@@ -267,6 +267,6 @@ Ha bármilyen problémába ütközöl, hagyj megjegyzést vagy nézd meg az Aspo
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan importáljunk DataTable‑t Excelbe az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Hogyan állítsunk be betűstílusokat Excelben az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Hogyan alkalmazzunk szövegárnyékot Excelben az Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Hogyan importáljunk DataTable‑t Excelbe az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Hogyan állítsunk be betűstílusokat Excelben az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/hu/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Hogyan alkalmazzunk szövegárnyékot Excelben az Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/hu/net/formatting/apply-text-shadow-aspose-cells-net/)

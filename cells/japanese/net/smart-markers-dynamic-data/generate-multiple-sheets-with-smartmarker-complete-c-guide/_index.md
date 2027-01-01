@@ -247,6 +247,6 @@ Generated sheets:
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells for .NET で Excel シートをマージおよびリネームする方法：ステップバイステップ ガイド](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel シートを単一テキストファイルに結合する方法](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel シートを PDF に変換する方法：ステップバイステップ ガイド](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel シートをマージおよびリネームする方法：ステップバイステップ ガイド](/cells/ja/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel シートを単一テキストファイルに結合する方法](/cells/ja/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel シートを PDF に変換する方法：ステップバイステップ ガイド](/cells/ja/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

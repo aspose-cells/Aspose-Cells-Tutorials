@@ -233,6 +233,6 @@ Miłego kodowania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Grupowanie pól tabeli przestawnej w skoroszytach Excel przy użyciu Aspose.Cells dla Javy – Kompletny przewodnik](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
+- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/pl/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Grupowanie pól tabeli przestawnej w skoroszytach Excel przy użyciu Aspose.Cells dla Javy – Kompletny przewodnik](/cells/pl/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)

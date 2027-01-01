@@ -221,6 +221,6 @@ Klidně experimentujte a pokud narazíte na problém, zanechte komentář – š
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Efektivní import JSON do Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Efektivní import JSON do Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce](/cells/cs/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Import JSON dat do Excelu pomocí Aspose.Cells Java: Komplexní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)

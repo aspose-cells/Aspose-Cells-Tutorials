@@ -185,6 +185,6 @@ Bir sonraki zorluğa hazır mısınız? **set workbook culture**'i Japon Yen'i i
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells for .NET ile Kültüre Özel Tarihler İçeren Excel Çalışma Kitaplarını Yükleme](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-- [Aspose.Cells .NET ile Excel Dosyalarında Çok Dilli Destek İçin Dil Nasıl Ayarlanır](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Kültüre Özel Tarihler İçeren Excel Çalışma Kitaplarını Yükleme](/cells/tr/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
+- [Aspose.Cells .NET ile Excel Dosyalarında Çok Dilli Destek İçin Dil Nasıl Ayarlanır](/cells/tr/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose Cells Net ile Çalışma Kitabı Kültürüne Özel Tarihleri Yükleme](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)

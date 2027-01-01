@@ -266,6 +266,6 @@ namespace ExcelDataMergingDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [เติมข้อมูล Excel ด้วยข้อมูลซ้อนโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: เชี่ยวชาญการเชื่อมต่อ Excel Workbook สำหรับการบูรณาการและวิเคราะห์ข้อมูล](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [วิธีการสร้าง Named Range ด้วยขอบเขต Workbook ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดียิ่งขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [เติมข้อมูล Excel ด้วยข้อมูลซ้อนโดยใช้ Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: เชี่ยวชาญการเชื่อมต่อ Excel Workbook สำหรับการบูรณาการและวิเคราะห์ข้อมูล](/cells/th/java/import-export/aspose-cells-java-excel-connections/)
+- [วิธีการสร้าง Named Range ด้วยขอบเขต Workbook ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดียิ่งขึ้น](/cells/th/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

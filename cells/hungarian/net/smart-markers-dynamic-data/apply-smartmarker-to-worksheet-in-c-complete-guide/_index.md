@@ -235,6 +235,6 @@ Kísérletezz a kóddal, cseréld le az adatforrást egy adatbázis lekérdezés
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra építenek. Minden forrás komplett működő kódrészleteket és lépés‑ről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén felfedezhess és alternatív megvalósítási módokat próbálhass ki.
 
-- [Excel automatizálás .NET‑ben: Aspose.Cells használata FileStream létrehozásához és munkalap védelemhez](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Hogyan oszd fel a munkalap ablaktábláit Excelben az Aspose.Cells .NET‑el a jobb adat‑elemzés érdekében](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Excel munkalap bélyegképek generálása Aspose.Cells for .NET‑el | Lépés‑ről‑lépésre útmutató](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel automatizálás .NET‑ben: Aspose.Cells használata FileStream létrehozásához és munkalap védelemhez](/cells/hu/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Hogyan oszd fel a munkalap ablaktábláit Excelben az Aspose.Cells .NET‑el a jobb adat‑elemzés érdekében](/cells/hu/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Excel munkalap bélyegképek generálása Aspose.Cells for .NET‑el | Lépés‑ről‑lépésre útmutató](/cells/hu/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

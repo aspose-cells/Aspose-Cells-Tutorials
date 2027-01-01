@@ -262,6 +262,6 @@ Nyugodtan kísérletezz, és ha elakadsz, hagyj egy megjegyzést. Boldog kódol�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan másoljunk több oszlopot Excelben Aspose.Cells Java használatával: Teljes útmutató](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Excel oszlopok hatékony másolása Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
-- [Képek másolása munkalapok között Excelben Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Hogyan másoljunk több oszlopot Excelben Aspose.Cells Java használatával: Teljes útmutató](/cells/hu/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Excel oszlopok hatékony másolása Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/range-management/copy-excel-columns-aspose-cells-java/)
+- [Képek másolása munkalapok között Excelben Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

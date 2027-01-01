@@ -236,6 +236,6 @@ Probieren Sie diese Ideen aus, und Sie werden schnell zur Ansprechperson für Ex
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Arbeitsblatt‑Bereiche in Excel mit Aspose.Cells .NET für erweiterte Datenanalyse aufteilt](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für .NET erstellt und gestaltet (2023‑Leitfaden)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-- [Excel‑Arbeitsblatt‑Thumbnails mit Aspose.Cells für .NET generieren | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Wie man Arbeitsblatt‑Bereiche in Excel mit Aspose.Cells .NET für erweiterte Datenanalyse aufteilt](/cells/de/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für .NET erstellt und gestaltet (2023‑Leitfaden)](/cells/de/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Excel‑Arbeitsblatt‑Thumbnails mit Aspose.Cells für .NET generieren | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

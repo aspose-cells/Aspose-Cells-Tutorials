@@ -195,6 +195,6 @@ Você aprendeu como **converter Excel para HTML** com estilo completo, suporte a
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Exportar Excel para HTML – Preservar Painéis Congelados em C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Salvar Excel como HTML – Guia Completo para Exportar Excel com Formatação](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Exportar Propriedades da Pasta de Trabalho e da Planilha Excel para HTML Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Como Exportar Excel para HTML – Preservar Painéis Congelados em C#](/cells/pt/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Salvar Excel como HTML – Guia Completo para Exportar Excel com Formatação](/cells/pt/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Exportar Propriedades da Pasta de Trabalho e da Planilha Excel para HTML Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

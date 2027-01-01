@@ -287,6 +287,6 @@ Lycka till med kodandet, och må dina kalkylblad alltid vara perfekt ifyllda!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Automatisera Excel-arbetsböcker med Aspose.Cells .NET: Använd Smart Markers för effektiv databehandling](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Behärska Aspose.Cells .NET Smart Markers & DataTable‑integration för effektiv datahantering i Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Behärska Aspose.Cells .NET Smart Markers för dataintegration i Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Automatisera Excel-arbetsböcker med Aspose.Cells .NET: Använd Smart Markers för effektiv databehandling](/cells/sv/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Behärska Aspose.Cells .NET Smart Markers & DataTable‑integration för effektiv datahantering i Excel](/cells/sv/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Behärska Aspose.Cells .NET Smart Markers för dataintegration i Excel](/cells/sv/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

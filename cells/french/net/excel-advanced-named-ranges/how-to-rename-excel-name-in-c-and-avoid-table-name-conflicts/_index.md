@@ -295,6 +295,6 @@ namespace ExcelRenameDemo
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Attribuer un nom à un tableau Excel et éviter les conflits de noms](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
-- [Comment renommer un tableau dans Excel avec C# – Guide étape par étape](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Créer un classeur Excel en C# – Ajouter une plage nommée & définir le nom du tableau](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
+- [Attribuer un nom à un tableau Excel et éviter les conflits de noms](/cells/fr/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
+- [Comment renommer un tableau dans Excel avec C# – Guide étape par étape](/cells/fr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Créer un classeur Excel en C# – Ajouter une plage nommée & définir le nom du tableau](/cells/fr/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)

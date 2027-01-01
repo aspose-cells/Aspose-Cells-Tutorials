@@ -258,6 +258,6 @@ Další kroky, které můžete prozkoumat, zahrnují:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Kopírovat kontingenční tabulku v Javě – Zachovat ji, Exportovat do PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Jak exportovat kontingenční tabulku jako obrázek v C# – Krok za krokem](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
+- [Kopírovat kontingenční tabulku v Javě – Zachovat ji, Exportovat do PPTX](/cells/cs/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Jak exportovat kontingenční tabulku jako obrázek v C# – Krok za krokem](/cells/cs/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)

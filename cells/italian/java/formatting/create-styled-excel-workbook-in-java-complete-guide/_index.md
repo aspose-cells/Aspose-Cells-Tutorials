@@ -251,6 +251,6 @@ Aspose.Cells gestisce milioni di righe in modo efficiente, ma potresti voler aum
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Come creare una cartella di lavoro Excel con Aspose.Cells per Java - Aggiungere una Forma Etichetta](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑Passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Come creare una cartella di lavoro Excel con Aspose.Cells per Java - Aggiungere una Forma Etichetta](/cells/it/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/it/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

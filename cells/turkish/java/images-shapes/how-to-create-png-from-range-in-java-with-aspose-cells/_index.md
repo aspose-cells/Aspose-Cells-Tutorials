@@ -270,6 +270,6 @@ Bu deseni grafiklere, tablolara veya tüm çalışma sayfalarına uyarlamaktan �
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'i PNG'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells Java Kullanarak Excel'de Birleşik Aralık Oluşturma: Kapsamlı Rehber](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'i PNG'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel'de Birleşik Aralık Oluşturma: Kapsamlı Rehber](/cells/tr/java/range-management/create-union-range-excel-aspose-cells-java/)

@@ -241,6 +241,6 @@ using (Workbook wb = new Workbook(inputPath))
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在已有技巧的基础上进一步提升。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索项目中的替代实现方案。
 
-- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
-- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
+- [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/zh/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Create Excel Table in C# – Step‑by‑Step Guide](/cells/zh/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
+- [Get First Table from Excel Workbook in C# – Complete Guide](/cells/zh/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)

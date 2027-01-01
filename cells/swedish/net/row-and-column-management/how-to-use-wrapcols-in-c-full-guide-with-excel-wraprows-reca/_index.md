@@ -279,6 +279,6 @@ Känn dig fri att justera exemplet, lägga till formatering, eller integrera det
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Hur man döljer rader och kolumner i Excel med Aspose.Cells .NET: En omfattande guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hur man använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/sv/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Hur man döljer rader och kolumner i Excel med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

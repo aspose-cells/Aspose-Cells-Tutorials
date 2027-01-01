@@ -283,6 +283,6 @@ N'hésitez pas à expérimenter avec différents fichiers sources, plusieurs tab
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Copier un tableau croisé dynamique vers une autre feuille – Guide complet C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Comment copier un tableau croisé dynamique dans Excel avec C# et Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Créer un tableau croisé dynamique dans Excel avec Aspose.Cells pour .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Copier un tableau croisé dynamique vers une autre feuille – Guide complet C#](/cells/fr/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Comment copier un tableau croisé dynamique dans Excel avec C# et Aspose.Cells](/cells/fr/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Créer un tableau croisé dynamique dans Excel avec Aspose.Cells pour .NET](/cells/fr/net/pivot-tables/create-pivot-table/)

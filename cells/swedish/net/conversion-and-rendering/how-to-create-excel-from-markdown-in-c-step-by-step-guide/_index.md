@@ -283,6 +283,6 @@ Känn dig fri att experimentera med anpassade arbetsblad, villkorlig formatering
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera markdown till Excel – Komplett C#‑guide](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [Hur man laddar Markdown till Excel – Komplett C#‑guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [Hur man laddar Markdown till Excel – Importera Markdown‑fil med Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Konvertera markdown till Excel – Komplett C#‑guide](/cells/sv/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [Hur man laddar Markdown till Excel – Komplett C#‑guide](/cells/sv/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [Hur man laddar Markdown till Excel – Importera Markdown‑fil med Aspose.Cells](/cells/sv/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

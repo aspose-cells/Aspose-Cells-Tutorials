@@ -219,6 +219,6 @@ Aşağıda, IDE'nize kopyalayıp‑yapıştırabileceğiniz **tam kaynak dosyas�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
 
-- [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Aspose.Cells for Java Kullanarak Excel Belge Sürümünü Nasıl Ayarlarsınız](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Aspose.Cells .NET Kullanarak Excel Dosyalarında Çok Dilli Destek İçin Dili Nasıl Ayarlarsınız](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/tr/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Aspose.Cells for Java Kullanarak Excel Belge Sürümünü Nasıl Ayarlarsınız](/cells/tr/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells .NET Kullanarak Excel Dosyalarında Çok Dilli Destek İçin Dili Nasıl Ayarlarsınız](/cells/tr/net/formulas-functions/specify-language-excel-aspose-cells-net/)

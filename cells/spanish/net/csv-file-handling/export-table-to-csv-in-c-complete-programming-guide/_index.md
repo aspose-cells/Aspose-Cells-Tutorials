@@ -300,6 +300,6 @@ Ahora tienes un patrón sólido y reutilizable para **exportar tabla a CSV** en 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cargar CSV y Exportar a JSON usando Aspose.Cells para .NET: Guía completa](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Cargar CSV y Exportar a JSON usando Aspose.Cells para .NET: Guía completa](/cells/es/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

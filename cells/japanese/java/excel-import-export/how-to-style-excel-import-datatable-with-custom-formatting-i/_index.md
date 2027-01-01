@@ -211,6 +211,6 @@ System.out.println("Header bold? " + isBold);
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、関連トピックを詳しく解説しています。すべて実装コードとステップバイステップの説明が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [Aspose.Cells for Java を使って Excel セルを作成・書式設定するステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Aspose.Cells for Java で Excel セルにスタイルとハイパーリンクを追加する方法](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java：Excel ワークブックを効率的に作成・書式設定する方法](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Aspose.Cells for Java を使って Excel セルを作成・書式設定するステップバイステップガイド](/cells/ja/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for Java で Excel セルにスタイルとハイパーリンクを追加する方法](/cells/ja/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java：Excel ワークブックを効率的に作成・書式設定する方法](/cells/ja/java/getting-started/aspose-cells-java-workbook-creation-guide/)

@@ -233,6 +233,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [ทำความชำนาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java | คู่มือการดำเนินการเวิร์กบุ๊ก](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [วิธีสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดียิ่งขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [คัดลอก Worksheet จาก Workbook หนึ่งไปยังอีก Workbook หนึ่งโดยใช้ Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [ทำความชำนาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java | คู่มือการดำเนินการเวิร์กบุ๊ก](/cells/th/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [วิธีสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดียิ่งขึ้น](/cells/th/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [คัดลอก Worksheet จาก Workbook หนึ่งไปยังอีก Workbook หนึ่งโดยใช้ Aspose.Cells](/cells/th/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

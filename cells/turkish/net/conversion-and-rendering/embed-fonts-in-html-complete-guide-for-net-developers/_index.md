@@ -231,6 +231,6 @@ Sorularınız mı var, ya da garip bir yazı tipi gömme hatasıyla mı karşıl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Java için Aspose.Cells kullanarak Excel'i HTML'e Verimli bir Şekilde Dönüştürme: Kapsamlı Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-- [Aspose.Cells ile .NET'te Geliştirilmiş Sunumlu Excel'i HTML'e Dönüştürme](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
-- [Aspose.Cells Java kullanarak Excel'i HTML'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Java için Aspose.Cells kullanarak Excel'i HTML'e Verimli bir Şekilde Dönüştürme: Kapsamlı Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Aspose.Cells ile .NET'te Geliştirilmiş Sunumlu Excel'i HTML'e Dönüştürme](/cells/tr/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
+- [Aspose.Cells Java kullanarak Excel'i HTML'e Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-html-aspose-cells-java/)

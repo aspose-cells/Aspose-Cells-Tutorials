@@ -240,6 +240,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하는 내용으로, 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Java에서 Aspose.Cells를 사용하여 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Excel 데이터 프레젠테이션 마스터하기: Aspose.Cells for Java를 활용한 숫자 및 사용자 정의 날짜 형식](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Aspose.Cells for Java로 Excel 셀 생성 및 포맷팅하기: 단계별 가이드](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Java에서 Aspose.Cells를 사용하여 Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Excel 데이터 프레젠테이션 마스터하기: Aspose.Cells for Java를 활용한 숫자 및 사용자 정의 날짜 형식](/cells/ko/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Aspose.Cells for Java로 Excel 셀 생성 및 포맷팅하기: 단계별 가이드](/cells/ko/java/formatting/aspose-cells-java-excel-automation-guide/)

@@ -263,6 +263,6 @@ Veel plezier met coderen, en geniet van de tijd die je bespaart door je Excel-we
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Automatiseer Excel-werkboeken met Aspose.Cells .NET: Gebruik Smart Markers voor efficiënte gegevensverwerking](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Beheers Aspose.Cells .NET Smart Markers & DataTable-integratie voor efficiënt gegevensbeheer in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Excel-gegevens samenvoegen in C# – Complete Smart Marker-gids](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Automatiseer Excel-werkboeken met Aspose.Cells .NET: Gebruik Smart Markers voor efficiënte gegevensverwerking](/cells/nl/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Beheers Aspose.Cells .NET Smart Markers & DataTable-integratie voor efficiënt gegevensbeheer in Excel](/cells/nl/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Excel-gegevens samenvoegen in C# – Complete Smart Marker-gids](/cells/nl/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

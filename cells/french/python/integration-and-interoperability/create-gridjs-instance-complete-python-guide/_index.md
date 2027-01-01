@@ -245,6 +245,6 @@ Essayez-le, ajustez les dimensions de la modal, remplacez la worksheet par une v
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer et configurer des classeurs Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Créer un PDF de graphique de taille personnalisée avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Comment créer une fonction de valeur statique personnalisée dans Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Comment créer et configurer des classeurs Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/fr/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Créer un PDF de graphique de taille personnalisée avec Aspose.Cells .NET : Guide étape par étape](/cells/fr/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Comment créer une fonction de valeur statique personnalisée dans Aspose.Cells Java](/cells/fr/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

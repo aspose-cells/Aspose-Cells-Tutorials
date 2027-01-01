@@ -204,6 +204,6 @@ Próbáld ki ezeket, és egy egyszerű cella‑exportot egy sokoldalú adat‑sz
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden erőforrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Hogyan exportáljunk látható Excel sorokat Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Hogyan exportáljunk Excel fájlokat .NET‑ben Aspose.Cells‑szel: Átfogó útmutató](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Hogyan érjünk el egy Excel cellát név alapján Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Hogyan exportáljunk látható Excel sorokat Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/hu/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Hogyan exportáljunk Excel fájlokat .NET‑ben Aspose.Cells‑szel: Átfogó útmutató](/cells/hu/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Hogyan érjünk el egy Excel cellát név alapján Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/hu/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -189,6 +189,6 @@ A **copy pivot table**, **export excel to pptx**, és **generate editable pptx**
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan másolj pivot táblát C#-ban – Excel konvertálása PPTX-be, tartomány másolása és szövegdoboz készítése](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Hogyan másolj pivot táblát C#-ban – Excel konvertálása PPTX-be, tartomány másolása és szövegdoboz készítése](/cells/hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/pivot-tables/create-pivot-table/)

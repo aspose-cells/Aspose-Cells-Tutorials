@@ -226,6 +226,6 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать пользовательские свойства Excel в PDF с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Управление пользовательскими свойствами книги Excel с помощью Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Как экспортировать пользовательские свойства Excel в PDF с помощью Aspose.Cells для Java](/cells/ru/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Управление пользовательскими свойствами книги Excel с помощью Aspose.Cells .NET](/cells/ru/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Как создать пользовательскую статическую функцию значения в Aspose.Cells Java](/cells/ru/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

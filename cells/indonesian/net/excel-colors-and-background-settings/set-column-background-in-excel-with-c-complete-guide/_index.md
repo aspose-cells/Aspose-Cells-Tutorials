@@ -267,6 +267,6 @@ Jangan ragu untuk menyesuaikan warna, memperluas array gaya, atau menghubungkan 
 
 ## Tutorial Terkait
 
-- [Cara Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells .NET | Panduan untuk Pengembang](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
-- [Cara Mengatur Lebar Kolom di Excel Menggunakan Aspose.Cells untuk .NET - Panduan Lengkap](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
-- [Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Cara Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells .NET | Panduan untuk Pengembang](/cells/id/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
+- [Cara Mengatur Lebar Kolom di Excel Menggunakan Aspose.Cells untuk .NET - Panduan Lengkap](/cells/id/net/formatting/set-column-width-excel-aspose-cells-net/)
+- [Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/id/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

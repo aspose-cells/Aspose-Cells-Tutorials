@@ -223,6 +223,6 @@ Buon coding, e che i tuoi fogli di calcolo appaiano sempre esattamente come desi
 
 ## Tutorial correlati
 
-- [Converti Excel in HTML in Java usando Aspose.Cells: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Esporta Excel in HTML usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Converti Excel in HTML con suggerimenti usando Aspose.Cells Java: Guida completa](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Converti Excel in HTML in Java usando Aspose.Cells: Guida passo‑passo](/cells/it/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Esporta Excel in HTML usando Aspose.Cells Java: Guida passo‑passo](/cells/it/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Converti Excel in HTML con suggerimenti usando Aspose.Cells Java: Guida completa](/cells/it/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

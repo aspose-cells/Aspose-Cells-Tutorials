@@ -208,6 +208,6 @@ Font gömmek veya Excel dosyalarını dışa aktarmak hakkında daha fazla sorun
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
 
-- [Aspose.Cells Java Kullanarak Excel Dosyalarından Fontları Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Aspose.Cells Java ile Excel'i HTML'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak HTML Dışa Aktarımında Çerçeve Scriptlerini ve Belge Özelliklerini Devre Dışı Bırakma](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Excel Dosyalarından Fontları Yükleme ve Çıkarma: Tam Kılavuz](/cells/tr/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Aspose.Cells Java ile Excel'i HTML'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak HTML Dışa Aktarımında Çerçeve Scriptlerini ve Belge Özelliklerini Devre Dışı Bırakma](/cells/tr/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

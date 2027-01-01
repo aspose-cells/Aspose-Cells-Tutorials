@@ -190,6 +190,6 @@ Farklı hesaplama seçenekleriyle denemeler yapın ve bulgularınızı toplulukl
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
-- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
+- [How to force formula calculation in Java with Aspose.Cells](/cells/tr/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
+- [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/tr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [How to force formula calculation and use lambda in Excel with C#](/cells/tr/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)

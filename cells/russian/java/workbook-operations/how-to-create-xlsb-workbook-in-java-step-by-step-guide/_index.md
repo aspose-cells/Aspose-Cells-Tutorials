@@ -182,6 +182,6 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как сохранять файлы xlsb с пользовательскими свойствами, используя Aspose.Cells для Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Создать новую рабочую книгу Aspose – добавить пользовательское свойство Excel и сохранить как XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Создать рабочую книгу Excel в Java с использованием Aspose.Cells – Полное руководство](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Как сохранять файлы xlsb с пользовательскими свойствами, используя Aspose.Cells для Java](/cells/ru/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Создать новую рабочую книгу Aspose – добавить пользовательское свойство Excel и сохранить как XLSB](/cells/ru/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Создать рабочую книгу Excel в Java с использованием Aspose.Cells – Полное руководство](/cells/ru/java/automation-batch-processing/automate-excel-aspose-cells-java/)

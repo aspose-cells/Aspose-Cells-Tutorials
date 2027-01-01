@@ -259,6 +259,6 @@ dotnet run
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Excel Workbook με ημερομηνίες Japanese Calendar – Πλήρης Οδηγός](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Ανάλυση Japanese Era Dates σε Excel – Πλήρης Οδηγός για Προγραμματιστές C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Πώς να δημιουργήσετε Excel workbook και να αναλύσετε Japanese dates σε C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Δημιουργία Excel Workbook με ημερομηνίες Japanese Calendar – Πλήρης Οδηγός](/cells/el/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Ανάλυση Japanese Era Dates σε Excel – Πλήρης Οδηγός για Προγραμματιστές C#](/cells/el/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Πώς να δημιουργήσετε Excel workbook και να αναλύσετε Japanese dates σε C#](/cells/el/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

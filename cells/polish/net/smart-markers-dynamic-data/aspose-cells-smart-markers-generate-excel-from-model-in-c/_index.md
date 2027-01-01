@@ -287,6 +287,6 @@ Miłego kodowania i niech Twoje arkusze kalkulacyjne będą zawsze idealnie wype
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj Smart Markers do efektywnego przetwarzania danych](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Opanuj Aspose.Cells .NET Smart Markers i integrację z DataTable dla efektywnego zarządzania danymi w Excelu](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Opanuj Aspose.Cells .NET Smart Markers dla integracji danych w Excelu](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
+- [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj Smart Markers do efektywnego przetwarzania danych](/cells/pl/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Opanuj Aspose.Cells .NET Smart Markers i integrację z DataTable dla efektywnego zarządzania danymi w Excelu](/cells/pl/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Opanuj Aspose.Cells .NET Smart Markers dla integracji danych w Excelu](/cells/pl/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)

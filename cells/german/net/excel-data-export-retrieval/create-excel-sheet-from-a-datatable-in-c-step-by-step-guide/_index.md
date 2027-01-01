@@ -237,6 +237,6 @@ Passen Sie den Code gern an Ihre eigenen Datenquellen an – sei es eine Datenba
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Wie man ein Excel‑Arbeitsbuch als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Leitfaden für Arbeitsbuch‑Operationen](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/de/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Wie man ein Excel‑Arbeitsbuch als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/de/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Leitfaden für Arbeitsbuch‑Operationen](/cells/de/java/workbook-operations/aspose-cells-java-excel-html-export/)

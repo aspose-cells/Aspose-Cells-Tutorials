@@ -263,6 +263,6 @@ Farklı satır aralıkları, tablo adları ve koşullu mantıklarla denemeler ya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Excel Dosyasını Yükle C# – Satırları Silme ve Belirli Satırları Kaldırma](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Aspose.Cells for .NET ile Excel'e Satır Ekleme ve Silme: Kapsamlı Rehber](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Aspose.Cells .NET ile Excel'de Boş Satırları Silme – Veri Temizliği](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Excel Dosyasını Yükle C# – Satırları Silme ve Belirli Satırları Kaldırma](/cells/tr/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Aspose.Cells for .NET ile Excel'e Satır Ekleme ve Silme: Kapsamlı Rehber](/cells/tr/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Aspose.Cells .NET ile Excel'de Boş Satırları Silme – Veri Temizliği](/cells/tr/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

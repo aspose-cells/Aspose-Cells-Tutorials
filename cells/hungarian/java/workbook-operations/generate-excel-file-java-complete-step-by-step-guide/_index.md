@@ -249,6 +249,6 @@ Próbáld ki, módosítsd a képleteket, és nézd meg, milyen gyorsan automatiz
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozhatunk létre és menthetünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hogyan hozhatunk létre és exportálhatunk Excel-t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutatója](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Excel fájl mentése Java‑ban az Aspose.Cells‑szel – A munkafüzet automatizálás mestersége](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Hogyan hozhatunk létre és menthetünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan hozhatunk létre és exportálhatunk Excel-t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutatója](/cells/hu/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Excel fájl mentése Java‑ban az Aspose.Cells‑szel – A munkafüzet automatizálás mestersége](/cells/hu/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

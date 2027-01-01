@@ -277,6 +277,6 @@ Dari sini Anda dapat menjelajahi skenario yang lebih maju—menambahkan tabel, m
 
 ## Tutorial Terkait
 
-- [Cara Menerapkan Aspose.Cells Smart Markers di C# untuk Pelaporan Excel Dinamis](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Hasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Menguasai Aspose.Cells .NET: Menerapkan Smart Markers dan Label Kustom untuk Laporan Excel Dinamis](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Cara Menerapkan Aspose.Cells Smart Markers di C# untuk Pelaporan Excel Dinamis](/cells/id/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Hasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/id/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Menguasai Aspose.Cells .NET: Menerapkan Smart Markers dan Label Kustom untuk Laporan Excel Dinamis](/cells/id/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

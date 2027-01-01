@@ -220,6 +220,6 @@ C#에서 **워크시트 이름을 바꾸는 방법**을 처음부터 끝까지 �
 
 ## 관련 튜토리얼
 
-- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/ko/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/ko/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/ko/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

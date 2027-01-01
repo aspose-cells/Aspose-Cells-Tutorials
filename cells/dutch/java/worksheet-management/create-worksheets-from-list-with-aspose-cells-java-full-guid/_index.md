@@ -287,6 +287,6 @@ Wat nu? Probeer afbeeldingen toe te voegen, celstijlen toe te passen, of samenva
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een Excel‑werkmap met Aspose.Cells in Java&#58; een stapsgewijze handleiding](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Maak en pas Excel‑werkboeken aan met Aspose.Cells Java&#58; een stapsgewijze handleiding](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-- [Verberg Excel‑werkbladen met Aspose.Cells Java&#58; een stapsgewijze handleiding](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
+- [Maak een Excel‑werkmap met Aspose.Cells in Java&#58; een stapsgewijze handleiding](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Maak en pas Excel‑werkboeken aan met Aspose.Cells Java&#58; een stapsgewijze handleiding](/cells/nl/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [Verberg Excel‑werkbladen met Aspose.Cells Java&#58; een stapsgewijze handleiding](/cells/nl/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)

@@ -191,6 +191,6 @@ Tiếp theo, khám phá các chủ đề liên quan như kỹ thuật **mảng �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Mở rộng mảng trong Excel với Java – Hướng dẫn từng bước](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Công thức mảng động trong Java: Tạo Excel Workbook và tính toán tất cả công thức](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Cách sử dụng SEQUENCE trong Excel Workbook Java – Hướng dẫn từng bước](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Mở rộng mảng trong Excel với Java – Hướng dẫn từng bước](/cells/vi/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Công thức mảng động trong Java: Tạo Excel Workbook và tính toán tất cả công thức](/cells/vi/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Cách sử dụng SEQUENCE trong Excel Workbook Java – Hướng dẫn từng bước](/cells/vi/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

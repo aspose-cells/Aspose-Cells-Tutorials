@@ -247,6 +247,6 @@ Pronto per la prossima sfida? Prova ad aggiungere formattazione condizionale, in
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Come stilizzare celle Excel e aggiungere collegamenti ipertestuali usando Aspose.Cells per Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/it/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Come stilizzare celle Excel e aggiungere collegamenti ipertestuali usando Aspose.Cells per Java](/cells/it/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)

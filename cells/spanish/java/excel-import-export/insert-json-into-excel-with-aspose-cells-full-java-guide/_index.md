@@ -210,6 +210,6 @@ Siéntete libre de experimentar—cambia el simple campo `Name` por un registro 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Importar datos JSON a Excel usando Aspose.Cells Java&#58; Guía completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importar JSON a Excel de forma eficiente usando Aspose.Cells para Java&#58; Guía completa](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [Importar datos JSON a Excel usando Aspose.Cells Java&#58; Guía completa](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importar JSON a Excel de forma eficiente usando Aspose.Cells para Java&#58; Guía completa](/cells/es/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/es/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)

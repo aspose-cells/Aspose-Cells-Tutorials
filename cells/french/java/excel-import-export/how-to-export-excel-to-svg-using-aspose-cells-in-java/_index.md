@@ -213,6 +213,6 @@ N’hésitez pas à expérimenter avec les options, et laissez la flexibilité d
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment exporter les graphiques Excel en SVG avec Aspose.Cells Java pour des graphiques vectoriels évolutifs](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Comment créer et enregistrer un classeur Excel en SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Comment exporter Excel en SVG – Guide Java étape par étape](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
+- [Comment exporter les graphiques Excel en SVG avec Aspose.Cells Java pour des graphiques vectoriels évolutifs](/cells/fr/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Comment créer et enregistrer un classeur Excel en SVG avec Aspose.Cells pour Java](/cells/fr/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Comment exporter Excel en SVG – Guide Java étape par étape](/cells/fr/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)

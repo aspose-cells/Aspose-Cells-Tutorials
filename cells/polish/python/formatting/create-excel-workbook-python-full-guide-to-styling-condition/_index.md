@@ -344,6 +344,6 @@ class ConditionalFormatting:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Mistrzowskie formatowanie komórek Excel i zarządzanie skoroszytem z Aspose.Cells dla .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Automatyzacja Excel: Tworzenie skoroszytu i dodawanie ListBoxa przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/pl/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Mistrzowskie formatowanie komórek Excel i zarządzanie skoroszytem z Aspose.Cells dla .NET](/cells/pl/net/formatting/excel-formatting-aspose-cells-net/)
+- [Automatyzacja Excel: Tworzenie skoroszytu i dodawanie ListBoxa przy użyciu Aspose.Cells dla .NET](/cells/pl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

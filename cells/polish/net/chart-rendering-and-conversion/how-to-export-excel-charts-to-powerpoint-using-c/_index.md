@@ -220,6 +220,6 @@ Od tego momentu możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Eksport wykresu Excel do PowerPoint przy użyciu C# – kompletny przewodnik Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [Jak wyeksportować Excel do PowerPoint przy użyciu C# – kompletny przewodnik](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Jak wyeksportować kształty z Excela do PowerPoint – kompletny przewodnik](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [Eksport wykresu Excel do PowerPoint przy użyciu C# – kompletny przewodnik Aspose.Cells](/cells/pl/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [Jak wyeksportować Excel do PowerPoint przy użyciu C# – kompletny przewodnik](/cells/pl/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Jak wyeksportować kształty z Excela do PowerPoint – kompletny przewodnik](/cells/pl/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

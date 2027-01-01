@@ -229,6 +229,6 @@ public class ExcelToSvg {
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Converter Excel para SVG usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Converter Planilhas Excel para SVG usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [Como Converter Gráficos do Excel para SVG Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Converter Excel para SVG usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Converter Planilhas Excel para SVG usando Aspose.Cells Java: Um Guia Abrangente](/cells/pt/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [Como Converter Gráficos do Excel para SVG Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/pt/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

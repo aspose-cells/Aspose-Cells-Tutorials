@@ -214,6 +214,6 @@ Item 3    Item 36    Item 69    Item 102
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 함께 완전한 작동 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Java에서 WRAPCOLS 사용 방법 – Excel 배열 수식 완전 가이드](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Java에서 WRAPCOLS 사용 방법 – 완전한 Excel WRAPCOLS 예제](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Java와 함께 Excel에서 Reduce 사용 방법 – 람다 수식 가이드](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Java에서 WRAPCOLS 사용 방법 – Excel 배열 수식 완전 가이드](/cells/ko/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java에서 WRAPCOLS 사용 방법 – 완전한 Excel WRAPCOLS 예제](/cells/ko/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Java와 함께 Excel에서 Reduce 사용 방법 – 람다 수식 가이드](/cells/ko/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

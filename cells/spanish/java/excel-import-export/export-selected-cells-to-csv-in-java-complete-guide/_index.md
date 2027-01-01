@@ -193,6 +193,6 @@ A continuación, explora temas relacionados como **exportar Excel a TSV**, **tra
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar Excel a CSV con filas en blanco usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Exportar Excel a CSV con filas en blanco usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Exportar Excel Csv filas en blanco Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/es/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)

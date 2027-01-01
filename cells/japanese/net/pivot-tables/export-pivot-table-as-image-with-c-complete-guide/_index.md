@@ -250,6 +250,6 @@ class ExportPivotImage
 
 ## 関連チュートリアル
 
-- [Aspose.Cells for .NET を使用して Excel でピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells for .NET を使用してピボットテーブルのソースデータを変更する方法 | データ分析ガイド](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Aspose.Cells を使用した .NET のピボットテーブル書式設定マスター](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Aspose.Cells for .NET を使用して Excel でピボットテーブルを作成する](/cells/ja/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells for .NET を使用してピボットテーブルのソースデータを変更する方法 | データ分析ガイド](/cells/ja/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Aspose.Cells を使用した .NET のピボットテーブル書式設定マスター](/cells/ja/net/formatting/format-pivot-tables-dotnet-aspose-cells/)

@@ -321,6 +321,6 @@ detail.Cells["A1"].PutValue("Order Summary");
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/ru/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Заполнение данных Excel](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
-- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/ru/java/workbook-operations/aspose-cells-java-excel-html-export/)

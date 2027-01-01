@@ -252,6 +252,6 @@ Heb je vragen of een cool use‑case die je wilt delen? Laat een reactie achter 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/nl/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Excel exporteren naar PNG Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

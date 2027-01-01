@@ -278,6 +278,6 @@ Sentiti libero di modificare il campione, aggiungere formattazione o integrarlo 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come usare Aspose.Cells per .NET per raggruppare righe e colonne in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Come nascondere righe e colonne in Excel usando Aspose.Cells .NET: Guida completa](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [Come creare e configurare cartelle di lavoro Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Come usare Aspose.Cells per .NET per raggruppare righe e colonne in Excel](/cells/it/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Come nascondere righe e colonne in Excel usando Aspose.Cells .NET: Guida completa](/cells/it/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [Come creare e configurare cartelle di lavoro Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/it/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

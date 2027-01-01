@@ -239,6 +239,6 @@ Lycka till med kodandet, och må dina kalkylblad alltid se exakt ut som du tänk
 
 ## Relaterade handledningar
 
-- [Konvertera Excel till HTML i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Exportera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [Konvertera Excel till HTML med verktygstips med Aspose.Cells Java: En omfattande guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Konvertera Excel till HTML i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Exportera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/sv/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [Konvertera Excel till HTML med verktygstips med Aspose.Cells Java: En omfattande guide](/cells/sv/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

@@ -239,6 +239,6 @@ Acabas de aprender cómo **habilitar la opción de rango anidado** en Aspose.Cel
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Populate Excel with Nested Data Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/es/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Populate Excel with Nested Data Using Aspose.Cells&#58; A Comprehensive Guide](/cells/es/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)

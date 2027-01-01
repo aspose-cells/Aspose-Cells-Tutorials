@@ -253,6 +253,6 @@ Vous avez d’autres questions sur l’automatisation d’Excel, ou vous voulez 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
-- [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Comment charger des fichiers Excel sans graphiques avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/fr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Comment charger des fichiers Excel sans graphiques avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

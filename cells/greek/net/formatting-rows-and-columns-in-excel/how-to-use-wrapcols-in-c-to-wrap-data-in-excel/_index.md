@@ -193,5 +193,5 @@ for (int row = 0; row < 3; row++)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# για πίνακες Excel και αποθήκευση βιβλίου εργασίας](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Πώς να δημιουργήσετε βιβλίο εργασίας Excel και να χωρίσετε δεδομένα με το WRAPCOLS σε C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# για πίνακες Excel και αποθήκευση βιβλίου εργασίας](/cells/el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Πώς να δημιουργήσετε βιβλίο εργασίας Excel και να χωρίσετε δεδομένα με το WRAPCOLS σε C#](/cells/el/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

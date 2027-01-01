@@ -216,6 +216,6 @@ public class SequenceDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αποθήκευση Excel Workbook με Aspose.Cells for Java – Πλήρης Οδηγός](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-- [Πώς να Φορτώσετε και Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Aspose.Cells Java&#58; Πώς να Προσθέσετε XML Maps και να Αποθηκεύσετε ως XLSX (Οδηγός 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
+- [Αποθήκευση Excel Workbook με Aspose.Cells for Java – Πλήρης Οδηγός](/cells/el/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
+- [Πώς να Φορτώσετε και Αποθηκεύσετε Excel ως CSV Χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας Πλήρης Οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Aspose.Cells Java&#58; Πώς να Προσθέσετε XML Maps και να Αποθηκεύσετε ως XLSX (Οδηγός 2023)](/cells/el/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)

@@ -184,6 +184,6 @@ Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur 
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till en bild i ett diagram med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [Excel till bildkonvertering i Java: En steg‑för‑steg‑guide med Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hur man lägger till en bild i ett diagram med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/sv/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [Excel till bildkonvertering i Java: En steg‑för‑steg‑guide med Aspose.Cells](/cells/sv/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

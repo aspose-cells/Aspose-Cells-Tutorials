@@ -247,6 +247,6 @@ Jalankan
 
 ## Tutorial Terkait
 
-- [Hasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Cara Mengakses Sel Excel berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Hasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/id/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/id/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Cara Mengakses Sel Excel berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/cell-operations/access-cell-by-name-aspose-cells-net/)

@@ -201,6 +201,6 @@ Van egy nehéz eset, ahol a pontosság még mindig hibás? Írj egy megjegyzést
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állítsuk be az Excel dokumentum verzióját Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Aspose.Cells Java&#58; Hogyan állítsuk be a képelőnybenyújtásokat az Excel fájlok HTML konverziójához](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Hogyan állítsuk be az Excel oldal margókat Aspose.Cells Java használatával&#58; Átfogó útmutató](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
+- [Hogyan állítsuk be az Excel dokumentum verzióját Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells Java&#58; Hogyan állítsuk be a képelőnybenyújtásokat az Excel fájlok HTML konverziójához](/cells/hu/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Hogyan állítsuk be az Excel oldal margókat Aspose.Cells Java használatával&#58; Átfogó útmutató](/cells/hu/java/headers-footers/master-excel-page-margins-aspose-cells-java/)

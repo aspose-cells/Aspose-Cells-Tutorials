@@ -294,6 +294,6 @@ Got a twist
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo importar DataTable a Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aplicar colores y fondos en Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/colors-and-background/)
-- [Automatizar colores de tema de Excel usando Aspose.Cells .NET para un formateo eficiente](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
+- [Cómo importar DataTable a Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/es/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aplicar colores y fondos en Excel usando Aspose.Cells para .NET](/cells/es/net/formatting/colors-and-background/)
+- [Automatizar colores de tema de Excel usando Aspose.Cells .NET para un formateo eficiente](/cells/es/net/formatting/automate-excel-theme-colors-aspose-cells-net/)

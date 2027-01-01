@@ -269,6 +269,6 @@ Desde aquí puedes explorar escenarios más avanzados: encadenar múltiples func
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Automatización de Excel con Aspose.Cells .NET: Dominando cálculos de libro de trabajo y fórmulas](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Crear libro de Excel C# – Guía completa con Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
+- [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](/cells/es/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Automatización de Excel con Aspose.Cells .NET: Dominando cálculos de libro de trabajo y fórmulas](/cells/es/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Crear libro de Excel C# – Guía completa con Aspose.Cells](/cells/es/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)

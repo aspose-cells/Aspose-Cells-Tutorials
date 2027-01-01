@@ -213,6 +213,6 @@ Bereit für den nächsten Schritt? Erkunden Sie verwandte Themen wie **Excel als
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Schriftarten beim Speichern von Excel nach HTML mit Aspose.Cells für C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Wie man wrapcols verwendet und Schriftarten beim Speichern von Excel nach HTML einbettet](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Wie man Schriftarten in HTML einbettet, wenn ein Arbeitsbuch gespeichert wird](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Wie man Schriftarten beim Speichern von Excel nach HTML mit Aspose.Cells für C#](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Wie man wrapcols verwendet und Schriftarten beim Speichern von Excel nach HTML einbettet](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Wie man Schriftarten in HTML einbettet, wenn ein Arbeitsbuch gespeichert wird](/cells/de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

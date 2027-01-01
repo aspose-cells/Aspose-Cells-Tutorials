@@ -208,6 +208,6 @@ Hai domande su licenze, sottocampionamento o prestazioni? Lascia un commento, e 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Esporta Excel in XPS con Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-- [Come Estrarre Font da File Excel Usando Aspose.Cells per .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Renderizza Excel in PNG, TIFF, PDF con Font Personalizzati in .NET Usando Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
+- [Esporta Excel in XPS con Aspose.Cells .NET](/cells/it/net/workbook-operations/export-excel-xps-aspose-cells-net/)
+- [Come Estrarre Font da File Excel Usando Aspose.Cells per .NET](/cells/it/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Renderizza Excel in PNG, TIFF, PDF con Font Personalizzati in .NET Usando Aspose.Cells](/cells/it/net/workbook-operations/render-excel-custom-fonts-aspose-net/)

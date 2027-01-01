@@ -240,6 +240,6 @@ Wenn Ihnen dieser Leitfaden geholfen hat, geben Sie dem Repository, in dem das B
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man benutzerdefinierte Excel‑Eigenschaften in PDF exportiert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Benutzerdefinierte Content‑Type‑Eigenschaften zu Excel‑Arbeitsmappen hinzufügen mit Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Effizientes Konvertieren von Excel zu PDF mit benutzerdefinierten Datumsformaten mit Aspose.Cells für Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Wie man benutzerdefinierte Excel‑Eigenschaften in PDF exportiert mit Aspose.Cells für Java](/cells/de/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Benutzerdefinierte Content‑Type‑Eigenschaften zu Excel‑Arbeitsmappen hinzufügen mit Aspose.Cells Java](/cells/de/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Effizientes Konvertieren von Excel zu PDF mit benutzerdefinierten Datumsformaten mit Aspose.Cells für Java](/cells/de/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

@@ -187,6 +187,6 @@ Tiếp theo, khám phá các chủ đề liên quan như **formatting multiple d
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Excel Workbook trong C# – Áp dụng Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
-- [Tạo Excel Workbook với Custom Format – Hướng dẫn C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
-- [Tự động hoá Excel với Aspose.Cells .NET: Tạo Workbook & Đặt External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Tạo Excel Workbook trong C# – Áp dụng Custom Number Format](/cells/vi/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
+- [Tạo Excel Workbook với Custom Format – Hướng dẫn C#](/cells/vi/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
+- [Tự động hoá Excel với Aspose.Cells .NET: Tạo Workbook & Đặt External Links](/cells/vi/net/automation-batch-processing/excel-automation-aspose-cells-net/)

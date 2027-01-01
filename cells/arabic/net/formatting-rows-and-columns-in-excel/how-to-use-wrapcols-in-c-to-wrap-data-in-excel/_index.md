@@ -194,5 +194,5 @@ for (int row = 0; row < 3; row++)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخدام WRAPCOLS في C# لمصفوفات Excel وحفظ المصنف](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [كيفية إنشاء مصنف Excel وتقسيم البيانات باستخدام WRAPCOLS في C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [كيفية استخدام WRAPCOLS في C# لمصفوفات Excel وحفظ المصنف](/cells/ar/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [كيفية إنشاء مصنف Excel وتقسيم البيانات باستخدام WRAPCOLS في C#](/cells/ar/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

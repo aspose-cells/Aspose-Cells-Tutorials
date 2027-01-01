@@ -217,6 +217,6 @@ Ezeknek a mintáknak a elsajátításával robusztus, automatizált Excel munkaf
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [aspose cells java – Nevek oszlopokra bontása](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Excel oszlopok automatikus méretezése Java-ban az Aspose.Cells használatával](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Hogyan töröljünk üres oszlopokat Excelben az Aspose.Cells Java&#58; Átfogó útmutató](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Nevek oszlopokra bontása](/cells/hu/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Excel oszlopok automatikus méretezése Java-ban az Aspose.Cells használatával](/cells/hu/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Hogyan töröljünk üres oszlopokat Excelben az Aspose.Cells Java&#58; Átfogó útmutató](/cells/hu/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

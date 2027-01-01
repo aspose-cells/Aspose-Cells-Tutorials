@@ -258,6 +258,6 @@ public class CopyPivotTableExcel {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تحديث مصدر جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [أتمتة تنسيق وحفظ جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [معالجة جدول محوري Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [كيفية تحديث مصدر جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [أتمتة تنسيق وحفظ جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/ar/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [معالجة جدول محوري Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/ar/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

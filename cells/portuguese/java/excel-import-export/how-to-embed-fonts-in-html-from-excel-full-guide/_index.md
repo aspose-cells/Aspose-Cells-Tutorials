@@ -210,6 +210,6 @@ Tem mais dúvidas sobre incorporação de fontes ou exportação de arquivos Exc
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
-- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
-- [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
+- [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/pt/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
+- [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/pt/java/workbook-operations/export-excel-html-aspose-cells-java/)
+- [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/pt/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)

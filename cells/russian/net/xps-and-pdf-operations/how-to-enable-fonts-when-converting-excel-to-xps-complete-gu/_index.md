@@ -186,6 +186,6 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как задать стили шрифтов в Excel с помощью Aspose.Cells for .NET (пошаговое руководство)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Как конвертировать листы Excel в изображения с помощью Aspose.Cells .NET (пошаговое руководство)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Как задать стили шрифтов в Excel с помощью Aspose.Cells for .NET (пошаговое руководство)](/cells/ru/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/ru/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Как конвертировать листы Excel в изображения с помощью Aspose.Cells .NET (пошаговое руководство)](/cells/ru/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

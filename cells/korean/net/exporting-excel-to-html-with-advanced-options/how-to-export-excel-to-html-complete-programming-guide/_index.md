@@ -264,6 +264,6 @@ namespace ExcelToHtmlDemo
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel에서 HTML로 유사한 테두리 스타일을 내보내는 방법](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Aspose.Cells for .NET을 사용해 Excel 워크북 및 워크시트 속성을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/ko/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel에서 HTML로 유사한 테두리 스타일을 내보내는 방법](/cells/ko/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Aspose.Cells for .NET을 사용해 Excel 워크북 및 워크시트 속성을 HTML로 내보내는 방법](/cells/ko/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

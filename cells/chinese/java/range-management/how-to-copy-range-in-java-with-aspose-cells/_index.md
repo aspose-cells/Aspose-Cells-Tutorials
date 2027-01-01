@@ -261,6 +261,6 @@ public class CopyRangeDemo {
 
 以下教程涵盖与本指南技术密切相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 更新 Excel 透视表源：综合指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [在 Java 中使用 Aspose.Cells 优化透视表加载 – 综合指南](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [如何在 C# 中复制透视表 – 将 Excel 转换为 PPTX，复制范围并创建文本框](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 透视表源：综合指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [在 Java 中使用 Aspose.Cells 优化透视表加载 – 综合指南](/cells/zh/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [如何在 C# 中复制透视表 – 将 Excel 转换为 PPTX，复制范围并创建文本框](/cells/zh/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

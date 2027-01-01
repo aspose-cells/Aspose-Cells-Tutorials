@@ -188,6 +188,6 @@ Experimentieren Sie gern mit verschiedenen Quell‑Arrays, Markernamen und Arbei
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Daten nach Excel exportieren: Vorlage aus einem Array in C# befüllen](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Wie man ein Array in Excel mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Datenverarbeitung mit der Array‑Funktion in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Daten nach Excel exportieren: Vorlage aus einem Array in C# befüllen](/cells/de/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Wie man ein Array in Excel mit C# erstellt – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Datenverarbeitung mit der Array‑Funktion in Excel](/cells/de/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

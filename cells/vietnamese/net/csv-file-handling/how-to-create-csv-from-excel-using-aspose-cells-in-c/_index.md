@@ -221,6 +221,6 @@ Bạn có thể tự do thử nghiệm với các ký tự phân tách khác nha
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
+- [Save workbook as CSV in C# – Export Excel to CSV](/cells/vi/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
+- [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/vi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/vi/java/cell-operations/aspose-cells-java-workbook-cell-operations/)

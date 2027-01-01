@@ -267,6 +267,6 @@ Exported worksheet with editable shapes.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Πώς να Εξάγετε Κελιά Excel ως Εικόνες Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Πώς να Εξάγετε Γραφήματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Πώς να Εξάγετε ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Πώς να Εξάγετε Κελιά Excel ως Εικόνες Χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Πώς να Εξάγετε Γραφήματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Scalable Vector Graphics](/cells/el/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

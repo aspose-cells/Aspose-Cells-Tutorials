@@ -316,6 +316,6 @@ Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die Bibliothek d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriften speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Erstellen und Speichern einer Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriften speichern mit Aspose.Cells für .NET](/cells/de/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Erstellen und Speichern einer Excel‑Arbeitsmappe als PDF in ASP.NET mit Aspose.Cells](/cells/de/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

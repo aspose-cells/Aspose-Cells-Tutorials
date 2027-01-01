@@ -229,6 +229,6 @@ Neváhejte experimentovat s různými názvy tabulek, strukturami sešitu a stra
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Mistrovství v řízení Excel Query Table pomocí Aspose.Cells v Javě: Kompletní průvodce](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-- [Jak aktualizovat zdroj Excel Pivot Table pomocí Aspose.Cells pro Javu: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Mistrovství v řízení Excel Query Table pomocí Aspose.Cells v Javě: Kompletní průvodce](/cells/cs/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Jak aktualizovat zdroj Excel Pivot Table pomocí Aspose.Cells pro Javu: Kompletní průvodce](/cells/cs/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Řízení Excel Query Table Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

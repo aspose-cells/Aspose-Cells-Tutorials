@@ -178,6 +178,6 @@ Miłego kodowania i niech Twoje arkusze zawsze obliczają się dokładnie wtedy,
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w skoroszytach Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Jak eksportować widoczne wiersze Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Jak tworzyć i używać zakresów Union w Excelu z Aspose.Cells .NET (poradnik C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w skoroszytach Excel](/cells/pl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Jak eksportować widoczne wiersze Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Jak tworzyć i używać zakresów Union w Excelu z Aspose.Cells .NET (poradnik C#)](/cells/pl/net/range-management/excel-union-range-aspose-cells-net/)

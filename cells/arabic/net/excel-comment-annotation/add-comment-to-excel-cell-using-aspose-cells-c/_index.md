@@ -209,6 +209,6 @@ sm.Apply(new { Comment = "Line 1\nLine 2\nLine 3" });
 
 ## دروس ذات صلة
 
-- [إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/ar/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

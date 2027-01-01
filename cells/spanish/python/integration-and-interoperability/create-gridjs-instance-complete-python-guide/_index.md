@@ -245,6 +245,6 @@ Pruébalo, ajusta las dimensiones del modal, cambia la worksheet por una consult
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Crear un PDF de gráfico de tamaño personalizado con Aspose.Cells .NET: Guía paso a paso](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
-- [Cómo crear una función de valor estático personalizada en Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Cómo crear y configurar libros de Excel con Aspose.Cells .NET: Guía paso a paso](/cells/es/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Crear un PDF de gráfico de tamaño personalizado con Aspose.Cells .NET: Guía paso a paso](/cells/es/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
+- [Cómo crear una función de valor estático personalizada en Aspose.Cells Java](/cells/es/java/formulas-functions/aspose-cells-java-custom-static-value-function/)

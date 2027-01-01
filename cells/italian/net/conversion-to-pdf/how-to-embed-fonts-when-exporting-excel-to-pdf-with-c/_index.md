@@ -183,6 +183,6 @@ Ora sai **come incorporare i font** quando **esporti Excel in PDF** usando C#. C
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come incorporare i font durante la conversione di Excel in PDF – Guida completa](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-- [Come incorporare i font durante la conversione di Excel in PDF – Guida passo‑passo](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-- [Come esportare PDF da Excel – Guida completa per salvare la cartella di lavoro come PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Come incorporare i font durante la conversione di Excel in PDF – Guida completa](/cells/it/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
+- [Come incorporare i font durante la conversione di Excel in PDF – Guida passo‑passo](/cells/it/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
+- [Come esportare PDF da Excel – Guida completa per salvare la cartella di lavoro come PDF](/cells/it/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)

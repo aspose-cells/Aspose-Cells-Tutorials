@@ -212,6 +212,6 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작동 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells for .NET을 사용하여 DataTable을 Excel로 가져오는 방법 (단계별 가이드)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성 방법: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel 테이블 만들기 및 스타일링 방법 | 단계별 가이드](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells for .NET을 사용하여 DataTable을 Excel로 가져오는 방법 (단계별 가이드)](/cells/ko/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성 방법: 단계별 가이드](/cells/ko/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 테이블 만들기 및 스타일링 방법 | 단계별 가이드](/cells/ko/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

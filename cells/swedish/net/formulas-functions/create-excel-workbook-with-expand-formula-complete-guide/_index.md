@@ -224,6 +224,6 @@ Har du frågor om kantfall eller biblioteksspecifika egenheter? Lämna en kommen
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar arbetsboks‑omfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel‑automatisering med Aspose.Cells .NET&#58; Skapa arbetsbok och sätt externa länkar](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hur man laddar en Excel‑arbetsbok och sätter utskriftsstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Hur man skapar arbetsboks‑omfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/sv/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel‑automatisering med Aspose.Cells .NET&#58; Skapa arbetsbok och sätt externa länkar](/cells/sv/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hur man laddar en Excel‑arbetsbok och sätter utskriftsstorlekar med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

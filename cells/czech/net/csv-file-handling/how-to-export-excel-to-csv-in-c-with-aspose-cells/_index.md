@@ -244,6 +244,6 @@ Neváhejte experimentovat s většími oblastmi, různými oddělovači nebo int
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Export Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Uložit Excel jako CSV v C# – Kompletní průvodce exportem Xlsx do CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
-- [Převést Excel do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Export Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Uložit Excel jako CSV v C# – Kompletní průvodce exportem Xlsx do CSV](/cells/cs/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
+- [Převést Excel do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)

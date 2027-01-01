@@ -246,6 +246,6 @@ C# で **SEQUENCE の使い方** を利用して **Excel ワークブックを�
 
 以下のチュートリアルは、本ガイドで示したテクニックを発展させた関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Aspose.Cells .NET で Excel ワークブックを作成・構成する方法：ステップバイステップ ガイド](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells for .NET で Excel ファイルを作成・保存する完全ガイド](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET（2023 年ガイド）で Excel ワークブックを作成・スタイル設定する方法](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Aspose.Cells .NET で Excel ワークブックを作成・構成する方法：ステップバイステップ ガイド](/cells/ja/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells for .NET で Excel ファイルを作成・保存する完全ガイド](/cells/ja/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET（2023 年ガイド）で Excel ワークブックを作成・スタイル設定する方法](/cells/ja/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

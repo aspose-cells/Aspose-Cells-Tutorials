@@ -219,6 +219,6 @@ Buon coding!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come esportare Excel in HTML con linee della griglia usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Come esportare stili di bordo simili da Excel a HTML usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Come convertire file Excel in HTML usando Aspose.Cells per .NET: nascondere contenuti sovrapposti](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Come esportare Excel in HTML con linee della griglia usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Come esportare stili di bordo simili da Excel a HTML usando Aspose.Cells per .NET](/cells/it/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Come convertire file Excel in HTML usando Aspose.Cells per .NET: nascondere contenuti sovrapposti](/cells/it/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)

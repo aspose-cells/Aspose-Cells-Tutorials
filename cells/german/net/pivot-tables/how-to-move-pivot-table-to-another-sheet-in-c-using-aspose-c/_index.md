@@ -278,6 +278,6 @@ Experimentieren Sie gern mit unterschiedlichen Quelldateien, mehreren Pivot‑Ta
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [Pivot‑Tabelle in ein anderes Blatt kopieren – Vollständige C#‑Anleitung](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
-- [Wie man Pivot‑Tabellen in Excel mit C# und Aspose.Cells kopiert](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
-- [Eine Pivot‑Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Pivot‑Tabelle in ein anderes Blatt kopieren – Vollständige C#‑Anleitung](/cells/de/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
+- [Wie man Pivot‑Tabellen in Excel mit C# und Aspose.Cells kopiert](/cells/de/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
+- [Eine Pivot‑Tabelle in Excel mit Aspose.Cells für .NET erstellen](/cells/de/net/pivot-tables/create-pivot-table/)

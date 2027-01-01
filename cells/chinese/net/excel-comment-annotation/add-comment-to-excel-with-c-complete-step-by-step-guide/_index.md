@@ -314,6 +314,6 @@ A: 实际上，Excel 支持最长 32,767 个字符的批注。Aspose.Cells 也�
 
 ## 接下来你应该学习什么？
 
-- [在 Excel 中添加带图片的批注](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
-- [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [在 Excel 中添加带图片的批注](/cells/zh/net/excel-comment-annotation/add-comment-with-image-excel/)
+- [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/zh/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Excel 中添加带图片的批注](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)

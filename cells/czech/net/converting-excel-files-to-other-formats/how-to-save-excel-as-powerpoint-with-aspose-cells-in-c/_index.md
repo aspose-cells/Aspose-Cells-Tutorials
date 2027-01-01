@@ -202,6 +202,6 @@ Experimentujte s různými tiskovými oblastmi, možnostmi škálování a motiv
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit Excel jako PowerPoint pomocí C# a Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Převod Excelu do PowerPointu – Kompletní krok‑za‑krokem průvodce](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Jak uložit Excel jako PowerPoint pomocí C# a Aspose.Cells](/cells/cs/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu](/cells/cs/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Převod Excelu do PowerPointu – Kompletní krok‑za‑krokem průvodce](/cells/cs/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

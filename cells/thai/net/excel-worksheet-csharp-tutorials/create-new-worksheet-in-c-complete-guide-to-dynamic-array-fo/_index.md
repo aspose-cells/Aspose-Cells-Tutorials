@@ -237,6 +237,6 @@ Happy coding, and may your spreadsheets always stay sorted!
 
 ## Related Tutorials
 
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [วิธีสร้างและจัดรูปแบบ Excel Tables ด้วย Aspose.Cells for .NET | คู่มือขั้นตอน](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/th/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [วิธีสร้างและจัดรูปแบบ Excel Tables ด้วย Aspose.Cells for .NET | คู่มือขั้นตอน](/cells/th/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

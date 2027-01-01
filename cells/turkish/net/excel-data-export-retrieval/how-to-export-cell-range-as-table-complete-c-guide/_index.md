@@ -204,6 +204,6 @@ Bunları deneyin, basit bir hücre dışa aktarmasını çok yönlü bir veri‑
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells ile .NET'te Excel Dosyalarını Dışa Aktarma: Kapsamlı Rehber](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Aspose.Cells for .NET ile Excel Hücresine İsmiyle Erişme: Adım Adım Kılavuz](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells ile .NET'te Excel Dosyalarını Dışa Aktarma: Kapsamlı Rehber](/cells/tr/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET ile Excel Hücresine İsmiyle Erişme: Adım Adım Kılavuz](/cells/tr/net/cell-operations/access-cell-by-name-aspose-cells-net/)

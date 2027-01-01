@@ -255,6 +255,6 @@ Van még kérdésed az Excel‑automatizálással kapcsolatban, vagy szeretnél 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy mesterségbeli API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Hogyan szűrjünk hatékonyan adatokat Excel‑munkafüzetek betöltésekor Aspose.Cells for Java‑val](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Hogyan töltsünk be Excel‑fájlokat diagramok nélkül Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Hogyan töltsünk be és mentsünk Excel‑t CSV‑ként Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Hogyan szűrjünk hatékonyan adatokat Excel‑munkafüzetek betöltésekor Aspose.Cells for Java‑val](/cells/hu/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Hogyan töltsünk be Excel‑fájlokat diagramok nélkül Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Hogyan töltsünk be és mentsünk Excel‑t CSV‑ként Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

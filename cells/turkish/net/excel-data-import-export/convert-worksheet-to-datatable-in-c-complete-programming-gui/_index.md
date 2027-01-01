@@ -225,6 +225,6 @@ Sorularınız mı var ya da kırılması zor bir Excel dosyanız mı var? Aşağ
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan içeriklerdir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells for .NET ile DataTable'ı Excel'e Aktarma (Adım Adım Kılavuz)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Verilerini DataTable'a Dışa Aktarma: Tam Kılavuz](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel'den DataTable'a HTML Dizesi Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Aspose.Cells for .NET ile DataTable'ı Excel'e Aktarma (Adım Adım Kılavuz)](/cells/tr/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Verilerini DataTable'a Dışa Aktarma: Tam Kılavuz](/cells/tr/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel'den DataTable'a HTML Dizesi Dışa Aktarma: Adım Adım Kılavuz](/cells/tr/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

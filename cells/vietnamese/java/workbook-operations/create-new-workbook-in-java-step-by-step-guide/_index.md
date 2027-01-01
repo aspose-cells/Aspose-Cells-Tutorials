@@ -198,6 +198,6 @@ Hãy thoải mái thử nghiệm: thay đổi tên property, thêm biểu đồ,
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với hướng dẫn từng bước giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng Dẫn Workbook Operations](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng Dẫn Workbook Operations](/cells/vi/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells for Java](/cells/vi/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Tạo và Lưu Workbook Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

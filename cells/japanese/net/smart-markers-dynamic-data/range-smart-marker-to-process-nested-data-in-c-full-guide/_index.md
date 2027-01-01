@@ -286,6 +286,6 @@ Happy coding, and may your Excel automations stay tidy and powerful!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するテーマを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全動作コード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
-- [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/ja/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/ja/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
+- [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/ja/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)

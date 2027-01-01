@@ -233,6 +233,6 @@ Mi a következő? Próbálja ki a REST végpont helyettesítését egy GraphQL b
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan töltsünk be Excel fájlokat hatékonyan az Aspose.Cells segítségével .NET‑ben](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [Hogyan töltsünk be Excel fájlokat diagramok nélkül az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Hogyan töltsünk be és módosítsunk Excel fájlokat az Aspose.Cells for .NET‑el: Átfogó útmutató](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [Hogyan töltsünk be Excel fájlokat hatékonyan az Aspose.Cells segítségével .NET‑ben](/cells/hu/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [Hogyan töltsünk be Excel fájlokat diagramok nélkül az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Hogyan töltsünk be és módosítsunk Excel fájlokat az Aspose.Cells for .NET‑el: Átfogó útmutató](/cells/hu/net/workbook-operations/load-modify-excel-aspose-cells-net/)

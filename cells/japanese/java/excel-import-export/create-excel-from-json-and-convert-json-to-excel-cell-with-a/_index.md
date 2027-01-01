@@ -191,6 +191,6 @@ Aspose.Cells のスマートマーカーエンジンを使って **JSON から E
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用した JSON の効率的な Excel へのインポート：包括的ガイド](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Aspose.Cells Java で JSON データを Excel にインポートする包括的ガイド](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel セルの作成と書式設定：ステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Aspose.Cells for Java を使用した JSON の効率的な Excel へのインポート：包括的ガイド](/cells/ja/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Aspose.Cells Java で JSON データを Excel にインポートする包括的ガイド](/cells/ja/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel セルの作成と書式設定：ステップバイステップガイド](/cells/ja/java/formatting/aspose-cells-java-excel-automation-guide/)

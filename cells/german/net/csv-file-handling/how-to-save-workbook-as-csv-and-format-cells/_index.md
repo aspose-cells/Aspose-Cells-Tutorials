@@ -262,5 +262,5 @@ Fühlen Sie sich frei, mit diesen Techniken in Ihren eigenen Projekten zu experi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Arbeitsmappe als CSV mit präziser Formatierung speichert mit Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Wie man Excel‑Arbeitsmappe mit Aspose.Cells in C# nach CSV exportiert](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Wie man Arbeitsmappe als CSV mit präziser Formatierung speichert mit Aspose.Cells](/cells/de/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Wie man Excel‑Arbeitsmappe mit Aspose.Cells in C# nach CSV exportiert](/cells/de/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

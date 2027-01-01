@@ -202,6 +202,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

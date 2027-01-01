@@ -207,6 +207,6 @@ Miłego kodowania i ciesz się tworzeniem elastycznej automatyzacji Excel przy u
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz skoroszyt Excel programowo przy użyciu Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Utwórz skoroszyt Excel C# – Pełny przewodnik po wstawianiu tablic do komórek](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
-- [Utwórz skoroszyt Excel i zapisz dane w C# – Pełny przewodnik krok po kroku](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
+- [Utwórz skoroszyt Excel programowo przy użyciu Smart Markers](/cells/pl/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Utwórz skoroszyt Excel C# – Pełny przewodnik po wstawianiu tablic do komórek](/cells/pl/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
+- [Utwórz skoroszyt Excel i zapisz dane w C# – Pełny przewodnik krok po kroku](/cells/pl/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)

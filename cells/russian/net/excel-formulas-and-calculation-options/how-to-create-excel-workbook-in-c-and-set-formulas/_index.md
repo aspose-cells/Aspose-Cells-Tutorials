@@ -170,6 +170,6 @@ Cotangent of PI/4 = 1
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как вычислить котангенс в Excel с C# – создать рабочую книгу, использовать EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Как использовать WRAPCOLS в C# – создать рабочую книгу Excel с функциями Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с помощью Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Как вычислить котангенс в Excel с C# – создать рабочую книгу, использовать EXPAND](/cells/ru/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Как использовать WRAPCOLS в C# – создать рабочую книгу Excel с функциями Wrap](/cells/ru/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с помощью Aspose.Cells .NET](/cells/ru/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

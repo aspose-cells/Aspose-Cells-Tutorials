@@ -257,6 +257,6 @@ print(f"Workbook saved to: {output_path}")
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [เชี่ยวชาญการจัดรูปแบบเซลล์ Excel และการจัดการ Workbook ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [เชี่ยวชาญการจัดรูปแบบเซลล์ Excel และการจัดการ Workbook ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/formatting/excel-formatting-aspose-cells-net/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel ด้วย Aspose.Cells .NET](/cells/th/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

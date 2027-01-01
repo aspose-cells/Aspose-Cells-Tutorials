@@ -236,6 +236,6 @@ namespace RemoveExcelAutoFilter
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンの削除](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Aspose.Cells for .NET を使用した Excel の AutoFilter 実装方法（データ分析ガイド）](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用した Excel Autofilter の 'EndsWith' 実装方法](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンの削除](/cells/ja/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Aspose.Cells for .NET を使用した Excel の AutoFilter 実装方法（データ分析ガイド）](/cells/ja/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した Excel Autofilter の 'EndsWith' 実装方法](/cells/ja/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

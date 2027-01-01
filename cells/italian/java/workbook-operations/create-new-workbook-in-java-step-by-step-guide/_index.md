@@ -199,6 +199,6 @@ Sentiti libero di sperimentare: cambia il nome della proprietà, aggiungi grafic
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida alle Operazioni su Cartelle di Lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Come Creare e Salvare una Cartella di Lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida alle Operazioni su Cartelle di Lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Come Creare e Salvare una Cartella di Lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crea e Salva Cartella di Lavoro Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)

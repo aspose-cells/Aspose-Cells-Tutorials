@@ -265,6 +265,6 @@ Nyugodtan adaptáld a mintát a saját jelentéskészítő folyamatodba – miut
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Hogyan sorba rendezheted az Excel adatokat oszlopszín alapján az Aspose.Cells Java segítségével: Teljes útmutató](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [Az Excel oszlopvédelem mesterfokon – Aspose.Cells for Java: Átfogó útmutató](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [Hogyan szúrj be egy oszlopot Excelben az Aspose.Cells for Java használatával – Részletes útmutató](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Hogyan sorba rendezheted az Excel adatokat oszlopszín alapján az Aspose.Cells Java segítségével: Teljes útmutató](/cells/hu/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [Az Excel oszlopvédelem mesterfokon – Aspose.Cells for Java: Átfogó útmutató](/cells/hu/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [Hogyan szúrj be egy oszlopot Excelben az Aspose.Cells for Java használatával – Részletes útmutató](/cells/hu/java/worksheet-management/aspose-cells-java-insert-column-excel/)

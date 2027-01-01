@@ -175,6 +175,6 @@ C2 = 6
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells Java のマスタリング: Excel ワークブックでの数式計算を中断する方法](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Aspose.Cells for .NET を使用して表示されている Excel 行をエクスポートする方法: ステップバイステップガイド](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells .NET (C# ガイド) で Excel の結合範囲を作成・使用する方法](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells Java のマスタリング: Excel ワークブックでの数式計算を中断する方法](/cells/ja/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Aspose.Cells for .NET を使用して表示されている Excel 行をエクスポートする方法: ステップバイステップガイド](/cells/ja/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells .NET (C# ガイド) で Excel の結合範囲を作成・使用する方法](/cells/ja/net/range-management/excel-union-range-aspose-cells-net/)

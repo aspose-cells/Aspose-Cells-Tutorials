@@ -262,6 +262,6 @@ Haben Sie ein spezielles Problem? Hinterlassen Sie einen Kommentar, und wir lös
 
 ## Was sollten Sie als Nächstes lernen?
 
-- [Wie man Datumsvalidierung in .NET mit Aspose.Cells implementiert: Ein umfassender Leitfaden](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Excel-Datumsystem auf 1904 umstellen mit Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Excel effizient in PDF konvertieren mit benutzerdefinierten Datumsformaten mittels Aspose.Cells für Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Wie man Datumsvalidierung in .NET mit Aspose.Cells implementiert: Ein umfassender Leitfaden](/cells/de/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel-Datumsystem auf 1904 umstellen mit Aspose.Cells .NET](/cells/de/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Excel effizient in PDF konvertieren mit benutzerdefinierten Datumsformaten mittels Aspose.Cells für Java](/cells/de/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

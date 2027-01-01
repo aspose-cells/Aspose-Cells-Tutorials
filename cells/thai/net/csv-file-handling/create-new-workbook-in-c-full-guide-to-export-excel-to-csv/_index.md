@@ -181,6 +181,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้าง Excel Workbook พร้อมแผนภูมิด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [สร้าง Excel Workbook พร้อมแผนภูมิด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/th/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

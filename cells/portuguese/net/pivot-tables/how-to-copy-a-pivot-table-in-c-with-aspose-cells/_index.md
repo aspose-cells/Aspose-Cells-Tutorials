@@ -247,6 +247,6 @@ Agora você sabe **como copiar uma tabela dinâmica** em C# usando
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar Nova Pasta de Trabalho – Como Copiar uma Planilha com uma Tabela Dinâmica](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Copiar Tabela Dinâmica em C# – Guia Completo Passo a Passo](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Como copiar intervalo com tabelas dinâmicas em C# – Guia Completo](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Criar Nova Pasta de Trabalho – Como Copiar uma Planilha com uma Tabela Dinâmica](/cells/pt/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Copiar Tabela Dinâmica em C# – Guia Completo Passo a Passo](/cells/pt/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Como copiar intervalo com tabelas dinâmicas em C# – Guia Completo](/cells/pt/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

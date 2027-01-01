@@ -248,6 +248,6 @@ Chúc lập trình vui vẻ, và tận hưởng sự rõ ràng trực quan mà �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động được, kèm theo giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thành thạo Định dạng có điều kiện trong Excel bằng Aspose.Cells .NET : Hướng dẫn toàn diện](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Thành thạo Aspose.Cells .NET : Áp dụng Định dạng có điều kiện cho các hàng xen kẽ trong Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Thành thạo Định dạng có điều kiện với Phông chữ tùy chỉnh trong Excel bằng Aspose.Cells cho .NET và C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Thành thạo Định dạng có điều kiện trong Excel bằng Aspose.Cells .NET : Hướng dẫn toàn diện](/cells/vi/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Thành thạo Aspose.Cells .NET : Áp dụng Định dạng có điều kiện cho các hàng xen kẽ trong Excel](/cells/vi/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Thành thạo Định dạng có điều kiện với Phông chữ tùy chỉnh trong Excel bằng Aspose.Cells cho .NET và C#](/cells/vi/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

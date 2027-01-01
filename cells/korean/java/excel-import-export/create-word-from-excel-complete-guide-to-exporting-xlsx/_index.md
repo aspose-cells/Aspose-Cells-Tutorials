@@ -207,6 +207,6 @@ Got questions or run into an edge case? Drop a comment below or check the Aspose
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/ko/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/ko/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법](/cells/ko/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)

@@ -321,6 +321,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создание новой книги – Как скопировать лист со сводной таблицей](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Как скопировать сводную таблицу в C# – Конвертация Excel в PPTX, копирование диапазона и создание текстового блока](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Копирование листов внутри книги с помощью Aspose.Cells for .NET – Пошаговое руководство](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Создание новой книги – Как скопировать лист со сводной таблицей](/cells/ru/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Как скопировать сводную таблицу в C# – Конвертация Excel в PPTX, копирование диапазона и создание текстового блока](/cells/ru/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Копирование листов внутри книги с помощью Aspose.Cells for .NET – Пошаговое руководство](/cells/ru/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)

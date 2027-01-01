@@ -225,6 +225,6 @@ foreach (Worksheet ws in workbook.Worksheets)
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇都附有完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 数据导出为 DataTable 的完整指南](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 HTML 字符串从 Excel 导出到 DataTable 的分步指南](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/zh/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 数据导出为 DataTable 的完整指南](/cells/zh/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 HTML 字符串从 Excel 导出到 DataTable 的分步指南](/cells/zh/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)

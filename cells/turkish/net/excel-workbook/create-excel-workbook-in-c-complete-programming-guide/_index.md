@@ -267,6 +267,6 @@ C#’ta Excel otomasyonu hakkında daha fazla sorunuz mu var? Yorum bırakın, i
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.Cells .NET&#58; Excel Dosyalarını Yükleyin ve Hücre Önceliklerini Etkili Şekilde İzleyin](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-- [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Workbook Yönetimi](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
-- [Aspose.Cells for .NET&#58; Gelişmiş Excel Workbook ve Hücre Yönetimi](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
+- [Aspose.Cells .NET&#58; Excel Dosyalarını Yükleyin ve Hücre Önceliklerini Etkili Şekilde İzleyin](/cells/tr/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Workbook Yönetimi](/cells/tr/net/formatting/excel-formatting-aspose-cells-net/)
+- [Aspose.Cells for .NET&#58; Gelişmiş Excel Workbook ve Hücre Yönetimi](/cells/tr/net/advanced-features/excel-aspose-cells-net-create-manage/)

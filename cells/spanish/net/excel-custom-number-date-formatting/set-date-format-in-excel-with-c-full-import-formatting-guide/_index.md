@@ -267,6 +267,6 @@ Luego ajusta el estilo para que muestre un formato personalizado que muestre “
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Establecer color de fuente en celdas de Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/setting-font-color/)
-- [Establecer color de fuente en Excel .NET con Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
-- [Establecer anchura de columnas de Excel en píxeles usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
+- [Establecer color de fuente en celdas de Excel usando Aspose.Cells para .NET](/cells/es/net/formatting/setting-font-color/)
+- [Establecer color de fuente en Excel .NET con Aspose.Cells](/cells/es/net/formatting/set-font-color-net-excel-aspose-cells/)
+- [Establecer anchura de columnas de Excel en píxeles usando Aspose.Cells para .NET | Guía paso a paso](/cells/es/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)

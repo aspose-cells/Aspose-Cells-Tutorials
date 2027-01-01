@@ -219,6 +219,6 @@ Sinta-se à vontade para adaptar o exemplo aos seus próprios projetos, e deixe 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como usar SEQUENCE em Java Excel Workbook – Guia passo a passo](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-- [Como usar WRAPCOLS em Java – Exemplo completo de Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-- [Como usar Reduce no Excel com Java – Guia de Fórmula Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
+- [Como usar SEQUENCE em Java Excel Workbook – Guia passo a passo](/cells/pt/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Como usar WRAPCOLS em Java – Exemplo completo de Excel WRAPCOLS](/cells/pt/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Como usar Reduce no Excel com Java – Guia de Fórmula Lambda](/cells/pt/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)

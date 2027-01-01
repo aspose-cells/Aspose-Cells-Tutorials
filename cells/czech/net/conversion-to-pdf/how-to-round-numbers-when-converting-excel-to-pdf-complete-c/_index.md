@@ -244,6 +244,6 @@ Neváhejte experimentovat s výčtem `SignificantDigits`, pohrát si s `Precisio
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-- [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/cs/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
+- [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

@@ -283,6 +283,6 @@ Bạn đã biết **how to embed fonts in HTML** khi bạn **save workbook as
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách nhúng phông chữ vào HTML – Hướng dẫn C# đầy đủ](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Cách xuất Excel sang HTML – Hướng dẫn từng bước](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Cách nhúng phông chữ vào PDF – Lưu workbook dưới dạng PDF trong C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Cách nhúng phông chữ vào HTML – Hướng dẫn C# đầy đủ](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Cách xuất Excel sang HTML – Hướng dẫn từng bước](/cells/vi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Cách nhúng phông chữ vào PDF – Lưu workbook dưới dạng PDF trong C#](/cells/vi/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

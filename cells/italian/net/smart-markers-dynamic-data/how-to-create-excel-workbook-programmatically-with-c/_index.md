@@ -228,6 +228,6 @@ Successivamente, esplora argomenti correlati come **automazione Excel con C# e f
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una cartella di lavoro Excel programmaticamente usando Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Crea una cartella di lavoro Excel da JSON – Guida completa Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Come creare una cartella di lavoro con Smart Markers – Guida Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Crea una cartella di lavoro Excel programmaticamente usando Smart Markers](/cells/it/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Crea una cartella di lavoro Excel da JSON – Guida completa Aspose.Cells](/cells/it/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Come creare una cartella di lavoro con Smart Markers – Guida Aspose.Cells](/cells/it/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

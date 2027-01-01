@@ -271,6 +271,6 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat File XLSX Menggunakan Aspose.Cells Java: Panduan Lengkap untuk Pengembang](/cells/english/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
-- [Aspose.Cells Java: Cara Mengatur Preferensi Gambar untuk Konversi HTML File Excel](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Cara Mengatur Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Buat File XLSX Menggunakan Aspose.Cells Java: Panduan Lengkap untuk Pengembang](/cells/id/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
+- [Aspose.Cells Java: Cara Mengatur Preferensi Gambar untuk Konversi HTML File Excel](/cells/id/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Cara Mengatur Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

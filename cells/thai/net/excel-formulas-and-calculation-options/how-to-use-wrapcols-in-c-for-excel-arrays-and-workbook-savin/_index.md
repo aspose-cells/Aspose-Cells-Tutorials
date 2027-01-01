@@ -234,6 +234,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานทางเลือกในโครงการของคุณ
 
-- [สร้างเวิร์กบุ๊กใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [วิธีคำนวณ Cotangent ใน Excel ด้วย C# – สร้างเวิร์กบุ๊ก, ใช้ EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [วิธีบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [สร้างเวิร์กบุ๊กใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/th/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [วิธีคำนวณ Cotangent ใน Excel ด้วย C# – สร้างเวิร์กบุ๊ก, ใช้ EXPAND,](/cells/th/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [วิธีบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells for .NET](/cells/th/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

@@ -236,6 +236,6 @@ ProjectId = 12345
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [使用 Aspose.Cells for Java 高效将 Excel 转换为 PDF 并自定义日期格式](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/zh/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/zh/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [使用 Aspose.Cells for Java 高效将 Excel 转换为 PDF 并自定义日期格式](/cells/zh/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

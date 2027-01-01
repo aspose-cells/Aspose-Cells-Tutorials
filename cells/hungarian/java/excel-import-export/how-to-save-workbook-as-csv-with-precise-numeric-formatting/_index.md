@@ -209,6 +209,6 @@ Boldog kódolást, és nyugodtan kísérletezzen különböző pontossági szint
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthassa a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Munkafüzet mentése CSV‑ként – Teljes Java útmutató az Excel CSV‑be exportálásához](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
-- [Munkafüzet mentése CSV‑ként Aspose.Cells for Java‑val – lépésről‑lépésre útmutató](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
-- [Hogyan töltsünk be és mentsünk Excel‑t CSV‑ként Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Munkafüzet mentése CSV‑ként – Teljes Java útmutató az Excel CSV‑be exportálásához](/cells/hu/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
+- [Munkafüzet mentése CSV‑ként Aspose.Cells for Java‑val – lépésről‑lépésre útmutató](/cells/hu/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
+- [Hogyan töltsünk be és mentsünk Excel‑t CSV‑ként Aspose.Cells for Java‑val: Átfogó útmutató](/cells/hu/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

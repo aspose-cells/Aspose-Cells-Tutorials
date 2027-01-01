@@ -237,6 +237,6 @@ N’hésitez pas à expérimenter avec les options présentées ci‑dessus, et 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir des feuilles Excel au format XPS en utilisant Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Convertir Excel en XPS avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
-- [Convertir Excel en XPS avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [Comment convertir des feuilles Excel au format XPS en utilisant Aspose.Cells Java](/cells/fr/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Convertir Excel en XPS avec Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
+- [Convertir Excel en XPS avec Aspose.Cells pour Java : guide étape par étape](/cells/fr/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

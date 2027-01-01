@@ -261,6 +261,6 @@ Nyugodtan kísérletezz különböző felbontásokkal, tájolásokkal és kimene
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel cellák képpé exportálása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [Excel munkafüzet képpé exportálása Aspose.Cells for Java használatával](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Hogyan exportáljunk egy Excel munkalapot PNG‑be Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel cellák képpé exportálása Aspose.Cells .NET használatával: lépésről‑lépésre útmutató](/cells/hu/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Excel munkafüzet képpé exportálása Aspose.Cells for Java használatával](/cells/hu/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Hogyan exportáljunk egy Excel munkalapot PNG‑be Aspose.Cells Java használatával](/cells/hu/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -277,6 +277,6 @@ sheet.getCells().get("A1")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να χρησιμοποιήσετε το Aspose Cells – Μαθήματα μηχανής Excel για Java](/cells/english/java/calculation-engine/)
-- [Πώς να αποθηκεύσετε ένα βιβλίο εργασίας Excel σε Java χρησιμοποιώντας το Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Πώς να χρησιμοποιήσετε το Aspose Cells – Μαθήματα μηχανής Excel για Java](/cells/el/java/calculation-engine/)
+- [Πώς να αποθηκεύσετε ένα βιβλίο εργασίας Excel σε Java χρησιμοποιώντας το Aspose.Cells](/cells/el/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας το Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

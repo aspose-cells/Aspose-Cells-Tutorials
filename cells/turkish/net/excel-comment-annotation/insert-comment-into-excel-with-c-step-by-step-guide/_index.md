@@ -283,6 +283,6 @@ Farklı yorum metinleri, birden fazla yer tutucu veya yorum içindeki dinamik ya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Excel'e Yorum Ekle – Akıllı İşaretçilerle Excel Şablonunu Doldurma](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Aspose.Cells for .NET kullanarak Excel'e Resim Ekleme: Adım Adım Rehber](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Aspose.Cells .NET kullanarak Excel'e Bağlantılı Resim Ekleme](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Excel'e Yorum Ekle – Akıllı İşaretçilerle Excel Şablonunu Doldurma](/cells/tr/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Aspose.Cells for .NET kullanarak Excel'e Resim Ekleme: Adım Adım Rehber](/cells/tr/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Aspose.Cells .NET kullanarak Excel'e Bağlantılı Resim Ekleme](/cells/tr/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

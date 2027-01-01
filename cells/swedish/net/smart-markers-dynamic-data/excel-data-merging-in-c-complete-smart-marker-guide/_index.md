@@ -262,6 +262,6 @@ Har du frågor eller en knepig datastruktur du kämpar med? Lägg en kommentar n
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Fyll i Excel med nästlad data med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-- [Aspose.Cells Java: Mästra Excel‑arbetsboksanslutningar för dataintegration och analys](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
-- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Fyll i Excel med nästlad data med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
+- [Aspose.Cells Java: Mästra Excel‑arbetsboksanslutningar för dataintegration och analys](/cells/sv/java/import-export/aspose-cells-java-excel-connections/)
+- [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/sv/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)

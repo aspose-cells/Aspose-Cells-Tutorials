@@ -270,6 +270,6 @@ Ahora sabes **cómo copiar celdas** entre libros de Excel en Java, cómo **copia
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Guardar nuevo libro en Java – Tutorial de copiar rango entre libros](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
-- [Cómo copiar tablas dinámicas entre libros de Excel en Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Cómo copiar rango en Java – Copiar tabla dinámica con Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Guardar nuevo libro en Java – Tutorial de copiar rango entre libros](/cells/es/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
+- [Cómo copiar tablas dinámicas entre libros de Excel en Java](/cells/es/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Cómo copiar rango en Java – Copiar tabla dinámica con Aspose.Cells](/cells/es/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)

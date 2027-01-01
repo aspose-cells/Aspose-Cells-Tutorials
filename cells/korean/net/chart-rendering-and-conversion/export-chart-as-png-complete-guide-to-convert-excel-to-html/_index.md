@@ -301,6 +301,6 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.Cells for .NET를 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Aspose.Cells for .NET를 사용한 프레임 스크립트 없이 Excel을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-- [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for .NET를 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/ko/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Aspose.Cells for .NET를 사용한 프레임 스크립트 없이 Excel을 HTML로 내보내기](/cells/ko/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/ko/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

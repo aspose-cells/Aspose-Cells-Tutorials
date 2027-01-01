@@ -218,6 +218,6 @@ Następnie eksploruj tematy pokrewne, takie jak **dodawanie wykresów do arkusza
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nazwany zakres komórek w Excelu](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [Jak zaimplementować formuły z nazwanymi zakresami w .NET przy użyciu Aspose.Cells dla automatyzacji Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Jak utworzyć nazwane zakresy scoped do skoroszytu w Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Utwórz nazwany zakres komórek w Excelu](/cells/pl/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [Jak zaimplementować formuły z nazwanymi zakresami w .NET przy użyciu Aspose.Cells dla automatyzacji Excel](/cells/pl/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Jak utworzyć nazwane zakresy scoped do skoroszytu w Excel przy użyciu Aspose.Cells .NET](/cells/pl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -264,6 +264,6 @@ Workbook saved to JsonExport.xlsx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εισαγωγή Δεδομένων JSON σε Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Πώς να Εισάγετε Πολλαπλές Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
-- [Πώς να Εισάγετε Εικόνες σε Excel Χρησιμοποιώντας Java και Aspose.Cells](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
+- [Εισαγωγή Δεδομένων JSON σε Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/el/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Πώς να Εισάγετε Πολλαπλές Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
+- [Πώς να Εισάγετε Εικόνες σε Excel Χρησιμοποιώντας Java και Aspose.Cells](/cells/el/java/images-shapes/insert-image-into-excel-java-aspose-cells/)

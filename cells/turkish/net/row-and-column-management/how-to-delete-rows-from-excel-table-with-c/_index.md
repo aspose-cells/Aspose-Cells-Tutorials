@@ -220,6 +220,6 @@ Artık Excel tablosundan satırları güvenli bir şekilde ve Excel sayfasından
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [How to use Aspose.Cells to delete rows in an Excel table while keeping the](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
-- [Load Excel File C# – How to Delete Rows and Remove Specific Rows](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [how to delete rows in Excel with C# – protect table header](/cells/tr/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [How to use Aspose.Cells to delete rows in an Excel table while keeping the](/cells/tr/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
+- [Load Excel File C# – How to Delete Rows and Remove Specific Rows](/cells/tr/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)

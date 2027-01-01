@@ -185,6 +185,6 @@ Masz pytania o bardziej zaawansowane scenariusze — np. osadzanie niestandardow
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak ustawić style czcionek w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Jak wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Jak konwertować arkusze Excel na obrazy przy użyciu Aspose.Cells .NET (przewodnik krok po kroku)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Jak ustawić style czcionek w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/pl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Jak wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells dla .NET](/cells/pl/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Jak konwertować arkusze Excel na obrazy przy użyciu Aspose.Cells .NET (przewodnik krok po kroku)](/cells/pl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

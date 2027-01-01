@@ -276,6 +276,6 @@ Hai domande su **create powerpoint from excel
 
 ## Tutorial Correlati
 
-- [Come Convertire Excel in PowerPoint Usando Aspose.Cells per .NET: Guida Completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Come Convertire Excel in PowerPoint Usando Aspose.Cells per .NET: Guida Completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convertire Excel in PowerPoint Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convertire Excel in PowerPoint Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

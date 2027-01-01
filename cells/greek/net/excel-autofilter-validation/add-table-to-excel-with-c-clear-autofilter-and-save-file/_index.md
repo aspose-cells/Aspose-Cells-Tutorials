@@ -256,6 +256,6 @@ namespace ExcelTableDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εφαρμόσετε AutoFilter στο Excel χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Ανάλυσης Δεδομένων)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Πώς να Προσθέσετε Slicers σε Πίνακες Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
-- [Πώς να Προσθέσετε Περιγράμματα σε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Πώς να Εφαρμόσετε AutoFilter στο Excel χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Ανάλυσης Δεδομένων)](/cells/el/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Πώς να Προσθέσετε Slicers σε Πίνακες Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/el/net/advanced-features/add-slicers-excel-aspose-cells-net/)
+- [Πώς να Προσθέσετε Περιγράμματα σε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/el/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)

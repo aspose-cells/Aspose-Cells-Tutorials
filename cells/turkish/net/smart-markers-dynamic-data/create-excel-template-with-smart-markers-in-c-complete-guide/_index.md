@@ -233,6 +233,6 @@ Kodlamanın keyfini çıkarın! 🚀
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Excel Otomasyonu&#58; Aspose.Cells for .NET Kullanarak Bir Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veri ile Doldurma](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Excel Otomasyonu&#58; Aspose.Cells for .NET Kullanarak Bir Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/tr/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells ve Smart Markers Kullanarak Excel'i Veri ile Doldurma](/cells/tr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

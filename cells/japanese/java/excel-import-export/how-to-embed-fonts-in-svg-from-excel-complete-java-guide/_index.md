@@ -227,6 +227,6 @@ public class ExcelToSvg {
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装を試したりする際に役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel から SVG への変換：ステップバイステップガイド](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [Aspose.Cells Java を使用した Excel シートの SVG への変換：包括的ガイド](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [Aspose.Cells for .NET を使用した Excel チャートの SVG への変換方法（ステップバイステップガイド）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel から SVG への変換：ステップバイステップガイド](/cells/ja/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [Aspose.Cells Java を使用した Excel シートの SVG への変換：包括的ガイド](/cells/ja/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET を使用した Excel チャートの SVG への変換方法（ステップバイステップガイド）](/cells/ja/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

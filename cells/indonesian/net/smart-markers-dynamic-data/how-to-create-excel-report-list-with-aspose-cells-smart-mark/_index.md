@@ -284,6 +284,6 @@ Bereksperimenlah dengan tata letak marker yang berbeda, dan Anda akan cepat meng
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Buat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/id/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/id/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

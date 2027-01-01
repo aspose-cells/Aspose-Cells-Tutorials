@@ -238,6 +238,6 @@ Nyugodtan módosítsd az útvonalakat, munkalap indexeket és JSON terheléseket
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan távolítsuk el az autofiltert a táblázatból Excelben Java használatával](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Hogyan másoljunk tartományt Excelből és exportáljuk PowerPointba Java használatával](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Hogyan mentsünk PPTX‑t Excelből – Teljes útmutató az Excel lap PowerPointba exportálásához](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Hogyan távolítsuk el az autofiltert a táblázatból Excelben Java használatával](/cells/hu/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Hogyan másoljunk tartományt Excelből és exportáljuk PowerPointba Java használatával](/cells/hu/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Hogyan mentsünk PPTX‑t Excelből – Teljes útmutató az Excel lap PowerPointba exportálásához](/cells/hu/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

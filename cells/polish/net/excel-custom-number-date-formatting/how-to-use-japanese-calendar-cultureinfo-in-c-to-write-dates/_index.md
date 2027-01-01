@@ -269,6 +269,6 @@ Następnie możesz zgłębić:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Utwórz skoroszyt Excel z datami kalendarza japońskiego – pełny przewodnik](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
-- [Parsuj daty japońskiej ery w Excelu – pełny przewodnik dla programistów C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
-- [Jak utworzyć skoroszyt Excel i parsować japońskie daty w C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
+- [Utwórz skoroszyt Excel z datami kalendarza japońskiego – pełny przewodnik](/cells/pl/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
+- [Parsuj daty japońskiej ery w Excelu – pełny przewodnik dla programistów C#](/cells/pl/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
+- [Jak utworzyć skoroszyt Excel i parsować japońskie daty w C#](/cells/pl/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)

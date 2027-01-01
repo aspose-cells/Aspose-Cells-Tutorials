@@ -201,6 +201,6 @@ Ora hai **convertito 1d in 2d** per qualsiasi lunghezza, e ottieni ancora lo ste
 
 ## Tutorial correlati
 
-- [Come usare Aspose.Cells per .NET per mostrare gli intervalli di celle come etichette dati nei grafici](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Come usare Aspose.Cells per .NET per raggruppare righe e colonne in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Come usare la funzione IF di Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Come usare Aspose.Cells per .NET per mostrare gli intervalli di celle come etichette dati nei grafici](/cells/it/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Come usare Aspose.Cells per .NET per raggruppare righe e colonne in Excel](/cells/it/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Come usare la funzione IF di Excel](/cells/it/java/basic-excel-functions/how-to-use-excel-if-function/)

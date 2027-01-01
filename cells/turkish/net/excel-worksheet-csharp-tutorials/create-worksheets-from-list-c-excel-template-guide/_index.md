@@ -271,6 +271,6 @@ Deneyin—`Dept` özelliğini kendi verinizle değiştirin, şablonun düzenini 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
+- [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/tr/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/tr/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
+- [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/tr/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)

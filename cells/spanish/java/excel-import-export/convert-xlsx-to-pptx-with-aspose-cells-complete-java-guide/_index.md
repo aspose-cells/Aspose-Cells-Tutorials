@@ -194,6 +194,6 @@ A continuación, explora temas relacionados como **exportar gráfico a PowerPoin
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Cómo convertir Excel a PowerPoint con Aspose.Cells para Java](/cells/english/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
-- [Cómo exportar hoja de Excel a PowerPoint con Aspose.Cells en Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/es/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Cómo convertir Excel a PowerPoint con Aspose.Cells para Java](/cells/es/java/integration-interoperability/how-to-convert-excel-to-powerpoint-with-aspose-cells-for-jav/)
+- [Cómo exportar hoja de Excel a PowerPoint con Aspose.Cells en Java](/cells/es/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)

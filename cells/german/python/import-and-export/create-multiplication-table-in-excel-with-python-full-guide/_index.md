@@ -197,6 +197,6 @@ Wenn Ihnen diese Anleitung geholfen hat, geben Sie ihr einen Stern auf GitHub, t
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel-Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET Tutorial: Wie man Excel‑Arbeitsmappen einfach erstellt und ändert](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
-- [Wie man benannte Bereiche in Excel mit Aspose.Cells .NET erstellt und gestaltet | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Wie man Excel-Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET Tutorial: Wie man Excel‑Arbeitsmappen einfach erstellt und ändert](/cells/de/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
+- [Wie man benannte Bereiche in Excel mit Aspose.Cells .NET erstellt und gestaltet | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

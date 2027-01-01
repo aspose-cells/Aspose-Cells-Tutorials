@@ -244,6 +244,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
-- [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
-- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
+- [Set Column Background in Excel with C# – Complete Guide](/cells/ja/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
+- [Add background color excel – Alternating Row Styles in C#](/cells/ja/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
+- [Create Workbook C# – Import DataTable to Excel with Styles](/cells/ja/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)

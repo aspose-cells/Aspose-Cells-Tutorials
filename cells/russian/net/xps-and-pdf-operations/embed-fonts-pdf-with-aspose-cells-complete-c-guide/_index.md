@@ -228,6 +228,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающие вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Сохранить книгу Excel как PDF с пользовательскими шрифтами с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Как экспортировать срезы Excel в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [Сохранить книгу Excel как PDF с пользовательскими шрифтами с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Как экспортировать срезы Excel в PDF с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

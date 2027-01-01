@@ -262,6 +262,6 @@ Miután már **JSON‑t exportál Excelbe**, érdemes megismerni a kapcsolódó 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy a saját projektjeidben is könnyedén alkalmazhasd az API további funkcióit és alternatív megvalósítási módokat.
 
-- [JSON adatok importálása Excelbe Aspose.Cells Java&#58; Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Hogyan illesszünk be több sort Excelbe Aspose.Cells for Java használatával](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
-- [Hogyan illesszünk be képeket Excelbe Java és Aspose.Cells használatával](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
+- [JSON adatok importálása Excelbe Aspose.Cells Java&#58; Átfogó útmutató](/cells/hu/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Hogyan illesszünk be több sort Excelbe Aspose.Cells for Java használatával](/cells/hu/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
+- [Hogyan illesszünk be képeket Excelbe Java és Aspose.Cells használatával](/cells/hu/java/images-shapes/insert-image-into-excel-java-aspose-cells/)

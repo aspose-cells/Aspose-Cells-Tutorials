@@ -202,6 +202,6 @@ Heb je vragen over het aanpassen van de export, of ben je benieuwd naar het expo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel-werkmap en werkblad-eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Excel naar HTML exporteren met behoud van randstijlen met Aspose.Cells voor Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Excel-werkmap en werkblad-eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Excel naar HTML exporteren met behoud van randstijlen met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

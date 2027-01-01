@@ -262,6 +262,6 @@ Máte další otázky nebo obtížný workbook, se kterým bojujete? Zanechte ko
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Exportovat Excel do JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Importovat JSON data do Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Jak efektivně filtrovat data při načítání Excel workbooků pomocí Aspose.Cells v Javě](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Exportovat Excel do JSON](/cells/cs/java/excel-import-export/export-excel-to-json/)
+- [Importovat JSON data do Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/cs/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Jak efektivně filtrovat data při načítání Excel workbooků pomocí Aspose.Cells v Javě](/cells/cs/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

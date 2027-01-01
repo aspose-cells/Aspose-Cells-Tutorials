@@ -217,6 +217,6 @@ Siap untuk langkah berikutnya? Jelajahi cara **mengonversi PNG ke PDF** untuk la
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Mengekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Cara Mengekspor Sel Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Mengekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/id/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Cara Mengekspor Sel Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java](/cells/id/java/import-export/export-excel-cells-as-image-aspose-cells-java/)

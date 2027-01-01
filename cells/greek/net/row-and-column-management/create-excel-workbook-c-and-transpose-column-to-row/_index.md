@@ -226,6 +226,6 @@ namespace ExcelTransposeDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Κατάκτηση Στυλ Γραμμής και Στήλης στο Excel με Aspose.Cells .NET&#58; Ένας Πλήρης Οδηγός για Προγραμματιστές](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Δημιουργία Βιβλίου Εργασίας Excel με Διάγραμμα Πίτας Χρησιμοποιώντας Aspose.Cells .NET - Πλήρης Οδηγός](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel](/cells/el/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Κατάκτηση Στυλ Γραμμής και Στήλης στο Excel με Aspose.Cells .NET&#58; Ένας Πλήρης Οδηγός για Προγραμματιστές](/cells/el/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Δημιουργία Βιβλίου Εργασίας Excel με Διάγραμμα Πίτας Χρησιμοποιώντας Aspose.Cells .NET - Πλήρης Οδηγός](/cells/el/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

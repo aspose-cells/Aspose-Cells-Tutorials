@@ -189,6 +189,6 @@ Vyzkoušejte to ve svém dalším reportovacím projektu — vaše budoucí 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Správa vlastních vlastností sešitu Excel pomocí Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Uložení Excelu jako textového souboru s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Správa vlastních vlastností sešitu Excel pomocí Aspose.Cells .NET](/cells/cs/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Uložení Excelu jako textového souboru s vlastním oddělovačem pomocí Aspose.Cells](/cells/cs/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Správa vlastností sešitu Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)

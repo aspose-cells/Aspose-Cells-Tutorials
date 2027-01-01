@@ -227,6 +227,6 @@ reduceCell.setFormula("=REDUCE(1, A1:A5, LAMBDA(acc, x, acc * x))");
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Κατάκτηση Aspose.Cells Java: Πώς να Διακόψετε τον Υπολογισμό Τύπων σε Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Πώς να Μετατρέψετε Ονόματα Κελιών Excel σε Δείκτες Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε & Διαμορφώσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Κατάκτηση Aspose.Cells Java: Πώς να Διακόψετε τον Υπολογισμό Τύπων σε Excel Workbooks](/cells/el/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Πώς να Μετατρέψετε Ονόματα Κελιών Excel σε Δείκτες Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε & Διαμορφώσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/formatting/aspose-cells-java-excel-automation-guide/)

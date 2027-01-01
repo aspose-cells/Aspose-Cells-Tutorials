@@ -224,6 +224,6 @@ A: メソッドはコピー先インデックスから既存の行を上書き�
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java で Aspose.Cells を使用してピボットテーブルをコピーする方法 – ステップバイステップガイド](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [Java で Excel ブック間のピボットテーブルをコピーする方法](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [Aspose.Cells for Java を使用して Excel でピボットテーブルを作成する方法：包括的ガイド](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Java で Aspose.Cells を使用してピボットテーブルをコピーする方法 – ステップバイステップガイド](/cells/ja/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [Java で Excel ブック間のピボットテーブルをコピーする方法](/cells/ja/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [Aspose.Cells for Java を使用して Excel でピボットテーブルを作成する方法：包括的ガイド](/cells/ja/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

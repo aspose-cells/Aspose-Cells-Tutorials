@@ -266,6 +266,6 @@ namespace SmartMarkerDemo
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτοματοποίηση βιβλίων εργασίας Excel με Aspose.Cells .NET: Χρήση Smart Markers για Αποτελεσματική Επεξεργασία Δεδομένων](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Κατακτήστε τα Smart Markers & την Ενσωμάτωση DataTable του Aspose.Cells .NET για Αποτελεσματική Διαχείριση Δεδομένων στο Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Συγχώνευση δεδομένων Excel σε C# – Πλήρης Οδηγός Smart Marker](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Αυτοματοποίηση βιβλίων εργασίας Excel με Aspose.Cells .NET: Χρήση Smart Markers για Αποτελεσματική Επεξεργασία Δεδομένων](/cells/el/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Κατακτήστε τα Smart Markers & την Ενσωμάτωση DataTable του Aspose.Cells .NET για Αποτελεσματική Διαχείριση Δεδομένων στο Excel](/cells/el/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Συγχώνευση δεδομένων Excel σε C# – Πλήρης Οδηγός Smart Marker](/cells/el/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

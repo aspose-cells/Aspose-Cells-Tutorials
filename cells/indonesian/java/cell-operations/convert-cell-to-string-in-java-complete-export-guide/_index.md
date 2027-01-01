@@ -262,9 +262,9 @@ Selamat coding!
 
 Setelah menguasai konversi kolom, Anda dapat menjelajahi skenario ekspor terkait seperti merender sel sebagai gambar, menghasilkan laporan HTML, atau mengonversi worksheet ke grafik PNG, masing‑masing membangun pada konsep API inti yang sama.
 
-- [Cara Mengekspor Sel Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Cara Mengekspor Sel Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java](/cells/id/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

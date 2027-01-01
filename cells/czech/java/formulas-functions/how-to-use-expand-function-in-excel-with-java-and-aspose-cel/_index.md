@@ -191,6 +191,6 @@ Dále prozkoumejte související témata, jako jsou techniky **Excel dynamickýc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou osvojit si další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Expand Array in Excel with Java – Step‑by‑Step Guide](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [Expand Array in Excel with Java – Step‑by‑Step Guide](/cells/cs/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/cs/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/cs/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

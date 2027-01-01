@@ -220,6 +220,6 @@ Skorun 90'ı aştığı satırları vurgulamak istiyorsanız, birkaç ekstra sat
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java ile Excel Koşullu Biçimlendirmeyi Otomatikleştirme: Tam Kılavuz](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Aspose.Cells Java'da Excel Biçimlendirme için Özel Yazı Tipi Ayarlarını Nasıl Uygularsınız](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
-- [Aspose.Cells Java ile Excel'de Yazı Tipi Boyutunu Ayarlama - Kapsamlı Kılavuz](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
+- [Aspose.Cells for Java ile Excel Koşullu Biçimlendirmeyi Otomatikleştirme: Tam Kılavuz](/cells/tr/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Aspose.Cells Java'da Excel Biçimlendirme için Özel Yazı Tipi Ayarlarını Nasıl Uygularsınız](/cells/tr/java/formatting/aspose-cells-java-custom-fonts/)
+- [Aspose.Cells Java ile Excel'de Yazı Tipi Boyutunu Ayarlama - Kapsamlı Kılavuz](/cells/tr/java/formatting/aspose-cells-java-set-font-size-excel/)

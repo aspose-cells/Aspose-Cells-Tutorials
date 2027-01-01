@@ -205,6 +205,6 @@ Al deze functionaliteit bouwt voort op dezelfde **Aspose.Cells**‑basis die je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Hoe werkmap‑specifieke benoemde bereiken maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Excel‑automatisering: een werkmap maken en een ListBox toevoegen met Aspose.Cells voor .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Hoe werkmap‑specifieke benoemde bereiken maken in Excel met Aspose.Cells .NET](/cells/nl/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel‑automatisering: een werkmap maken en een ListBox toevoegen met Aspose.Cells voor .NET](/cells/nl/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

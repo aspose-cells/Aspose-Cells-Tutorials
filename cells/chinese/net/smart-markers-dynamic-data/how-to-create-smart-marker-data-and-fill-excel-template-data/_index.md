@@ -260,6 +260,6 @@ namespace SmartMarkerDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步运用这些技巧。每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并探索替代实现方案。
 
-- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用 Smart Markers 实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [精通 Aspose.Cells .NET Smart Markers 与 DataTable 集成，实现 Excel 中的高效数据管理](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [C# 中的 Excel 数据合并 – 完整 Smart Marker 指南](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用 Smart Markers 实现高效数据处理](/cells/zh/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [精通 Aspose.Cells .NET Smart Markers 与 DataTable 集成，实现 Excel 中的高效数据管理](/cells/zh/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [C# 中的 Excel 数据合并 – 完整 Smart Marker 指南](/cells/zh/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

@@ -216,6 +216,6 @@ Fühlen Sie sich frei, mit verschiedenen Zahlen‑IDs oder benutzerdefinierten Z
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [apply number format excel – Schritt‑für‑Schritt‑Leitfaden zum Formatieren von Spalten](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
-- [Excel-Arbeitsmappe erstellen C# – Währungsformat anwenden und DataTable importieren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Datumsformat in Excel mit C# festlegen – Vollständiger Import‑Formatierungsleitfaden](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
+- [apply number format excel – Schritt‑für‑Schritt‑Leitfaden zum Formatieren von Spalten](/cells/de/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
+- [Excel-Arbeitsmappe erstellen C# – Währungsformat anwenden und DataTable importieren](/cells/de/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Datumsformat in Excel mit C# festlegen – Vollständiger Import‑Formatierungsleitfaden](/cells/de/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)

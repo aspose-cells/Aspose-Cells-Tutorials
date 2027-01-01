@@ -289,6 +289,6 @@ Got more questions? Drop a comment, or explore our next tutorial on *how to add 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [How to Remove Excel Worksheets by Name Using Aspose.Cells in .NET for Efficient File Management](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [How to Customize Single Sheet Tab Name in HTML Using Aspose.Cells for .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [How to Remove Excel Worksheets by Name Using Aspose.Cells in .NET for Efficient File Management](/cells/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [How to Customize Single Sheet Tab Name in HTML Using Aspose.Cells for .NET](/cells/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

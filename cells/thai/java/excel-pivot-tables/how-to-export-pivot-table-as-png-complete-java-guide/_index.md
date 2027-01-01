@@ -195,6 +195,6 @@ public class ExportPivotAsPng {
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีการส่งออก Excel Worksheet เป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [ส่งออก Excel Workbook เป็นภาพด้วย Aspose.Cells for Java: คู่มือขั้นตอน](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [วิธีสร้าง Pivot Tables ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [วิธีการส่งออก Excel Worksheet เป็น PNG ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [ส่งออก Excel Workbook เป็นภาพด้วย Aspose.Cells for Java: คู่มือขั้นตอน](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [วิธีสร้าง Pivot Tables ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/th/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

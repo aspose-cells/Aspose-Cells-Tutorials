@@ -180,6 +180,6 @@ Happy coding, and feel free to experiment with variations to fit your specific a
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自プロジェクトで試したりするのに役立ちます。
 
-- [Java で範囲をコピーしながらピボットテーブルを保持する方法](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Java でシート間のピボットテーブルをコピーする方法](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
-- [Java で新しいブックにピボットテーブルをコピーする方法](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
+- [Java で範囲をコピーしながらピボットテーブルを保持する方法](/cells/ja/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Java でシート間のピボットテーブルをコピーする方法](/cells/ja/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Java で新しいブックにピボットテーブルをコピーする方法](/cells/ja/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)

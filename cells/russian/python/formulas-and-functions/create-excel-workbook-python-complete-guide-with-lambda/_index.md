@@ -201,6 +201,6 @@ print(results)   # -> [6, 15, 24]
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Создание Excel Workbook с Aspose.Cells Java — Полное руководство](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-- [Создание Excel Workbook и автоматизация отчетов с Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
-- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Создание Excel Workbook с Aspose.Cells Java — Полное руководство](/cells/ru/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
+- [Создание Excel Workbook и автоматизация отчетов с Aspose.Cells](/cells/ru/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
+- [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -188,6 +188,6 @@ Voel je vrij om te experimenteren met verschillende bron‑arrays, marker‑name
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Hoe een array te maken in Excel met C# – Stapsgewijze handleiding](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
-- [Gegevens verwerken met de Array‑functie in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
+- [Gegevens exporteren naar Excel: Een sjabloon vullen vanuit een array in C#](/cells/nl/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Hoe een array te maken in Excel met C# – Stapsgewijze handleiding](/cells/nl/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
+- [Gegevens verwerken met de Array‑functie in Excel](/cells/nl/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)

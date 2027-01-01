@@ -256,6 +256,6 @@ Wypróbuj to na własnych plikach Excel, eksperymentuj z selektywnym osadzaniem 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertowanie Excela do HTML przy użyciu Aspose.Cells Java : Przewodnik krok po kroku](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : Jak ustawić preferencje obrazów przy konwersji plików Excel do HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Konwertowanie Excela do HTML z podpowiedziami przy użyciu Aspose.Cells Java : Kompletny przewodnik](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Konwertowanie Excela do HTML przy użyciu Aspose.Cells Java : Przewodnik krok po kroku](/cells/pl/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : Jak ustawić preferencje obrazów przy konwersji plików Excel do HTML](/cells/pl/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Konwertowanie Excela do HTML z podpowiedziami przy użyciu Aspose.Cells Java : Kompletny przewodnik](/cells/pl/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

@@ -253,6 +253,6 @@ Si vous avez envie d’en savoir plus, explorez ces sujets connexes (chacun cont
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Exporter la zone d’impression Excel vers HTML avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Comment créer et exporter Excel vers HTML en utilisant Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image avec Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Exporter la zone d’impression Excel vers HTML avec Aspose.Cells Java](/cells/fr/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Comment créer et exporter Excel vers HTML en utilisant Aspose.Cells Java | Guide des opérations de classeur](/cells/fr/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image avec Aspose.Cells for Java](/cells/fr/java/advanced-excel-charts/trendline-analysis/)

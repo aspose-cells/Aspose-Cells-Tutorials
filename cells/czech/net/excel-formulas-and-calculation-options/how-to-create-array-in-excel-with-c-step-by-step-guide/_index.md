@@ -219,6 +219,6 @@ Neváhejte experimentovat, upravovat vzorec nebo integrovat tento úryvek do vě
 
 ## Co byste se měli naučit dál?
 
-- [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Jak vytvořit a stylovat pojmenované oblasti v Excelu pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Jak vytvořit a použít sjednocené oblasti v Excelu s Aspose.Cells .NET (průvodce C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Jak vytvořit pojmenované oblasti omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/cs/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Jak vytvořit a stylovat pojmenované oblasti v Excelu pomocí Aspose.Cells .NET | Průvodce krok za krokem](/cells/cs/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Jak vytvořit a použít sjednocené oblasti v Excelu s Aspose.Cells .NET (průvodce C#)](/cells/cs/net/range-management/excel-union-range-aspose-cells-net/)

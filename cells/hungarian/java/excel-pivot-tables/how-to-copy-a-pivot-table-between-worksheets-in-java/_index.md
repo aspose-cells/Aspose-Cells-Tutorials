@@ -224,6 +224,6 @@ Nyugodtan kísérletezzen különböző tartománycímekkel, munkafüzet strukt�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan másoljon tartományt Java-ban – Pivot tábla másolása Aspose.Cells segítségével](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Pivot tábla másolása Java-ban – Teljes Aspose.Cells útmutató](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Pivot tábla másolása Excel – Lépésről‑lépésre útmutató Java használatával](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Hogyan másoljon tartományt Java-ban – Pivot tábla másolása Aspose.Cells segítségével](/cells/hu/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Pivot tábla másolása Java-ban – Teljes Aspose.Cells útmutató](/cells/hu/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Pivot tábla másolása Excel – Lépésről‑lépésre útmutató Java használatával](/cells/hu/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

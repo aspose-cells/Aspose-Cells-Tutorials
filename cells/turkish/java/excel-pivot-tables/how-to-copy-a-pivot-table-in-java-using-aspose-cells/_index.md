@@ -180,6 +180,6 @@ Daha büyük aralıklarla, birden fazla pivotla veya bu mantığı daha büyük 
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Java'da Pivot Tablosunu Kopyala – Koruyun, PPTX'e Aktarın](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
-- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Aspose.Cells Java ile Excel Pivot Tablo Manipülasyonu: Kapsamlı Rehber](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Java'da Pivot Tablosunu Kopyala – Koruyun, PPTX'e Aktarın](/cells/tr/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells Java ile Excel Pivot Tablo Manipülasyonu: Kapsamlı Rehber](/cells/tr/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

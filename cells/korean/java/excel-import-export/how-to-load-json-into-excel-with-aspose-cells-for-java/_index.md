@@ -232,6 +232,6 @@ public class JsonToExcelDemo {
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [JSON으로 Excel 워크북 만들기 – 완전한 Aspose.Cells 가이드](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Excel 워크북 C# 만들기 – JSON 삽입 및 XLSX로 저장](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-- [JSON에서 Excel 워크북 저장 – 완전 가이드](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
+- [JSON으로 Excel 워크북 만들기 – 완전한 Aspose.Cells 가이드](/cells/ko/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Excel 워크북 C# 만들기 – JSON 삽입 및 XLSX로 저장](/cells/ko/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [JSON에서 Excel 워크북 저장 – 완전 가이드](/cells/ko/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)

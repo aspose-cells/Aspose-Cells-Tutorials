@@ -219,6 +219,6 @@ Próximos passos? Experimente adicionar gráficos que referenciem as tabelas din
 
 ## Tutoriais Relacionados
 
-- [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Criar Gráficos de Linha Dinâmicos no Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
-- [Como Criar Caixas de Seleção no Excel usando Aspose.Cells para .NET | Tutorial de Validação de Dados](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Criar uma Tabela Dinâmica no Excel Usando Aspose.Cells para .NET](/cells/pt/net/pivot-tables/create-pivot-table/)
+- [Criar Gráficos de Linha Dinâmicos no Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/pt/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
+- [Como Criar Caixas de Seleção no Excel usando Aspose.Cells para .NET | Tutorial de Validação de Dados](/cells/pt/net/data-validation/create-checkboxes-net-excel-aspose-cells/)

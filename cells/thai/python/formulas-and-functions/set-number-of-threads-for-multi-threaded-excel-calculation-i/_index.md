@@ -234,6 +234,6 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณเอง
 
-- [เพิ่มประสิทธิภาพการคำนวณ Excel ด้วย Aspose.Cells Java: การควบคุม Chain การคำนวณเพื่อการประมวลผลเวิร์กบุ๊กที่มีประสิทธิภาพ](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [วิธีโหลดเวิร์กบุ๊ก Excel และตั้งค่าขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [ตั้งค่าหมายเลขหน้าแรกของ Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [เพิ่มประสิทธิภาพการคำนวณ Excel ด้วย Aspose.Cells Java: การควบคุม Chain การคำนวณเพื่อการประมวลผลเวิร์กบุ๊กที่มีประสิทธิภาพ](/cells/th/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [วิธีโหลดเวิร์กบุ๊ก Excel และตั้งค่าขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [ตั้งค่าหมายเลขหน้าแรกของ Excel](/cells/th/net/excel-page-setup/set-excel-first-page-number/)

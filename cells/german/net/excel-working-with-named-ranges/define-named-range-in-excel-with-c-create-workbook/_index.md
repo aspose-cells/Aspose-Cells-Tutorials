@@ -219,6 +219,6 @@ Als Nächstes können Sie verwandte Themen wie **Diagramme zu einem Arbeitsblatt
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Create Named Range of Cells in Excel](/cells/de/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/de/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/de/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

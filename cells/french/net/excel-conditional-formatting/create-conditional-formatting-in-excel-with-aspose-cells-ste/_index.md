@@ -242,6 +242,6 @@ Exécutez le code, ajustez les seuils, et voyez à quel point vous pouvez rapide
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Automatiser la mise en forme conditionnelle Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : Guide étape par étape](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatiser la mise en forme conditionnelle Excel avec Aspose.Cells pour Java : Guide complet](/cells/fr/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : Guide étape par étape](/cells/fr/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/fr/java/getting-started/create-excel-workbook-aspose-cells-java/)

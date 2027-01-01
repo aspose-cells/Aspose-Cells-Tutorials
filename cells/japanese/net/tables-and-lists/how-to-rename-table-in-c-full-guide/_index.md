@@ -287,6 +287,6 @@ C# で Word ドキュメントの **how to rename table** をカバーし、**se
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for .NET を使用した Excel シートの結合と名前変更方法 – ステップバイステップガイド](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Aspose.Cells を使用した .NET での Excel ワークシート名による削除 – 効率的なファイル管理](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET を使用した HTML でのシートタブ名のカスタマイズ方法](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用した Excel シートの結合と名前変更方法 – ステップバイステップガイド](/cells/ja/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells を使用した .NET での Excel ワークシート名による削除 – 効率的なファイル管理](/cells/ja/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET を使用した HTML でのシートタブ名のカスタマイズ方法](/cells/ja/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

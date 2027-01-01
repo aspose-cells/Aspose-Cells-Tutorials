@@ -150,6 +150,6 @@ print(worksheet.cells["B1"].value)  # → 5040
 
 以下教程与本指南紧密相关，进一步深化所演示的技术。每篇资源都提供完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
 
-- [如何使用 Excel IF 函数](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [如何使用 Excel IF 函数](/cells/zh/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [如何使用 Excel IF 函数](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [如何使用 Excel IF 函数](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)

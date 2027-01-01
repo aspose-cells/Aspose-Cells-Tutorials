@@ -312,6 +312,6 @@ A: สไตล์การพิมพ์ของเบราว์เซอ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [ส่งออก Excel เป็น HTML ใน .NET ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
-- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [วิธีส่งออกสไตล์เส้นขอบที่คล้ายกันจาก Excel ไปยัง HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [ส่งออก Excel เป็น HTML ใน .NET ด้วย Aspose.Cells: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
+- [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [วิธีส่งออกสไตล์เส้นขอบที่คล้ายกันจาก Excel ไปยัง HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)

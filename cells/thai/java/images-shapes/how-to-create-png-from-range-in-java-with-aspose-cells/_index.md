@@ -268,6 +268,6 @@ public class PivotRangeToPng {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [วิธีส่งออก Worksheet ของ Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [แปลง Excel เป็น PNG ด้วย Aspose.Cells for Java: คู่มือแบบขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [สร้าง Union Range ใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [วิธีส่งออก Worksheet ของ Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/th/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [แปลง Excel เป็น PNG ด้วย Aspose.Cells for Java: คู่มือแบบขั้นตอน](/cells/th/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [สร้าง Union Range ใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/th/java/range-management/create-union-range-excel-aspose-cells-java/)

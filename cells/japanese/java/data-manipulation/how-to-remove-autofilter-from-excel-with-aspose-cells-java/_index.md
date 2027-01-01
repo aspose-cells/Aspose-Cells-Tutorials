@@ -207,6 +207,6 @@ System.out.println("Filter present? " + hasFilter); // should print false
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンを削除](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Aspose.Cells for Java を使用した Excel の 'Ends With' オートフィルタ実装：包括的ガイド](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Aspose.Cells Java を使用した Excel の AutoFilter 'Begins With' 実装](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンを削除](/cells/ja/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Aspose.Cells for Java を使用した Excel の 'Ends With' オートフィルタ実装：包括的ガイド](/cells/ja/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Aspose.Cells Java を使用した Excel の AutoFilter 'Begins With' 実装](/cells/ja/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

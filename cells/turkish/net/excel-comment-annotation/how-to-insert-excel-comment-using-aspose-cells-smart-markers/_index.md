@@ -240,6 +240,6 @@ Farklı yazarlar, yorum metinleri ve hücre konumlarıyla denemeler yapmaktan ç
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Akıllı İşaretçi ile Excel'e Yorum Hücresi Ekleme](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
-- [Aspose.Cells C# kullanarak Excel Hücresine Yorum Ekleme](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
-- [Aspose.Cells kullanarak Excel'e Yorum Ekleme](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
+- [Aspose.Cells Akıllı İşaretçi ile Excel'e Yorum Hücresi Ekleme](/cells/tr/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
+- [Aspose.Cells C# kullanarak Excel Hücresine Yorum Ekleme](/cells/tr/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
+- [Aspose.Cells kullanarak Excel'e Yorum Ekleme](/cells/tr/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)

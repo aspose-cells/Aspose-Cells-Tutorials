@@ -253,6 +253,6 @@ Artık Java, Aspose.Cells ve **Grid.js rendering** ile **ortak düzenleme modu**
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java kullanarak Kenar Çizgileri Stillerini Korumak Şeklinde Excel'i HTML'ye Dışa Aktarma](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [IStreamProvider & Aspose.Cells for Java kullanarak Excel'i HTML'ye Dışa Aktarma: Kapsamlı Bir Kılavuz](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Aspose.Cells Java kullanarak Excel Verilerini HTML5'e Dışa Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Aspose.Cells for Java kullanarak Kenar Çizgileri Stillerini Korumak Şeklinde Excel'i HTML'ye Dışa Aktarma](/cells/tr/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [IStreamProvider & Aspose.Cells for Java kullanarak Excel'i HTML'ye Dışa Aktarma: Kapsamlı Bir Kılavuz](/cells/tr/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Aspose.Cells Java kullanarak Excel Verilerini HTML5'e Dışa Aktarma](/cells/tr/java/import-export/aspose-cells-java-export-excel-html5/)

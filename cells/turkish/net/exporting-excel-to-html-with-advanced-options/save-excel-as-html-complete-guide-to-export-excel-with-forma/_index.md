@@ -268,6 +268,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile Grid Çizgileri Kullanarak Excel'i HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Aspose.Cells for Java ile Kenar Stillerini Koruyarak Excel'i HTML'e Dışa Aktarma](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Aspose.Cells .NET ile HTML'yi Excel'e Dönüştürme: Kapsamlı Kılavuz](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Grid Çizgileri Kullanarak Excel'i HTML'e Dışa Aktarma](/cells/tr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Aspose.Cells for Java ile Kenar Stillerini Koruyarak Excel'i HTML'e Dışa Aktarma](/cells/tr/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Aspose.Cells .NET ile HTML'yi Excel'e Dönüştürme: Kapsamlı Kılavuz](/cells/tr/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

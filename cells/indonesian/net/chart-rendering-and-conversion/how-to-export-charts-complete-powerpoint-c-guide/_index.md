@@ -223,6 +223,6 @@ Silakan bereksperimen, dan beri tahu kami kasus tepi apa yang Anda temui. Selama
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Cara Mengonversi Grafik Excel ke SVG Menggunakan Aspose.Cells untuk .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Cara Menerapkan Tema pada Grafik Excel Menggunakan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Cara Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Cara Mengonversi Grafik Excel ke SVG Menggunakan Aspose.Cells untuk .NET (Panduan Langkah‑per‑Langkah)](/cells/id/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Cara Menerapkan Tema pada Grafik Excel Menggunakan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/id/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

@@ -237,6 +237,6 @@ Neváhejte experimentovat s různými rozsahy, rozlišeními a výběry listů, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Převod Excelu na PNG, TIFF a PDF v Javě pomocí Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Mistrovství v Aspose.Cells Java: Převod Excelu na PNG s vlastním poskytovatelem streamu](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Převod Excelu na PNG, TIFF a PDF v Javě pomocí Aspose.Cells](/cells/cs/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Mistrovství v Aspose.Cells Java: Převod Excelu na PNG s vlastním poskytovatelem streamu](/cells/cs/java/advanced-features/aspose-cells-java-custom-stream-provider/)

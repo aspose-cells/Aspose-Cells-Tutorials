@@ -200,6 +200,6 @@ Deneyin, referansı değiştirin veya adı bir pivot tabloya besleyin—otomasyo
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Excel Çalışma Kitabını Kaydet ve Oluştur Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturup Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Excel Çalışma Kitabını PDF Olarak Kaydetme Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel Çalışma Kitabını Kaydet ve Oluştur Aspose Cells .NET](/cells/tr/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturup Kaydetme](/cells/tr/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel Çalışma Kitabını PDF Olarak Kaydetme Aspnet Aspose Cells](/cells/tr/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

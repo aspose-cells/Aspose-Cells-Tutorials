@@ -271,6 +271,6 @@ license.SetLicense("Aspose.Cells.lic");
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Excel σε PowerPoint Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να Εξάγετε Γραφήματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα-Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Εξαγωγή Κελιών Excel σε Εικόνα Χρησιμοποιώντας Aspose.Cells .NET: Οδηγός Βήμα-Βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Πώς να Μετατρέψετε Excel σε PowerPoint Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να Εξάγετε Γραφήματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα-Βήμα](/cells/el/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Εξαγωγή Κελιών Excel σε Εικόνα Χρησιμοποιώντας Aspose.Cells .NET: Οδηγός Βήμα-Βήμα](/cells/el/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

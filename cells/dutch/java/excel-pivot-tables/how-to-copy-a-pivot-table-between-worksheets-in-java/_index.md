@@ -232,6 +232,6 @@ Voel je vrij om te experimenteren met verschillende bereik‑adressen, werkmap�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe bereik te kopiëren in Java – Kopieer draaitabel met Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [Hoe draaitabel te kopiëren in Java – Complete Aspose.Cells-gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Draaitabel kopiëren Excel – Stapsgewijze gids met Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [Hoe bereik te kopiëren in Java – Kopieer draaitabel met Aspose.Cells](/cells/nl/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [Hoe draaitabel te kopiëren in Java – Complete Aspose.Cells-gids](/cells/nl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Draaitabel kopiëren Excel – Stapsgewijze gids met Java](/cells/nl/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

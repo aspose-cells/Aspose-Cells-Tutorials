@@ -194,5 +194,5 @@ Känn dig fri att experimentera med olika källområden, antal kolumner och utda
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man använder WRAPCOLS i C# för Excel‑arrayer och sparande av arbetsbok](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
-- [Hur man skapar Excel‑arbetsbok och delar data med WRAPCOLS i C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
+- [Hur man använder WRAPCOLS i C# för Excel‑arrayer och sparande av arbetsbok](/cells/sv/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
+- [Hur man skapar Excel‑arbetsbok och delar data med WRAPCOLS i C#](/cells/sv/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)

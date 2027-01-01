@@ -263,6 +263,6 @@ Pokud narazíte na potíže, zanechte komentář níže nebo si prohlédněte do
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat Excel do HTML s čarami mřížky pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Jak exportovat podobné styly ohraničení z Excelu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Export vlastností Excel sešitu a listu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Jak exportovat Excel do HTML s čarami mřížky pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Jak exportovat podobné styly ohraničení z Excelu do HTML pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Export vlastností Excel sešitu a listu do HTML pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

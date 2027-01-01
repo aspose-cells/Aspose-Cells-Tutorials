@@ -259,6 +259,6 @@ namespace ExcelDateDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
 
-- [Πώς να φορτώσετε ένα Excel Workbook & να ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα Excel Workbook ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Κατακτήστε τις λειτουργίες Workbook στο Aspose.Cells .NET: Φόρτωση αρχείων Excel και εντοπισμός προγενέστερων κελιών αποτελεσματικά](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
+- [Πώς να φορτώσετε ένα Excel Workbook & να ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα Excel Workbook ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Κατακτήστε τις λειτουργίες Workbook στο Aspose.Cells .NET: Φόρτωση αρχείων Excel και εντοπισμός προγενέστερων κελιών αποτελεσματικά](/cells/el/net/workbook-operations/aspose-cells-net-master-workbook-operations/)

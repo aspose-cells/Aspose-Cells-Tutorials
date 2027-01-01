@@ -263,6 +263,6 @@ Bu yapı taşlarıyla, JSON API'lerinden gelen verileri doğrudan Excel elektron
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve kendi projelerinizde ek API özelliklerini keşfetmenize yardımcı olur.
 
-- [JSON'dan Excel Oluşturma – Aspose.Cells ile Tam Java Rehberi](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
-- [Aspose Smart Markers'ı Kullanarak JSON'u Java'da Excel'e Dönüştürme](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
-- [JSON Dosyasını Java'da Yükleme – JSON'u Excel'e Dönüştürme Tam Rehberi](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
+- [JSON'dan Excel Oluşturma – Aspose.Cells ile Tam Java Rehberi](/cells/tr/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
+- [Aspose Smart Markers'ı Kullanarak JSON'u Java'da Excel'e Dönüştürme](/cells/tr/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
+- [JSON Dosyasını Java'da Yükleme – JSON'u Excel'e Dönüştürme Tam Rehberi](/cells/tr/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)

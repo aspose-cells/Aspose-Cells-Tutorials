@@ -222,6 +222,6 @@ Zaczęliśmy od jasnego pytania: **jak eksportować wykresy** z pliku PowerPoint
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak eksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Jak konwertować wykresy Excel do SVG przy użyciu Aspose.Cells dla .NET (Przewodnik krok po kroku)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Jak zastosować motywy do wykresów Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
+- [Jak eksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Jak konwertować wykresy Excel do SVG przy użyciu Aspose.Cells dla .NET (Przewodnik krok po kroku)](/cells/pl/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Jak zastosować motywy do wykresów Excel przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/pl/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)

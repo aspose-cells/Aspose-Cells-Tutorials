@@ -238,6 +238,6 @@ Ahora sabe cómo **eliminar autofiltro de tabla**, **copiar rango a libro de tra
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo eliminar autofiltro de tabla en Excel usando Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
-- [Cómo copiar rango de Excel y exportarlo a PowerPoint usando Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
-- [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Cómo eliminar autofiltro de tabla en Excel usando Java](/cells/es/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
+- [Cómo copiar rango de Excel y exportarlo a PowerPoint usando Java](/cells/es/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
+- [Cómo guardar PPTX desde Excel – Guía completa para exportar hoja de Excel a PowerPoint](/cells/es/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)

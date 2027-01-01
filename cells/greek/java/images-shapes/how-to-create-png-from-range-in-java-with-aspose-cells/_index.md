@@ -270,6 +270,6 @@ public class PivotRangeToPng {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Μετατροπή Excel σε PNG χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-- [Δημιουργία Ενωμένης Περιοχής σε Excel χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
+- [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Μετατροπή Excel σε PNG χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [Δημιουργία Ενωμένης Περιοχής σε Excel χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/el/java/range-management/create-union-range-excel-aspose-cells-java/)

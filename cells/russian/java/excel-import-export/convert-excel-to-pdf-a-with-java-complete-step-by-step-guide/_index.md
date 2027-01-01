@@ -204,6 +204,6 @@ Conversion successful! PDF/A file created at YOUR_DIRECTORY/output.pdf
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Конвертация Excel в соответствующий PDF с помощью Aspose.Cells в Java: полное руководство](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java: полное руководство по конвертации рабочих книг Excel в PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Конвертация Excel в соответствующий PDF с помощью Aspose.Cells в Java: полное руководство](/cells/ru/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java: полное руководство по конвертации рабочих книг Excel в PDF](/cells/ru/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

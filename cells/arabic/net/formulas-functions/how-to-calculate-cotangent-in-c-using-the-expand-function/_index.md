@@ -234,6 +234,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبنى على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروح خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية حساب الظل المقلوب في Excel باستخدام C# – دليل خطوة‑بخطوة](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [كيفية تقييم الصيغ في C# – دليل Aspose.Cells الكامل](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [كيفية توسيع المصفوفة في C# باستخدام Aspose.Cells – دليل خطوة‑بخطوة](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [كيفية حساب الظل المقلوب في Excel باستخدام C# – دليل خطوة‑بخطوة](/cells/ar/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [كيفية تقييم الصيغ في C# – دليل Aspose.Cells الكامل](/cells/ar/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [كيفية توسيع المصفوفة في C# باستخدام Aspose.Cells – دليل خطوة‑بخطوة](/cells/ar/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

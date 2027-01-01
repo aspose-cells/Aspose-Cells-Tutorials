@@ -240,6 +240,6 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [تغيير حجم الخط في Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
-- [كيفية تخصيص حجم الخط في خلايا Excel باستخدام Aspose.Cells .NET | دليل كامل](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
-- [كيفية تعيين أنماط الخط في Excel باستخدام Aspose.Cells للـ .NET (دليل خطوة بخطوة)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [تغيير حجم الخط في Excel](/cells/ar/net/working-with-fonts-in-excel/changing-font-size/)
+- [كيفية تخصيص حجم الخط في خلايا Excel باستخدام Aspose.Cells .NET | دليل كامل](/cells/ar/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
+- [كيفية تعيين أنماط الخط في Excel باستخدام Aspose.Cells للـ .NET (دليل خطوة بخطوة)](/cells/ar/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)

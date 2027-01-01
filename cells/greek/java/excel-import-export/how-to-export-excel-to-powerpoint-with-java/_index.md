@@ -172,6 +172,6 @@ Export completed successfully. Check output.pptx.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε και να διαμορφώσετε πλαίσια κειμένου στο Excel χρησιμοποιώντας Aspose.Cells Java για βελτιωμένη παρουσίαση δεδομένων](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Πώς να εξάγετε διαγράμματα Excel ως SVG χρησιμοποιώντας Aspose.Cells Java για διανυσματικά γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Πώς να δημιουργήσετε και να διαμορφώσετε πλαίσια κειμένου στο Excel χρησιμοποιώντας Aspose.Cells Java για βελτιωμένη παρουσίαση δεδομένων](/cells/el/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Πώς να εξάγετε διαγράμματα Excel ως SVG χρησιμοποιώντας Aspose.Cells Java για διανυσματικά γραφικά](/cells/el/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

@@ -234,6 +234,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Hur man beräknar cotangent i Excel med C# – Skapa arbetsbok, använd EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil](/cells/sv/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Hur man beräknar cotangent i Excel med C# – Skapa arbetsbok, använd EXPAND,](/cells/sv/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

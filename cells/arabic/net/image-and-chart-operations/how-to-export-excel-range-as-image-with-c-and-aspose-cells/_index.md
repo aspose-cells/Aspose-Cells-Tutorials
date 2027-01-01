@@ -261,6 +261,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تصدير خلايا إكسل إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [تصدير دفتر عمل إكسل كصورة باستخدام Aspose.Cells للـ Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [كيفية تصدير ورقة عمل إكسل إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [تصدير خلايا إكسل إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/ar/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [تصدير دفتر عمل إكسل كصورة باستخدام Aspose.Cells للـ Java](/cells/ar/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [كيفية تصدير ورقة عمل إكسل إلى PNG باستخدام Aspose.Cells Java](/cells/ar/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

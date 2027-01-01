@@ -276,6 +276,6 @@ Ahora dispones de un patrón claro y listo para producción para **read excel fi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Manejo eficiente de archivos Excel: cargar archivos sin gráficos usando Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Manejo eficiente de archivos Excel: cargar archivos sin gráficos usando Aspose.Cells .NET](/cells/es/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

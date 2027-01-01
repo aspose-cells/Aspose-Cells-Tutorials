@@ -242,6 +242,6 @@ ProjectId = 12345
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Προσαρμοσμένες Ιδιότητες Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Προσθήκη Προσαρμοσμένων Ιδιοτήτων Τύπου Περιεχομένου σε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Αποτελεσματική Μετατροπή Excel σε PDF με Προσαρμοσμένες Μορφές Ημερομηνίας Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Πώς να Εξάγετε Προσαρμοσμένες Ιδιότητες Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Προσθήκη Προσαρμοσμένων Ιδιοτήτων Τύπου Περιεχομένου σε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Αποτελεσματική Μετατροπή Excel σε PDF με Προσαρμοσμένες Μορφές Ημερομηνίας Χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

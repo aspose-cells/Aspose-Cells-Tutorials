@@ -217,6 +217,6 @@ Alles zusammengeführt, hier ein komplettes, copy‑paste‑bereites Programm, d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Externe Verknüpfungsformeln in Excel mit Aspose.Cells für Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Dynamische Excel-Tabellen in Java mit Aspose.Cells: Ein umfassender Leitfaden](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Dynamische Excel-Berichte mit Aspose.Cells Java: Benannte Bereiche & komplexe Formeln](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Externe Verknüpfungsformeln in Excel mit Aspose.Cells für Java](/cells/de/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Dynamische Excel-Tabellen in Java mit Aspose.Cells: Ein umfassender Leitfaden](/cells/de/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Dynamische Excel-Berichte mit Aspose.Cells Java: Benannte Bereiche & komplexe Formeln](/cells/de/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

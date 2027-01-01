@@ -190,6 +190,6 @@ class Program
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Πίνακα Pivot Χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Κατακτήστε τη Μορφοποίηση Πίνακα Pivot σε .NET Χρησιμοποιώντας το Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Πρόσβαση σε Εξωτερικές Πηγές Δεδομένων Πίνακα Pivot σε .NET χρησιμοποιώντας το Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Πίνακα Pivot Χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/el/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Κατακτήστε τη Μορφοποίηση Πίνακα Pivot σε .NET Χρησιμοποιώντας το Aspose.Cells](/cells/el/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Πρόσβαση σε Εξωτερικές Πηγές Δεδομένων Πίνακα Pivot σε .NET χρησιμοποιώντας το Aspose.Cells](/cells/el/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

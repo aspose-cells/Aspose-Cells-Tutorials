@@ -171,6 +171,6 @@ Hemos cubierto todo lo que necesitas saber sobre **how to use WRAPCOLS** en Java
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir nombres de celdas de Excel a índices usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Cómo seleccionar rangos de celdas en Excel usando Aspose.Cells para Java (Guía 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Cómo establecer una celda activa en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Cómo convertir nombres de celdas de Excel a índices usando Aspose.Cells para Java: Guía paso a paso](/cells/es/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Cómo seleccionar rangos de celdas en Excel usando Aspose.Cells para Java (Guía 2023)](/cells/es/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Cómo establecer una celda activa en Excel usando Aspose.Cells para Java: Guía completa](/cells/es/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

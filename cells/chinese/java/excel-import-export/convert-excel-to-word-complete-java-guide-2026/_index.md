@@ -293,6 +293,6 @@ A: `ImageOrPrintOptions` 本身不支持。可以先生成 DOCX，然后使用 A
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在此基础上进一步学习。每篇资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells 在 Java 中将 Excel 转换为 PDF：一步步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [如何使用 Aspose.Cells 在 Java 中将 Excel 工作表转换为 JPEG：一步步指南](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [如何使用 Aspose.Cells 在 Java 中将 Excel 转换为 PDF：一步步指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [如何使用 Aspose.Cells 在 Java 中将 Excel 工作表转换为 JPEG：一步步指南](/cells/zh/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步指南](/cells/zh/java/workbook-operations/excel-to-html-aspose-cells-java/)

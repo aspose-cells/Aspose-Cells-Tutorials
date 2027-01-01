@@ -250,6 +250,6 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất Excel sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [Cách xuất Excel sang HTML với đường lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Xuất thuộc tính Workbook và Worksheet của Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Xuất Excel sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/vi/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [Cách xuất Excel sang HTML với đường lưới bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Xuất thuộc tính Workbook và Worksheet của Excel sang HTML bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

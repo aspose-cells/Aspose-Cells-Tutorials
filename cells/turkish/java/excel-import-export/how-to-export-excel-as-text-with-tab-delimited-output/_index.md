@@ -197,6 +197,6 @@ Programı çalıştırdıktan sonra:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [excel'i dışa aktarma – Sekme‑Ayırmalı Metin Rehberi](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Aspose.Cells kullanarak Özel Ayırıcıyla Excel'i Metin Dosyası Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Aspose.Cells ile Excel'i Metin Olarak Kaydetme – adım‑adım rehber](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [excel'i dışa aktarma – Sekme‑Ayırmalı Metin Rehberi](/cells/tr/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Aspose.Cells kullanarak Özel Ayırıcıyla Excel'i Metin Dosyası Olarak Kaydet](/cells/tr/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Aspose.Cells ile Excel'i Metin Olarak Kaydetme – adım‑adım rehber](/cells/tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

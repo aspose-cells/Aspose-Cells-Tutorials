@@ -208,6 +208,6 @@ A continuación se muestra el archivo HTML completo que puedes guardar como `ind
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear una lista de validación de datos de Excel con Aspose.Cells para Java: Guía paso a paso](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Cómo crear casillas de verificación en Excel usando Aspose.Cells para .NET | Tutorial de validación de datos](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Crear e importar datos XML a Excel usando Aspose.Cells para Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Cómo crear una lista de validación de datos de Excel con Aspose.Cells para Java: Guía paso a paso](/cells/es/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Cómo crear casillas de verificación en Excel usando Aspose.Cells para .NET | Tutorial de validación de datos](/cells/es/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Crear e importar datos XML a Excel usando Aspose.Cells para Java](/cells/es/java/import-export/create-import-xml-data-excel-aspose-cells-java/)

@@ -194,6 +194,6 @@ Experimentieren Sie gern mit unterschiedlichen Quellbereichen oder kombinieren S
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man die Datenquelle einer Pivot‑Tabelle mit Aspose.Cells for .NET ändert | Datenanalyse‑Leitfaden](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Pivot‑Tabellen‑Formatierung in .NET mit Aspose.Cells meistern](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Zugriff auf externe Datenquellen von Pivot‑Tabellen in .NET mit Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Wie man die Datenquelle einer Pivot‑Tabelle mit Aspose.Cells for .NET ändert | Datenanalyse‑Leitfaden](/cells/de/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Pivot‑Tabellen‑Formatierung in .NET mit Aspose.Cells meistern](/cells/de/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Zugriff auf externe Datenquellen von Pivot‑Tabellen in .NET mit Aspose.Cells](/cells/de/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

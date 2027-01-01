@@ -264,6 +264,6 @@ Miłego kodowania i ciesz się oszczędzonym czasem dzięki automatyzacji przep�
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj Smart Markery do wydajnego przetwarzania danych](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Opanuj Smart Markery Aspose.Cells .NET i integrację z DataTable dla efektywnego zarządzania danymi w Excelu](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Scalanie danych w Excelu w C# – Kompletny przewodnik po Smart Markerach](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Automatyzuj skoroszyty Excel przy użyciu Aspose.Cells .NET: Wykorzystaj Smart Markery do wydajnego przetwarzania danych](/cells/pl/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Opanuj Smart Markery Aspose.Cells .NET i integrację z DataTable dla efektywnego zarządzania danymi w Excelu](/cells/pl/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Scalanie danych w Excelu w C# – Kompletny przewodnik po Smart Markerach](/cells/pl/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

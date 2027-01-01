@@ -185,6 +185,6 @@ Denemekten çekinmeyin, bir sorunla karşılaşırsanız aşağıya yorum bırak
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Uygulama - Tam Kılavuz](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
-- [Aspose.Cells for Java&#58; Excel Çalışma Kitaplarını Verimli Bir Şekilde Oluşturma ve Biçimlendirme](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Aspose.Cells for Java Kullanarak Excel Hücrelerine Stil Uygulama - Tam Kılavuz](/cells/tr/java/formatting/apply-styles-excel-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel'de Hücreleri Birleştirme ve Stil Uygulama - Tam Kılavuz](/cells/tr/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
+- [Aspose.Cells for Java&#58; Excel Çalışma Kitaplarını Verimli Bir Şekilde Oluşturma ve Biçimlendirme](/cells/tr/java/getting-started/aspose-cells-java-workbook-creation-guide/)

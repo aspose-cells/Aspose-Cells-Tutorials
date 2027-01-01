@@ -138,6 +138,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Экспорт HTML‑строк из Excel в DataTable с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
+- [Экспорт HTML‑строк из Excel в DataTable с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Экспорт пользовательских свойств Excel в PDF с Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java: пользовательские фильтры загрузки при экспорте Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

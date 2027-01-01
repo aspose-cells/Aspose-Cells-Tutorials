@@ -225,6 +225,6 @@ Kenarlık durumları veya dağıtım hakkında sorularınız mı var? Aşağıya
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere yakın konuları kapsar ve kendi projelerinizde ek API özellikleri öğrenmenize ve alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri içerir.
 
-- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
+- [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/tr/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/tr/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/tr/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)

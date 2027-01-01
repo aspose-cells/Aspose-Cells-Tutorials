@@ -261,6 +261,6 @@ GridJs 会自动遍历每个工作表，生成的 JSON 中会有一个 `sheets` 
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [导出 Excel 为 JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [使用 Aspose.Cells Java 高效过滤加载 Excel 工作簿时的数据](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [导出 Excel 为 JSON](/cells/zh/java/excel-import-export/export-excel-to-json/)
+- [使用 Aspose.Cells Java 将 JSON 数据导入 Excel：完整指南](/cells/zh/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [使用 Aspose.Cells Java 高效过滤加载 Excel 工作簿时的数据](/cells/zh/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

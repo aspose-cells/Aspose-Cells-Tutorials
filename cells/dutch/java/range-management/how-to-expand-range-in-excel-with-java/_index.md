@@ -171,5 +171,5 @@ Voel je vrij om te experimenteren met verschillende bronbereiken, kolomaantallen
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe de expand‑functie te gebruiken in Java Excel verwerking](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
-- [Hoe Expand te gebruiken in Java – Complete Excel‑gids](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
+- [Hoe de expand‑functie te gebruiken in Java Excel verwerking](/cells/nl/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
+- [Hoe Expand te gebruiken in Java – Complete Excel‑gids](/cells/nl/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)

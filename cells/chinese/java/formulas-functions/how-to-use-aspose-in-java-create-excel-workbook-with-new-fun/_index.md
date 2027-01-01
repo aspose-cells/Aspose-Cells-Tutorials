@@ -218,6 +218,6 @@ public class NewFunctionsDemo {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose Cells – Java Excel 引擎教程](/cells/english/java/calculation-engine/)
-- [如何在 Aspose.Cells Java 中创建自定义静态值函数](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells for Java：高效创建和格式化 Excel 工作簿](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [如何使用 Aspose Cells – Java Excel 引擎教程](/cells/zh/java/calculation-engine/)
+- [如何在 Aspose.Cells Java 中创建自定义静态值函数](/cells/zh/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells for Java：高效创建和格式化 Excel 工作簿](/cells/zh/java/getting-started/aspose-cells-java-workbook-creation-guide/)

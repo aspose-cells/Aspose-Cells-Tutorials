@@ -249,6 +249,6 @@ Van egy ötleted, amit meg szeretnél osztani? Hagyj kommentet alább, vagy írj
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET segítségével: teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-- [Hogyan hozzunk létre és formázzunk Excel munkafüzeteket az Aspose.Cells for .NET használatával (2023-as útmutató)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
+- [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: lépésről‑lépésre útmutató](/cells/hu/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET segítségével: teljes útmutató](/cells/hu/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [Hogyan hozzunk létre és formázzunk Excel munkafüzeteket az Aspose.Cells for .NET használatával (2023-as útmutató)](/cells/hu/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)

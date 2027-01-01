@@ -237,6 +237,6 @@ Successfully converted Excel to PNG: C:\Temp\Pivot.png
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Μετατροπή Excel σε PNG, TIFF και PDF σε Java χρησιμοποιώντας Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Κατακτώντας το Aspose.Cells Java: Μετατροπή Excel σε PNG με Προσαρμοσμένο Παροχέα Ροής](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Πώς να Εξάγετε ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Μετατροπή Excel σε PNG, TIFF και PDF σε Java χρησιμοποιώντας Aspose.Cells](/cells/el/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Κατακτώντας το Aspose.Cells Java: Μετατροπή Excel σε PNG με Προσαρμοσμένο Παροχέα Ροής](/cells/el/java/advanced-features/aspose-cells-java-custom-stream-provider/)

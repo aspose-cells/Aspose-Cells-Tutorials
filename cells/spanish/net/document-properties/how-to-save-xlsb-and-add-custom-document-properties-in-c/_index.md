@@ -199,6 +199,6 @@ Hemos cubierto todo lo que necesitas saber sobre **how to save XLSB** mientras *
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo acceder a propiedades de documento personalizadas en Excel usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Agregar propiedades de tipo de contenido personalizadas a libros de Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Cómo acceder a propiedades de documento personalizadas en Excel usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/es/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Agregar propiedades de tipo de contenido personalizadas a libros de Excel usando Aspose.Cells Java](/cells/es/java/tables-structured-references/aspose-cells-java-custom-content-types/)

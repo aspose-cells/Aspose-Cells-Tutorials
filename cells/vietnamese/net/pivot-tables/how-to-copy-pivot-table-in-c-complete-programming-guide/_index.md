@@ -255,6 +255,6 @@ Hãy thử nghiệm: thay đổi phạm vi, thêm slicer, hoặc kết hợp nhi
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thay đổi nguồn dữ liệu Pivot Table bằng Aspose.Cells cho .NET | Hướng dẫn phân tích dữ liệu](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Cách quản lý tính tương thích của Pivot Table Excel với Aspose.Cells cho .NET | Hướng dẫn phân tích dữ liệu](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [Cách thay đổi nguồn dữ liệu Pivot Table bằng Aspose.Cells cho .NET | Hướng dẫn phân tích dữ liệu](/cells/vi/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Cách quản lý tính tương thích của Pivot Table Excel với Aspose.Cells cho .NET | Hướng dẫn phân tích dữ liệu](/cells/vi/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/pivot-tables/create-pivot-table/)

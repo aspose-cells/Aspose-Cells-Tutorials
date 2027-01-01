@@ -234,6 +234,6 @@ Neváhejte experimentovat s více tabulkami, různými listy nebo alternativním
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Číst Excel soubor C# – Jak efektivně načíst Excel sešit C#](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
-- [Jak smazat řádky z Excel tabulky a změnit její název v C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
-- [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem průvodce](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Číst Excel soubor C# – Jak efektivně načíst Excel sešit C#](/cells/cs/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
+- [Jak smazat řádky z Excel tabulky a změnit její název v C#](/cells/cs/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
+- [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem průvodce](/cells/cs/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)

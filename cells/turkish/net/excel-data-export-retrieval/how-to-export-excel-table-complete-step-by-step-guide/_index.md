@@ -228,6 +228,6 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın,
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Kullanarak .NET’te Excel Dosyalarını Dışa Aktarma: Kapsamlı Kılavuz](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Aspose.Cells for .NET Kullanarak Görünür Excel Satırlarını Dışa Aktarma: Adım‑Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Tek Metin Dosyasında Birleştirme](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Aspose.Cells Kullanarak .NET’te Excel Dosyalarını Dışa Aktarma: Kapsamlı Kılavuz](/cells/tr/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET Kullanarak Görünür Excel Satırlarını Dışa Aktarma: Adım‑Adım Kılavuz](/cells/tr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Excel Sayfalarını Tek Metin Dosyasında Birleştirme](/cells/tr/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)

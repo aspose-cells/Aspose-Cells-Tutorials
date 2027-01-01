@@ -225,6 +225,6 @@ Neváhejte experimentovat s různými strukturami souborů a sdílet své poznat
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Automatizace filtrování v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce implementací AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Implementace AutoFilter „Začíná na“ v Excelu pomocí Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Implementace AutoFilter „Končí na“ v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Automatizace filtrování v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce implementací AutoFilter](/cells/cs/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Implementace AutoFilter „Začíná na“ v Excelu pomocí Aspose.Cells Java](/cells/cs/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Implementace AutoFilter „Končí na“ v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/cs/java/data-analysis/aspose-cells-java-autofilter-ends-with/)

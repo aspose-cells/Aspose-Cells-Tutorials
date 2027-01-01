@@ -237,6 +237,6 @@ Känn dig fri att experimentera med flera tabeller, stora arbetsböcker eller ol
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Hur man implementerar AutoFilter i Excel med Aspose.Cells för .NET (Dataanalysguide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Hur man implementerar Excel‑Autofilter 'EndsWith' med Aspose.Cells för .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/sv/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Hur man implementerar AutoFilter i Excel med Aspose.Cells för .NET (Dataanalysguide)](/cells/sv/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Hur man implementerar Excel‑Autofilter 'EndsWith' med Aspose.Cells för .NET](/cells/sv/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

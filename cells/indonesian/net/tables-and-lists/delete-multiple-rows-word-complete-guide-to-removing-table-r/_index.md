@@ -198,6 +198,6 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat coding!
 
 Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Hapus Beberapa Baris di Excel dengan Aspose.Cells .NET: Panduan Komprehensif untuk Manipulasi Data](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Hapus Beberapa Baris di Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
+- [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/id/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hapus Beberapa Baris di Excel dengan Aspose.Cells .NET: Panduan Komprehensif untuk Manipulasi Data](/cells/id/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Hapus Beberapa Baris di Aspose.Cells .NET](/cells/id/net/row-and-column-management/delete-multiple-rows-aspose-cells/)

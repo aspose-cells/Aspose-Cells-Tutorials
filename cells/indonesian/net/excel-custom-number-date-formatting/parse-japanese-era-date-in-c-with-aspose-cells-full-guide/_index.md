@@ -266,6 +266,6 @@ Ada tantangan khusus yang Anda hadapi? Tinggalkan komentar, dan mari kita selesa
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menerapkan Validasi Tanggal di .NET Menggunakan Aspose.Cells: Panduan Komprehensif](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Ubah Sistem Tanggal Excel ke 1904 menggunakan Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Konversi Excel ke PDF secara Efisien dengan Format Tanggal Kustom Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Cara Menerapkan Validasi Tanggal di .NET Menggunakan Aspose.Cells: Panduan Komprehensif](/cells/id/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Ubah Sistem Tanggal Excel ke 1904 menggunakan Aspose.Cells .NET](/cells/id/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Konversi Excel ke PDF secara Efisien dengan Format Tanggal Kustom Menggunakan Aspose.Cells untuk Java](/cells/id/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

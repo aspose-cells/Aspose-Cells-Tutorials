@@ -213,6 +213,6 @@ Abre `customOut.xlsb` en Excel, ve a **Archivo → Información → Propiedades 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Gestión de propiedades personalizadas de libros de Excel usando Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Cómo acceder a propiedades personalizadas de documentos en Excel usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Gestión de propiedades personalizadas de libros de Excel usando Aspose.Cells .NET](/cells/es/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/es/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Cómo acceder a propiedades personalizadas de documentos en Excel usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)

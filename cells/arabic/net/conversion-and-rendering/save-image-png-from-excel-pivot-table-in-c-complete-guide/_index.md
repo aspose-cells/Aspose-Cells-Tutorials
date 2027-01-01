@@ -236,6 +236,6 @@ namespace PivotToPngDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إدارة توافق جدول المحور Excel مع Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [كيفية حفظ صفحات محددة من ملف Excel كملف PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [تحويل Excel إلى PNG باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
+- [كيفية إدارة توافق جدول المحور Excel مع Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/ar/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [كيفية حفظ صفحات محددة من ملف Excel كملف PDF باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [تحويل Excel إلى PNG باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/ar/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)

@@ -212,6 +212,6 @@ Neste guia nós
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como Converter Nomes de Células do Excel para Índices Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Domine a Manipulação de Células de Pasta de Trabalho com Aspose.Cells em Java: Um Guia Completo de Automação do Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Iteração de Pastas de Trabalho e Células do Excel com Aspose.Cells Java: Guia do Desenvolvedor](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Como Converter Nomes de Células do Excel para Índices Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/pt/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Domine a Manipulação de Células de Pasta de Trabalho com Aspose.Cells em Java: Um Guia Completo de Automação do Excel](/cells/pt/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Iteração de Pastas de Trabalho e Células do Excel com Aspose.Cells Java: Guia do Desenvolvedor](/cells/pt/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

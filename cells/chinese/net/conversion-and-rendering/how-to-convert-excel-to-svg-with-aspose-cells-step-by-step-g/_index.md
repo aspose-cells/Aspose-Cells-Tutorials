@@ -293,6 +293,6 @@ Export completed. SVG files created:
 
 以下教程与本指南紧密相关，基于本教程展示的技术进行扩展。每篇资源都包含完整的代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.Cells Java 将 Excel 工作表转换为 SVG：全面指南](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
-- [使用 Aspose.Cells for .NET 将 Excel 转换为 SVG：一步步指南](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
-- [使用 Aspose.Cells 在 Java 中将 Excel 图表转换为 SVG](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [使用 Aspose.Cells Java 将 Excel 工作表转换为 SVG：全面指南](/cells/zh/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
+- [使用 Aspose.Cells for .NET 将 Excel 转换为 SVG：一步步指南](/cells/zh/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
+- [使用 Aspose.Cells 在 Java 中将 Excel 图表转换为 SVG](/cells/zh/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

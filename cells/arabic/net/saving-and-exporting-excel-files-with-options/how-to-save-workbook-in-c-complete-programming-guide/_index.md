@@ -200,6 +200,6 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية حفظ ملفات إكسل بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [كيفية تحميل دفتر عمل إكسل دون أسماء معرفة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [كيفية حفظ صفحات محددة من ملف إكسل كملف PDF باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [كيفية حفظ ملفات إكسل بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/ar/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [كيفية تحميل دفتر عمل إكسل دون أسماء معرفة باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [كيفية حفظ صفحات محددة من ملف إكسل كملف PDF باستخدام Aspose.Cells for .NET](/cells/ar/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

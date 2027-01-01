@@ -186,6 +186,6 @@ Conversion successful: YOUR_DIRECTORY/charts.docx
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε Αρχεία Excel σε DOCX Χρησιμοποιώντας Aspose.Cells για .NET σε C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
-- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Πώς να εξάγετε γράφημα σε docx από excel χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
+- [Πώς να Μετατρέψετε Αρχεία Excel σε DOCX Χρησιμοποιώντας Aspose.Cells για .NET σε C#](/cells/el/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
+- [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/el/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Πώς να εξάγετε γράφημα σε docx από excel χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)

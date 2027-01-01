@@ -194,6 +194,6 @@ Nyugodtan kísérletezz különböző forrás tartományokkal, vagy kombináld e
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan változtassuk meg a pivot tábla forrás adatát az Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Pivot tábla formázás mestersége .NET-ben az Aspose.Cells használatával](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Pivot tábla külső adatforrások elérése .NET-ben az Aspose.Cells használatával](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Hogyan változtassuk meg a pivot tábla forrás adatát az Aspose.Cells for .NET használatával | Adat elemzési útmutató](/cells/hu/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Pivot tábla formázás mestersége .NET-ben az Aspose.Cells használatával](/cells/hu/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Pivot tábla külső adatforrások elérése .NET-ben az Aspose.Cells használatával](/cells/hu/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

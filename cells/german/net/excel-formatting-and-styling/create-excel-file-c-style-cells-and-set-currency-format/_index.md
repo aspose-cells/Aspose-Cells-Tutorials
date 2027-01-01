@@ -285,6 +285,6 @@ Viel Spaß beim Coden und beim Erstellen professioneller Excel‑Berichte direkt
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Automation mit Aspose.Cells .NET: Erstellen, formatieren und Arbeitsmappen effizient speichern](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
-- [Arbeitsmappen in Excel‑97‑2003‑Format erstellen & speichern mit Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
-- [3D‑Diagramme in Excel erstellen und formatieren mit Aspose.Cells für .NET](/cells/english/net/charts/applying-3d-format/)
+- [Excel‑Automation mit Aspose.Cells .NET: Erstellen, formatieren und Arbeitsmappen effizient speichern](/cells/de/net/formatting/excel-automation-aspose-cells-create-format-save/)
+- [Arbeitsmappen in Excel‑97‑2003‑Format erstellen & speichern mit Aspose.Cells](/cells/de/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
+- [3D‑Diagramme in Excel erstellen und formatieren mit Aspose.Cells für .NET](/cells/de/net/charts/applying-3d-format/)

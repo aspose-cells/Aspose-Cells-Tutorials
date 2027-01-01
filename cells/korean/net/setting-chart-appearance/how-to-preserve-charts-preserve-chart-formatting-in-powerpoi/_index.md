@@ -186,6 +186,6 @@ A: 슬라이드 크기는 프레젠테이션 메타데이터에 저장되며 이
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 리소스에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법 (단계별 가이드)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel에서 차트 만들기: 개발자 가이드](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/ko/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법 (단계별 가이드)](/cells/ko/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel에서 차트 만들기: 개발자 가이드](/cells/ko/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

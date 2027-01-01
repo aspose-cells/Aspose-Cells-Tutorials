@@ -216,6 +216,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Δημιουργία αρχείου Excel c# – μορφοποίηση κελιών και ορισμός μορφής νομίσματος](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Πώς να μορφοποιήσετε στήλες Excel σε C# – Πλήρης Οδηγός](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Δημιουργία βιβλίου εργασίας Excel C# – Εφαρμογή μορφής νομίσματος και εισαγωγή DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Δημιουργία αρχείου Excel c# – μορφοποίηση κελιών και ορισμός μορφής νομίσματος](/cells/el/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Πώς να μορφοποιήσετε στήλες Excel σε C# – Πλήρης Οδηγός](/cells/el/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Δημιουργία βιβλίου εργασίας Excel C# – Εφαρμογή μορφής νομίσματος και εισαγωγή DataTable](/cells/el/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

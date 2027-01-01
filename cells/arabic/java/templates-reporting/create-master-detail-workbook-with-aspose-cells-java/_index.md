@@ -194,6 +194,6 @@ The concepts of **master‑
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [معالجة ملفات Excel المتقدمة باستخدام Aspose.Cells for Java \| دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java \| دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [معالجة ملفات Excel المتقدمة باستخدام Aspose.Cells for Java \| دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java \| دليل عمليات دفتر العمل](/cells/ar/java/workbook-operations/aspose-cells-java-excel-html-export/)

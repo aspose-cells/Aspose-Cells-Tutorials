@@ -206,6 +206,6 @@ Java だけで **convert range to columns** 操作を完全に実行したい場
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Java で wrapcols を使用してリストを複数列に変換する方法](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
-- [Java で WRAPCOLS を使用する方法 – Excel 配列数式の完全ガイド](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
-- [Java で WRAPCOLS を使用する方法 – 完全な Excel WRAPCOLS 例](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
+- [Java で wrapcols を使用してリストを複数列に変換する方法](/cells/ja/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
+- [Java で WRAPCOLS を使用する方法 – Excel 配列数式の完全ガイド](/cells/ja/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java で WRAPCOLS を使用する方法 – 完全な Excel WRAPCOLS 例](/cells/ja/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)

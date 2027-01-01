@@ -194,6 +194,6 @@ print(f"Workbook saved to {output_file}")
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells Java를 사용한 Excel 행 및 열 자동 맞춤 – 원활한 워크북 관리](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Aspose.Cells Java로 Excel 워크북 만들기 – 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for .NET를 사용한 Excel 열 자동 맞춤 – Auto-Fit Columns](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Aspose.Cells Java를 사용한 Excel 행 및 열 자동 맞춤 – 원활한 워크북 관리](/cells/ko/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Aspose.Cells Java로 Excel 워크북 만들기 – 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for .NET를 사용한 Excel 열 자동 맞춤 – Auto-Fit Columns](/cells/ko/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

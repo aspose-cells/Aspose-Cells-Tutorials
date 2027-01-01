@@ -195,6 +195,6 @@ namespace JsonToXlsxDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [แปลง JSON เป็น Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
-- [วิธีแทรก JSON ลงในเทมเพลต Excel – ขั้นตอนโดยละเอียด](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
-- [สร้าง Excel Workbook C# – แทรก JSON และบันทึกเป็น XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
+- [แปลง JSON เป็น Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
+- [วิธีแทรก JSON ลงในเทมเพลต Excel – ขั้นตอนโดยละเอียด](/cells/th/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
+- [สร้าง Excel Workbook C# – แทรก JSON และบันทึกเป็น XLSX](/cells/th/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)

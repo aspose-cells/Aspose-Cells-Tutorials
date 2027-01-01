@@ -289,6 +289,6 @@ Máte další otázky? Zanechte komentář nebo si prohlédněte náš další t
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak odstranit listy v Excelu podle názvu pomocí Aspose.Cells v .NET pro efektivní správu souborů](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Jak přizpůsobit název záložky jednoho listu v HTML pomocí Aspose.Cells pro .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/cs/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak odstranit listy v Excelu podle názvu pomocí Aspose.Cells v .NET pro efektivní správu souborů](/cells/cs/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Jak přizpůsobit název záložky jednoho listu v HTML pomocí Aspose.Cells pro .NET](/cells/cs/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

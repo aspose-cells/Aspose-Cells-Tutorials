@@ -283,9 +283,9 @@ After mastering column conversion, you can explore related export scenarios such
 
 列変換をマスターしたら、セルを画像としてレンダリングしたり、HTML レポートを生成したり、ワークシートを PNG 画像に変換したりするなど、同じコア API コンセプトに基づく関連エクスポートシナリオを探求できます。
 
-- [Aspose.Cells for Java を使用して Excel セルを画像としてエクスポートする方法](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel セルを画像としてエクスポートする方法](/cells/ja/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java を使用して Excel を HTML に作成・エクスポートする方法 | ワークブック操作ガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/ja/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 
 ---
 

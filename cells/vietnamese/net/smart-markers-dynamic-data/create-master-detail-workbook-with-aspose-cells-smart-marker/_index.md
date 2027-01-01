@@ -263,6 +263,6 @@ namespace MasterDetailDemo
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Quản lý tệp Excel Master bằng Aspose.Cells cho Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Tự động hóa Excel với Aspose.Cells Java: Tạo Workbook Master và Kiểm soát Hiển thị Cột/Hàng](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Quản lý tệp Excel Master bằng Aspose.Cells cho Java \| Hướng dẫn thao tác Workbook](/cells/vi/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Tự động hóa Excel với Aspose.Cells Java: Tạo Workbook Master và Kiểm soát Hiển thị Cột/Hàng](/cells/vi/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

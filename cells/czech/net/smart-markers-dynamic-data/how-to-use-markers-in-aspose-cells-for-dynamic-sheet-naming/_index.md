@@ -275,6 +275,6 @@ Odtud můžete zkoumat pokročilejší scénáře – přidávat tabulky, stylov
 
 ## Související tutoriály
 
-- [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické Excel reportování](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Generování dynamických Excel reportů pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Mistrovství Aspose.Cells .NET: Implementace Smart Markers a vlastních štítků pro dynamické Excel reporty](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické Excel reportování](/cells/cs/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Generování dynamických Excel reportů pomocí Aspose.Cells .NET Smart Markers](/cells/cs/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Mistrovství Aspose.Cells .NET: Implementace Smart Markers a vlastních štítků pro dynamické Excel reporty](/cells/cs/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

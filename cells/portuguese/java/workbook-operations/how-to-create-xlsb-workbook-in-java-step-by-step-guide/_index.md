@@ -183,6 +183,6 @@ Agora você sabe como **criar uma pasta de trabalho XLSB em Java** e **salvar a 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como salvar arquivos xlsb com propriedades personalizadas usando Aspose.Cells para Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
-- [Criar nova pasta de trabalho Aspose – adicionar propriedade personalizada ao Excel e salvar como XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
-- [Criar pasta de trabalho Excel em Java usando Aspose.Cells – Guia completo](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
+- [Como salvar arquivos xlsb com propriedades personalizadas usando Aspose.Cells para Java](/cells/pt/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
+- [Criar nova pasta de trabalho Aspose – adicionar propriedade personalizada ao Excel e salvar como XLSB](/cells/pt/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
+- [Criar pasta de trabalho Excel em Java usando Aspose.Cells – Guia completo](/cells/pt/java/automation-batch-processing/automate-excel-aspose-cells-java/)

@@ -225,6 +225,6 @@ designer.process();
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都提供完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for Java 掌握 Excel 文件操作 | 工作簿操作指南](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [在 Aspose.Cells Java 中实现工作簿范围的命名范围，以增强 Excel 数据管理](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [使用 Aspose.Cells for Java 掌握 Excel 文件操作 | 工作簿操作指南](/cells/zh/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [在 Aspose.Cells Java 中实现工作簿范围的命名范围，以增强 Excel 数据管理](/cells/zh/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿](/cells/zh/net/worksheet-value-operations/copy-worksheet-between-workbooks/)

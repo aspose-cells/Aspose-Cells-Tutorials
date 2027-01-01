@@ -215,6 +215,6 @@ public class CopyPivotTableExample {
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [Excel 数据透视表操作（Aspose.Cells Java）：全面指南](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：全面指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [使用 Aspose.Cells for Java 自动化 Excel 数据透视表样式和保存：全面指南](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Excel 数据透视表操作（Aspose.Cells Java）：全面指南](/cells/zh/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：全面指南](/cells/zh/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [使用 Aspose.Cells for Java 自动化 Excel 数据透视表样式和保存：全面指南](/cells/zh/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)

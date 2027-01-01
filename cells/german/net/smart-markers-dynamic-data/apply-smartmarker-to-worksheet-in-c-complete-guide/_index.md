@@ -231,6 +231,6 @@ Fühlen Sie sich frei, mit dem Code zu experimentieren, die Datenquelle durch ei
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Automatisierung in .NET: Verwendung von Aspose.Cells für FileStream‑Erstellung und Arbeitsblatt‑Schutz](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Wie man Arbeitsblatt‑Bereiche in Excel mit Aspose.Cells .NET für erweiterte Datenanalyse teilt](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Excel‑Arbeitsblatt‑Thumbnails mit Aspose.Cells für .NET erzeugen | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel‑Automatisierung in .NET: Verwendung von Aspose.Cells für FileStream‑Erstellung und Arbeitsblatt‑Schutz](/cells/de/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Wie man Arbeitsblatt‑Bereiche in Excel mit Aspose.Cells .NET für erweiterte Datenanalyse teilt](/cells/de/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Excel‑Arbeitsblatt‑Thumbnails mit Aspose.Cells für .NET erzeugen | Schritt‑für‑Schritt‑Anleitung](/cells/de/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

@@ -200,6 +200,6 @@ using (var ms = new MemoryStream())
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [แปลงแผนภูมิวงกลม Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-- [ส่งออกแผนภูมิเป็น PNG – คู่มือครบถ้วนสำหรับแปลง Excel เป็น HTML ด้วย Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
-- [ส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [แปลงแผนภูมิวงกลม Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/th/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
+- [ส่งออกแผนภูมิเป็น PNG – คู่มือครบถ้วนสำหรับแปลง Excel เป็น HTML ด้วย Aspose.Cells](/cells/th/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
+- [ส่งออกเซลล์ Excel เป็นภาพโดยใช้ Aspose.Cells .NET: คู่มือขั้นตอนที่ละเอียด](/cells/th/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

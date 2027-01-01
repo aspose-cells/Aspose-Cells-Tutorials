@@ -230,6 +230,6 @@ Expérimentez ces variantes pour adapter le modèle à votre pipeline de reporti
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment copier une plage et préserver un tableau croisé dynamique en Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Créer un nouveau classeur en Java – Guide complet pour copier un tableau croisé dynamique](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Copier un tableau croisé dynamique entre classeurs – Guide Java étape par étape](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Comment copier une plage et préserver un tableau croisé dynamique en Java](/cells/fr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Créer un nouveau classeur en Java – Guide complet pour copier un tableau croisé dynamique](/cells/fr/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Copier un tableau croisé dynamique entre classeurs – Guide Java étape par étape](/cells/fr/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

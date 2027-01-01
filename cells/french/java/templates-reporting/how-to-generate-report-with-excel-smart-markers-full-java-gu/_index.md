@@ -288,6 +288,6 @@ Nous venons de démontrer **comment générer un rapport** en **remplissant un m
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Remplir Excel avec des données en utilisant Aspose.Cells et les Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/fr/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Remplir Excel avec des données en utilisant Aspose.Cells et les Smart Markers](/cells/fr/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour Java : guide complet](/cells/fr/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

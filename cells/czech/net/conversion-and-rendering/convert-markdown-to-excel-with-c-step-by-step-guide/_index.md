@@ -245,6 +245,6 @@ Máte složitý layout Markdown, který nevíte, jak řešit? Zanechte komentá�
 
 ## Co byste se měli naučit dál?
 
-- [Převod Excelu do Markdown pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Převod Excelu do Markdown pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/import-export/import-arrays-excel-aspose-cells-net/)

@@ -234,6 +234,6 @@ Department: Finance    Employees: 12
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.Cells for .NET을 사용하여 정의된 이름 없이 Excel 워크북 로드하기](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북 로드 및 프린터 크기 설정하기](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용하여 정의된 이름 없이 Excel 워크북 로드하기](/cells/ko/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북 로드 및 프린터 크기 설정하기](/cells/ko/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기: 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)

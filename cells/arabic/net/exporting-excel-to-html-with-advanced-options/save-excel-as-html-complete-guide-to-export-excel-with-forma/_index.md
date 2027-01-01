@@ -266,6 +266,6 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [تحويل HTML إلى Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells لـ Java](/cells/ar/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [تحويل HTML إلى Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/ar/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

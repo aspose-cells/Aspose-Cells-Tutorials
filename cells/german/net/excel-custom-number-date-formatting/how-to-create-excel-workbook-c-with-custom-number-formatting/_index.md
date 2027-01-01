@@ -273,6 +273,6 @@ Probieren Sie gern verschiedene Formatzeichenfolgen, Dezimalzahlen oder Exportop
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsbuch in C# erstellen – Währungsformat anwenden und DataTable importieren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-- [Excel‑Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑Leitfaden mit bedingter Formatierung](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
-- [Excel‑Arbeitsbuch in C# erstellen – Kommentar hinzufügen & als XLSX speichern](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
+- [Excel‑Arbeitsbuch in C# erstellen – Währungsformat anwenden und DataTable importieren](/cells/de/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Excel‑Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑Leitfaden mit bedingter Formatierung](/cells/de/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
+- [Excel‑Arbeitsbuch in C# erstellen – Kommentar hinzufügen & als XLSX speichern](/cells/de/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)

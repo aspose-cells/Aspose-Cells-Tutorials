@@ -297,6 +297,6 @@ Artık C# içinde Aspose.Cells kullanarak **markdown'dan Excel oluşturmayı** b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Markdown'ı Excel'e Dönüştür – Tam C# Kılavuzu](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [Markdown'ı Excel'e Yükleme – Tam C# Kılavuzu](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [Markdown'ı Excel'e Yükleme – Aspose.Cells ile Markdown Dosyası İçe Aktarma](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Markdown'ı Excel'e Dönüştür – Tam C# Kılavuzu](/cells/tr/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [Markdown'ı Excel'e Yükleme – Tam C# Kılavuzu](/cells/tr/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [Markdown'ı Excel'e Yükleme – Aspose.Cells ile Markdown Dosyası İçe Aktarma](/cells/tr/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)

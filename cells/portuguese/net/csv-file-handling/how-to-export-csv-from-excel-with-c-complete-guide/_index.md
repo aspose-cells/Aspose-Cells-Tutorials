@@ -282,6 +282,6 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum problema, ou
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Exportar Excel para CSV com Linhas em Branco Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-- [Como Abrir e Limpar Arquivos CSV Usando Aspose.Cells para .NET (Tutorial de Manipulação de Dados)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
-- [Carregar CSV e Exportar para JSON Usando Aspose.Cells para .NET: Um Guia Abrangente](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Exportar Excel para CSV com Linhas em Branco Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
+- [Como Abrir e Limpar Arquivos CSV Usando Aspose.Cells para .NET (Tutorial de Manipulação de Dados)](/cells/pt/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
+- [Carregar CSV e Exportar para JSON Usando Aspose.Cells para .NET: Um Guia Abrangente](/cells/pt/net/import-export/load-csv-export-json-aspose-cells-dotnet/)

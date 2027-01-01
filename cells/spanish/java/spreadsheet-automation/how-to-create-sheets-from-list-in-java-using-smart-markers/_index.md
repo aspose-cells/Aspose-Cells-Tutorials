@@ -280,6 +280,6 @@ A continuación, podría explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar características adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Crear hojas de detalle en Java con Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Crear múltiples hojas en Excel con Java – Guía completa basada en plantillas](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Crear libro de Excel con Smart Markers – Guía Java](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Crear hojas de detalle en Java con Aspose.Cells smart markers](/cells/es/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Crear múltiples hojas en Excel con Java – Guía completa basada en plantillas](/cells/es/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Crear libro de Excel con Smart Markers – Guía Java](/cells/es/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

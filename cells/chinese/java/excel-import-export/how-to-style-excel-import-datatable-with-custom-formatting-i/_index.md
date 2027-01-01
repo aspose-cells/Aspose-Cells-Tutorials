@@ -212,6 +212,6 @@ System.out.println("Header bold? " + isBold);
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [如何使用 Aspose.Cells for Java 创建并格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [如何使用 Aspose.Cells for Java 为 Excel 单元格设置样式并添加超链接](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-- [Aspose.Cells for Java：高效创建与格式化 Excel 工作簿的实战](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [如何使用 Aspose.Cells for Java 创建并格式化 Excel 单元格：一步步指南](/cells/zh/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [如何使用 Aspose.Cells for Java 为 Excel 单元格设置样式并添加超链接](/cells/zh/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Aspose.Cells for Java：高效创建与格式化 Excel 工作簿的实战](/cells/zh/java/getting-started/aspose-cells-java-workbook-creation-guide/)

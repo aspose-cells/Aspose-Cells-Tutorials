@@ -264,6 +264,6 @@ Next, try:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ställ in talformat i Excel med Java – Komplett guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Applicera talformat i Excel med Java – Komplett Aspose.Cells‑guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Hur man skapar Excel‑arbetsbok med valutformat och fet stil i Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Ställ in talformat i Excel med Java – Komplett guide](/cells/sv/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Applicera talformat i Excel med Java – Komplett Aspose.Cells‑guide](/cells/sv/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Hur man skapar Excel‑arbetsbok med valutformat och fet stil i Java](/cells/sv/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

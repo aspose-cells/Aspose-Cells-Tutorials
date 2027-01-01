@@ -201,6 +201,6 @@ Conversion complete. PPTX saved to: YOUR_DIRECTORY\output.pptx
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Πώς να αντιγράψετε Pivot Table σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Κατάσταση Επεξεργασιμότητας Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [Πώς να αποθηκεύσετε αρχεία Excel σε πολλαπλές μορφές χρησιμοποιώντας Aspose.Cells .NET (Οδηγός 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/el/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Πώς να αντιγράψετε Pivot Table σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Κατάσταση Επεξεργασιμότητας Πλαισίου Κειμένου](/cells/el/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Πώς να αποθηκεύσετε αρχεία Excel σε πολλαπλές μορφές χρησιμοποιώντας Aspose.Cells .NET (Οδηγός 2023)](/cells/el/net/workbook-operations/aspose-cells-net-save-excel-formats/)

@@ -202,6 +202,6 @@ Ahora puedes **convert Excel workbook HTML** con confianza, incrustar esos archi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Exportar propiedades del libro de Excel y de la hoja a HTML usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Exportar Excel a HTML preservando estilos de borde usando Aspose.Cells para Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Exportar propiedades del libro de Excel y de la hoja a HTML usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Cómo exportar Excel a HTML con líneas de cuadrícula usando Aspose.Cells para .NET](/cells/es/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Exportar Excel a HTML preservando estilos de borde usando Aspose.Cells para Java](/cells/es/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)

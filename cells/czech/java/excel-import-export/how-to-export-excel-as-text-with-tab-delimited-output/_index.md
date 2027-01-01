@@ -198,6 +198,6 @@ Po spuštění programu:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
 
-- [jak exportovat excel – průvodce textem s oddělovačem tabulátoru](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
-- [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Jak uložit Excel jako text s Aspose.Cells – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
+- [jak exportovat excel – průvodce textem s oddělovačem tabulátoru](/cells/cs/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
+- [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/cs/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Jak uložit Excel jako text s Aspose.Cells – krok za krokem](/cells/cs/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)

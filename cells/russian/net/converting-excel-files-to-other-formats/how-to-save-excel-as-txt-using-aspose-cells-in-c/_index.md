@@ -210,6 +210,6 @@ A: Используйте `txtOptions.ExportFormattedValues = true`. Это за
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Сохранить Excel как текст — Полное руководство C# по экспорту Excel в TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [Создать новую рабочую книгу и экспортировать Excel в TXT с точностью](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [Создать новую рабочую книгу — Экспортировать Excel в TXT с полной точностью](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [Сохранить Excel как текст — Полное руководство C# по экспорту Excel в TXT](/cells/ru/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [Создать новую рабочую книгу и экспортировать Excel в TXT с точностью](/cells/ru/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [Создать новую рабочую книгу — Экспортировать Excel в TXT с полной точностью](/cells/ru/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

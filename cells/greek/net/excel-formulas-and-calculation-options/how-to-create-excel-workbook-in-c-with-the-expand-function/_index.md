@@ -205,6 +205,6 @@ class Program
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Υπολογίσετε την Συνεφαπτομένη σε Excel με C# – Δημιουργία Βιβλίου Εργασίας, Χρήση EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
-- [Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία Βιβλίου Εργασίας Excel με Συναρτήσεις Περιτύλιξης](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
-- [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Πώς να Υπολογίσετε την Συνεφαπτομένη σε Excel με C# – Δημιουργία Βιβλίου Εργασίας, Χρήση EXPAND,](/cells/el/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
+- [Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία Βιβλίου Εργασίας Excel με Συναρτήσεις Περιτύλιξης](/cells/el/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
+- [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/el/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

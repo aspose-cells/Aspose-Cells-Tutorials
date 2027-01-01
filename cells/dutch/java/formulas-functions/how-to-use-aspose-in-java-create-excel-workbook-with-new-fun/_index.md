@@ -219,6 +219,6 @@ Voel je vrij om de formules aan te passen, meer werkbladen toe te voegen, of dez
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Aspose Cells te gebruiken – Excel Engine Tutorials voor Java](/cells/english/java/calculation-engine/)
-- [Hoe een aangepaste statische waarde‑functie te maken in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-- [Aspose.Cells voor Java&#58; Hoe Excel‑werkmappen efficiënt te maken en op te maken](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
+- [Hoe Aspose Cells te gebruiken – Excel Engine Tutorials voor Java](/cells/nl/java/calculation-engine/)
+- [Hoe een aangepaste statische waarde‑functie te maken in Aspose.Cells Java](/cells/nl/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
+- [Aspose.Cells voor Java&#58; Hoe Excel‑werkmappen efficiënt te maken en op te maken](/cells/nl/java/getting-started/aspose-cells-java-workbook-creation-guide/)

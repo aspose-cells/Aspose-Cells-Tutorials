@@ -237,6 +237,6 @@ if __name__ == "__main__":
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Оптимизация расчётов Excel с помощью Aspose.Cells Java: мастерство цепочек расчётов для эффективной обработки книг](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Как загрузить книгу Excel и задать размеры печати с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Установка номера первой страницы в Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Оптимизация расчётов Excel с помощью Aspose.Cells Java: мастерство цепочек расчётов для эффективной обработки книг](/cells/ru/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Как загрузить книгу Excel и задать размеры печати с помощью Aspose.Cells для .NET](/cells/ru/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Установка номера первой страницы в Excel](/cells/ru/net/excel-page-setup/set-excel-first-page-number/)

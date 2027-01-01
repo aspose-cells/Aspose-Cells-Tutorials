@@ -219,6 +219,6 @@ Bir sonraki dışa aktarma rutininizde deneyin—kullanıcılarınız daha temiz
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose.Cells for .NET ile Çalışma Sayfasında Satır Yüksekliğini Ayarlama](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Aspose.Cells for .NET Kullanarak Excel Hücre Adlarını Satır ve Sütun İndekslerine Dönüştürme](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Aspose.Cells .NET ile Excel'de Çalışma Sayfası Sekmesi Renklerini Ayarlama - Kapsamlı Rehber](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Çalışma Sayfasında Satır Yüksekliğini Ayarlama](/cells/tr/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Aspose.Cells for .NET Kullanarak Excel Hücre Adlarını Satır ve Sütun İndekslerine Dönüştürme](/cells/tr/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel'de Çalışma Sayfası Sekmesi Renklerini Ayarlama - Kapsamlı Rehber](/cells/tr/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

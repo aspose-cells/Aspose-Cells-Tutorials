@@ -240,6 +240,6 @@ void CreateConditionalFormattingWorkbook()
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτοματοποιήστε τη Μορφοποίηση Υπό Όρους του Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Δημιουργήστε ένα Βιβλίο Εργασίας Excel χρησιμοποιώντας το Aspose.Cells σε Java: Οδηγός Βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Αυτοματοποιήστε τη Μορφοποίηση Υπό Όρους του Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/el/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/el/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Δημιουργήστε ένα Βιβλίο Εργασίας Excel χρησιμοποιώντας το Aspose.Cells σε Java: Οδηγός Βήμα‑βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)

@@ -212,6 +212,6 @@ Si buscas ampliar este patrón, prueba combinar la inserción de comentarios con
 
 ## Tutoriales relacionados
 
-- [Añadir imagen a comentario de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Añadir imagen a comentario de Excel con Aspose.Cells para Java: Guía completa](/cells/es/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Añadir imagen a comentario de Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Añadir imagen a comentario de Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

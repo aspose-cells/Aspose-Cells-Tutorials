@@ -190,6 +190,6 @@ Silakan bereksperimen dengan rentang sumber yang berbeda, atau gabungkan teknik 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengubah Sumber Data Tabel Pivot Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Menguasai Pemformatan Tabel Pivot di .NET Menggunakan Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [Mengakses Sumber Data Eksternal Tabel Pivot di .NET menggunakan Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Cara Mengubah Sumber Data Tabel Pivot Menggunakan Aspose.Cells untuk .NET | Panduan Analisis Data](/cells/id/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Menguasai Pemformatan Tabel Pivot di .NET Menggunakan Aspose.Cells](/cells/id/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [Mengakses Sumber Data Eksternal Tabel Pivot di .NET menggunakan Aspose.Cells](/cells/id/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

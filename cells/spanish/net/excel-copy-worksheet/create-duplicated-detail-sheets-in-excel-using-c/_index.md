@@ -302,6 +302,6 @@ namespace ExcelDetailSheetsDemo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo nombrar hojas automáticamente – Generar múltiples hojas en C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
-- [Cómo crear hojas de cálculo – Guía paso a paso para generación dinámica de Excel](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
-- [Cómo generar informe de Excel en C# – Guía completa usando SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
+- [Cómo nombrar hojas automáticamente – Generar múltiples hojas en C#](/cells/es/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
+- [Cómo crear hojas de cálculo – Guía paso a paso para generación dinámica de Excel](/cells/es/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
+- [Cómo generar informe de Excel en C# – Guía completa usando SmartMarker](/cells/es/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)

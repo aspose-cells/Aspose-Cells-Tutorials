@@ -275,6 +275,6 @@ Thử nghiệm với mẫu đặt tên, thêm nhiều marker hơn, và tích h�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo báo cáo Excel động bằng Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Điền dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Cách tạo và hợp nhất workbook Excel bằng Aspose.Cells cho Java | Hướng dẫn đầy đủ](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Tạo báo cáo Excel động bằng Aspose.Cells .NET Smart Markers](/cells/vi/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Điền dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/vi/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Cách tạo và hợp nhất workbook Excel bằng Aspose.Cells cho Java | Hướng dẫn đầy đủ](/cells/vi/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

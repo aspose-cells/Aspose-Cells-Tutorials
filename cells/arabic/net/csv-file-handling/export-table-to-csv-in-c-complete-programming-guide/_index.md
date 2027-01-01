@@ -286,6 +286,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحميل CSV وتصديره إلى JSON باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [تحميل CSV وتصديره إلى JSON باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/ar/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [تصدير Excel CSV الصفوف الفارغة Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [تصدير Excel CSV الصفوف الفارغة Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)

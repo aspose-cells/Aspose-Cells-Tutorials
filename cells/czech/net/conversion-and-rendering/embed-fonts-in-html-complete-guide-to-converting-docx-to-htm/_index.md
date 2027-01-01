@@ -283,6 +283,6 @@ Pokud vás zajímají další kroky, podívejte se na **jak převést DOCX do HT
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak nakonfigurovat nastavení HTML Cross-Type v Aspose.Cells .NET pro konverzi Excelu do HTML](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
-- [Jak řídit komentáře při exportu HTML v .NET pomocí Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
-- [Jak implementovat vlastní Stream Provider pro export HTML v Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
+- [Jak nakonfigurovat nastavení HTML Cross-Type v Aspose.Cells .NET pro konverzi Excelu do HTML](/cells/cs/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
+- [Jak řídit komentáře při exportu HTML v .NET pomocí Aspose.Cells](/cells/cs/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
+- [Jak implementovat vlastní Stream Provider pro export HTML v Aspose.Cells .NET](/cells/cs/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)

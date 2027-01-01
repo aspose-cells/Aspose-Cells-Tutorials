@@ -289,6 +289,6 @@ Masz więcej pytań? zostaw komentarz lub zapoznaj się z naszym następnym samo
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak scalić i zmienić nazwę arkuszy Excel przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak usunąć arkusze Excel po nazwie przy użyciu Aspose.Cells w .NET dla efektywnego zarządzania plikami](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
-- [Jak dostosować nazwę zakładki pojedynczego arkusza w HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
+- [Jak scalić i zmienić nazwę arkuszy Excel przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/pl/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak usunąć arkusze Excel po nazwie przy użyciu Aspose.Cells w .NET dla efektywnego zarządzania plikami](/cells/pl/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
+- [Jak dostosować nazwę zakładki pojedynczego arkusza w HTML przy użyciu Aspose.Cells dla .NET](/cells/pl/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)

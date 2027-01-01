@@ -237,6 +237,6 @@ Silakan bereksperimen dengan jumlah digit, delimiter, dan pilihan rentang yang b
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Simpan Excel sebagai txt – Panduan Lengkap C# untuk Mengekspor Angka dengan Digit Signifikan](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Cara mengekspor Excel ke TXT dengan digit signifikan terbatas menggunakan Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Atur Pemisah Sel Kustom – Ekspor Tabel Excel ke TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Simpan Excel sebagai txt – Panduan Lengkap C# untuk Mengekspor Angka dengan Digit Signifikan](/cells/id/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Cara mengekspor Excel ke TXT dengan digit signifikan terbatas menggunakan Java](/cells/id/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Atur Pemisah Sel Kustom – Ekspor Tabel Excel ke TXT](/cells/id/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

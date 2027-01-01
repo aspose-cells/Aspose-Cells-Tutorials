@@ -217,6 +217,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Excel에서 셀의 이름이 지정된 범위 만들기](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [.NET에서 Aspose.Cells를 사용한 이름이 지정된 범위 수식 구현](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [Aspose.Cells .NET을 사용해 워크북 범위 수준 이름이 지정된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel에서 셀의 이름이 지정된 범위 만들기](/cells/ko/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [.NET에서 Aspose.Cells를 사용한 이름이 지정된 범위 수식 구현](/cells/ko/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [Aspose.Cells .NET을 사용해 워크북 범위 수준 이름이 지정된 범위 만들기](/cells/ko/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

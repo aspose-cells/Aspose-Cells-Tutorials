@@ -187,6 +187,6 @@ Siéntete libre de adaptar el ejemplo a tus propios modelos de datos y experimen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar un rango nombrado con alcance del libro de trabajo en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Crear estilo de rango nombrado en Excel con Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-- [Cómo crear y guardar un libro de trabajo Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Cómo implementar un rango nombrado con alcance del libro de trabajo en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/es/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Crear estilo de rango nombrado en Excel con Aspose Cells Java](/cells/es/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
+- [Cómo crear y guardar un libro de trabajo Excel como SVG usando Aspose.Cells para Java](/cells/es/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

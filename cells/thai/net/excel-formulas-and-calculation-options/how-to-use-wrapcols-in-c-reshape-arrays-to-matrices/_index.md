@@ -199,6 +199,6 @@ workbook.CalculateFormula();
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อแสดงช่วงเซลล์เป็นป้ายข้อมูลในแผนภูมิ](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อจัดกลุ่มแถวและคอลัมน์ใน Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [วิธีใช้ฟังก์ชัน IF ของ Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อแสดงช่วงเซลล์เป็นป้ายข้อมูลในแผนภูมิ](/cells/th/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อจัดกลุ่มแถวและคอลัมน์ใน Excel](/cells/th/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [วิธีใช้ฟังก์ชัน IF ของ Excel](/cells/th/java/basic-excel-functions/how-to-use-excel-if-function/)

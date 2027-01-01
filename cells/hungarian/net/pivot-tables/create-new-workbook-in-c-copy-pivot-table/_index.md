@@ -239,6 +239,6 @@ Most végigmentünk egy **create new workbook** szituáción, amely **copy pivot
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Új pivot tábla létrehozása programozottan .NET‑ben](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-- [Hogyan változtassuk meg a pivot tábla forrásadatait Aspose.Cells for .NET használatával \| Adat-elemzési útmutató](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [Hogyan kezeljük az Excel pivot tábla kompatibilitását Aspose.Cells for .NET‑vel \| Adat-elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [Új pivot tábla létrehozása programozottan .NET‑ben](/cells/hu/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Hogyan változtassuk meg a pivot tábla forrásadatait Aspose.Cells for .NET használatával \| Adat-elemzési útmutató](/cells/hu/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [Hogyan kezeljük az Excel pivot tábla kompatibilitását Aspose.Cells for .NET‑vel \| Adat-elemzési útmutató](/cells/hu/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)

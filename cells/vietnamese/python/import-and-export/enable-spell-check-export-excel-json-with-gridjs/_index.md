@@ -263,6 +263,6 @@ Có thêm câu hỏi hoặc workbook khó khăn bạn đang vật lộn? Để l
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh với các ví dụ chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Xuất Excel sang JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
-- [Nhập Dữ Liệu JSON vào Excel Bằng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Cách Lọc Dữ Liệu Hiệu Quả Khi Tải Workbook Excel Bằng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Xuất Excel sang JSON](/cells/vi/java/excel-import-export/export-excel-to-json/)
+- [Nhập Dữ Liệu JSON vào Excel Bằng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/vi/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Cách Lọc Dữ Liệu Hiệu Quả Khi Tải Workbook Excel Bằng Aspose.Cells trong Java](/cells/vi/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

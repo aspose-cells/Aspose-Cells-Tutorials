@@ -206,6 +206,6 @@ Sẵn sàng khám phá thêm? Hãy thử xuất workbook đã sao chép ra PDF, 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách sao chép worksheet và giữ nguyên bảng pivot trong Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
-- [Cách sao chép bảng Pivot trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [Cách sao chép phạm vi và giữ nguyên bảng pivot trong Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Cách sao chép worksheet và giữ nguyên bảng pivot trong Java](/cells/vi/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
+- [Cách sao chép bảng Pivot trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/vi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [Cách sao chép phạm vi và giữ nguyên bảng pivot trong Java](/cells/vi/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)

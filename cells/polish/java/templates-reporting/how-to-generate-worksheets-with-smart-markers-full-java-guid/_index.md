@@ -220,6 +220,6 @@ Teraz, gdy opanowałeś generowanie arkuszy, możesz zgłębić:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak automatyzować Excel Smart Markers przy użyciu Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Jak dodać arkusze w Excel przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Jak automatyzować Excel Smart Markers przy użyciu Aspose.Cells for Java](/cells/pl/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Jak dodać arkusze w Excel przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

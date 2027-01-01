@@ -280,6 +280,6 @@ class Item
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.Cells .NET 创建 Excel 列表对象：一步一步指南](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 表格 | 步骤指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [如何使用 Aspose.Cells for .NET 导出可见的 Excel 行：一步一步指南](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [使用 Aspose.Cells .NET 创建 Excel 列表对象：一步一步指南](/cells/zh/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 表格 | 步骤指南](/cells/zh/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [如何使用 Aspose.Cells for .NET 导出可见的 Excel 行：一步一步指南](/cells/zh/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)

@@ -284,6 +284,6 @@ Acabamos de **convertir JSON a Excel** usando Aspose.Cells SmartMarker, cubriend
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Importar JSON a Excel de manera eficiente usando Aspose.Cells para Java: Guía completa](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Importar datos JSON a Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Importar JSON a Excel sin esfuerzo usando Aspose.Cells para .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
+- [Importar JSON a Excel de manera eficiente usando Aspose.Cells para Java: Guía completa](/cells/es/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Importar datos JSON a Excel usando Aspose.Cells Java: Guía completa](/cells/es/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Importar JSON a Excel sin esfuerzo usando Aspose.Cells para .NET](/cells/es/net/import-export/import-json-excel-aspose-cells-net/)

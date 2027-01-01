@@ -227,6 +227,6 @@ Experimenteer met deze variaties om het patroon aan te passen aan jouw specifiek
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe bereik te kopiëren en een draaitabel te behouden in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Nieuwe werkmap maken in Java – volledige gids voor het kopiëren van een draaitabel](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Draaitabel kopiëren tussen werkmappen – stapsgewijze Java‑gids](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Hoe bereik te kopiëren en een draaitabel te behouden in Java](/cells/nl/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Nieuwe werkmap maken in Java – volledige gids voor het kopiëren van een draaitabel](/cells/nl/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Draaitabel kopiëren tussen werkmappen – stapsgewijze Java‑gids](/cells/nl/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

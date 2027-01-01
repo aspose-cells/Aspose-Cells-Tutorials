@@ -245,6 +245,6 @@ output/
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells for .NET를 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Aspose.Cells .NET에서 피벗 테이블용 슬라이서 만들기](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [.NET에서 프로그래밍 방식으로 새 피벗 테이블 만들기](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Aspose.Cells for .NET를 사용하여 Excel에서 피벗 테이블 만들기](/cells/ko/net/pivot-tables/create-pivot-table/)
+- [Aspose.Cells .NET에서 피벗 테이블용 슬라이서 만들기](/cells/ko/net/excel-slicers-management/create-slicer-pivot-table/)
+- [.NET에서 프로그래밍 방식으로 새 피벗 테이블 만들기](/cells/ko/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

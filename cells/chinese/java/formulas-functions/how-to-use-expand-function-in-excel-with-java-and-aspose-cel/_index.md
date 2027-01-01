@@ -192,6 +192,6 @@ A1 = 42
 
 以下教程紧密围绕本指南中演示的技术，帮助您进一步扩展技能。每篇资源都提供完整可运行的代码示例和逐步解释，助您掌握更多 API 功能并探索项目中的替代实现方案。
 
-- [使用 Java 在 Excel 中展开数组 – 步骤指南](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [Java 动态数组公式：创建 Excel 工作簿并计算所有公式](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [如何在 Java Excel 工作簿中使用 SEQUENCE – 步骤指南](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [使用 Java 在 Excel 中展开数组 – 步骤指南](/cells/zh/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [Java 动态数组公式：创建 Excel 工作簿并计算所有公式](/cells/zh/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [如何在 Java Excel 工作簿中使用 SEQUENCE – 步骤指南](/cells/zh/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

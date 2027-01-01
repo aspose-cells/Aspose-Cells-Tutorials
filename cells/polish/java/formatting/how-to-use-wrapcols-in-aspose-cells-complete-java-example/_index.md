@@ -277,6 +277,6 @@ Gotowy na kolejny poziom? Spróbuj wprowadzić rzeczywistą kolekcję danych do 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać Aspose Cells – samouczki silnika Excel dla Java](/cells/english/java/calculation-engine/)
-- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Jak używać Aspose Cells – samouczki silnika Excel dla Java](/cells/pl/java/calculation-engine/)
+- [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/pl/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak wczytać i zapisać Excel jako CSV przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/pl/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)

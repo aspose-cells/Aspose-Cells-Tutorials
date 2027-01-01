@@ -242,6 +242,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Копировать сводную таблицу в C# — Полное пошаговое руководство](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [Создать новую книгу Excel — Копировать и дублировать сводную таблицу](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [copy rows excel — Сохранить сводную таблицу при дублировании строк](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [Копировать сводную таблицу в C# — Полное пошаговое руководство](/cells/ru/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [Создать новую книгу Excel — Копировать и дублировать сводную таблицу](/cells/ru/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [copy rows excel — Сохранить сводную таблицу при дублировании строк](/cells/ru/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

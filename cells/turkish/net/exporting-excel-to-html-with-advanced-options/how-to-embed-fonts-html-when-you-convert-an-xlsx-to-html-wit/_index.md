@@ -241,6 +241,6 @@ Farklı fontlar, büyük çalışma kitapları veya çoklu sayfa dışa aktarım
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Excel'den HTML'ye Fontları Gömme – Tam Kılavuz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
-- [Excel'den HTML'ye Fontları Gömme – Tam Kılavuz](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
-- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
+- [Excel'den HTML'ye Fontları Gömme – Tam Kılavuz](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
+- [Excel'den HTML'ye Fontları Gömme – Tam Kılavuz](/cells/tr/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
+- [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/tr/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)

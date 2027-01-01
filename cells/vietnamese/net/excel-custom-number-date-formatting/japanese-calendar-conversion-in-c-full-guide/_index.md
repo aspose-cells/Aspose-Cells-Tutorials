@@ -261,6 +261,6 @@ Có cách tiếp cận nào bạn muốn chia sẻ? Hãy để lại bình luậ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Làm Chủ Hệ Thống Ngày 1904 trong Excel Sử Dụng Aspose.Cells Java cho Các Hoạt Động Ô Hiệu Quả](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Chuyển Đổi Tham Chiếu Ô Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
-- [Làm Chủ Chuyển Đổi HTML sang Excel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
+- [Làm Chủ Hệ Thống Ngày 1904 trong Excel Sử Dụng Aspose.Cells Java cho Các Hoạt Động Ô Hiệu Quả](/cells/vi/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Chuyển Đổi Tham Chiếu Ô Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/vi/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
+- [Làm Chủ Chuyển Đổi HTML sang Excel Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/aspose-cells-net-html-layout-conversion/)

@@ -218,6 +218,6 @@ From here you can explore more advanced scenarios—such as batch processing mul
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Cách mở tệp Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Cách tải tệp Excel mà không có biểu đồ bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [Cách lưu sổ làm việc Excel trong Java bằng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cách mở tệp Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn đầy đủ](/cells/vi/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Cách tải tệp Excel mà không có biểu đồ bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Cách lưu sổ làm việc Excel trong Java bằng Aspose.Cells](/cells/vi/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

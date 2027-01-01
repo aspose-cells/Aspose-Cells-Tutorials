@@ -207,6 +207,6 @@ namespace ExcelToTxtDemo
 
 以下教程涵盖了与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [将 Excel 保存为文本 – 完整的 C# 指南，导出 Excel 为 TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
-- [创建新工作簿并使用精度导出 Excel 为 TXT](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
-- [创建新工作簿 – 使用完整精度导出 Excel 为 TXT](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
+- [将 Excel 保存为文本 – 完整的 C# 指南，导出 Excel 为 TXT](/cells/zh/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
+- [创建新工作簿并使用精度导出 Excel 为 TXT](/cells/zh/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
+- [创建新工作簿 – 使用完整精度导出 Excel 为 TXT](/cells/zh/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)

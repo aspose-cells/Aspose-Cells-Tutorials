@@ -235,6 +235,6 @@ A: Sí. Aspose.Cells es una biblioteca Java pura y no requiere que Excel esté i
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo filtrar celdas en blanco en Excel usando Aspose.Cells for Java: Guía completa](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Cómo filtrar datos de manera eficiente al cargar libros de Excel usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Obtener índices de filas ocultas después de actualizar el filtro automático en Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Cómo filtrar celdas en blanco en Excel usando Aspose.Cells for Java: Guía completa](/cells/es/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Cómo filtrar datos de manera eficiente al cargar libros de Excel usando Aspose.Cells en Java](/cells/es/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Obtener índices de filas ocultas después de actualizar el filtro automático en Excel](/cells/es/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

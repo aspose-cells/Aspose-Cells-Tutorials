@@ -195,6 +195,6 @@ Anda kini tahu cara **set print area** dan mengekspor sebuah Excel
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [How to export Excel to PNG – full step‑by‑step guide](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [How to export excel range as image with C# and Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [How to export Excel to PNG – full step‑by‑step guide](/cells/id/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [How to export excel range as image with C# and Aspose.Cells](/cells/id/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [excel sheet to png – Export a Pivot Table as PNG in C#](/cells/id/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

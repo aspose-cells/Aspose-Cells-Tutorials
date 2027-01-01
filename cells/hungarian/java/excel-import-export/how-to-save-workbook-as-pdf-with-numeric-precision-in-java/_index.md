@@ -153,6 +153,6 @@ Készen áll a további felfedezésre? Próbáljon meg fejlécet/láblécet hozz
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan exportáljunk PDF-et Excelből – Teljes útmutató a munkafüzet PDF-ként mentéséhez](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Hogyan állítsuk be a PDF opciókat C#-ban – Export Excel to PDF teljes irányítással](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Munkafüzet mentése PDF-ként C#-ban – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Hogyan exportáljunk PDF-et Excelből – Teljes útmutató a munkafüzet PDF-ként mentéséhez](/cells/hu/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Hogyan állítsuk be a PDF opciókat C#-ban – Export Excel to PDF teljes irányítással](/cells/hu/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Munkafüzet mentése PDF-ként C#-ban – Export Excel to PDF/A‑3b](/cells/hu/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

@@ -211,6 +211,6 @@ Conversion successful! PPTX saved to YOUR_DIRECTORY/Result.pptx
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-- [Как конвертировать диаграммы Excel в SVG с использованием Aspose.Cells в Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/ru/java/advanced-excel-charts/trendline-analysis/)
+- [Как конвертировать диаграммы Excel в SVG с использованием Aspose.Cells в Java](/cells/ru/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: пошаговое руководство](/cells/ru/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

@@ -276,6 +276,6 @@ Masz pytania lub chcesz podzielić się, jak dostosowałeś przepływ pracy? zos
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Efektywna obsługa plików Excel: ładowanie plików bez wykresów przy użyciu Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
-- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Efektywna obsługa plików Excel: ładowanie plików bez wykresów przy użyciu Aspose.Cells .NET](/cells/pl/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
+- [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/pl/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

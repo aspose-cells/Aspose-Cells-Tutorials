@@ -200,6 +200,6 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 
 ## 接下来你可以学习什么？
 
-- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [使用 Aspose.Cells Java 从 Excel 导出 XML 数据：分步指南](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 从 Excel 单元格检索数据：综合指南](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/zh/java/import-export/aspose-cells-java-export-excel-html5/)
+- [使用 Aspose.Cells Java 从 Excel 导出 XML 数据：分步指南](/cells/zh/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [如何使用 Aspose.Cells Java 从 Excel 单元格检索数据：综合指南](/cells/zh/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

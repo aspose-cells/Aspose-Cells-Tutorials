@@ -301,6 +301,6 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML：完整指南](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML（无框架脚本）](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-- [使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML：完整指南](/cells/zh/net/workbook-operations/export-excel-html-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML（无框架脚本）](/cells/zh/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

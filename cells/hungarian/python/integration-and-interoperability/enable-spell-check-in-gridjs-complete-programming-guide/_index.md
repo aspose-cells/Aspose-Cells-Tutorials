@@ -283,6 +283,6 @@ Ha bármilyen problémába ütköztél, vagy ötleteid vannak a funkcionalitás 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állíts be nyelvet Excel fájlokban az Aspose.Cells .NET használatával a többnyelvű támogatáshoz](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-- [Hogyan ellenőrizd a munkalap jelszóvédelmét Excelben az Aspose.Cells for .NET használatával](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-- [Hogyan ellenőrizd a VBA projekt zárolásait Excel fájlokban az Aspose.Cells for .NET használatával](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
+- [Hogyan állíts be nyelvet Excel fájlokban az Aspose.Cells .NET használatával a többnyelvű támogatáshoz](/cells/hu/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Hogyan ellenőrizd a munkalap jelszóvédelmét Excelben az Aspose.Cells for .NET használatával](/cells/hu/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Hogyan ellenőrizd a VBA projekt zárolásait Excel fájlokban az Aspose.Cells for .NET használatával](/cells/hu/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)

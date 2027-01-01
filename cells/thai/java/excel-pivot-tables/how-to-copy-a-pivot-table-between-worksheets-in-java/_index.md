@@ -229,6 +229,6 @@ Pivot table copied successfully.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [วิธีคัดลอกช่วงใน Java – คัดลอก Pivot Table ด้วย Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-- [วิธีคัดลอก Pivot Table ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
-- [คัดลอก Pivot Table Excel – คู่มือขั้นตอนโดยใช้ Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
+- [วิธีคัดลอกช่วงใน Java – คัดลอก Pivot Table ด้วย Aspose.Cells](/cells/th/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
+- [วิธีคัดลอก Pivot Table ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/th/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
+- [คัดลอก Pivot Table Excel – คู่มือขั้นตอนโดยใช้ Java](/cells/th/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)

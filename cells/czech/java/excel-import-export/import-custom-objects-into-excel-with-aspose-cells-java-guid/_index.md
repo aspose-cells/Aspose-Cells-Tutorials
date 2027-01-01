@@ -184,6 +184,6 @@ Dále prozkoumejte související témata, jako je **java export do excelu** s gr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Importovat vlastní objekty do sloučených buněk Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
-- [Importovat data z ArrayList do Excelu s Aspose.Cells pro Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
-- [Tutoriály pro import a export dat v Excelu pro Aspose.Cells Java](/cells/english/java/import-export/)
+- [Importovat vlastní objekty do sloučených buněk Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/cs/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
+- [Importovat data z ArrayList do Excelu s Aspose.Cells pro Java](/cells/cs/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
+- [Tutoriály pro import a export dat v Excelu pro Aspose.Cells Java](/cells/cs/java/import-export/)

@@ -194,6 +194,6 @@ public class HtmlFreezeTopRows {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีแช่แข็ง Panes ใน Excel ด้วย Java – Aspose.Cells](/cells/english/java/advanced-features/)
-- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [วิธีแช่แข็ง Panes ใน Excel ด้วย Java – Aspose.Cells](/cells/th/java/advanced-features/)
+- [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/th/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/th/java/workbook-operations/excel-to-html-aspose-cells-java/)

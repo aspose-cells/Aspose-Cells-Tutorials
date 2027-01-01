@@ -258,6 +258,6 @@ class Program
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/zh/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像](/cells/zh/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/zh/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

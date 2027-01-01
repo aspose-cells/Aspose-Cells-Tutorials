@@ -205,6 +205,6 @@ A: 再次使用 `PdfSaveOptions`，并在保存前设置 `PdfSaveOptions.Passwor
 
 ## 接下来你应该学习什么？
 
-- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [使用 Aspose.Cells for .NET 通过自定义字体保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET&#58; 将 Excel 图表导出为 PDF 的分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [使用 Aspose.Cells for .NET 通过自定义字体保存 Excel 工作簿为 PDF](/cells/zh/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET&#58; 将 Excel 图表导出为 PDF 的分步指南](/cells/zh/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

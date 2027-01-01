@@ -227,6 +227,6 @@ Dále prozkoumejte související témata, jako je **převod xlsx do pdf**, **exp
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak exportovat Excel do HTML – Zachovat zmrazené panely v C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Jak exportovat Excel do HTML s mřížkou pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Export Excel do HTML pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
+- [Jak exportovat Excel do HTML – Zachovat zmrazené panely v C#](/cells/cs/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Jak exportovat Excel do HTML s mřížkou pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Export Excel do HTML pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/cs/net/workbook-operations/export-excel-to-html-aspose-cells-net/)

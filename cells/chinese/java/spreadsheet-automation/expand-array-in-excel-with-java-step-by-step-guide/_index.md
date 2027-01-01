@@ -271,6 +271,6 @@ public class ExpandArrayDemo {
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.Cells for Java 向 Excel 工作簿插入行](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-- [如何使用 Aspose.Cells for Java 在 Excel 中插入列 - 综合指南](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-- [如何使用 Aspose.Cells for Java 在 Excel 中选择单元格范围（2023 指南）](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [如何使用 Aspose.Cells for Java 向 Excel 工作簿插入行](/cells/zh/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中插入列 - 综合指南](/cells/zh/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [如何使用 Aspose.Cells for Java 在 Excel 中选择单元格范围（2023 指南）](/cells/zh/java/range-management/aspose-cells-java-select-cell-ranges-excel/)

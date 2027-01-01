@@ -261,6 +261,6 @@ public class CopyRangeDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [วิธีอัปเดตแหล่งข้อมูลพีโวท์เทเบิลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือเชิงลึก](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [เพิ่มประสิทธิภาพการโหลดพีโวท์เทเบิลใน Java ด้วย Aspose.Cells – คู่มือเชิงลึก](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
-- [วิธีคัดลอกพีโวท์เทเบิลใน C# – แปลง Excel เป็น PPTX, คัดลอกช่วง & สร้าง Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [วิธีอัปเดตแหล่งข้อมูลพีโวท์เทเบิลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือเชิงลึก](/cells/th/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [เพิ่มประสิทธิภาพการโหลดพีโวท์เทเบิลใน Java ด้วย Aspose.Cells – คู่มือเชิงลึก](/cells/th/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
+- [วิธีคัดลอกพีโวท์เทเบิลใน C# – แปลง Excel เป็น PPTX, คัดลอกช่วง & สร้าง Textbox](/cells/th/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

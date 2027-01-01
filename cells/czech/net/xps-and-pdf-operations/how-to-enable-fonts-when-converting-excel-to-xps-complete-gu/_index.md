@@ -186,6 +186,6 @@ Máte otázky ohledně pokročilejších scénářů — například vklád�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Jak extrahovat písma z Excel souborů pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/cs/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Jak extrahovat písma z Excel souborů pomocí Aspose.Cells pro .NET](/cells/cs/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/cs/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

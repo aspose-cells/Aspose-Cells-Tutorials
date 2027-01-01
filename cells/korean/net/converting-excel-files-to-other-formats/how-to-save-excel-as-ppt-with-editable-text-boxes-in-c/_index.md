@@ -203,6 +203,6 @@ Next, explore related topics such as **exporting Excel charts as high‑resoluti
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Aspose.Cells .NET를 사용하여 Excel에 텍스트 상자를 추가하고 접근하는 방법 | 단계별 가이드](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Aspose.Cells .NET를 사용하여 Excel 시트를 이미지로 변환하는 방법 (단계별 가이드)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/ko/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Aspose.Cells .NET를 사용하여 Excel에 텍스트 상자를 추가하고 접근하는 방법 | 단계별 가이드](/cells/ko/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Aspose.Cells .NET를 사용하여 Excel 시트를 이미지로 변환하는 방법 (단계별 가이드)](/cells/ko/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

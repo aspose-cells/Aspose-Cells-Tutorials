@@ -248,6 +248,6 @@ Jeśli napotkasz problemy, sprawdź dokumentację Aspose pod kątem najnowszych 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak przekonwertować Excel do PDF w Javie przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [Konwertuj SmartArt do grupy kształtów w Javie przy użyciu Aspose.Cells&#58; Kompletny przewodnik](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
-- [Jak dodać i stylizować kształty w Excelu przy użyciu Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
+- [Jak przekonwertować Excel do PDF w Javie przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku](/cells/pl/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Konwertuj SmartArt do grupy kształtów w Javie przy użyciu Aspose.Cells&#58; Kompletny przewodnik](/cells/pl/java/images-shapes/convert-smartart-group-shapes-java/)
+- [Jak dodać i stylizować kształty w Excelu przy użyciu Aspose.Cells Java](/cells/pl/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)

@@ -248,6 +248,6 @@ Punya pertanyaan atau contoh penggunaan menarik yang ingin dibagikan? Tinggalkan
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Menambahkan Gambar ke Komentar Excel dengan Aspose.Cells for Java: Panduan Lengkap](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-- [Cara Menambahkan Garis Tanda Tangan ke Gambar di Excel Menggunakan Java dan Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
-- [Cara Menambahkan Teks Rich HTML di Excel Menggunakan Aspose.Cells for Java: Panduan Lengkap](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
+- [Menambahkan Gambar ke Komentar Excel dengan Aspose.Cells for Java: Panduan Lengkap](/cells/id/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Cara Menambahkan Garis Tanda Tangan ke Gambar di Excel Menggunakan Java dan Aspose.Cells](/cells/id/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
+- [Cara Menambahkan Teks Rich HTML di Excel Menggunakan Aspose.Cells for Java: Panduan Lengkap](/cells/id/java/formatting/add-html-rich-text-excel-aspose-cells-java/)

@@ -221,6 +221,6 @@ Kísérletezz különböző dátumtartományokkal, színekkel és feltételes sz
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása Pythonban az Aspose.Cells segítségével](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Excel munkafüzet létrehozása Pythonban – Lépésről‑lépésre útmutató az Aspose.Cells segítségével](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Excel munkafüzet létrehozása Pythonban – Teljes útmutató az Aspose.Cells segítségével](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Excel munkafüzet létrehozása Pythonban az Aspose.Cells segítségével](/cells/hu/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Excel munkafüzet létrehozása Pythonban – Lépésről‑lépésre útmutató az Aspose.Cells segítségével](/cells/hu/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Excel munkafüzet létrehozása Pythonban – Teljes útmutató az Aspose.Cells segítségével](/cells/hu/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

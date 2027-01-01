@@ -255,6 +255,6 @@ for (int i = 0; i < customerGroups.size(); i++) {
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Excel におけるテンプレート データ バインディング: C# でテンプレートを Populate](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
-- [データを Excel にエクスポート: C# の配列からテンプレートを Populate](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
-- [Excel でデータを繰り返す – SmartMarker でテンプレートを Populate](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
+- [Excel におけるテンプレート データ バインディング: C# でテンプレートを Populate](/cells/ja/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
+- [データを Excel にエクスポート: C# の配列からテンプレートを Populate](/cells/ja/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
+- [Excel でデータを繰り返す – SmartMarker でテンプレートを Populate](/cells/ja/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)

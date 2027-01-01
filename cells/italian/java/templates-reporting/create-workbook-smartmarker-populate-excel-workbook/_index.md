@@ -165,6 +165,6 @@ Hai un'idea curiosa? Lascia un commento, e buona programmazione!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑per‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida alle Operazioni sul Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑per‑Passo](/cells/it/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida alle Operazioni sul Workbook](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/it/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

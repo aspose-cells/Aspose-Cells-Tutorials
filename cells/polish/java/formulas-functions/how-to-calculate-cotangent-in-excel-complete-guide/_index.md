@@ -227,6 +227,6 @@ Poniżej znajduje się **cały plik źródłowy**, który możesz skopiować i w
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak używać funkcji Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Jak ustawić język w plikach Excel przy użyciu Aspose.Cells .NET dla wsparcia wielojęzycznego](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
+- [Jak używać funkcji Excel IF](/cells/pl/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Java](/cells/pl/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Jak ustawić język w plikach Excel przy użyciu Aspose.Cells .NET dla wsparcia wielojęzycznego](/cells/pl/net/formulas-functions/specify-language-excel-aspose-cells-net/)

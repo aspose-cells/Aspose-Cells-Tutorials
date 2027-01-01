@@ -206,6 +206,6 @@ Próximos pasos que podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [cómo exportar pivot a png en C# – Guía paso a paso](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Exportar tabla dinámica como imagen con C# – Guía completa](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Actualizar tabla dinámica de Excel en C# – Exportar como imagen PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [cómo exportar pivot a png en C# – Guía paso a paso](/cells/es/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Exportar tabla dinámica como imagen con C# – Guía completa](/cells/es/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Actualizar tabla dinámica de Excel en C# – Exportar como imagen PNG](/cells/es/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

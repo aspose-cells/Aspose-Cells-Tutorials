@@ -225,6 +225,6 @@ Nästa steg, utforska relaterade ämnen som **C# Excel automation med formler**,
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel-arbetsbok programatiskt med Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
-- [Skapa Excel-arbetsbok från JSON – Komplett Aspose.Cells‑guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
-- [Hur man skapar arbetsbok med Smart Markers – Aspose.Cells‑guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
+- [Skapa Excel-arbetsbok programatiskt med Smart Markers](/cells/sv/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
+- [Skapa Excel-arbetsbok från JSON – Komplett Aspose.Cells‑guide](/cells/sv/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
+- [Hur man skapar arbetsbok med Smart Markers – Aspose.Cells‑guide](/cells/sv/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)

@@ -204,6 +204,6 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するテーマを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [Aspose.Cells Java でワークブックスコープの名前付き範囲を実装し、Excel データ管理を強化する方法](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells for Java を使用して Excel リストオブジェクトにコメントを設定する方法 | ステップバイステップガイド](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Aspose.Cells for Java で Excel ピボットテーブルのソースを更新する包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells Java でワークブックスコープの名前付き範囲を実装し、Excel データ管理を強化する方法](/cells/ja/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel リストオブジェクトにコメントを設定する方法 | ステップバイステップガイド](/cells/ja/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Aspose.Cells for Java で Excel ピボットテーブルのソースを更新する包括的ガイド](/cells/ja/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

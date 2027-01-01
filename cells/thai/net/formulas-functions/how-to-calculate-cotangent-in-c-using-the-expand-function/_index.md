@@ -234,6 +234,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
 
-- [วิธีคำนวณคอตังเจนต์ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
-- [วิธีประเมินสูตรใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
-- [วิธีขยายอาเรย์ใน C# ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
+- [วิธีคำนวณคอตังเจนต์ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
+- [วิธีประเมินสูตรใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/th/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
+- [วิธีขยายอาเรย์ใน C# ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด](/cells/th/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)

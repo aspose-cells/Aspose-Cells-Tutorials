@@ -256,6 +256,6 @@ grid_options.ExportFormulas = True
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Импорт JSON‑данных в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Загрузка CSV и экспорт в JSON с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-- [Экспорт данных Excel с помощью Aspose.Cells .NET: Полное руководство для бесшовного экспорта данных](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
+- [Импорт JSON‑данных в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Загрузка CSV и экспорт в JSON с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
+- [Экспорт данных Excel с помощью Aspose.Cells .NET: Полное руководство для бесшовного экспорта данных](/cells/ru/net/import-export/export-excel-data-aspose-cells-net-guide/)

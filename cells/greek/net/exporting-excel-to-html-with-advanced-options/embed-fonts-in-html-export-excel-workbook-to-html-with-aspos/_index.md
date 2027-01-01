@@ -175,6 +175,6 @@ saveOptions.CssClassPrefix = "myExcel_";
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Ορισμός Προεπιλεγμένης Γραμματοσειράς στη Μετατροπή Excel σε HTML με Aspose.Cells για .NET | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/el/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Ορισμός Προεπιλεγμένης Γραμματοσειράς στη Μετατροπή Excel σε HTML με Aspose.Cells για .NET | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/el/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

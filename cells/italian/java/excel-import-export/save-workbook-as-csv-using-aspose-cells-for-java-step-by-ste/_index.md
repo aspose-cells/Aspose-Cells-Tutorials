@@ -224,6 +224,6 @@ Ora sai come **salvare una cartella di lavoro come CSV** con Aspose.Cells per Ja
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Ritaglia e salva file Excel come CSV usando Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-- [Come salvare una cartella di lavoro Excel in Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/it/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Ritaglia e salva file Excel come CSV usando Aspose.Cells in Java](/cells/it/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Come salvare una cartella di lavoro Excel in Java usando Aspose.Cells](/cells/it/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)

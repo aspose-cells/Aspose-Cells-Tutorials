@@ -246,6 +246,6 @@ public class NewFunctionsDemo {
 
 以下のチュートリアルは、本ガイドで示したテクニックを踏まえてさらに深く掘り下げる内容です。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells Java を使って Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Aspose.Cells で Excel ファイルを Java に保存 – ワークブック自動化のマスタリング](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells Java を使って Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/ja/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Aspose.Cells で Excel ファイルを Java に保存 – ワークブック自動化のマスタリング](/cells/ja/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

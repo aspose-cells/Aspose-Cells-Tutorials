@@ -253,6 +253,6 @@ Ao dominar **exportar Excel para HTML**, **salvar pasta de trabalho como HTML** 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Exportar Excel para HTML Preservando Estilos de Bordas Usando Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-- [Exportar Excel para HTML usando IStreamProvider & Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-- [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Exportar Excel para HTML Preservando Estilos de Bordas Usando Aspose.Cells for Java](/cells/pt/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
+- [Exportar Excel para HTML usando IStreamProvider & Aspose.Cells for Java: Um Guia Abrangente](/cells/pt/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
+- [Como Exportar Dados do Excel para HTML5 Usando Aspose.Cells Java](/cells/pt/java/import-export/aspose-cells-java-export-excel-html5/)

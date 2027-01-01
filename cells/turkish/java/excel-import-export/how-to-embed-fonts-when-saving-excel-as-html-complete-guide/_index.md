@@ -215,6 +215,6 @@ Bir sonraki adıma hazır mısınız? **saving Excel as PDF with embedded fonts*
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for C# ile Excel'i HTML olarak kaydederken yazı tiplerini nasıl gömeceğiniz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Excel'i HTML olarak kaydederken wrapcols kullanma ve yazı tiplerini gömme](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Bir çalışma kitabını kaydederken HTML'de yazı tiplerini nasıl gömeceğiniz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Aspose.Cells for C# ile Excel'i HTML olarak kaydederken yazı tiplerini nasıl gömeceğiniz](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Excel'i HTML olarak kaydederken wrapcols kullanma ve yazı tiplerini gömme](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Bir çalışma kitabını kaydederken HTML'de yazı tiplerini nasıl gömeceğiniz](/cells/tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

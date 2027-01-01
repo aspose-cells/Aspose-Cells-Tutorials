@@ -205,6 +205,6 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.Cells .NET 删除 Excel 行：完整指南](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells 删除行 – 在 Excel 中保护标题行](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [使用 Aspose.Cells for Java 高效管理 Excel 行：插入和删除行](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [如何使用 Aspose.Cells .NET 删除 Excel 行：完整指南](/cells/zh/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells 删除行 – 在 Excel 中保护标题行](/cells/zh/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [使用 Aspose.Cells for Java 高效管理 Excel 行：插入和删除行](/cells/zh/java/worksheet-management/aspose-cells-java-row-operations-excel/)

@@ -223,6 +223,6 @@ foreach (var tbl in worksheet.Tables)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إزالة الفلتر التلقائي من جداول Excel باستخدام C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
-- [مسح واجهة الفلتر في Excel باستخدام C# – إزالة زر AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [كيفية استخدام AutoFilter في أتمتة Excel باستخدام C# – دليل كامل خطوة بخطوة](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
+- [كيفية إزالة الفلتر التلقائي من جداول Excel باستخدام C#](/cells/ar/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
+- [مسح واجهة الفلتر في Excel باستخدام C# – إزالة زر AutoFilter](/cells/ar/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [كيفية استخدام AutoFilter في أتمتة Excel باستخدام C# – دليل كامل خطوة بخطوة](/cells/ar/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)

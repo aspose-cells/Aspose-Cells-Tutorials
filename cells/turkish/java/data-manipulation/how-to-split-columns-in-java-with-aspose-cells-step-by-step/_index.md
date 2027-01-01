@@ -215,6 +215,6 @@ Bu desenleri ustalaşarak, iş ihtiyaçlarınıza ölçeklenebilen sağlam, otom
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [aspose cells java – İsimleri Sütunlara Böl](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Aspose.Cells Kullanarak Java'da Excel Sütunlarını Otomatik Sığdırma](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Aspose.Cells Java ile Excel'de Boş Sütunları Silme&#58; Kapsamlı Bir Rehber](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – İsimleri Sütunlara Böl](/cells/tr/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Aspose.Cells Kullanarak Java'da Excel Sütunlarını Otomatik Sığdırma](/cells/tr/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Aspose.Cells Java ile Excel'de Boş Sütunları Silme&#58; Kapsamlı Bir Rehber](/cells/tr/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

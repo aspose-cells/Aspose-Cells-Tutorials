@@ -252,6 +252,6 @@ Vyzkoušejte to, rozbijte to a pak to vylepšete. To je nejlepší způsob, jak 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Jak exportovat data Excelu do HTML5 pomocí Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Jak efektivně filtrovat data při načítání Excel sešitů pomocí Aspose.Cells v Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Jak exportovat data Excelu do HTML5 pomocí Aspose.Cells Java](/cells/cs/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Jak efektivně filtrovat data při načítání Excel sešitů pomocí Aspose.Cells v Java](/cells/cs/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

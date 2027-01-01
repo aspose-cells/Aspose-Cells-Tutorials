@@ -225,6 +225,6 @@ Tem perguntas sobre casos de borda ou particularidades de bibliotecas? Deixe um 
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Automação Excel com Aspose.Cells .NET: Criar Pasta de Trabalho & Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Como Criar Intervalos Nomeados com Escopo de Pasta de Trabalho no Excel Usando Aspose.Cells .NET](/cells/pt/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Automação Excel com Aspose.Cells .NET: Criar Pasta de Trabalho & Definir Links Externos](/cells/pt/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

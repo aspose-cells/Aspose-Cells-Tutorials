@@ -203,6 +203,6 @@ Conversion successful! PDF/A file created at YOUR_DIRECTORY/output.pdf
 
 以下教程涵盖与本指南技术紧密相关的主题，提供完整的代码示例和分步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何在 Java 中使用 Aspose.Cells 将 Excel 转换为 PDF：分步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-- [使用 Aspose.Cells 在 Java 中将 Excel 转换为符合标准的 PDF：完整指南](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
-- [Aspose.Cells Java：将 Excel 工作簿转换为 PDF 的完整指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
+- [如何在 Java 中使用 Aspose.Cells 将 Excel 转换为 PDF：分步指南](/cells/zh/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [使用 Aspose.Cells 在 Java 中将 Excel 转换为符合标准的 PDF：完整指南](/cells/zh/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
+- [Aspose.Cells Java：将 Excel 工作簿转换为 PDF 的完整指南](/cells/zh/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)

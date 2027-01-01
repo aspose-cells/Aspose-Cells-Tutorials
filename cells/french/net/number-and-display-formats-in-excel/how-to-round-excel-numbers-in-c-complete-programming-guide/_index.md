@@ -249,6 +249,6 @@ Expérimentez avec différentes valeurs de `SignificantDigits`, intégrez le cod
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment charger du HTML dans Excel avec Aspose.Cells for .NET : Guide de précision](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
-- [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Comment charger un classeur Excel sans noms définis avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Comment charger du HTML dans Excel avec Aspose.Cells for .NET : Guide de précision](/cells/fr/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
+- [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells for .NET](/cells/fr/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Comment charger un classeur Excel sans noms définis avec Aspose.Cells for .NET](/cells/fr/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)

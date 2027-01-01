@@ -221,6 +221,6 @@ Feel free to experiment, tweak the formula, or integrate this snippet into a lar
 
 ## 다음에 배울 내용은?
 
-- [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정 명명된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위 만들기 및 스타일 적용 | 단계별 가이드](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-- [Aspose.Cells .NET(C# 가이드)으로 Excel에서 유니온 범위 만들기 및 사용](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정 명명된 범위 만들기](/cells/ko/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위 만들기 및 스타일 적용 | 단계별 가이드](/cells/ko/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [Aspose.Cells .NET(C# 가이드)으로 Excel에서 유니온 범위 만들기 및 사용](/cells/ko/net/range-management/excel-union-range-aspose-cells-net/)

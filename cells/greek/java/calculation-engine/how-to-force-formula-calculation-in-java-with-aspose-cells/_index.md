@@ -174,6 +174,6 @@ public class ExpandDemo {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Κατακτήστε το Aspose Cells Java Διακοπή Υπολογισμού Τύπων Βιβλίου Εργασίας](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Εξαναγκασμός Υπολογισμού Τύπων σε C# – Πλήρης Οδηγός για Αυτοματοποίηση Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Υλοποίηση Προσαρμοσμένου Μηχανισμού Υπολογισμού με Aspose.Cells για .NET | Βελτίωση Τύπων Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Κατακτήστε το Aspose Cells Java Διακοπή Υπολογισμού Τύπων Βιβλίου Εργασίας](/cells/el/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Εξαναγκασμός Υπολογισμού Τύπων σε C# – Πλήρης Οδηγός για Αυτοματοποίηση Excel](/cells/el/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Υλοποίηση Προσαρμοσμένου Μηχανισμού Υπολογισμού με Aspose.Cells για .NET | Βελτίωση Τύπων Excel](/cells/el/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

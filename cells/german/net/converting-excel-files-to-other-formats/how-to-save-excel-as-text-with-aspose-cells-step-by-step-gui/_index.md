@@ -262,6 +262,6 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel als Textdatei mit benutzerdefiniertem Trennzeichen speichern mit Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel als txt speichern – Vollständiger C#‑Leitfaden zum Exportieren von Zahlen mit signifikanten Stellen](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Wie man Excel‑Dateien in mehreren Formaten mit Aspose.Cells .NET speichert (2023‑Leitfaden)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Excel als Textdatei mit benutzerdefiniertem Trennzeichen speichern mit Aspose.Cells](/cells/de/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel als txt speichern – Vollständiger C#‑Leitfaden zum Exportieren von Zahlen mit signifikanten Stellen](/cells/de/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Wie man Excel‑Dateien in mehreren Formaten mit Aspose.Cells .NET speichert (2023‑Leitfaden)](/cells/de/net/workbook-operations/aspose-cells-net-save-excel-formats/)

@@ -210,6 +210,6 @@ Bu bilgiyle, **indeksle satırı kaldır** işlevini güvenle uygulayabilir, ver
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells .NET ile Excel Satırını Silme: Kapsamlı Kılavuz](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Satır Silme – Excel'de Başlık Satırını Korumak](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Java için Aspose.Cells ile Excel'de Verimli Satır Yönetimi: Satır Ekleme ve Silme](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Aspose.Cells .NET ile Excel Satırını Silme: Kapsamlı Kılavuz](/cells/tr/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Satır Silme – Excel'de Başlık Satırını Korumak](/cells/tr/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Java için Aspose.Cells ile Excel'de Verimli Satır Yönetimi: Satır Ekleme ve Silme](/cells/tr/java/worksheet-management/aspose-cells-java-row-operations-excel/)

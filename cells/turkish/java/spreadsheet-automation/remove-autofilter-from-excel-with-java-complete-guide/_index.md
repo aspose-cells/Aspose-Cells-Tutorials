@@ -169,6 +169,6 @@ Denemekten çekinmeyin ve herhangi bir sorunla karşılaşırsanız yorumlarda b
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Excel'de Aspose.Cells Java kullanarak AutoFilter 'Begins With' Uygulama](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-- [Aspose.Cells for Java ile Excel'de 'Ends With' Autofilter Uygulama: Kapsamlı Kılavuz](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Aspose.Cells in Java kullanarak Excel Çalışma Kitaplarını Yüklerken Verileri Verimli Bir Şekilde Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Excel'de Aspose.Cells Java kullanarak AutoFilter 'Begins With' Uygulama](/cells/tr/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Aspose.Cells for Java ile Excel'de 'Ends With' Autofilter Uygulama: Kapsamlı Kılavuz](/cells/tr/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Aspose.Cells in Java kullanarak Excel Çalışma Kitaplarını Yüklerken Verileri Verimli Bir Şekilde Filtreleme](/cells/tr/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)

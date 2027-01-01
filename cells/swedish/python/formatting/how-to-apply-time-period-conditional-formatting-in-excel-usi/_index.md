@@ -246,6 +246,6 @@ Lycka till med kodningen, och njut av den visuella tydlighet som villkorsformate
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Mästra villkorsformatering i Excel med Aspose.Cells .NET : En omfattande guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
-- [Mästra Aspose.Cells .NET : Applicera villkorsformatering på alternerande rader i Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
-- [Mästra villkorsformatering med anpassade typsnitt i Excel med Aspose.Cells för .NET och C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
+- [Mästra villkorsformatering i Excel med Aspose.Cells .NET : En omfattande guide](/cells/sv/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
+- [Mästra Aspose.Cells .NET : Applicera villkorsformatering på alternerande rader i Excel](/cells/sv/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
+- [Mästra villkorsformatering med anpassade typsnitt i Excel med Aspose.Cells för .NET och C#](/cells/sv/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)

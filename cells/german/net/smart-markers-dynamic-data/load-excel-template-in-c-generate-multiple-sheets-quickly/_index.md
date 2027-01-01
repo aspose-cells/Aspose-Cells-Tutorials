@@ -241,6 +241,6 @@ namespace ExcelSmartMarkerDemo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Wie man Excel‑Blätter mit Aspose.Cells .NET in Bilder konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-- [Wie man XML‑Daten mit Aspose.Cells für .NET in Excel importiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
+- [Wie man Excel‑Blätter mit Aspose.Cells für .NET zusammenführt und umbenennt : Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Wie man Excel‑Blätter mit Aspose.Cells .NET in Bilder konvertiert (Schritt‑für‑Schritt‑Anleitung)](/cells/de/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Wie man XML‑Daten mit Aspose.Cells für .NET in Excel importiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/net/import-export/import-xml-data-net-aspose-cells-guide/)

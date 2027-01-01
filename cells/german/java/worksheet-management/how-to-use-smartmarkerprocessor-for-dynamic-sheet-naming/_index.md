@@ -224,6 +224,6 @@ Experimentieren Sie gern – ändern Sie das Namensmuster, probieren Sie verschi
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
-- [Wie man Aspose.Cells für Excel‑Slicer‑Automatisierung in Java verwendet](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-- [Wie man Aspose zum Verwalten von Excel‑Hyperlinks in Java einsetzt](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
-- [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Wie man Aspose.Cells für Excel‑Slicer‑Automatisierung in Java verwendet](/cells/de/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [Wie man Aspose zum Verwalten von Excel‑Hyperlinks in Java einsetzt](/cells/de/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
+- [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

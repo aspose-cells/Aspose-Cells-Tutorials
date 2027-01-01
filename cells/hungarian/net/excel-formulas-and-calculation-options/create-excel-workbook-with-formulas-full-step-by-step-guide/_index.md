@@ -232,6 +232,6 @@ Kísérletezz, törj el dolgokat, majd hozd vissza a saját módosításaiddal. 
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel automatizálás Aspose.Cells .NET‑vel: Munkafüzet és képlet számítások mesterfokon](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Excel automatizálás Aspose.Cells .NET‑vel: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS‑ként Aspose.Cells for .NET‑vel](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Excel automatizálás Aspose.Cells .NET‑vel: Munkafüzet és képlet számítások mesterfokon](/cells/hu/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Excel automatizálás Aspose.Cells .NET‑vel: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/hu/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Hogyan hozzunk létre és mentsünk Excel munkafüzetet ODS‑ként Aspose.Cells for .NET‑vel](/cells/hu/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

@@ -267,6 +267,6 @@ Bir sonraki zorluğa hazır mısınız? Özel slayt ana temaları eklemeyi, prog
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells Java Kullanarak Bir Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-- [Aspose.Cells Java ile Ölçeklenebilir Vektör Grafikleri (SVG) Olarak Excel Grafiklerini Dışa Aktarma](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java Kullanarak Bir Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/tr/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/tr/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
+- [Aspose.Cells Java ile Ölçeklenebilir Vektör Grafikleri (SVG) Olarak Excel Grafiklerini Dışa Aktarma](/cells/tr/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

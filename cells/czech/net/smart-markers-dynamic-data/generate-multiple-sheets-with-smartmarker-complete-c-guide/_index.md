@@ -249,6 +249,6 @@ Pokud narazíte na problém, zanechte komentář níže nebo se podívejte do of
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak sloučit a přejmenovat Excel listy pomocí Aspose.Cells pro .NET : Krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
-- [Jak spojit Excel listy do jediného textového souboru pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-- [Převod Excel listů do PDF pomocí Aspose.Cells pro .NET : Krok za krokem](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
+- [Jak sloučit a přejmenovat Excel listy pomocí Aspose.Cells pro .NET : Krok za krokem](/cells/cs/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
+- [Jak spojit Excel listy do jediného textového souboru pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
+- [Převod Excel listů do PDF pomocí Aspose.Cells pro .NET : Krok za krokem](/cells/cs/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)

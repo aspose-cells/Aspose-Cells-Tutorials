@@ -215,6 +215,6 @@ Nyugodtan kísérletezzen különböző tartománycímekkel, több pivot táblá
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Oldalbeállítások másolása munkalapok között Excelben az Aspose.Cells Java használatával](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
-- [Excel munkalapok másolása munkafüzetek között](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
+- [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Oldalbeállítások másolása munkalapok között Excelben az Aspose.Cells Java használatával](/cells/hu/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
+- [Excel munkalapok másolása munkafüzetek között](/cells/hu/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)

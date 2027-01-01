@@ -169,6 +169,6 @@ Szczęśliwego kodowania i niech Twoje macierze zawsze rozlewają się dokładni
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells for Java&#58; Przewodnik krok po kroku](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Jak zaznaczać zakresy komórek w Excelu przy użyciu Aspose.Cells for Java (przewodnik 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [Jak ustawić aktywną komórkę w Excelu przy użyciu Aspose.Cells for Java&#58; Kompletny przewodnik](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [Jak konwertować nazwy komórek Excel na indeksy przy użyciu Aspose.Cells for Java&#58; Przewodnik krok po kroku](/cells/pl/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Jak zaznaczać zakresy komórek w Excelu przy użyciu Aspose.Cells for Java (przewodnik 2023)](/cells/pl/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Jak ustawić aktywną komórkę w Excelu przy użyciu Aspose.Cells for Java&#58; Kompletny przewodnik](/cells/pl/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

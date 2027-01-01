@@ -222,6 +222,6 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать Excel в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
-- [Как скопировать несколько столбцов в Excel с помощью Aspose.Cells Java: полное руководство](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Как экспортировать Excel в PowerPoint – пошаговое руководство](/cells/ru/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
+- [Как скопировать несколько столбцов в Excel с помощью Aspose.Cells Java: полное руководство](/cells/ru/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: полное руководство](/cells/ru/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)

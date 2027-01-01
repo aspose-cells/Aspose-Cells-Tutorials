@@ -235,6 +235,6 @@ Programı derleyip çalıştırın; `Exported.txt` dosyası kaynak çalışma ki
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells ile .NET'te Excel Dosyalarını Dışa Aktarma: Kapsamlı Rehber](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Rehber](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Aspose.Cells ile .NET'te Excel Dosyalarını Dışa Aktarma: Kapsamlı Rehber](/cells/tr/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım Adım Rehber](/cells/tr/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET ile Excel Grafiklerini PDF'e Dışa Aktarma: Adım Adım Rehber](/cells/tr/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)

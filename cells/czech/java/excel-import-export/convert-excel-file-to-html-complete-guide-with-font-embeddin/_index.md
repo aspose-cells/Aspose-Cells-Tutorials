@@ -259,6 +259,6 @@ Máte problematický Excel soubor, se kterým bojujete? Zanechte komentář ní�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod Excelu do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-- [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Exportování komentářů při ukládání Excel souboru do HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
+- [Převod Excelu do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/cs/java/workbook-operations/convert-excel-html-aspose-cells-java/)
+- [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/cs/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Exportování komentářů při ukládání Excel souboru do HTML](/cells/cs/net/saving-and-exporting-excel-files-with-options/exporting-comments/)

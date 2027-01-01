@@ -224,6 +224,6 @@ Experimentieren Sie mit verschiedenen Datumsbereichen, Farben und bedingten Rege
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel‑Arbeitsbuch mit Python und Aspose.Cells erstellen](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Excel‑Arbeitsbuch mit Python – Schritt‑für‑Schritt‑Anleitung mit Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Excel‑Arbeitsbuch mit Python – Vollständige Anleitung mit Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Excel‑Arbeitsbuch mit Python und Aspose.Cells erstellen](/cells/de/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Excel‑Arbeitsbuch mit Python – Schritt‑für‑Schritt‑Anleitung mit Aspose.Cells](/cells/de/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Excel‑Arbeitsbuch mit Python – Vollständige Anleitung mit Aspose.Cells](/cells/de/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

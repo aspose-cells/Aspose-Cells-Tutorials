@@ -172,6 +172,6 @@ public class Office365FunctionsDemo {
 
 以下教程涵盖与本指南紧密相关的主题，构建在本指南展示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何使用 Aspose Cells – Java Excel 引擎教程](/cells/english/java/calculation-engine/)
-- [使用 Aspose.Cells Java 的自定义 SUM 函数：提升你的计算](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [如何在 Java 中使用 Aspose.Cells 实现 Excel 切片器自动化](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [如何使用 Aspose Cells – Java Excel 引擎教程](/cells/zh/java/calculation-engine/)
+- [使用 Aspose.Cells Java 的自定义 SUM 函数：提升你的计算](/cells/zh/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [如何在 Java 中使用 Aspose.Cells 实现 Excel 切片器自动化](/cells/zh/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

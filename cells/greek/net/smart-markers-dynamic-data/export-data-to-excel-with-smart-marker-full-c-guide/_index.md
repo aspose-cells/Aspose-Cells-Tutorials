@@ -202,6 +202,6 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική;
 
-- [Πώς να Εξάγετε Δεδομένα Excel σε HTML5 Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-- [Εξαγωγή Δεδομένων XML από Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
-- [Πώς να Ανακτήσετε Δεδομένα από Κελιά Excel Χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
+- [Πώς να Εξάγετε Δεδομένα Excel σε HTML5 Χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/import-export/aspose-cells-java-export-excel-html5/)
+- [Εξαγωγή Δεδομένων XML από Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/el/java/import-export/export-excel-xml-data-aspose-cells-java/)
+- [Πώς να Ανακτήσετε Δεδομένα από Κελιά Excel Χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/el/java/cell-operations/aspose-cells-java-data-retrieval-excel/)

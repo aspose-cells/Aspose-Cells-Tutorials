@@ -217,6 +217,6 @@ Boldog kódolást, és élvezze az éles, skálázható grafikákat, amelyeket a
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Hogyan exportáljunk Excel diagramokat SVG-be az Aspose.Cells Java segítségével skálázható vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Hogyan konvertáljunk SVG-t Excel diagramokból az Aspose.Cells Java használatával](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Hogyan exportáljunk Excel diagramokat SVG-be az Aspose.Cells Java segítségével skálázható vektorgrafikához](/cells/hu/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Hogyan konvertáljunk SVG-t Excel diagramokból az Aspose.Cells Java használatával](/cells/hu/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)

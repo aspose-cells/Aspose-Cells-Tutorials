@@ -220,6 +220,6 @@ Kísérletezzen nyugodtan a fent bemutatott opcionális beállításokkal, és i
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz komplett, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Excel diagram exportálása PowerPointba C#-val – komplett Aspose.Cells útmutató](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-- [Hogyan exportáljunk Excel-t PowerPointba C#-val – komplett útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-- [Hogyan exportáljunk alakzatokat Excelből PowerPointba – komplett útmutató](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
+- [Excel diagram exportálása PowerPointba C#-val – komplett Aspose.Cells útmutató](/cells/hu/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
+- [Hogyan exportáljunk Excel-t PowerPointba C#-val – komplett útmutató](/cells/hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
+- [Hogyan exportáljunk alakzatokat Excelből PowerPointba – komplett útmutató](/cells/hu/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)

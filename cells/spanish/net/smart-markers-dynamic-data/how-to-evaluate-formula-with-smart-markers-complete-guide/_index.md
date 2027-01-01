@@ -193,6 +193,6 @@ Hemos recorrido **cómo evaluar una fórmula** dentro de un archivo de Excel usa
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo implementar Smart Markers de Aspose.Cells en C# para informes dinámicos de Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Usar fórmulas dinámicas en Smart Markers de Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Evaluar IsBlank con Smart Markers en Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [Cómo implementar Smart Markers de Aspose.Cells en C# para informes dinámicos de Excel](/cells/es/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Usar fórmulas dinámicas en Smart Markers de Aspose.Cells](/cells/es/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Evaluar IsBlank con Smart Markers en Aspose.Cells](/cells/es/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

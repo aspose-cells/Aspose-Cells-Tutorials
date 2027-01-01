@@ -274,6 +274,6 @@ class SmartMarkerDetailSheetDemo
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [在 C# 中创建主从报表 – 使用 SmartMarker 填充 Excel 模板](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [如何使用 C# 和 Aspose.Cells 从模板生成 Excel](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – 填充 Excel 模板](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [在 C# 中创建主从报表 – 使用 SmartMarker 填充 Excel 模板](/cells/zh/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [如何使用 C# 和 Aspose.Cells 从模板生成 Excel](/cells/zh/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – 填充 Excel 模板](/cells/zh/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

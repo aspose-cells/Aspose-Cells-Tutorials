@@ -191,6 +191,6 @@ A1 = 42
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [توسيع المصفوفة في Excel باستخدام Java – دليل خطوة بخطوة](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
-- [صيغ المصفوفة الديناميكية في Java: إنشاء مصنف Excel وحساب جميع الصيغ](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [كيفية استخدام SEQUENCE في مصنف Excel باستخدام Java – دليل خطوة بخطوة](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
+- [توسيع المصفوفة في Excel باستخدام Java – دليل خطوة بخطوة](/cells/ar/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
+- [صيغ المصفوفة الديناميكية في Java: إنشاء مصنف Excel وحساب جميع الصيغ](/cells/ar/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [كيفية استخدام SEQUENCE في مصنف Excel باستخدام Java – دليل خطوة بخطوة](/cells/ar/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)

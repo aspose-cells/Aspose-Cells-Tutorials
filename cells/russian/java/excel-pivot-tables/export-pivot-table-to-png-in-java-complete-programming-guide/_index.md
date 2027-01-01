@@ -247,6 +247,6 @@ public class PivotTableExporter {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Автоматизация стилизации и сохранения сводных таблиц Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-- [Манипуляция сводными таблицами Excel с Aspose.Cells Java: Полное руководство](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
+- [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Автоматизация стилизации и сохранения сводных таблиц Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
+- [Манипуляция сводными таблицами Excel с Aspose.Cells Java: Полное руководство](/cells/ru/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)

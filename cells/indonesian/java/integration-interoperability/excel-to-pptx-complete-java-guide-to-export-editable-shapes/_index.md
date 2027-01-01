@@ -218,6 +218,6 @@ Silakan bereksperimen, memecahkan sesuatu, dan kemudian menyatukannya kembali—
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Cara Menambahkan dan Mengakses Kotak Teks di Excel menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Cara Mengonversi Sheet Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/id/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Cara Menambahkan dan Mengakses Kotak Teks di Excel menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/id/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Cara Mengonversi Sheet Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑per‑Langkah)](/cells/id/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

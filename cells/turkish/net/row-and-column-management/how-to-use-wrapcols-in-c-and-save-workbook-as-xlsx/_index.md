@@ -222,6 +222,6 @@ Kodlamaktan keyif alın ve Excel iş akışlarınızı otomatikleştirmenin tad�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#'ta wrapcols nasıl kullanılır – Excel WRAPROWS ve Formülleri Yeniden Hesaplama ile Tam Kılavuz](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
-- [C#'ta WRAPCOLS Nasıl Kullanılır – Excel'de Bir Diziyi Matrise Dönüştürme](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-- [WRAPCOLS Nasıl Kullanılır – C# Excel Otomasyonu için Tam Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
+- [C#'ta wrapcols nasıl kullanılır – Excel WRAPROWS ve Formülleri Yeniden Hesaplama ile Tam Kılavuz](/cells/tr/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
+- [C#'ta WRAPCOLS Nasıl Kullanılır – Excel'de Bir Diziyi Matrise Dönüştürme](/cells/tr/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
+- [WRAPCOLS Nasıl Kullanılır – C# Excel Otomasyonu için Tam Kılavuz](/cells/tr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)

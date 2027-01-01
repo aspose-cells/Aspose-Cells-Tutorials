@@ -244,6 +244,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装方法を検討するのに役立ちます。
 
-- [C# でピボットテーブルをコピー – 完全ステップバイステップガイド](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
-- [新しい Excel ブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Excel 行のコピー – 行を複製しながらピボットテーブルを保持](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
+- [C# でピボットテーブルをコピー – 完全ステップバイステップガイド](/cells/ja/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
+- [新しい Excel ブックの作成 – ピボットテーブルのコピーと複製](/cells/ja/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Excel 行のコピー – 行を複製しながらピボットテーブルを保持](/cells/ja/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)

@@ -224,6 +224,6 @@ Nyní víte, jak **create excel workbook c#**, naplnit jej daty, **transpose col
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
-- [Mistrovství v stylování řádků a sloupců v Excelu s Aspose.Cells .NET&#58; Komplexní průvodce pro vývojáře](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
-- [Vytvořit Excel sešit s koláčovým grafem pomocí Aspose.Cells .NET – Komplexní průvodce](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor](/cells/cs/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Mistrovství v stylování řádků a sloupců v Excelu s Aspose.Cells .NET&#58; Komplexní průvodce pro vývojáře](/cells/cs/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
+- [Vytvořit Excel sešit s koláčovým grafem pomocí Aspose.Cells .NET – Komplexní průvodce](/cells/cs/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)

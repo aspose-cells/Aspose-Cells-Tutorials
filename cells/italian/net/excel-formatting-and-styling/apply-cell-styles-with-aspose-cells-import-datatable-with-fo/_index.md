@@ -247,6 +247,6 @@ Se incontri problemi, lascia un commento o consulta la documentazione ufficiale 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Importare DataTable in Excel Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Come Impostare Stili di Font in Excel Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Come Applicare Ombra al Testo in Excel Usando Aspose.Cells .NET: Guida Passo‑Passo](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [Come Importare DataTable in Excel Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/it/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Come Impostare Stili di Font in Excel Usando Aspose.Cells per .NET (Guida Passo‑Passo)](/cells/it/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Come Applicare Ombra al Testo in Excel Usando Aspose.Cells .NET: Guida Passo‑Passo](/cells/it/net/formatting/apply-text-shadow-aspose-cells-net/)

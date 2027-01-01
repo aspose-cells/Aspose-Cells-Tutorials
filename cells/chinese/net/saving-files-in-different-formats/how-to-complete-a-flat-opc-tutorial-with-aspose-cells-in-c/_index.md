@@ -233,6 +233,6 @@ namespace FlatOpcDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [如何在 .NET 中使用 Aspose.Cells 加载不含已定义名称的 Excel 工作簿](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 创建并保存为 ODS 格式的 Excel 工作簿](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [使用 Aspose.Cells for .NET 加载不含 VBA 宏的 Excel 文件 | 工作簿操作指南](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
+- [如何在 .NET 中使用 Aspose.Cells 加载不含已定义名称的 Excel 工作簿](/cells/zh/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 创建并保存为 ODS 格式的 Excel 工作簿](/cells/zh/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [使用 Aspose.Cells for .NET 加载不含 VBA 宏的 Excel 文件 | 工作簿操作指南](/cells/zh/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)

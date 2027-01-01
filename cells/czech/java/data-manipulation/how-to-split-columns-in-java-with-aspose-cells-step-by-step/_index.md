@@ -215,6 +215,6 @@ Osvojením si těchto vzorů můžete vytvářet robustní, automatizované work
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [aspose cells java – Rozdělení jmen do sloupců](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Automatické přizpůsobení šířky sloupců v Excelu v Javě pomocí Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Jak smazat prázdné sloupce v Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Rozdělení jmen do sloupců](/cells/cs/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Automatické přizpůsobení šířky sloupců v Excelu v Javě pomocí Aspose.Cells](/cells/cs/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Jak smazat prázdné sloupce v Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/cs/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

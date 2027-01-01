@@ -265,6 +265,6 @@ Probeer nu:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Getalopmaak instellen in Excel met Java – Complete gids](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Getalopmaak toepassen in Excel met Java – Complete Aspose.Cells gids](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Hoe een Excel-werkmap te maken met valutavormaat en vet lettertype in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Getalopmaak instellen in Excel met Java – Complete gids](/cells/nl/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Getalopmaak toepassen in Excel met Java – Complete Aspose.Cells gids](/cells/nl/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Hoe een Excel-werkmap te maken met valutavormaat en vet lettertype in Java](/cells/nl/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

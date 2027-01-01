@@ -246,6 +246,6 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 
 以下教程涵盖与本指南紧密相关的主题，构建在本教程演示的技术之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [如何使用 Aspose.Cells .NET 在 Excel 中应用文字阴影：分步指南](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/zh/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/zh/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [如何使用 Aspose.Cells .NET 在 Excel 中应用文字阴影：分步指南](/cells/zh/net/formatting/apply-text-shadow-aspose-cells-net/)

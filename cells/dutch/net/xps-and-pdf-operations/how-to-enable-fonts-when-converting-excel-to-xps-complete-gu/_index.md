@@ -189,6 +189,6 @@ Heb je vragen over meer geavanceerde scenario’s—zoals het insluiten van aang
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe letterstijlen in Excel instellen met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Hoe lettertypen uit Excel‑bestanden extraheren met Aspose.Cells voor .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Hoe Excel‑bladen naar afbeeldingen converteren met Aspose.Cells .NET (Stap‑voor‑stap gids)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Hoe letterstijlen in Excel instellen met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/nl/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Hoe lettertypen uit Excel‑bestanden extraheren met Aspose.Cells voor .NET](/cells/nl/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Hoe Excel‑bladen naar afbeeldingen converteren met Aspose.Cells .NET (Stap‑voor‑stap gids)](/cells/nl/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

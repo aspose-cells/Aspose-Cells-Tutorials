@@ -245,6 +245,6 @@ public class ExportShapeExample {
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel のシェイプ余白を調整する方法](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
-- [Aspose.Cells for Java を使用して Excel の 3D シェイプ書式設定を適用する方法](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
+- [Aspose.Cells for Java を使用して Excel のシェイプ余白を調整する方法](/cells/ja/java/images-shapes/excel-aspose-cells-java-shape-margins/)
+- [Aspose.Cells for Java を使用して Excel の 3D シェイプ書式設定を適用する方法](/cells/ja/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java ワークブック シェイプ コピー ガイド](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

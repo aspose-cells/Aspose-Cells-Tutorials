@@ -152,6 +152,6 @@ Klaar om meer te verkennen? Probeer headers/footers toe te voegen, afbeeldingen 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [Hoe PDF‑opties instellen in C# – Excel naar PDF exporteren met volledige controle](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [Werkmap opslaan als PDF in C# – Excel naar PDF/A‑3b exporteren](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF](/cells/nl/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [Hoe PDF‑opties instellen in C# – Excel naar PDF exporteren met volledige controle](/cells/nl/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [Werkmap opslaan als PDF in C# – Excel naar PDF/A‑3b exporteren](/cells/nl/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

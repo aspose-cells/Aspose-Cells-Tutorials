@@ -189,6 +189,6 @@ Experimentieren Sie gern mit unterschiedlichen Bereichen, DPI‑Einstellungen od
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Druckbereich in Excel festlegen und nach PowerPoint exportieren – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Excel‑Druckbereich nach HTML exportieren mit Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Druckbereich in Excel festlegen und nach PowerPoint exportieren – Schritt‑für‑Schritt‑Anleitung](/cells/de/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Excel‑Druckbereich nach HTML exportieren mit Aspose.Cells Java](/cells/de/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/de/net/headers-footers/set-print-area-excel-aspose-cells-net/)

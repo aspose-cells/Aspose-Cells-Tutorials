@@ -285,6 +285,6 @@ Feliz codificação, e aproveite gerar relatórios Excel bem elaborados diretame
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Automação Excel com Aspose.Cells .NET: Criar, formatar e salvar workbooks eficientemente](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
-- [Criar e salvar workbooks no formato Excel 97-2003 usando Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
-- [Criar e formatar gráficos 3D no Excel usando Aspose.Cells para .NET](/cells/english/net/charts/applying-3d-format/)
+- [Automação Excel com Aspose.Cells .NET: Criar, formatar e salvar workbooks eficientemente](/cells/pt/net/formatting/excel-automation-aspose-cells-create-format-save/)
+- [Criar e salvar workbooks no formato Excel 97-2003 usando Aspose.Cells](/cells/pt/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
+- [Criar e formatar gráficos 3D no Excel usando Aspose.Cells para .NET](/cells/pt/net/charts/applying-3d-format/)

@@ -265,6 +265,6 @@ namespace ExcelDateDemo
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [掌握 Aspose.Cells for Java 的 Excel 操作：工作簿操作与单元格样式教程](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
+- [掌握 Aspose.Cells for Java 的 Excel 操作：工作簿操作与单元格样式教程](/cells/zh/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel 操作 Aspose Cells Java 工作簿单元格迭代](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel 操作 Aspose Cells Java 工作簿加载单元格计数](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)

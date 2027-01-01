@@ -241,6 +241,6 @@ Ha hasznosnak találtad ezt az útmutatót, fontold meg a mintát tartalmazó re
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-- [Egyéni tartalomtípus tulajdonságok hozzáadása Excel munkafüzetekhez az Aspose.Cells Java használatával](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Hatékony Excel‑PDF konvertálás egyéni dátumformátumokkal az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
+- [Egyéni tartalomtípus tulajdonságok hozzáadása Excel munkafüzetekhez az Aspose.Cells Java használatával](/cells/hu/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Hatékony Excel‑PDF konvertálás egyéni dátumformátumokkal az Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

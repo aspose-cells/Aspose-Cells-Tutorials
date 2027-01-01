@@ -232,6 +232,6 @@ Hãy thử áp dụng, tùy chỉnh ví dụ cho các tệp của bạn, và đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Tự động hoá lọc Excel với Aspose.Cells trong Java: Hướng dẫn toàn diện về triển khai AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
-- [Cách tải tệp Excel mà không có biểu đồ bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/vi/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Tự động hoá lọc Excel với Aspose.Cells trong Java: Hướng dẫn toàn diện về triển khai AutoFilter](/cells/vi/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
+- [Cách tải tệp Excel mà không có biểu đồ bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/vi/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)

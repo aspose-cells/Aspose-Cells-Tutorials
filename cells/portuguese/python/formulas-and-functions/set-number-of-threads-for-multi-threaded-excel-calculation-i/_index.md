@@ -235,6 +235,6 @@ Acabamos de **definir número de threads** para um fluxo de trabalho Excel condu
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Otimizar Cálculos do Excel usando Aspose.Cells Java: Dominando Cadeias de Cálculo para Processamento Eficiente de Pastas de Trabalho](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
-- [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-- [Definir Número da Primeira Página no Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
+- [Otimizar Cálculos do Excel usando Aspose.Cells Java: Dominando Cadeias de Cálculo para Processamento Eficiente de Pastas de Trabalho](/cells/pt/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
+- [Como Carregar uma Pasta de Trabalho Excel & Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/pt/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [Definir Número da Primeira Página no Excel](/cells/pt/net/excel-page-setup/set-excel-first-page-number/)

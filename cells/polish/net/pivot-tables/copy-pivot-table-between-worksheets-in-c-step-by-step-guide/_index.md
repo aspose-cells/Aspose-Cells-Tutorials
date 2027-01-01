@@ -160,6 +160,6 @@ Szczęśliwego kodowania!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [Utwórz nowy skoroszyt Excel – Kopiuj i duplikuj tabelę przestawną](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-- [Jak skopiować zakres z tabelami przestawnymi w C# – Kompletny przewodnik](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
+- [Utwórz nowy skoroszyt – Jak skopiować arkusz z tabelą przestawną](/cells/pl/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [Utwórz nowy skoroszyt Excel – Kopiuj i duplikuj tabelę przestawną](/cells/pl/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
+- [Jak skopiować zakres z tabelami przestawnymi w C# – Kompletny przewodnik](/cells/pl/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)

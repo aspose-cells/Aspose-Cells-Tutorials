@@ -206,6 +206,6 @@ Silakan bereksperimen dengan format gambar, resolusi, dan skenario otomasi yang 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [cara mengekspor pivot ke png di C# – Panduan Langkah‑per‑Langkah](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
-- [Ekspor Tabel Pivot sebagai Gambar dengan C# – Panduan Lengkap](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
-- [Segarkan Tabel Pivot Excel di C# – Ekspor sebagai Gambar PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
+- [cara mengekspor pivot ke png di C# – Panduan Langkah‑per‑Langkah](/cells/id/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
+- [Ekspor Tabel Pivot sebagai Gambar dengan C# – Panduan Lengkap](/cells/id/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
+- [Segarkan Tabel Pivot Excel di C# – Ekspor sebagai Gambar PNG](/cells/id/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)

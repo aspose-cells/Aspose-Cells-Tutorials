@@ -223,6 +223,6 @@ def apply_yesterday_highlight(worksheet, address_range):
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.Cells로 Python Excel 워크북 만들기](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
-- [Aspose.Cells와 함께하는 Python Excel 워크북 만들기 – 단계별 가이드](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
-- [Aspose.Cells 완전 가이드로 Python Excel 워크북 만들기](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
+- [Aspose.Cells로 Python Excel 워크북 만들기](/cells/ko/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
+- [Aspose.Cells와 함께하는 Python Excel 워크북 만들기 – 단계별 가이드](/cells/ko/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
+- [Aspose.Cells 완전 가이드로 Python Excel 워크북 만들기](/cells/ko/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)

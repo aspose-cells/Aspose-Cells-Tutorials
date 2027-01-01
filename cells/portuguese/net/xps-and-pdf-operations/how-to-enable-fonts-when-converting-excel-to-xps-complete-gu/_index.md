@@ -187,6 +187,6 @@ Tem perguntas sobre cenários mais avançados—como incorporar fontes personali
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Definir Estilos de Fonte no Excel Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Como Extrair Fontes de Arquivos Excel Usando Aspose.Cells para .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Como Converter Planilhas Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Como Definir Estilos de Fonte no Excel Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/pt/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Como Extrair Fontes de Arquivos Excel Usando Aspose.Cells para .NET](/cells/pt/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Como Converter Planilhas Excel em Imagens Usando Aspose.Cells .NET (Guia Passo a Passo)](/cells/pt/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

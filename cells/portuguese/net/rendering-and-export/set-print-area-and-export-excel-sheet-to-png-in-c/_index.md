@@ -196,6 +196,6 @@ Agora você sabe como **definir a área de impressão** e exportar um Excel
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como exportar Excel para PNG – guia completo passo a passo](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
-- [Como exportar intervalo do Excel como imagem com C# e Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
-- [planilha Excel para PNG – Exportar uma Tabela Dinâmica como PNG em C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
+- [Como exportar Excel para PNG – guia completo passo a passo](/cells/pt/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
+- [Como exportar intervalo do Excel como imagem com C# e Aspose.Cells](/cells/pt/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
+- [planilha Excel para PNG – Exportar uma Tabela Dinâmica como PNG em C#](/cells/pt/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)

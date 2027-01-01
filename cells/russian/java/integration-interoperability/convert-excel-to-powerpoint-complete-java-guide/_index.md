@@ -198,6 +198,6 @@ public class Main {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells для Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells для Java](/cells/ru/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/ru/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/ru/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)

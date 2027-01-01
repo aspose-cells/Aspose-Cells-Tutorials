@@ -190,6 +190,6 @@ Farklı kaynak aralıklarıyla denemeler yapmaktan çekinmeyin veya bu tekniği 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells for .NET Kullanarak Pivot Tablo Kaynak Verisini Değiştirme | Veri Analizi Rehberi](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [.NET'te Aspose.Cells Kullanarak Pivot Tablo Biçimlendirmesinde Uzmanlaşma](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-- [.NET'te Aspose.Cells Kullanarak Pivot Tablo Dış Veri Kaynaklarına Erişim](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
+- [Aspose.Cells for .NET Kullanarak Pivot Tablo Kaynak Verisini Değiştirme | Veri Analizi Rehberi](/cells/tr/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [.NET'te Aspose.Cells Kullanarak Pivot Tablo Biçimlendirmesinde Uzmanlaşma](/cells/tr/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
+- [.NET'te Aspose.Cells Kullanarak Pivot Tablo Dış Veri Kaynaklarına Erişim](/cells/tr/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)

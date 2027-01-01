@@ -260,6 +260,6 @@ namespace SmartMarkerDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [أتمتة دفاتر عمل Excel باستخدام Aspose.Cells .NET: استخدام العلامات الذكية لمعالجة البيانات بكفاءة](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [إتقان علامات Aspose.Cells .NET الذكية وتكامل DataTable لإدارة البيانات بكفاءة في Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [دمج بيانات Excel في C# – دليل كامل للعلامات الذكية](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [أتمتة دفاتر عمل Excel باستخدام Aspose.Cells .NET: استخدام العلامات الذكية لمعالجة البيانات بكفاءة](/cells/ar/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [إتقان علامات Aspose.Cells .NET الذكية وتكامل DataTable لإدارة البيانات بكفاءة في Excel](/cells/ar/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [دمج بيانات Excel في C# – دليل كامل للعلامات الذكية](/cells/ar/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

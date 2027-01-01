@@ -218,6 +218,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Автоматизация экспорта данных Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Экспорт ячеек Excel в изображение с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
+- [Автоматизация экспорта данных Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
+- [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/ru/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Экспорт ячеек Excel в изображение с помощью Aspose.Cells .NET: пошаговое руководство](/cells/ru/net/import-export/export-excel-cells-to-image-aspose-dotnet/)

@@ -173,6 +173,6 @@ public class Office365FunctionsDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ.
 
-- [วิธีใช้ Aspose Cells – บทแนะนำ Excel Engine สำหรับ Java](/cells/english/java/calculation-engine/)
-- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
-- [วิธีใช้ Aspose.Cells สำหรับการทำ Automation ของ Excel Slicer ใน Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
+- [วิธีใช้ Aspose Cells – บทแนะนำ Excel Engine สำหรับ Java](/cells/th/java/calculation-engine/)
+- [Custom SUM Function in Excel using Aspose.Cells Java&#58; Enhance Your Calculations](/cells/th/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
+- [วิธีใช้ Aspose.Cells สำหรับการทำ Automation ของ Excel Slicer ใน Java](/cells/th/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)

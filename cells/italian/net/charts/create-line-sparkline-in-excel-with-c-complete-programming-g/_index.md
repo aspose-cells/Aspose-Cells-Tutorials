@@ -217,6 +217,6 @@ Hai un'idea da condividere? Lascia un commento qui sotto, e buona programmazione
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Automazione Excel: Crea un Workbook e aggiungi una ListBox usando Aspose.Cells per .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Automazione Excel: Crea un Workbook e aggiungi una ListBox usando Aspose.Cells per .NET](/cells/it/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Automazione Excel: Crea Workbook e aggiungi Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Automazione Excel: Crea Workbook e aggiungi Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

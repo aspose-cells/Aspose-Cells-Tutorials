@@ -251,6 +251,6 @@ Thử nghiệm với các phạm vi thuộc tính và kiểu dữ liệu khác n
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel – Thêm Thuộc tính Tùy chỉnh và Lưu dưới dạng XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Cách Truy cập Thuộc tính Tài liệu Tùy chỉnh trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Thành thạo Thuộc tính Tùy chỉnh Excel bằng Aspose.Cells .NET để Quản lý Dữ liệu Nâng cao](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Tạo Workbook Excel – Thêm Thuộc tính Tùy chỉnh và Lưu dưới dạng XLSB](/cells/vi/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Cách Truy cập Thuộc tính Tài liệu Tùy chỉnh trong Excel bằng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Thành thạo Thuộc tính Tùy chỉnh Excel bằng Aspose.Cells .NET để Quản lý Dữ liệu Nâng cao](/cells/vi/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

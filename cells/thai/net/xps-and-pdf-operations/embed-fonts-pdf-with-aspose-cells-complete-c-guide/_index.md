@@ -222,6 +222,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [วิธีส่งออก Excel Slicers เป็น PDF ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
+- [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [วิธีส่งออก Excel Slicers เป็น PDF ด้วย Aspose.Cells สำหรับ .NET](/cells/th/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)

@@ -264,6 +264,6 @@ namespace MasterDetailDemo
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Tworzenie skoroszytu Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Zaawansowana manipulacja plikami Excel przy użyciu Aspose.Cells dla Javy | Przewodnik po operacjach na skoroszytach](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
-- [Automatyzacja Excel z Aspose.Cells Java: tworzenie skoroszytu master oraz kontrola widoczności kolumn/wierszy](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
+- [Tworzenie skoroszytu Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/pl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Zaawansowana manipulacja plikami Excel przy użyciu Aspose.Cells dla Javy | Przewodnik po operacjach na skoroszytach](/cells/pl/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
+- [Automatyzacja Excel z Aspose.Cells Java: tworzenie skoroszytu master oraz kontrola widoczności kolumn/wierszy](/cells/pl/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)

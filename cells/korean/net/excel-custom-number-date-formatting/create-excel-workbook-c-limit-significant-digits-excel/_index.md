@@ -155,6 +155,6 @@ Happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS 형식으로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells .NET을 사용하여 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS 형식으로 만들고 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET을 사용하여 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/ko/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)

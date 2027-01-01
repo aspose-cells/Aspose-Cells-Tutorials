@@ -267,6 +267,6 @@ public class CustomNumberFormatDemo {
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Установить числовой формат в Excel на Java – Полное руководство](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Применить числовой формат в Excel на Java – Полное руководство Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [Как создать книгу Excel с валютным форматом и жирным шрифтом в Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Установить числовой формат в Excel на Java – Полное руководство](/cells/ru/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Применить числовой формат в Excel на Java – Полное руководство Aspose.Cells](/cells/ru/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [Как создать книгу Excel с валютным форматом и жирным шрифтом в Java](/cells/ru/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

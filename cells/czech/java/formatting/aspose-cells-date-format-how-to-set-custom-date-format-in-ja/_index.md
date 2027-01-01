@@ -311,6 +311,6 @@ Dále můžete prozkoumat **jak nastavit formát data** pouze pro konkrétní sl
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením krok za krokem, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Efektivně převést Excel do PDF s vlastními formáty data pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Mistrovství v prezentaci dat v Excelu: číselné a vlastní formátování data s Aspose.Cells pro Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Jak vytvořit a formátovat buňky v Excelu pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Efektivně převést Excel do PDF s vlastními formáty data pomocí Aspose.Cells pro Java](/cells/cs/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Mistrovství v prezentaci dat v Excelu: číselné a vlastní formátování data s Aspose.Cells pro Java](/cells/cs/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Jak vytvořit a formátovat buňky v Excelu pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/cs/java/formatting/aspose-cells-java-excel-automation-guide/)

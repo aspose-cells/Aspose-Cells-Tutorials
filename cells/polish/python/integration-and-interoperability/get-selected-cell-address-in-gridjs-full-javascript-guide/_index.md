@@ -289,6 +289,6 @@ Poniżej pełny kod, który możesz skopiować‑wkleić do jednego pliku HTML. 
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
+- [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/pl/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)

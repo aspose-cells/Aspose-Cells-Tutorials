@@ -288,6 +288,6 @@ class MarkdownToExcel
 
 ## 関連チュートリアル
 
-- [Aspose.Cells .NET を使用した Excel ワークブックの作成と構成方法：ステップバイステップガイド](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Aspose.Cells .NET で Excel を Markdown に変換する：包括的ガイド](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Aspose.Cells for .NET を使用して配列を Excel にインポートする方法：ステップバイステップガイド](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Aspose.Cells .NET を使用した Excel ワークブックの作成と構成方法：ステップバイステップガイド](/cells/ja/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Aspose.Cells .NET で Excel を Markdown に変換する：包括的ガイド](/cells/ja/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して配列を Excel にインポートする方法：ステップバイステップガイド](/cells/ja/net/import-export/import-arrays-excel-aspose-cells-net/)

@@ -174,6 +174,6 @@ Veel plezier met coderen, en moge je HTML er altijd precies uitzien als het oors
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Standaardlettertype instellen bij Excel‑naar‑HTML conversie met Aspose.Cells voor .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Hoe Excel te exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/nl/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Standaardlettertype instellen bij Excel‑naar‑HTML conversie met Aspose.Cells voor .NET | Workbook Operations Guide](/cells/nl/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Hoe Excel te exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET](/cells/nl/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

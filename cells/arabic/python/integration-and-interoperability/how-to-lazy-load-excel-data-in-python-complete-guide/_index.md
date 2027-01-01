@@ -249,6 +249,6 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحميل ملفات Excel بكفاءة باستخدام Aspose.Cells في .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
-- [كيفية تحميل ملفات Excel بدون مخططات باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-- [كيفية تحميل وتعديل ملفات Excel باستخدام Aspose.Cells للـ .NET: دليل شامل](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
+- [كيفية تحميل ملفات Excel بكفاءة باستخدام Aspose.Cells في .NET](/cells/ar/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
+- [كيفية تحميل ملفات Excel بدون مخططات باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
+- [كيفية تحميل وتعديل ملفات Excel باستخدام Aspose.Cells للـ .NET: دليل شامل](/cells/ar/net/workbook-operations/load-modify-excel-aspose-cells-net/)

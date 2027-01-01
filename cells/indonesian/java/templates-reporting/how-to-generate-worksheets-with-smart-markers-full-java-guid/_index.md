@@ -220,6 +220,6 @@ Silakan bereksperimen—ganti daftar `Employee` dengan pelanggan, pesanan, atau 
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengotomatisasi Excel Smart Markers dengan Aspose.Cells untuk Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Cara Menambahkan Worksheet di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
+- [Cara Mengotomatisasi Excel Smart Markers dengan Aspose.Cells untuk Java](/cells/id/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Cara Menambahkan Worksheet di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/id/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
+- [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/id/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)

@@ -211,6 +211,6 @@ Siap untuk langkah berikutnya? Jelajahi topik terkait seperti **menyimpan Excel 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menyematkan font saat menyimpan Excel ke HTML dengan Aspose.Cells untuk C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
-- [Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-- [Cara menyematkan font dalam HTML saat menyimpan workbook](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
+- [Cara menyematkan font saat menyimpan Excel ke HTML dengan Aspose.Cells untuk C#](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
+- [Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
+- [Cara menyematkan font dalam HTML saat menyimpan workbook](/cells/id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)

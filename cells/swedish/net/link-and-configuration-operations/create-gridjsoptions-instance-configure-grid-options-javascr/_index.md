@@ -237,6 +237,6 @@ Har du ett användningsfall du är osäker på? Lämna en kommentar så utforska
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man skapar och konfigurerar Excel-arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [Hur man skapar och formaterar Excel-tabeller med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-- [Hur man skapar och formaterar Excel-celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Hur man skapar och konfigurerar Excel-arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/sv/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [Hur man skapar och formaterar Excel-tabeller med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/sv/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Hur man skapar och formaterar Excel-celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/sv/java/formatting/aspose-cells-java-excel-automation-guide/)

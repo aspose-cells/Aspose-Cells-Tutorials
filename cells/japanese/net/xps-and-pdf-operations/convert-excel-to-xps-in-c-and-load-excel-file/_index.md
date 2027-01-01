@@ -241,6 +241,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で Excel を XPS に変換する完全ガイド](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
-- [Aspose.Cells Java を使用して Excel シートを XPS 形式に変換する方法](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-- [Aspose.Cells for Java を使用した Excel の XPS 変換：ステップバイステップガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
+- [C# で Excel を XPS に変換する完全ガイド](/cells/ja/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
+- [Aspose.Cells Java を使用して Excel シートを XPS 形式に変換する方法](/cells/ja/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
+- [Aspose.Cells for Java を使用した Excel の XPS 変換：ステップバイステップガイド](/cells/ja/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)

@@ -220,6 +220,6 @@ N'hésitez pas à adapter le code pour un traitement par lots ou à l'intégrer 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment exporter une forme avec ShapeExportOptions en Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
-- [Comment exporter une feuille Excel vers PowerPoint avec Aspose.Cells en Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Comment exporter des graphiques d'Excel vers PowerPoint – Guide complet Java](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
+- [Comment exporter une forme avec ShapeExportOptions en Java](/cells/fr/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
+- [Comment exporter une feuille Excel vers PowerPoint avec Aspose.Cells en Java](/cells/fr/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Comment exporter des graphiques d'Excel vers PowerPoint – Guide complet Java](/cells/fr/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)

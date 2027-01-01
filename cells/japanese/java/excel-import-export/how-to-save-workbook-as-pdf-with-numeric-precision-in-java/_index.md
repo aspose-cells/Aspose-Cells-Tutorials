@@ -151,6 +151,6 @@ import com.aspose.cells.PdfSaveOptions;
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、別の実装アプローチを検討したりするのに役立ちます。
 
-- [Excel から PDF をエクスポートする方法 – ワークブックを PDF として保存する完全ガイド](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-- [C# で PDF オプションを設定する方法 – 完全制御で Excel を PDF にエクスポート](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
-- [C# でワークブックを PDF として保存 – Excel を PDF/A‑3b にエクスポート](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
+- [Excel から PDF をエクスポートする方法 – ワークブックを PDF として保存する完全ガイド](/cells/ja/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
+- [C# で PDF オプションを設定する方法 – 完全制御で Excel を PDF にエクスポート](/cells/ja/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
+- [C# でワークブックを PDF として保存 – Excel を PDF/A‑3b にエクスポート](/cells/ja/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)

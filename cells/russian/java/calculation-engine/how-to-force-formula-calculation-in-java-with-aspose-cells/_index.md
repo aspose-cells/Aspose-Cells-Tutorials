@@ -171,6 +171,6 @@ Aspose.Cells вычисляет формулы лениво, чтобы повы
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Освоить Aspose Cells Java: прерывание вычисления формул в рабочей книге](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-- [Принудительное вычисление формул в C# – Полное руководство по автоматизации Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
-- [Реализация пользовательского движка вычислений с использованием Aspose.Cells для .NET | Улучшение формул Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
+- [Освоить Aspose Cells Java: прерывание вычисления формул в рабочей книге](/cells/ru/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
+- [Принудительное вычисление формул в C# – Полное руководство по автоматизации Excel](/cells/ru/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
+- [Реализация пользовательского движка вычислений с использованием Aspose.Cells для .NET | Улучшение формул Excel](/cells/ru/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)

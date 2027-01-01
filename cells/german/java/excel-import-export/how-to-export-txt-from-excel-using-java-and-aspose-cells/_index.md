@@ -234,6 +234,6 @@ Fühlen Sie sich frei, mit verschiedenen Ziffernanzahlen, Trennzeichen und Berei
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Excel als txt speichern – Vollständiger C#‑Leitfaden zum Exportieren von Zahlen mit signifikanten Stellen](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Wie man Excel mit Java in TXT mit begrenzten signifikanten Stellen exportiert](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
-- [Benutzerdefinierten Zelltrenner festlegen – Excel‑Tabelle nach TXT exportieren](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
+- [Excel als txt speichern – Vollständiger C#‑Leitfaden zum Exportieren von Zahlen mit signifikanten Stellen](/cells/de/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Wie man Excel mit Java in TXT mit begrenzten signifikanten Stellen exportiert](/cells/de/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
+- [Benutzerdefinierten Zelltrenner festlegen – Excel‑Tabelle nach TXT exportieren](/cells/de/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)

@@ -206,6 +206,6 @@ Deletion prevented: Cannot delete the header row of a table.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Διαγραφή πολλαπλών γραμμών σε Excel με Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός για τη διαχείριση δεδομένων](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
-- [Πώς να εισάγετε και να διαγράψετε γραμμές σε Excel με Aspose.Cells για .NET: Ένας ολοκληρωμένος οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Πώς να διαγράψετε κενές γραμμές σε Excel χρησιμοποιώντας Aspose.Cells .NET για καθαρισμό δεδομένων](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Διαγραφή πολλαπλών γραμμών σε Excel με Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός για τη διαχείριση δεδομένων](/cells/el/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
+- [Πώς να εισάγετε και να διαγράψετε γραμμές σε Excel με Aspose.Cells για .NET: Ένας ολοκληρωμένος οδηγός](/cells/el/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Πώς να διαγράψετε κενές γραμμές σε Excel χρησιμοποιώντας Aspose.Cells .NET για καθαρισμό δεδομένων](/cells/el/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

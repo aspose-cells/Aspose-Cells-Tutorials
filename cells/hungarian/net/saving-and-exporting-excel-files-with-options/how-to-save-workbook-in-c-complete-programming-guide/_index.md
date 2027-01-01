@@ -194,6 +194,6 @@ Ha hasznosnak találtad ezt az útmutatót, adj neki csillagot, oszd meg a csapa
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan menthetünk Excel‑fájlokat több formátumban az Aspose.Cells .NET használatával (2023‑os útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-- [Hogyan töltsünk be egy Excel‑munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [Hogyan menthetünk egy Excel‑fájl adott oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Hogyan menthetünk Excel‑fájlokat több formátumban az Aspose.Cells .NET használatával (2023‑os útmutató)](/cells/hu/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Hogyan töltsünk be egy Excel‑munkafüzetet definiált nevek nélkül az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [Hogyan menthetünk egy Excel‑fájl adott oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/hu/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)

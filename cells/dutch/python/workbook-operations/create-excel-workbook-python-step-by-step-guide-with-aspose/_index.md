@@ -193,6 +193,6 @@ Probeer het — pas de formules aan, vervang ze door je eigen data, en laat 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een Excel-werkmap met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hoe Excel-werkmappen maken en samenvoegen met Aspose.Cells voor Java | Complete gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Hoe Excel-bladen renderen als afbeeldingen met Aspose.Cells voor Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Maak een Excel-werkmap met Aspose.Cells in Java: Een stapsgewijze gids](/cells/nl/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hoe Excel-werkmappen maken en samenvoegen met Aspose.Cells voor Java | Complete gids](/cells/nl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Hoe Excel-bladen renderen als afbeeldingen met Aspose.Cells voor Java (Workbook Operations)](/cells/nl/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

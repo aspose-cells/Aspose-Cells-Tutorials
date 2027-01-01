@@ -219,6 +219,6 @@ Lycklig kodning, och må dina kalkylblad alltid vara lika informativa som de är
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
+- [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/sv/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Lägg till bild Excel‑kommentar Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Lägg till bild Excel‑kommentar Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)

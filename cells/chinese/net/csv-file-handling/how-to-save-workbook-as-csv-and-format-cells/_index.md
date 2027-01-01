@@ -258,5 +258,5 @@ class Program
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [如何使用 Aspose.Cells 将工作簿另存为 CSV 并实现精确格式化](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [如何在 C# 中使用 Aspose.Cells 将 Excel 工作簿导出为 CSV](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [如何使用 Aspose.Cells 将工作簿另存为 CSV 并实现精确格式化](/cells/zh/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [如何在 C# 中使用 Aspose.Cells 将 Excel 工作簿导出为 CSV](/cells/zh/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

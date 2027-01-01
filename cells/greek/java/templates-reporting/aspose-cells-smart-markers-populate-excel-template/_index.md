@@ -222,6 +222,6 @@ processor.apply(wb.getWorksheets().get(0), dataModel);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Κατακτώντας το Aspose.Cells Java: Εφαρμογή Smart Markers & Formulas για αυτοματοποίηση Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-- [Συμπλήρωση Excel με δεδομένα χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Πώς να αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells for Java](/cells/el/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Κατακτώντας το Aspose.Cells Java: Εφαρμογή Smart Markers & Formulas για αυτοματοποίηση Excel](/cells/el/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Συμπλήρωση Excel με δεδομένα χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/el/java/cell-operations/populate-excel-aspose-cells-smart-markers/)

@@ -256,6 +256,6 @@ C#에서 **새 워크시트 만들기**, **동적 배열 수식 삽입**, **정�
 
 ## 관련 튜토리얼
 
-- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Aspose.Cells for .NET을 사용하여 Excel 테이블 만들고 스타일 적용하기 | 단계별 가이드](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
+- [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Aspose.Cells for .NET을 사용하여 Excel 테이블 만들고 스타일 적용하기 | 단계별 가이드](/cells/ko/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)

@@ -256,6 +256,6 @@ Probeer het met je eigen Excel‑bestanden, experimenteer met selectieve lettert
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel naar HTML converteren met Aspose.Cells Java : Een stapsgewijze gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-- [Aspose.Cells Java : Hoe afbeeldingsvoorkeuren in te stellen voor HTML‑conversie van Excel‑bestanden](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Excel naar HTML converteren met tooltips met Aspose.Cells Java : Een uitgebreide gids](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
+- [Excel naar HTML converteren met Aspose.Cells Java : Een stapsgewijze gids](/cells/nl/java/workbook-operations/excel-to-html-aspose-cells-java/)
+- [Aspose.Cells Java : Hoe afbeeldingsvoorkeuren in te stellen voor HTML‑conversie van Excel‑bestanden](/cells/nl/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Excel naar HTML converteren met tooltips met Aspose.Cells Java : Een uitgebreide gids](/cells/nl/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)

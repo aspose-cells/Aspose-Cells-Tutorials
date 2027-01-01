@@ -225,6 +225,6 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية نسخ النطاق والحفاظ على جدول محوري في Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [إنشاء مصنف جديد في Java – دليل كامل لنسخ جدول محوري](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [نسخ جدول محوري بين المصنفات – دليل Java خطوة بخطوة](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [كيفية نسخ النطاق والحفاظ على جدول محوري في Java](/cells/ar/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [إنشاء مصنف جديد في Java – دليل كامل لنسخ جدول محوري](/cells/ar/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [نسخ جدول محوري بين المصنفات – دليل Java خطوة بخطوة](/cells/ar/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

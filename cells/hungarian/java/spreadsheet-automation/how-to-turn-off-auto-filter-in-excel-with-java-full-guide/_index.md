@@ -233,6 +233,6 @@ Jó kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan szűrjünk üres cellákat Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-- [Hogyan szűrjünk hatékonyan adatokat Excel munkafüzetek betöltésekor Aspose.Cells használatával Java-ban](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [Rejtett sor indexek lekérése az automatikus szűrő frissítése után Excelben](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
+- [Hogyan szűrjünk üres cellákat Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/hu/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [Hogyan szűrjünk hatékonyan adatokat Excel munkafüzetek betöltésekor Aspose.Cells használatával Java-ban](/cells/hu/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [Rejtett sor indexek lekérése az automatikus szűrő frissítése után Excelben](/cells/hu/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)

@@ -179,6 +179,6 @@ Sonra, daha gelişmiş formülleri keşfedebilirsiniz—belki dinamik dizilerle 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for .NET ile Excel Hücresine Adı ile Erişme: Adım Adım Kılavuz](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Aspose.Cells for .NET ile Excel Hücre Boyutunu Piksel Olarak Ayarlama](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
-- [Aspose.Cells .NET ile Excel'de Workbook Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Hücresine Adı ile Erişme: Adım Adım Kılavuz](/cells/tr/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Aspose.Cells for .NET ile Excel Hücre Boyutunu Piksel Olarak Ayarlama](/cells/tr/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
+- [Aspose.Cells .NET ile Excel'de Workbook Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/tr/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

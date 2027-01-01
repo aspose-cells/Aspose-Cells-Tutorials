@@ -181,6 +181,6 @@ fi
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจคของคุณ.
 
-- [วิธีเพิ่มรูปภาพลงในแผนภูมิด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
-- [การแปลง Excel เป็นรูปภาพใน Java: คู่มือขั้นตอนโดยละเอียดโดยใช้ Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
-- [ส่งออกเวิร์กบุ๊ก Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [วิธีเพิ่มรูปภาพลงในแผนภูมิด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
+- [การแปลง Excel เป็นรูปภาพใน Java: คู่มือขั้นตอนโดยละเอียดโดยใช้ Aspose.Cells](/cells/th/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
+- [ส่งออกเวิร์กบุ๊ก Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยละเอียด](/cells/th/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)

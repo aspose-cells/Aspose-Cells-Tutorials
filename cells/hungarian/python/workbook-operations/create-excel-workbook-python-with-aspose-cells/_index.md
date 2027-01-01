@@ -196,6 +196,6 @@ Van kérdésed vagy egy menő trükk, amit kipróbáltál? Oszd meg a kommentekb
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET – Átfogó útmutató](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Hogyan hozhatunk létre és egyesíthetünk Excel munkafüzeteket az Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Excel munkafüzet létrehozása kördiagrammal az Aspose.Cells .NET – Átfogó útmutató](/cells/hu/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Hogyan hozhatunk létre és egyesíthetünk Excel munkafüzeteket az Aspose.Cells for Java használatával | Teljes útmutató](/cells/hu/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)

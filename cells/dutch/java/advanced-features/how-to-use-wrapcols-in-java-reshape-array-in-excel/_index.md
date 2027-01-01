@@ -235,6 +235,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen, zoals **using other array 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑bestand te openen met Aspose.Cells voor Java: Een volledige gids](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
-- [Hoe Excel‑werkboeken te maken en samen te voegen met Aspose.Cells voor Java | Volledige gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [Hoe Excel‑bladen te renderen als afbeeldingen met Aspose.Cells voor Java (Werkboek‑operaties)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [Hoe een Excel‑bestand te openen met Aspose.Cells voor Java: Een volledige gids](/cells/nl/java/getting-started/open-excel-aspose-cells-java-guide/)
+- [Hoe Excel‑werkboeken te maken en samen te voegen met Aspose.Cells voor Java | Volledige gids](/cells/nl/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [Hoe Excel‑bladen te renderen als afbeeldingen met Aspose.Cells voor Java (Werkboek‑operaties)](/cells/nl/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

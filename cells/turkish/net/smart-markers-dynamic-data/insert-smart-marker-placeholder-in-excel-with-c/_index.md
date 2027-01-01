@@ -226,6 +226,6 @@ Farklı yer tutucu tipleri, veri yapıları ve çalışma kitabı şablonlarıyl
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells smart markers kullanarak Excel yorum ekleme](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
-- [Aspose.Cells for .NET ile Excel'e Resim Ekleme: Adım Adım Kılavuz](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Aspose.Cells Smart Marker ile JSON'dan Excel Oluşturma](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
+- [Aspose.Cells smart markers kullanarak Excel yorum ekleme](/cells/tr/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
+- [Aspose.Cells for .NET ile Excel'e Resim Ekleme: Adım Adım Kılavuz](/cells/tr/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Aspose.Cells Smart Marker ile JSON'dan Excel Oluşturma](/cells/tr/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)

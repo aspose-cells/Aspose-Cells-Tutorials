@@ -194,6 +194,6 @@ namespace SmartMarkerFormulaDemo
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式。
 
-- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
-- [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
+- [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/zh/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/zh/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
+- [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/zh/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)

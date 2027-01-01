@@ -245,6 +245,6 @@ Jste připraveni na další výzvu? Zkuste přidat podmíněné formátování, 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Jak stylovat buňky Excel a přidávat hypertextové odkazy pomocí Aspose.Cells pro Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
+- [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/cs/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: krok za krokem](/cells/cs/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Jak stylovat buňky Excel a přidávat hypertextové odkazy pomocí Aspose.Cells pro Java](/cells/cs/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)

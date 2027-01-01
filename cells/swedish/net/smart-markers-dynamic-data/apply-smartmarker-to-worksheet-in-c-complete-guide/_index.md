@@ -229,6 +229,6 @@ Känn dig fri att experimentera med koden, byta ut datakällan mot en databasfr�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Excel‑automatisering i .NET: Använda Aspose.Cells för FileStream‑skapande och bladskydd](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
-- [Hur man delar upp arbetsblads‑paneler i Excel med Aspose.Cells .NET för förbättrad dataanalys](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Generera miniatyrbilder av Excel‑arbetsblad med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
+- [Excel‑automatisering i .NET: Använda Aspose.Cells för FileStream‑skapande och bladskydd](/cells/sv/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
+- [Hur man delar upp arbetsblads‑paneler i Excel med Aspose.Cells .NET för förbättrad dataanalys](/cells/sv/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Generera miniatyrbilder av Excel‑arbetsblad med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/sv/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)

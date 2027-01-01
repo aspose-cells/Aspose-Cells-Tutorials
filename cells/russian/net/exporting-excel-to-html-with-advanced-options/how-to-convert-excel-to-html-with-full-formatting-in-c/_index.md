@@ -192,6 +192,6 @@ namespace ExcelToHtmlDemo
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как экспортировать Excel в HTML – Сохранить замороженные области в C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
-- [Сохранить Excel как HTML – Полное руководство по экспорту Excel с форматированием](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
-- [Экспорт свойств книги и листов Excel в HTML с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
+- [Как экспортировать Excel в HTML – Сохранить замороженные области в C#](/cells/ru/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
+- [Сохранить Excel как HTML – Полное руководство по экспорту Excel с форматированием](/cells/ru/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
+- [Экспорт свойств книги и листов Excel в HTML с использованием Aspose.Cells для .NET](/cells/ru/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)

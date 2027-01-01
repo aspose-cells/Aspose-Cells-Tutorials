@@ -200,6 +200,6 @@ När vi sätter ihop allt, här är ett komplett, kopiera‑och‑klistra‑klar
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Mästra externa länkningsformler i Excel med Aspose.Cells för Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [Mästra dynamiska Excel‑blad i Java med Aspose.Cells: En omfattande guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [Mästra dynamiska Excel‑rapporter med Aspose.Cells Java: Namngivna områden & komplexa formler](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [Mästra externa länkningsformler i Excel med Aspose.Cells för Java](/cells/sv/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [Mästra dynamiska Excel‑blad i Java med Aspose.Cells: En omfattande guide](/cells/sv/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [Mästra dynamiska Excel‑rapporter med Aspose.Cells Java: Namngivna områden & komplexa formler](/cells/sv/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

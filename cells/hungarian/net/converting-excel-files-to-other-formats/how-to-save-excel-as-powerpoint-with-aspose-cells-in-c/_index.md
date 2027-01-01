@@ -202,6 +202,6 @@ Kísérletezzen különböző nyomtatási területekkel, méretezési beállít�
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthassa a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan mentse el az Excelt PowerPointként C# és Aspose.Cells használatával](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Hogyan mentse el PPTX‑et Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Excel konvertálása PowerPointba – Teljes lépésről‑lépésre útmutató](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [Hogyan mentse el az Excelt PowerPointként C# és Aspose.Cells használatával](/cells/hu/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Hogyan mentse el PPTX‑et Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához](/cells/hu/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Excel konvertálása PowerPointba – Teljes lépésről‑lépésre útmutató](/cells/hu/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

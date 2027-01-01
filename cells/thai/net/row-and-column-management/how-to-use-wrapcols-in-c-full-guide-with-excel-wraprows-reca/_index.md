@@ -277,6 +277,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อจัดกลุ่มแถวและคอลัมน์ใน Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [วิธีซ่อนแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
-- [วิธีสร้างและกำหนดค่า Workbook Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อจัดกลุ่มแถวและคอลัมน์ใน Excel](/cells/th/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [วิธีซ่อนแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/th/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
+- [วิธีสร้างและกำหนดค่า Workbook Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)

@@ -210,6 +210,6 @@ Con este conocimiento puedes implementar con confianza la funcionalidad **remove
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo eliminar una fila de Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Gestión eficiente de filas en Excel usando Aspose.Cells para Java: Insertar y eliminar filas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Cómo eliminar una fila de Excel usando Aspose.Cells .NET: Guía completa](/cells/es/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel](/cells/es/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Gestión eficiente de filas en Excel usando Aspose.Cells para Java: Insertar y eliminar filas](/cells/es/java/worksheet-management/aspose-cells-java-row-operations-excel/)

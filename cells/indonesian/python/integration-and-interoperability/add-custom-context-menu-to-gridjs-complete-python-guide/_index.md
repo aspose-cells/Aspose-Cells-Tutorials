@@ -287,6 +287,6 @@ def command(name):
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Tambahkan Properti Tipe Konten Kustom ke Workbook Excel Menggunakan Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-- [Tambahkan Bagian XML Kustom dengan ID ke Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
+- [Tambahkan Properti Tipe Konten Kustom ke Workbook Excel Menggunakan Aspose.Cells Java](/cells/id/java/tables-structured-references/aspose-cells-java-custom-content-types/)
+- [Tambahkan Bagian XML Kustom dengan ID ke Workbook](/cells/id/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)

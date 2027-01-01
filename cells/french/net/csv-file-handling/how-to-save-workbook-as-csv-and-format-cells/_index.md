@@ -262,5 +262,5 @@ N'hésitez pas à expérimenter ces techniques dans vos propres projets, et part
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment enregistrer un classeur au format CSV avec un formatage précis à l'aide d'Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-- [Comment exporter un classeur Excel au format CSV avec Aspose.Cells en C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
+- [Comment enregistrer un classeur au format CSV avec un formatage précis à l'aide d'Aspose.Cells](/cells/fr/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
+- [Comment exporter un classeur Excel au format CSV avec Aspose.Cells en C#](/cells/fr/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)

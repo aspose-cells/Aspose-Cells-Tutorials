@@ -227,6 +227,6 @@ Experimentera med dessa variationer för att anpassa mönstret till din specifik
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man kopierar område och bevarar en pivottabell i Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-- [Skapa ny arbetsbok i Java – Full guide för att kopiera pivottabell](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
-- [Kopiera pivottabell mellan arbetsböcker – Steg‑för‑steg Java‑guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Hur man kopierar område och bevarar en pivottabell i Java](/cells/sv/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
+- [Skapa ny arbetsbok i Java – Full guide för att kopiera pivottabell](/cells/sv/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
+- [Kopiera pivottabell mellan arbetsböcker – Steg‑för‑steg Java‑guide](/cells/sv/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)

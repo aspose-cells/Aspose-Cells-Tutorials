@@ -238,6 +238,6 @@ Acabamos de demostrar cómo **parse date with locale** en Java aprovechando la m
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Dominar la Presentación de Datos en Excel: Formato de Números y Fechas Personalizadas con Aspose.Cells para Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
-- [Convertir Eficientemente Excel a PDF con Formatos de Fecha Personalizados Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Domina el Sistema de Fechas 1904 en Excel Usando Aspose.Cells Java para Operaciones de Celdas Efectivas](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Dominar la Presentación de Datos en Excel: Formato de Números y Fechas Personalizadas con Aspose.Cells para Java](/cells/es/java/formatting/aspose-cells-java-data-formatting-excel/)
+- [Convertir Eficientemente Excel a PDF con Formatos de Fecha Personalizados Usando Aspose.Cells para Java](/cells/es/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Domina el Sistema de Fechas 1904 en Excel Usando Aspose.Cells Java para Operaciones de Celdas Efectivas](/cells/es/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)

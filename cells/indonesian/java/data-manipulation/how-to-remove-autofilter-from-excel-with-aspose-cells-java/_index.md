@@ -207,6 +207,6 @@ Silakan bereksperimen dengan struktur workbook yang berbeda dan bagikan temuan A
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Implementasikan Autofilter 'Ends With' di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Implementasikan AutoFilter 'Begins With' di Excel menggunakan Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/id/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Implementasikan Autofilter 'Ends With' di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Implementasikan AutoFilter 'Begins With' di Excel menggunakan Aspose.Cells Java](/cells/id/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

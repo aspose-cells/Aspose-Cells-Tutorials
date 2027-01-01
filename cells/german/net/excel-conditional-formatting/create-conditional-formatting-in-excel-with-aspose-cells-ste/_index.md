@@ -241,6 +241,6 @@ Probieren Sie den Code aus, passen Sie die Schwellenwerte an und sehen Sie, wie 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Automatisieren der Excel‑Bedingten Formatierung mit Aspose.Cells für Java: Ein vollständiger Leitfaden](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
-- [Wie man Excel‑Zellen erstellt & formatiert mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Automatisieren der Excel‑Bedingten Formatierung mit Aspose.Cells für Java: Ein vollständiger Leitfaden](/cells/de/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
+- [Wie man Excel‑Zellen erstellt & formatiert mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Erstellen einer Excel‑Arbeitsmappe mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/getting-started/create-excel-workbook-aspose-cells-java/)

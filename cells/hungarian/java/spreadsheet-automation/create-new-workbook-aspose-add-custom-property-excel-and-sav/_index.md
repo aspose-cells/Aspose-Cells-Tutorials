@@ -222,6 +222,6 @@ Feel free to experiment with different data types, multiple worksheets, or passw
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Munkafüzet létrehozása és mentése Aspose Cells Java‑val](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-- [Excel munkafüzet létrehozása és mentése SVG‑ként Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Excel munkafüzet létrehozása és címkék hozzáadása Aspose.Cells for Java‑val](/cells/english/java/advanced-excel-charts/data-labeling/)
+- [Munkafüzet létrehozása és mentése Aspose Cells Java‑val](/cells/hu/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és mentése SVG‑ként Aspose.Cells for Java használatával](/cells/hu/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Excel munkafüzet létrehozása és címkék hozzáadása Aspose.Cells for Java‑val](/cells/hu/java/advanced-excel-charts/data-labeling/)

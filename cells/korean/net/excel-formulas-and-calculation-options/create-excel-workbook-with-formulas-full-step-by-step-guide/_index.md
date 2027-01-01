@@ -230,6 +230,6 @@ namespace ExcelFormulaDemo
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가적인 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 및 수식 계산 마스터하기](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
-- [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 및 수식 계산 마스터하기](/cells/ko/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
+- [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 저장하기](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)

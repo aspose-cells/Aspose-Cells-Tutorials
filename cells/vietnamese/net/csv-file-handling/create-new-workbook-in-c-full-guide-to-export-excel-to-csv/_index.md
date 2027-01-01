@@ -181,6 +181,6 @@ Có câu hỏi hoặc muốn xem sâu hơn về styling hoặc các thủ thuậ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Workbook Excel với Biểu Đồ Sử Dụng Aspose.Cells .NET \| Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Tạo Workbook Excel với Biểu Đồ Sử Dụng Aspose.Cells .NET \| Hướng Dẫn Từng Bước](/cells/vi/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Cách Tạo và Lưu Workbook Excel dưới dạng ODS Sử Dụng Aspose.Cells cho .NET](/cells/vi/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và Lưu Workbook Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

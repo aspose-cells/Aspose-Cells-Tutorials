@@ -227,6 +227,6 @@ Smart Marker는 `${}` 로 둘러싸인 자리 표시자를 템플릿에서 검�
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Excel 파일을 SVG 및 PowerPoint로 변환할 때 SVG에 글꼴을 삽입하는 방법](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
-- [Aspose.Cells for .NET를 사용하여 사용자 지정 글꼴로 Excel 워크북을 PDF로 저장하기](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-- [HTML에 글꼴 삽입 – Aspose.Cells로 Excel 워크북을 HTML로 내보내기](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
+- [Excel 파일을 SVG 및 PowerPoint로 변환할 때 SVG에 글꼴을 삽입하는 방법](/cells/ko/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
+- [Aspose.Cells for .NET를 사용하여 사용자 지정 글꼴로 Excel 워크북을 PDF로 저장하기](/cells/ko/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
+- [HTML에 글꼴 삽입 – Aspose.Cells로 Excel 워크북을 HTML로 내보내기](/cells/ko/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)

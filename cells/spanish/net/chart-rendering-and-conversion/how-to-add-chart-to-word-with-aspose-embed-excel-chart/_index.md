@@ -254,8 +254,8 @@ Ahora sabes cómo **agregar un gráfico a Word** usando Aspose.Cells y Aspose.Wo
 
 Próximos pasos que podrías explorar:
 
-- [Cómo guardar DOCX desde Excel – Guía completa para exportar gráficos a Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [Crear libro de Excel con gráfico circular usando Aspose.Cells .NET - Guía completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [Crear un gráfico de burbujas en Excel usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [Cómo guardar DOCX desde Excel – Guía completa para exportar gráficos a Word](/cells/es/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [Crear libro de Excel con gráfico circular usando Aspose.Cells .NET - Guía completa](/cells/es/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [Crear un gráfico de burbujas en Excel usando Aspose.Cells .NET: Guía paso a paso](/cells/es/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
 
 Usa Aspose.Slides si lo necesitas

@@ -209,6 +209,6 @@ Trong hướng dẫn này chúng tôi
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi Tên Ô Excel thành Chỉ Số Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [Thành Thạo Thao Tác Ô Workbook với Aspose.Cells trong Java: Hướng Dẫn Toàn Diện về Tự Động Hóa Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-- [Lặp lại Workbook và Ô Excel với Aspose.Cells Java: Hướng Dẫn Dành cho Nhà Phát Triển](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
+- [Cách Chuyển Đổi Tên Ô Excel thành Chỉ Số Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/vi/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Thành Thạo Thao Tác Ô Workbook với Aspose.Cells trong Java: Hướng Dẫn Toàn Diện về Tự Động Hóa Excel](/cells/vi/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
+- [Lặp lại Workbook và Ô Excel với Aspose.Cells Java: Hướng Dẫn Dành cho Nhà Phát Triển](/cells/vi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)

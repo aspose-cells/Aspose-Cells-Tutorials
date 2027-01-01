@@ -239,6 +239,6 @@ Voel je vrij om te experimenteren met verschillende bereiken, resoluties en werk
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Excel‑werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-- [Excel converteren naar PNG, TIFF en PDF in Java met Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
-- [Aspose.Cells Java beheersen: Excel naar PNG converteren met een aangepaste Stream Provider](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
+- [Hoe een Excel‑werkblad exporteren naar PNG met Aspose.Cells Java](/cells/nl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Excel converteren naar PNG, TIFF en PDF in Java met Aspose.Cells](/cells/nl/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
+- [Aspose.Cells Java beheersen: Excel naar PNG converteren met een aangepaste Stream Provider](/cells/nl/java/advanced-features/aspose-cells-java-custom-stream-provider/)

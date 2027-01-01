@@ -262,6 +262,6 @@ Chúc lập trình vui vẻ!
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Lưu Excel dưới dạng tệp văn bản với dấu phân cách tùy chỉnh bằng Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Lưu Excel dưới dạng txt – Hướng dẫn C# đầy đủ để xuất số với chữ số có nghĩa](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
-- [Cách lưu tệp Excel ở nhiều định dạng bằng Aspose.Cells .NET (Hướng dẫn 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
+- [Lưu Excel dưới dạng tệp văn bản với dấu phân cách tùy chỉnh bằng Aspose.Cells](/cells/vi/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Lưu Excel dưới dạng txt – Hướng dẫn C# đầy đủ để xuất số với chữ số có nghĩa](/cells/vi/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Cách lưu tệp Excel ở nhiều định dạng bằng Aspose.Cells .NET (Hướng dẫn 2023)](/cells/vi/net/workbook-operations/aspose-cells-net-save-excel-formats/)

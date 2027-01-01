@@ -251,6 +251,6 @@ Aspose.Cells يتعامل مع ملايين الصفوف بكفاءة، لكن �
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [كيفية إنشاء دفتر عمل Excel باستخدام Aspose.Cells للـ Java - إضافة شكل تسمية](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [إنشاء دفتر عمل Excel مع زر باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [كيفية إنشاء دفتر عمل Excel باستخدام Aspose.Cells للـ Java - إضافة شكل تسمية](/cells/ar/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [إنشاء دفتر عمل Excel مع زر باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/ar/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

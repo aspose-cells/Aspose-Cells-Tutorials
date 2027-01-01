@@ -189,6 +189,6 @@ Aspose.Cells يدعم مكتبة وظائف Excel بالكامل، لذا يمك
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [كيفية إنشاء ودمج مصنفات Excel باستخدام Aspose.Cells للـ Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells للـ Java (عمليات المصنف)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
+- [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/ar/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [كيفية إنشاء ودمج مصنفات Excel باستخدام Aspose.Cells للـ Java | دليل كامل](/cells/ar/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
+- [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells للـ Java (عمليات المصنف)](/cells/ar/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)

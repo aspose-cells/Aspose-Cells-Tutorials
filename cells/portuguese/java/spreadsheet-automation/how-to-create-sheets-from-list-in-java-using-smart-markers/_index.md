@@ -280,6 +280,6 @@ Feliz codificação, e aproveite o poder dos Smart Markers para automação de E
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
-- [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
-- [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
+- [Create detail sheets in Java with Aspose.Cells smart markers](/cells/pt/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
+- [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/pt/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
+- [Create Excel Workbook with Smart Markers – Java Guide](/cells/pt/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)

@@ -264,6 +264,6 @@ Buon coding e goditi il tempo risparmiato automatizzando i tuoi flussi di lavoro
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Automatizzare le cartelle di lavoro Excel con Aspose.Cells .NET: utilizzare i Smart Marker per una gestione efficiente dei dati](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Padroneggiare i Smart Marker di Aspose.Cells .NET e l'integrazione con DataTable per una gestione efficiente dei dati in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-- [Unire dati Excel in C# – Guida completa ai Smart Marker](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
+- [Automatizzare le cartelle di lavoro Excel con Aspose.Cells .NET: utilizzare i Smart Marker per una gestione efficiente dei dati](/cells/it/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Padroneggiare i Smart Marker di Aspose.Cells .NET e l'integrazione con DataTable per una gestione efficiente dei dati in Excel](/cells/it/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
+- [Unire dati Excel in C# – Guida completa ai Smart Marker](/cells/it/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)

@@ -217,6 +217,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการใช้งานอื่นในโครงการของคุณ.
 
-- [สร้าง Named Range ของเซลล์ใน Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
-- [วิธี Implement Named Range Formulas ใน .NET ด้วย Aspose.Cells สำหรับการทำ Automation ของ Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [สร้าง Named Range ของเซลล์ใน Excel](/cells/th/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
+- [วิธี Implement Named Range Formulas ใน .NET ด้วย Aspose.Cells สำหรับการทำ Automation ของ Excel](/cells/th/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/th/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

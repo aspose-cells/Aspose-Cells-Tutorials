@@ -227,6 +227,6 @@ A partir de aquí puedes explorar estilos más avanzados (bordes, formatos numé
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear una lista de validación de datos en Excel con Aspose.Cells para Java: Guía paso a paso](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Crear e importar datos XML a Excel usando Aspose.Cells para Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Tutoriales de importación y exportación de datos de Excel para Aspose.Cells Java](/cells/english/java/import-export/)
+- [Cómo crear una lista de validación de datos en Excel con Aspose.Cells para Java: Guía paso a paso](/cells/es/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Crear e importar datos XML a Excel usando Aspose.Cells para Java](/cells/es/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Tutoriales de importación y exportación de datos de Excel para Aspose.Cells Java](/cells/es/java/import-export/)

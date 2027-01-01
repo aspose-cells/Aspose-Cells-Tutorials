@@ -248,6 +248,6 @@ Aspose.Cells는 수백만 행을 효율적으로 처리하지만, JVM 힙을 늘
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기&#58; 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells for Java로 Excel 워크북 만들기 - 라벨 쉐이프 추가](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Aspose.Cells for Java를 사용하여 버튼이 있는 Excel 워크북 만들기&#58; 종합 가이드](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기&#58; 단계별 가이드](/cells/ko/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells for Java로 Excel 워크북 만들기 - 라벨 쉐이프 추가](/cells/ko/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Aspose.Cells for Java를 사용하여 버튼이 있는 Excel 워크북 만들기&#58; 종합 가이드](/cells/ko/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

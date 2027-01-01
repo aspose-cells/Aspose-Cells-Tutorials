@@ -192,6 +192,6 @@ public class JsonSmartMarker {
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-- [Как создавать и форматировать ячейки Excel с помощью Aspose.Cells для Java: Пошаговое руководство](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
+- [Эффективный импорт JSON в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/ru/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Импорт данных JSON в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/ru/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Как создавать и форматировать ячейки Excel с помощью Aspose.Cells для Java: Пошаговое руководство](/cells/ru/java/formatting/aspose-cells-java-excel-automation-guide/)

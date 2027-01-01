@@ -217,6 +217,6 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 
 ## Что изучать дальше?
 
-- [Установка высоты строк в листе с Aspose.Cells для .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
-- [Преобразование имен ячеек Excel в индексы строк и столбцов с помощью Aspose.Cells для .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
-- [Установка цветов вкладок листа в Excel с помощью Aspose.Cells .NET — Полное руководство](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Установка высоты строк в листе с Aspose.Cells для .NET](/cells/ru/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
+- [Преобразование имен ячеек Excel в индексы строк и столбцов с помощью Aspose.Cells для .NET](/cells/ru/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
+- [Установка цветов вкладок листа в Excel с помощью Aspose.Cells .NET — Полное руководство](/cells/ru/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)

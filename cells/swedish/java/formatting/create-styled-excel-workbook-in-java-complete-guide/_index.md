@@ -250,6 +250,6 @@ Aspose.Cells hanterar miljontals rader effektivt, men du kanske vill öka JVM‑
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa en Excel-arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Hur man skapar Excel-arbetsbok med Aspose.Cells för Java – Lägga till en etikettform](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
-- [Skapa en Excel-arbetsbok med en knapp med Aspose.Cells för Java: En omfattande guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Skapa en Excel-arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/sv/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Hur man skapar Excel-arbetsbok med Aspose.Cells för Java – Lägga till en etikettform](/cells/sv/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
+- [Skapa en Excel-arbetsbok med en knapp med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

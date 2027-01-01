@@ -189,6 +189,6 @@ Cobalah, sesuaikan opsi ekspor, dan segera Anda akan mengotomatisasi pembaruan p
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-- [Cara Mengonversi Diagram Excel ke SVG Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-- [Cara Membuat Diagram di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Pengembang](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
+- [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/id/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
+- [Cara Mengonversi Diagram Excel ke SVG Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/id/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
+- [Cara Membuat Diagram di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Pengembang](/cells/id/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)

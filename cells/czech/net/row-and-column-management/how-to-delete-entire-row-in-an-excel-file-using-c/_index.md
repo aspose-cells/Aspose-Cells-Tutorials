@@ -210,6 +210,6 @@ S tímto znalostmi můžete sebejistě implementovat funkci **remove row by inde
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak smazat řádek v Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Aspose Cells Delete Rows – Ochrana hlavičkového řádku v Excelu](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [Efektivní správa řádků v Excelu pomocí Aspose.Cells pro Java: Vkládání a mazání řádků](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
+- [Jak smazat řádek v Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/cs/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Aspose Cells Delete Rows – Ochrana hlavičkového řádku v Excelu](/cells/cs/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [Efektivní správa řádků v Excelu pomocí Aspose.Cells pro Java: Vkládání a mazání řádků](/cells/cs/java/worksheet-management/aspose-cells-java-row-operations-excel/)

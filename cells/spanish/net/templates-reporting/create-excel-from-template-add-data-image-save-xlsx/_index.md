@@ -96,6 +96,6 @@ Con el libro en memoria, el siguiente paso lógico es **agregar datos a Excel**.
 
 ## Tutoriales relacionados
 
-- [Cómo insertar imágenes en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Crear libro de Excel con gráficos usando Aspose.Cells .NET | Guía paso a paso](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Cómo insertar imágenes en Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Crear libro de Excel con gráficos usando Aspose.Cells .NET | Guía paso a paso](/cells/es/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
+- [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/es/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)

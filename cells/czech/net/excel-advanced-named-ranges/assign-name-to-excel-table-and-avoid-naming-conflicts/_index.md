@@ -220,6 +220,6 @@ Experimentujte s různými pojmenovacími schématy, více listy nebo dynamický
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-- [Převést tabulku na oblast v Excelu](/cells/english/net/tables-and-lists/converting-table-to-range/)
-- [Jak zkopírovat kontingenční tabulku v C# – převod Excelu na PPTX, kopírování oblasti a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem](/cells/cs/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
+- [Převést tabulku na oblast v Excelu](/cells/cs/net/tables-and-lists/converting-table-to-range/)
+- [Jak zkopírovat kontingenční tabulku v C# – převod Excelu na PPTX, kopírování oblasti a vytvoření textového pole](/cells/cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)

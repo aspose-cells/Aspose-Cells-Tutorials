@@ -184,6 +184,6 @@ Excel でファイルを開くと、数式が指示した通りにスピルさ�
 
 ## 関連チュートリアル
 
-- [Excel Automation: Aspose.Cells for .NET を使用してブックを作成し ListBox を追加](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-- [Aspose.Cells for .NET を使用して Excel にチェックボックスを作成する方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-- [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
+- [Excel Automation: Aspose.Cells for .NET を使用してブックを作成し ListBox を追加](/cells/ja/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Aspose.Cells for .NET を使用して Excel にチェックボックスを作成する方法 | データ検証チュートリアル](/cells/ja/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
+- [Aspose.Cells .NET を使用して Excel でブック スコープの名前付き範囲を作成する方法](/cells/ja/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)

@@ -196,6 +196,6 @@ class Program
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있습니다.
 
-- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하기](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하기](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 만들고 저장하기](/cells/ko/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하기](/cells/ko/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
+- [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하기](/cells/ko/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

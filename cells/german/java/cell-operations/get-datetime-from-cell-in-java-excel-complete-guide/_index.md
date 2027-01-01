@@ -245,9 +245,9 @@ Sie haben ein kniffliges Datumsformat, das Sie nicht knacken können? Hinterlass
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Meistern Sie das 1904‑Datumsystem in Excel mit Aspose.Cells Java für effektive Zelloperationen](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Wie man rekursive Zellberechnungen in Aspose.Cells Java für erweiterte Excel‑Automatisierung implementiert](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-- [Wie man Excel‑Zellnamen in Indizes umwandelt mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [Meistern Sie das 1904‑Datumsystem in Excel mit Aspose.Cells Java für effektive Zelloperationen](/cells/de/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Wie man rekursive Zellberechnungen in Aspose.Cells Java für erweiterte Excel‑Automatisierung implementiert](/cells/de/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
+- [Wie man Excel‑Zellnamen in Indizes umwandelt mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 
 ---
 

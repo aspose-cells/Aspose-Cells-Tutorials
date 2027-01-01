@@ -263,6 +263,6 @@ Dále můžete prozkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak uložit soubory Excel v různých formátech pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Jak uložit sešit Excel v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Jak uložit XLSB s vlastní vlastností – krok za krokem průvodce pro C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Jak uložit soubory Excel v různých formátech pomocí Aspose.Cells Java](/cells/cs/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Jak uložit sešit Excel v Javě pomocí Aspose.Cells](/cells/cs/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Jak uložit XLSB s vlastní vlastností – krok za krokem průvodce pro C#](/cells/cs/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

@@ -208,6 +208,6 @@ Sentiti libero di lasciare un commento se incontri problemi, o condividi come ha
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-- [Come aggiungere e accedere a caselle di testo in Excel usando Aspose.Cells .NET | Guida passo passo](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
-- [Come esportare file Excel in .NET usando Aspose.Cells: Guida completa](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
+- [Come convertire Excel in PowerPoint usando Aspose.Cells per .NET: Guida completa](/cells/it/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
+- [Come aggiungere e accedere a caselle di testo in Excel usando Aspose.Cells .NET | Guida passo passo](/cells/it/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
+- [Come esportare file Excel in .NET usando Aspose.Cells: Guida completa](/cells/it/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)

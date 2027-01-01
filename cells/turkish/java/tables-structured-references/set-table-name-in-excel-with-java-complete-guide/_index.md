@@ -196,6 +196,6 @@ Bu konuların her biri, şu anda sahip olduğunuz temelin üzerine inşa edilir�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.Cells Java ile Çalışma Kitabı Kapsamında Named Range Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-- [Aspose.Cells for Java Kullanarak Excel Liste Nesnelerine Yorum Ekleme | Adım Adım Kılavuz](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
-- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Aspose.Cells Java ile Çalışma Kitabı Kapsamında Named Range Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/tr/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
+- [Aspose.Cells for Java Kullanarak Excel Liste Nesnelerine Yorum Ekleme | Adım Adım Kılavuz](/cells/tr/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
+- [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/tr/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)

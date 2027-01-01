@@ -219,6 +219,6 @@ namespace ExcelTemplateRepeater
 
 以下教程涵盖了与本指南密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步一步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Aspose.Cells Java：创建并保存 Excel 工作簿 - 步骤指南](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
-- [使用 Aspose.Cells Java 创建和自定义 Excel 工作簿：一步一步指南](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
+- [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步一步指南](/cells/zh/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Aspose.Cells Java：创建并保存 Excel 工作簿 - 步骤指南](/cells/zh/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
+- [使用 Aspose.Cells Java 创建和自定义 Excel 工作簿：一步一步指南](/cells/zh/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)

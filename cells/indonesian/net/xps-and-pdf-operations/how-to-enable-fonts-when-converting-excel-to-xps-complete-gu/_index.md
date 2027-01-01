@@ -187,6 +187,6 @@ Punya pertanyaan tentang skenario lanjutan—misalnya, menyematkan font khusus y
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-- [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-- [Cara Mengonversi Sheet Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
+- [Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah‑per‑Langkah)](/cells/id/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
+- [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells untuk .NET](/cells/id/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
+- [Cara Mengonversi Sheet Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑per‑Langkah)](/cells/id/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)

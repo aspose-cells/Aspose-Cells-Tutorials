@@ -285,6 +285,6 @@ Ahora sabes **cómo incrustar fuentes en HTML** cuando **guardas el libro de tra
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo incrustar fuentes en HTML – Guía completa en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
-- [Cómo exportar Excel a HTML – Guía paso a paso](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
-- [Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
+- [Cómo incrustar fuentes en HTML – Guía completa en C#](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
+- [Cómo exportar Excel a HTML – Guía paso a paso](/cells/es/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
+- [Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#](/cells/es/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)

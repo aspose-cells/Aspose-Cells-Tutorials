@@ -241,6 +241,6 @@ The same
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to generate dynamic sheet names in Excel with Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [How to create Excel from template and generate repeated sheets](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [How to generate dynamic sheet names in Excel with Java](/cells/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [How to create Excel from template and generate repeated sheets](/cells/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

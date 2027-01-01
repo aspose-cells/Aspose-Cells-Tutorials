@@ -264,6 +264,6 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Excel opslaan als tekstbestand met aangepaste scheidingsteken met Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel opslaan als txt – Complete C# gids om getallen met significante cijfers te exporteren](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
+- [Excel opslaan als tekstbestand met aangepaste scheidingsteken met Aspose.Cells](/cells/nl/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
+- [Excel opslaan als txt – Complete C# gids om getallen met significante cijfers te exporteren](/cells/nl/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023 gids)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-forms/)

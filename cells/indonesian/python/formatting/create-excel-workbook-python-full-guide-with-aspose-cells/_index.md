@@ -194,6 +194,6 @@ Setiap topik ini dibangun di atas konsep dasar yang sama yang kami gunakan di si
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Auto-Fit Baris & Kolom di Excel menggunakan Aspose.Cells Java untuk Manajemen Workbook Tanpa Hambatan](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Membuat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Otomatisasi Lebar Kolom Excel: Auto-Fit Kolom menggunakan Aspose.Cells untuk .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Auto-Fit Baris & Kolom di Excel menggunakan Aspose.Cells Java untuk Manajemen Workbook Tanpa Hambatan](/cells/id/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Membuat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Otomatisasi Lebar Kolom Excel: Auto-Fit Kolom menggunakan Aspose.Cells untuk .NET](/cells/id/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

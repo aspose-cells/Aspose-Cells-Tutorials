@@ -294,6 +294,6 @@ N’hésitez pas à expérimenter avec différents textes de commentaire, plusie
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Ajouter un commentaire Excel – Comment remplir un modèle Excel avec des Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
-- [Comment insérer des images dans Excel en utilisant Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
-- [Comment insérer une image liée dans Excel en utilisant Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
+- [Ajouter un commentaire Excel – Comment remplir un modèle Excel avec des Smart Markers](/cells/fr/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
+- [Comment insérer des images dans Excel en utilisant Aspose.Cells pour .NET : guide étape par étape](/cells/fr/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
+- [Comment insérer une image liée dans Excel en utilisant Aspose.Cells .NET](/cells/fr/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)

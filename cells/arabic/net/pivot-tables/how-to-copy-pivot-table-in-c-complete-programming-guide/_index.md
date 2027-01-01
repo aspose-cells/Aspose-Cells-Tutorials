@@ -254,6 +254,6 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لتساعدك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
-- [كيفية إدارة توافق الجداول المحورية في Excel مع Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/pivot-tables/create-pivot-table/)
+- [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/ar/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
+- [كيفية إدارة توافق الجداول المحورية في Excel مع Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/ar/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
+- [إنشاء جدول محوري في Excel باستخدام Aspose.Cells لـ .NET](/cells/ar/net/pivot-tables/create-pivot-table/)

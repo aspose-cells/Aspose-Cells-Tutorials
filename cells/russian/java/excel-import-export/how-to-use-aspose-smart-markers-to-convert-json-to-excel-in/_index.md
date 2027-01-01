@@ -253,6 +253,6 @@ license.setLicense("Aspose.Total.Java.lic");
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Создание динамических Excel‑отчётов с использованием Aspose.Cells Java и Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-- [Мастерство Aspose.Cells Java: внедрение Smart Markers и формул для автоматизации Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
+- [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/ru/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Создание динамических Excel‑отчётов с использованием Aspose.Cells Java и Smart Markers](/cells/ru/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
+- [Мастерство Aspose.Cells Java: внедрение Smart Markers и формул для автоматизации Excel](/cells/ru/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)

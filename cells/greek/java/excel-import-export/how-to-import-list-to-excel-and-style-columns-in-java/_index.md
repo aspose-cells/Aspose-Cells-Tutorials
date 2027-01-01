@@ -228,6 +228,6 @@ public class ImportListToExcelFull {
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε μια λίστα επικύρωσης δεδομένων Excel με Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-- [Δημιουργία & Εισαγωγή δεδομένων XML σε Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-- [Μαθήματα εισαγωγής και εξαγωγής δεδομένων Excel για Aspose.Cells Java](/cells/english/java/import-export/)
+- [Πώς να δημιουργήσετε μια λίστα επικύρωσης δεδομένων Excel με Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/el/java/data-validation/excel-data-validation-aspose-cells-java/)
+- [Δημιουργία & Εισαγωγή δεδομένων XML σε Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/el/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
+- [Μαθήματα εισαγωγής και εξαγωγής δεδομένων Excel για Aspose.Cells Java](/cells/el/java/import-export/)

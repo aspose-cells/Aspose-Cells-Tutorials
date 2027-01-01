@@ -216,6 +216,6 @@ Opanowując te wzorce, możesz tworzyć solidne, zautomatyzowane przepływy prac
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [aspose cells java – Rozdzielanie nazw na kolumny](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
-- [Automatyczne dopasowanie kolumn Excela w Javie przy użyciu Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
-- [Jak usunąć puste kolumny w Excelu przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
+- [aspose cells java – Rozdzielanie nazw na kolumny](/cells/pl/java/cell-operations/aspose-cells-java-split-names-columns/)
+- [Automatyczne dopasowanie kolumn Excela w Javie przy użyciu Aspose.Cells](/cells/pl/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
+- [Jak usunąć puste kolumny w Excelu przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik](/cells/pl/java/worksheet-management/delete-blank-columns-aspose-cells-java/)

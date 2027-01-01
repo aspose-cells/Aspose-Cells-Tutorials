@@ -270,6 +270,6 @@ Experimentera med olika datatyper, kombinera anpassade egenskaper med cellkommen
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa Excel‑arbetsbok – Lägg till anpassade egenskaper och spara som XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
-- [Hur man får åtkomst till anpassade dokumentegenskaper i Excel med Aspose.Cells för .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-- [Behärska Excel‑anpassade egenskaper med Aspose.Cells .NET för förbättrad datamanagement](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
+- [Skapa Excel‑arbetsbok – Lägg till anpassade egenskaper och spara som XLSB](/cells/sv/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [Hur man får åtkomst till anpassade dokumentegenskaper i Excel med Aspose.Cells för .NET](/cells/sv/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
+- [Behärska Excel‑anpassade egenskaper med Aspose.Cells .NET för förbättrad datamanagement](/cells/sv/net/data-manipulation/excel-custom-properties-aspose-cells-net/)

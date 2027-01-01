@@ -241,6 +241,6 @@ Skicka sedan en lista med `SheetInfo`‑objekt. Stark typning ger kompilerings�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Automatisera Excel‑arbetsböcker med Aspose.Cells .NET: Använd smarta markörer för effektiv databehandling](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
-- [Skapa Excel‑mall med smarta markörer i C# – Komplett guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
-- [Hur man skapar smart marker‑data och fyller Excel‑malldata](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
+- [Automatisera Excel‑arbetsböcker med Aspose.Cells .NET: Använd smarta markörer för effektiv databehandling](/cells/sv/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
+- [Skapa Excel‑mall med smarta markörer i C# – Komplett guide](/cells/sv/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
+- [Hur man skapar smart marker‑data och fyller Excel‑malldata](/cells/sv/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)

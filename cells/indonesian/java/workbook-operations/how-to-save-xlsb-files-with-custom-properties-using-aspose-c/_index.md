@@ -263,6 +263,6 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-- [Cara Menyimpan Workbook Excel di Java Menggunakan Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-- [Cara Menyimpan XLSB dengan Properti Khusus – Panduan Langkah‑per‑Langkah C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
+- [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells Java](/cells/id/java/workbook-operations/save-excel-files-aspose-cells-java/)
+- [Cara Menyimpan Workbook Excel di Java Menggunakan Aspose.Cells](/cells/id/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
+- [Cara Menyimpan XLSB dengan Properti Khusus – Panduan Langkah‑per‑Langkah C#](/cells/id/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)

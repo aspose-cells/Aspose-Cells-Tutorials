@@ -198,6 +198,6 @@ print(f"Workbook saved to {output_file}")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα-βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αυτόματη Προσαρμογή Γραμμών & Στηλών σε Excel χρησιμοποιώντας Aspose.Cells Java για Απρόσκοπτη Διαχείριση Βιβλίου Εργασίας](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
-- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java&#58; Οδηγός Βήμα-Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Αυτοματοποιήστε το Πλάτος Στηλών Excel&#58; Auto-Fit Columns χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
+- [Αυτόματη Προσαρμογή Γραμμών & Στηλών σε Excel χρησιμοποιώντας Aspose.Cells Java για Απρόσκοπτη Διαχείριση Βιβλίου Εργασίας](/cells/el/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
+- [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java&#58; Οδηγός Βήμα-Βήμα](/cells/el/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Αυτοματοποιήστε το Πλάτος Στηλών Excel&#58; Auto-Fit Columns χρησιμοποιώντας Aspose.Cells για .NET](/cells/el/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)

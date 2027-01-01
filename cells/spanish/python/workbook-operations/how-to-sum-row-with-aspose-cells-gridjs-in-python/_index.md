@@ -277,6 +277,6 @@ Con este patrón puedes extender la cuadrícula con otros cálculos a nivel de f
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo eliminar una fila de Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Cómo ocultar encabezados de filas y columnas en Excel usando Aspose.Cells para .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Cómo desagrupar filas y columnas en Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Cómo eliminar una fila de Excel usando Aspose.Cells .NET: Guía completa](/cells/es/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Cómo ocultar encabezados de filas y columnas en Excel usando Aspose.Cells para .NET](/cells/es/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Cómo desagrupar filas y columnas en Excel usando Aspose.Cells Java: Guía paso a paso](/cells/es/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

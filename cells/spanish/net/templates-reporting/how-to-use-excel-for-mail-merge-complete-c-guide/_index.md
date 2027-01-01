@@ -254,6 +254,6 @@ Ahí lo tienes: un ejemplo completo y ejecutable que demuestra **cómo usar Exce
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo acceder a una celda de Excel por nombre usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-- [Cómo agregar bordes a celdas de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-- [Cómo agregar saltos de página en Excel usando Aspose.Cells para .NET - Guía completa](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
+- [Cómo acceder a una celda de Excel por nombre usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/cell-operations/access-cell-by-name-aspose-cells-net/)
+- [Cómo agregar bordes a celdas de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/es/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
+- [Cómo agregar saltos de página en Excel usando Aspose.Cells para .NET - Guía completa](/cells/es/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)

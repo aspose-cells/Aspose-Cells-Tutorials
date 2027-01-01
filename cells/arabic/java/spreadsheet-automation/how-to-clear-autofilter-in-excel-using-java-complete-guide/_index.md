@@ -279,6 +279,6 @@ if (autoFilter != null) {
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية تنفيذ Autofilter في Aspose.Cells لـ Java: دليل كامل](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
-- [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-- [كيفية تصفية الخلايا الفارغة في Excel باستخدام Aspose.Cells لـ Java: دليل كامل](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
+- [كيفية تنفيذ Autofilter في Aspose.Cells لـ Java: دليل كامل](/cells/ar/java/data-analysis/autofilter-aspose-cells-java-guide/)
+- [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/ar/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
+- [كيفية تصفية الخلايا الفارغة في Excel باستخدام Aspose.Cells لـ Java: دليل كامل](/cells/ar/java/data-analysis/filter-blank-cells-excel-aspose-java/)

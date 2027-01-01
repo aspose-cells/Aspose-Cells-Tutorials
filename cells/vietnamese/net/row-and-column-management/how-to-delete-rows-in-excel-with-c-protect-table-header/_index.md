@@ -179,6 +179,6 @@ Sau khi xóa, bạn có thể muốn xuất dữ liệu còn lại vào một `D
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chèn và xóa hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Cách bảo vệ hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
-- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Cách chèn và xóa hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/vi/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Cách bảo vệ hàng trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/vi/net/security-protection/protect-rows-excel-aspose-cells-net/)
+- [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/vi/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

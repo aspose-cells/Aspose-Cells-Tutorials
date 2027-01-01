@@ -199,6 +199,6 @@ Ora disponi di un metodo affidabile e programmatico per **proteggere l'intestazi
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aspose Cells Elimina Righe – Proteggi la Riga di Intestazione in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
-- [come eliminare righe in Excel con C# – proteggi l'intestazione della tabella](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
-- [Come bloccare le celle e proteggere i fogli in Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
+- [Aspose Cells Elimina Righe – Proteggi la Riga di Intestazione in Excel](/cells/it/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
+- [come eliminare righe in Excel con C# – proteggi l'intestazione della tabella](/cells/it/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
+- [Come bloccare le celle e proteggere i fogli in Excel usando Aspose.Cells per .NET](/cells/it/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)

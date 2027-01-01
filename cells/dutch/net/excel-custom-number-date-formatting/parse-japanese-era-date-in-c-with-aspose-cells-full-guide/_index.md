@@ -264,6 +264,6 @@ Heb je een uitdaging waar je tegenaan loopt? Laat een reactie achter, en laten w
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je datumvalidatie implementeert in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Excel‑datumsysteem wijzigen naar 1904 met Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Efficiënt Excel naar PDF converteren met aangepaste datumformaten met Aspose.Cells voor Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Hoe je datumvalidatie implementeert in .NET met Aspose.Cells: Een uitgebreide gids](/cells/nl/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Excel‑datumsysteem wijzigen naar 1904 met Aspose.Cells .NET](/cells/nl/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Efficiënt Excel naar PDF converteren met aangepaste datumformaten met Aspose.Cells voor Java](/cells/nl/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)

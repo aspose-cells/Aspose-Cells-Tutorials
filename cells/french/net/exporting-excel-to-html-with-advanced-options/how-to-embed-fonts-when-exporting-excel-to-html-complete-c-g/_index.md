@@ -218,6 +218,6 @@ Des questions sur une fonctionnalité Excel particulière ou un scénario de dé
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment exporter Excel vers HTML avec des lignes de grille en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-- [Comment exporter des styles de bordure similaires d’Excel vers HTML en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-- [Convertir Excel en HTML avec des infobulles en utilisant Aspose.Cells for .NET : guide étape par étape](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Comment exporter Excel vers HTML avec des lignes de grille en utilisant Aspose.Cells for .NET](/cells/fr/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Comment exporter des styles de bordure similaires d’Excel vers HTML en utilisant Aspose.Cells for .NET](/cells/fr/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
+- [Convertir Excel en HTML avec des infobulles en utilisant Aspose.Cells for .NET : guide étape par étape](/cells/fr/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)

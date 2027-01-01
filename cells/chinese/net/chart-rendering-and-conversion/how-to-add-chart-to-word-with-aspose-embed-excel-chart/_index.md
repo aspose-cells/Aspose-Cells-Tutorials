@@ -260,6 +260,6 @@ class AddChartToWord
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在项目中探索替代实现方案。
 
-- [如何从 Excel 保存 DOCX – 导出图表到 Word 的完整指南](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
-- [使用 Aspose.Cells .NET 创建带饼图的 Excel 工作簿 – 综合指南](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-- [使用 Aspose.Cells .NET 创建 Excel 气泡图 – 步骤指南](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
+- [如何从 Excel 保存 DOCX – 导出图表到 Word 的完整指南](/cells/zh/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
+- [使用 Aspose.Cells .NET 创建带饼图的 Excel 工作簿 – 综合指南](/cells/zh/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
+- [使用 Aspose.Cells .NET 创建 Excel 气泡图 – 步骤指南](/cells/zh/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)

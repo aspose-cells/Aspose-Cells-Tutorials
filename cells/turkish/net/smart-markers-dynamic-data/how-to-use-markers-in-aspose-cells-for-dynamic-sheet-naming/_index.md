@@ -276,6 +276,6 @@ Buradan daha gelişmiş senaryoları keşfedebilirsiniz—tablolar eklemek, hüc
 
 ## İlgili Öğreticiler
 
-- [Dinamik Excel Raporlaması için Aspose.Cells Smart Markers'ı C#'ta Nasıl Uygularsınız](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-- [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-- [Aspose.Cells .NET'de Uzmanlaşma: Dinamik Excel Raporları için Smart Markers ve Özel Etiketler Uygulama](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
+- [Dinamik Excel Raporlaması için Aspose.Cells Smart Markers'ı C#'ta Nasıl Uygularsınız](/cells/tr/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/tr/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
+- [Aspose.Cells .NET'de Uzmanlaşma: Dinamik Excel Raporları için Smart Markers ve Özel Etiketler Uygulama](/cells/tr/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)

@@ -280,6 +280,6 @@ Sperimenta con diversi layout di tabella, formule e regole di convalida dei dati
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-- [Come eliminare una colonna in Excel usando Aspose.Cells .NET in C# - Guida completa](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
+- [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/it/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/it/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Come eliminare una colonna in Excel usando Aspose.Cells .NET in C# - Guida completa](/cells/it/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)

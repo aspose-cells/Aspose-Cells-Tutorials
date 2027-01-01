@@ -200,6 +200,6 @@ namespace ExcelToPowerPointDemo
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작업 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [C#와 Aspose.Cells를 사용하여 Excel을 PowerPoint로 저장하는 방법](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
-- [Excel에서 PPTX 저장 – Excel 시트를 PowerPoint로 내보내는 완전 가이드](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-- [Excel을 PowerPoint로 변환 – 전체 단계별 가이드](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
+- [C#와 Aspose.Cells를 사용하여 Excel을 PowerPoint로 저장하는 방법](/cells/ko/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
+- [Excel에서 PPTX 저장 – Excel 시트를 PowerPoint로 내보내는 완전 가이드](/cells/ko/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
+- [Excel을 PowerPoint로 변환 – 전체 단계별 가이드](/cells/ko/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)

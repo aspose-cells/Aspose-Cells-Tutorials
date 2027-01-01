@@ -216,6 +216,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea file excel c# – formatta celle e imposta formato valuta](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
-- [Come formattare le colonne Excel in C# – Guida completa](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
-- [Crea cartella di lavoro Excel C# – Applica formato valuta e importa DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
+- [Crea file excel c# – formatta celle e imposta formato valuta](/cells/it/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
+- [Come formattare le colonne Excel in C# – Guida completa](/cells/it/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
+- [Crea cartella di lavoro Excel C# – Applica formato valuta e importa DataTable](/cells/it/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)

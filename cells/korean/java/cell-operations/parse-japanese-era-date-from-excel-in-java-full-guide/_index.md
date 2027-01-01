@@ -257,9 +257,9 @@ A: 네, 유효한 Aspose.Cells 라이선스를 적용하면 평가 제한이 해
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells Java를 사용하여 Excel의 1904 날짜 시스템 마스터하기 – 효과적인 셀 작업](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-- [Aspose.Cells for Java를 사용하여 사용자 지정 날짜 형식으로 Excel을 PDF로 효율적으로 변환하기](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel에서 셀 범위 선택하기 (2023 가이드)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [Aspose.Cells Java를 사용하여 Excel의 1904 날짜 시스템 마스터하기 – 효과적인 셀 작업](/cells/ko/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
+- [Aspose.Cells for Java를 사용하여 사용자 지정 날짜 형식으로 Excel을 PDF로 효율적으로 변환하기](/cells/ko/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
+- [Aspose.Cells for Java를 사용하여 Excel에서 셀 범위 선택하기 (2023 가이드)](/cells/ko/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 
 ---
 

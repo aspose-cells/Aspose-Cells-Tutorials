@@ -231,6 +231,6 @@ worksheet.getCells().replace("\\$A\\$1", "$A$31", new ReplaceOptions(ReplaceOpti
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية نسخ جدول Pivot في Java باستخدام Aspose.Cells – دليل خطوة بخطوة](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
-- [كيفية نسخ جداول Pivot بين مصنفات Excel في Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
-- [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [كيفية نسخ جدول Pivot في Java باستخدام Aspose.Cells – دليل خطوة بخطوة](/cells/ar/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/)
+- [كيفية نسخ جداول Pivot بين مصنفات Excel في Java](/cells/ar/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
+- [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/ar/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)

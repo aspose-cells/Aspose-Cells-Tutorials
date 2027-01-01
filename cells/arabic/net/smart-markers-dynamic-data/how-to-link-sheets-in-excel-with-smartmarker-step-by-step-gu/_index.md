@@ -214,6 +214,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [معادلات الروابط الخارجية للماستر في Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
-- [أوراق Excel ديناميكية للماستر في Java باستخدام Aspose.Cells: دليل شامل](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-- [تقارير Excel ديناميكية للماستر باستخدام Aspose.Cells Java: نطاقات مسماة وصيغ معقدة](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
+- [معادلات الروابط الخارجية للماستر في Excel باستخدام Aspose.Cells للـ Java](/cells/ar/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
+- [أوراق Excel ديناميكية للماستر في Java باستخدام Aspose.Cells: دليل شامل](/cells/ar/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
+- [تقارير Excel ديناميكية للماستر باستخدام Aspose.Cells Java: نطاقات مسماة وصيغ معقدة](/cells/ar/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)

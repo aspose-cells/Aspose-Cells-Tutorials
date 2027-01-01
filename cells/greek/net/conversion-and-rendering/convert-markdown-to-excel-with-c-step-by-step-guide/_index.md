@@ -247,6 +247,6 @@ class Program
 
 ## Τι Θα Μάθετε Στη Σειρά;
 
-- [Μετατροπή Excel σε Markdown με Aspose.Cells .NET: Ένας Πλήρης Οδηγός](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
-- [Πώς να Εισάγετε DataTable σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑βήμα)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-- [Πώς να Εισάγετε Πίνακες (Arrays) σε Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑βήμα](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
+- [Μετατροπή Excel σε Markdown με Aspose.Cells .NET: Ένας Πλήρης Οδηγός](/cells/el/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
+- [Πώς να Εισάγετε DataTable σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Βήμα‑βήμα)](/cells/el/net/import-export/import-datatable-excel-aspose-cells-net/)
+- [Πώς να Εισάγετε Πίνακες (Arrays) σε Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑βήμα](/cells/el/net/import-export/import-arrays-excel-aspose-cells-net/)

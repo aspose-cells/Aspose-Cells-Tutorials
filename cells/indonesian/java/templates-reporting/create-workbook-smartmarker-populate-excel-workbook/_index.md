@@ -165,6 +165,6 @@ Ada twist yang ingin Anda coba? Tinggalkan komentar, dan selamat coding!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Buat Workbook Excel dengan Tombol menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/id/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/id/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Buat Workbook Excel dengan Tombol menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/id/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

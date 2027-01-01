@@ -189,6 +189,6 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Задать область печати в Excel и экспортировать в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-- [Экспортировать область печати Excel в HTML с Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
-- [Как задать область печати в Excel с помощью Aspose.Cells для .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
+- [Задать область печати в Excel и экспортировать в PowerPoint – пошаговое руководство](/cells/ru/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
+- [Экспортировать область печати Excel в HTML с Aspose.Cells Java](/cells/ru/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
+- [Как задать область печати в Excel с помощью Aspose.Cells для .NET](/cells/ru/net/headers-footers/set-print-area-excel-aspose-cells-net/)

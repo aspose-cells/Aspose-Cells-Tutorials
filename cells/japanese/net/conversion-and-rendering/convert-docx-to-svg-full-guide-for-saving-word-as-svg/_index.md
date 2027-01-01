@@ -256,6 +256,6 @@ A: `doc.GetPageInfo(pageNumber)` を使用して単一ページを抽出し、`s
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Aspose.Cells を使用して Java で Excel チャートを SVG に変換する方法](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Aspose.Cells Java を使用してスケーラブルベクターグラフィックス用に Excel チャートを SVG としてエクスポートする方法](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/ja/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Aspose.Cells を使用して Java で Excel チャートを SVG に変換する方法](/cells/ja/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Aspose.Cells Java を使用してスケーラブルベクターグラフィックス用に Excel チャートを SVG としてエクスポートする方法](/cells/ja/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)

@@ -201,6 +201,6 @@ Vous avez maintenant **converted 1d to 2d** pour n’importe quelle longueur, et
 
 ## Tutoriels associés
 
-- [Comment utiliser Aspose.Cells pour .NET afin d’afficher les plages de cellules comme libellés de données dans les graphiques](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
-- [Comment utiliser Aspose.Cells pour .NET afin de regrouper les lignes et les colonnes dans Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-- [Comment utiliser la fonction Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
+- [Comment utiliser Aspose.Cells pour .NET afin d’afficher les plages de cellules comme libellés de données dans les graphiques](/cells/fr/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
+- [Comment utiliser Aspose.Cells pour .NET afin de regrouper les lignes et les colonnes dans Excel](/cells/fr/net/data-analysis/excel-grouping-aspose-cells-net/)
+- [Comment utiliser la fonction Excel IF](/cells/fr/java/basic-excel-functions/how-to-use-excel-if-function/)

@@ -222,6 +222,6 @@ namespace WorksheetDemo
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Χωρίσετε τα Pane του Worksheet στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Βελτιωμένη Ανάλυση Δεδομένων](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [Ορισμός Χρωμάτων Καρτέλας Worksheet στο Excel Χρησιμοποιώντας Aspose.Cells .NET - Ένας Πλήρης Οδηγός](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [Πώς να Ελέγξετε την Προστασία Κωδικού Worksheet στο Excel χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [Πώς να Χωρίσετε τα Pane του Worksheet στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Βελτιωμένη Ανάλυση Δεδομένων](/cells/el/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [Ορισμός Χρωμάτων Καρτέλας Worksheet στο Excel Χρησιμοποιώντας Aspose.Cells .NET - Ένας Πλήρης Οδηγός](/cells/el/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [Πώς να Ελέγξετε την Προστασία Κωδικού Worksheet στο Excel χρησιμοποιώντας Aspose.Cells for .NET](/cells/el/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

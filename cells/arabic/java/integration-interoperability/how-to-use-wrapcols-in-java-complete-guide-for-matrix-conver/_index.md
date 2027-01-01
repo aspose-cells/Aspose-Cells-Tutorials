@@ -185,6 +185,6 @@ System.out.println(sheet.getCells().get("C1").getStringValue());
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تحويل أسماء خلايا Excel إلى مؤشرات باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-- [كيفية تحديد نطاقات الخلايا في Excel باستخدام Aspose.Cells for Java (دليل 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-- [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
+- [كيفية تحويل أسماء خلايا Excel إلى مؤشرات باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/ar/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
+- [كيفية تحديد نطاقات الخلايا في Excel باستخدام Aspose.Cells for Java (دليل 2023)](/cells/ar/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
+- [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/ar/java/cell-operations/aspose-cells-java-set-active-cell-excel/)

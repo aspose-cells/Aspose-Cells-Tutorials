@@ -247,6 +247,6 @@ Veel plezier met coderen, en geniet ervan om die data‑zware pivots om te zette
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak een pivot‑tabel in Excel met Aspose.Cells voor .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-- [Maak slicer voor pivot‑tabel in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
-- [Maak een nieuwe pivot‑tabel programmatisch in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
+- [Maak een pivot‑tabel in Excel met Aspose.Cells voor .NET](/cells/nl/net/pivot-tables/create-pivot-table/)
+- [Maak slicer voor pivot‑tabel in Aspose.Cells .NET](/cells/nl/net/excel-slicers-management/create-slicer-pivot-table/)
+- [Maak een nieuwe pivot‑tabel programmatisch in .NET](/cells/nl/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)

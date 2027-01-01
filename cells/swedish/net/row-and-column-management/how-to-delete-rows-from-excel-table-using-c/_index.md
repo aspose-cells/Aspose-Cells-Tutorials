@@ -263,6 +263,6 @@ Känn dig fri att experimentera med olika radintervall, tabellnamn och villkorsl
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Ladda Excel‑fil C# – Hur man tar bort rader och tar bort specifika rader](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-- [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-- [Hur man tar bort tomma rader i Excel med Aspose.Cells .NET för datarengöring](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
+- [Ladda Excel‑fil C# – Hur man tar bort rader och tar bort specifika rader](/cells/sv/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
+- [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/sv/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
+- [Hur man tar bort tomma rader i Excel med Aspose.Cells .NET för datarengöring](/cells/sv/net/data-manipulation/delete-blank-rows-aspose-cells-net/)

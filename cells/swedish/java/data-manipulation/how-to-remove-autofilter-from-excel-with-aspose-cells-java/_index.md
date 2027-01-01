@@ -209,6 +209,6 @@ Känn dig fri att experimentera med olika arbetsboksstrukturer och dela dina upp
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
-- [Implementera 'Ends With' Autofilter i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-- [Implementera AutoFilter 'Begins With' i Excel med Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
+- [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/sv/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
+- [Implementera 'Ends With' Autofilter i Excel med Aspose.Cells för Java: En omfattande guide](/cells/sv/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
+- [Implementera AutoFilter 'Begins With' i Excel med Aspose.Cells Java](/cells/sv/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)

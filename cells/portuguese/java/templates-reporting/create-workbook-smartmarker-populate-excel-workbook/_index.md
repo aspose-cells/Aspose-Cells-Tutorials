@@ -166,6 +166,6 @@ Tem alguma variação que desperta sua curiosidade? Deixe um comentário, e feli
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Criar uma Pasta de Trabalho Excel com um Botão usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
+- [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/pt/java/getting-started/create-excel-workbook-aspose-cells-java/)
+- [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/pt/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Criar uma Pasta de Trabalho Excel com um Botão usando Aspose.Cells para Java: Um Guia Abrangente](/cells/pt/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)

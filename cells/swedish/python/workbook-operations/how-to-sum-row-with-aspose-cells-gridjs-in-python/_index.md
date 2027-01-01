@@ -275,6 +275,6 @@ Har du en variant du vill prova? Kanske summera bara synliga rader efter ett fil
 
 De följande handledningarna täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
-- [Hur man tar bort en Excel‑rad med Aspose.Cells .NET: En omfattande guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
-- [Hur man döljer rad‑ och kolumnrubriker i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
-- [Hur man avgrupperar rader och kolumner i Excel med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
+- [Hur man tar bort en Excel‑rad med Aspose.Cells .NET: En omfattande guide](/cells/sv/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
+- [Hur man döljer rad‑ och kolumnrubriker i Excel med Aspose.Cells för .NET](/cells/sv/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
+- [Hur man avgrupperar rader och kolumner i Excel med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/sv/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)

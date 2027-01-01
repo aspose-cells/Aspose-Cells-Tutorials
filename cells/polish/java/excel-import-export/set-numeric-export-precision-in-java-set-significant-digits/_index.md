@@ -201,6 +201,6 @@ Masz trudny przypadek, w którym precyzja nadal zachowuje się nieprawidłowo? z
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-- [Aspose.Cells Java: Jak ustawić preferencje obrazu przy konwersji plików Excel do HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-- [Jak ustawić marginesy strony w Excel przy użyciu Aspose.Cells w Javie: Kompletny przewodnik](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
+- [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Javy](/cells/pl/java/workbook-operations/set-excel-version-aspose-cells-java/)
+- [Aspose.Cells Java: Jak ustawić preferencje obrazu przy konwersji plików Excel do HTML](/cells/pl/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
+- [Jak ustawić marginesy strony w Excel przy użyciu Aspose.Cells w Javie: Kompletny przewodnik](/cells/pl/java/headers-footers/master-excel-page-margins-aspose-cells-java/)

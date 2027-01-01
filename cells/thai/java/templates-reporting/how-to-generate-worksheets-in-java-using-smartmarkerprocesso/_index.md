@@ -238,6 +238,6 @@ placeholder `${department}` จะถูกดึงจากแต่ละอ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [วิธีสร้างชื่อชีทแบบไดนามิกใน Excel ด้วย Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
-- [วิธีสร้าง Excel จากเทมเพลตและสร้างชีทซ้ำ](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
-- [วิธีสร้างรายงานด้วย Excel Smart Markers – คู่มือ Java ฉบับเต็ม](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
+- [วิธีสร้างชื่อชีทแบบไดนามิกใน Excel ด้วย Java](/cells/th/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
+- [วิธีสร้าง Excel จากเทมเพลตและสร้างชีทซ้ำ](/cells/th/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
+- [วิธีสร้างรายงานด้วย Excel Smart Markers – คู่มือ Java ฉบับเต็ม](/cells/th/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)

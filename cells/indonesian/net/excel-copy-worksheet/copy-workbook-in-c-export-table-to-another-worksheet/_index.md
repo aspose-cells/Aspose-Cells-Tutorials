@@ -191,6 +191,6 @@ Cobalah, sesuaikan rentangnya, dan lihat bagaimana teknik ini menyederhanakan pi
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Salin Worksheet dari Satu Workbook ke Workbook Lain menggunakan Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-- [Salin Sheet dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah-demi-Langkah](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-- [Salin Data dalam Workbook menggunakan Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
+- [Salin Worksheet dari Satu Workbook ke Workbook Lain menggunakan Aspose.Cells](/cells/id/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
+- [Salin Sheet dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah-demi-Langkah](/cells/id/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
+- [Salin Data dalam Workbook menggunakan Aspose.Cells](/cells/id/net/worksheet-value-operations/copy-data-within-workbook/)

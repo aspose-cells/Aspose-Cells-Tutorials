@@ -201,6 +201,6 @@ Got questions about a specific use‑case? Drop a comment below, and happy codin
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Cells .NET를 사용한 Excel 자동화: 워크북 만들기 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
+- [Aspose.Cells .NET를 사용한 Excel 자동화: 워크북 만들기 및 외부 링크 설정](/cells/ko/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose Cells Java로 Excel 워크북 만들기 및 저장](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose Cells .NET로 Excel 워크북 만들기 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

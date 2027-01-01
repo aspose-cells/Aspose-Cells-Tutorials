@@ -249,6 +249,6 @@ Provalo, modifica le formule e osserva quanto velocemente puoi automatizzare flu
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-- [Come creare ed esportare Excel in HTML con Aspose.Cells Java | Guida alle operazioni su cartelle di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Salva file Excel Java con Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
+- [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/it/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Come creare ed esportare Excel in HTML con Aspose.Cells Java | Guida alle operazioni su cartelle di lavoro](/cells/it/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Salva file Excel Java con Aspose.Cells – Mastering Workbook Automation](/cells/it/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)

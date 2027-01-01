@@ -265,6 +265,6 @@ public class ExcelAlternatingColorsExport {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να ταξινομήσετε δεδομένα Excel κατά χρώμα στήλης χρησιμοποιώντας Aspose.Cells Java: Πλήρης Οδηγός](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
-- [Κατακτήστε την προστασία στηλών Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
-- [Πώς να εισάγετε μια στήλη στο Excel χρησιμοποιώντας Aspose.Cells για Java - Ένας ολοκληρωμένος οδηγός](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
+- [Πώς να ταξινομήσετε δεδομένα Excel κατά χρώμα στήλης χρησιμοποιώντας Aspose.Cells Java: Πλήρης Οδηγός](/cells/el/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
+- [Κατακτήστε την προστασία στηλών Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/security-protection/excel-column-protection-aspose-cells-java/)
+- [Πώς να εισάγετε μια στήλη στο Excel χρησιμοποιώντας Aspose.Cells για Java - Ένας ολοκληρωμένος οδηγός](/cells/el/java/worksheet-management/aspose-cells-java-insert-column-excel/)

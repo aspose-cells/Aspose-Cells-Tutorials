@@ -304,6 +304,6 @@ Row 5: 2
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีทำ Named Range Formulas ใน .NET ด้วย Aspose.Cells สำหรับการอัตโนมัติ Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
-- [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอน‑โดย‑ขั้นตอน](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-- [วิธีสร้างและจัดรูปแบบ Named Ranges ใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน‑โดย‑ขั้นตอน](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
+- [วิธีทำ Named Range Formulas ใน .NET ด้วย Aspose.Cells สำหรับการอัตโนมัติ Excel](/cells/th/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
+- [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอน‑โดย‑ขั้นตอน](/cells/th/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
+- [วิธีสร้างและจัดรูปแบบ Named Ranges ใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน‑โดย‑ขั้นตอน](/cells/th/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)

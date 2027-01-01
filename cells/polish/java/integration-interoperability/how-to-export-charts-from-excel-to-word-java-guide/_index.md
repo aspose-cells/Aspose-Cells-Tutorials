@@ -211,6 +211,6 @@ Masz pytania lub trudny scenariusz wykresu? zostaw komentarz poniżej i powodzen
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak eksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells dla Java: przewodnik po niestandardowych rozmiarach stron](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Jak eksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/pl/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells dla Java: przewodnik po niestandardowych rozmiarach stron](/cells/pl/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
+- [Jak wyeksportować arkusz Excel do PNG przy użyciu Aspose.Cells Java](/cells/pl/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

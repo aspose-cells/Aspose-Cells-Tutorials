@@ -274,6 +274,6 @@ Voel je vrij om te experimenteren met verschillende sjabloon‑lay-outs, aangepa
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Maak master‑detail‑rapport in C# – Vul Excel‑sjabloon met SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
-- [Hoe Excel te genereren vanuit sjabloon met C# en Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
-- [Aspose Cells Smart Markers – Vul Excel‑sjabloon](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
+- [Maak master‑detail‑rapport in C# – Vul Excel‑sjabloon met SmartMarker](/cells/nl/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
+- [Hoe Excel te genereren vanuit sjabloon met C# en Aspose.Cells](/cells/nl/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
+- [Aspose Cells Smart Markers – Vul Excel‑sjabloon](/cells/nl/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)

@@ -210,6 +210,6 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء وحفظ مصنف إكسل كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-- [كيفية تحميل مصنف إكسل بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-- [كيفية تحميل مصنف إكسل وتعيين أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
+- [كيفية إنشاء وحفظ مصنف إكسل كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
+- [كيفية تحميل مصنف إكسل بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
+- [كيفية تحميل مصنف إكسل وتعيين أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/ar/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)

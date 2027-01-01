@@ -288,6 +288,6 @@ class Program
 
 ## Что изучать дальше?
 
-- [Как реализовать AutoFilter в Excel с помощью Aspose.Cells для .NET (Руководство по анализу данных)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
-- [Как использовать Autofilter Not Contains в Aspose.Cells .NET для анализа данных Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-- [Как реализовать Excel Autofilter 'EndsWith' с использованием Aspose.Cells для .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
+- [Как реализовать AutoFilter в Excel с помощью Aspose.Cells для .NET (Руководство по анализу данных)](/cells/ru/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
+- [Как использовать Autofilter Not Contains в Aspose.Cells .NET для анализа данных Excel](/cells/ru/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
+- [Как реализовать Excel Autofilter 'EndsWith' с использованием Aspose.Cells для .NET](/cells/ru/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)

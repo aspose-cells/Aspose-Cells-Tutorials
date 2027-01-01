@@ -240,6 +240,6 @@ Aspose.Cells を使って **C# で Excel を HTML に変換** する方法を、
 
 ## Related Tutorials
 
-- [Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法：オーバーレイ コンテンツの非表示](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-- [Aspose.Cells for .NET を使用してツールチップ付きで Excel を HTML に変換する方法：ステップバイステップ ガイド](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-- [Aspose.Cells .NET を使用して HTML を Excel に変換する方法：包括的ガイド](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
+- [Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法：オーバーレイ コンテンツの非表示](/cells/ja/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
+- [Aspose.Cells for .NET を使用してツールチップ付きで Excel を HTML に変換する方法：ステップバイステップ ガイド](/cells/ja/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
+- [Aspose.Cells .NET を使用して HTML を Excel に変換する方法：包括的ガイド](/cells/ja/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)

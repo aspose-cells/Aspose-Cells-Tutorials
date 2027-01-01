@@ -229,6 +229,6 @@ To wszystko, czego potrzebujesz, aby połączyć starsze dane w formacie japońs
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zaimplementować walidację dat w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-- [Zmień system dat w Excelu na 1904 używając Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
-- [Jak zaimplementować i sformatować komentarze w Excelu przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
+- [Jak zaimplementować walidację dat w .NET przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/pl/net/data-validation/implement-date-validation-net-aspose-cells/)
+- [Zmień system dat w Excelu na 1904 używając Aspose.Cells .NET](/cells/pl/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
+- [Jak zaimplementować i sformatować komentarze w Excelu przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/pl/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)

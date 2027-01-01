@@ -197,6 +197,6 @@ namespace ExcelToPowerPointDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية نسخ جدول محوري في C# – تحويل Excel إلى PPTX، نسخ نطاق وإنشاء مربع نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-- [إنشاء مصنف جديد – كيفية نسخ ورقة عمل مع جدول محوري](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
-- [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
+- [كيفية نسخ جدول محوري في C# – تحويل Excel إلى PPTX، نسخ نطاق وإنشاء مربع نص](/cells/ar/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
+- [إنشاء مصنف جديد – كيفية نسخ ورقة عمل مع جدول محوري](/cells/ar/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
+- [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells for .NET: دليل كامل](/cells/ar/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)

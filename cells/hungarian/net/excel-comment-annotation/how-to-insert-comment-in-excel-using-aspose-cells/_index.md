@@ -262,6 +262,6 @@ Nyugodtan kísérletezz, módosítsd a sablon elrendezését, vagy integráld ez
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási módok felfedezését segítik projektekben.
 
-- [Excel adatok feltöltése Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-- [Hogyan automatizáljuk az Excel Smart Markereket Aspose.Cells for Java‑val](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-- [Hogyan valósítsuk meg az Aspose.Cells Smart Markereket C#‑ban dinamikus Excel jelentésekhez](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
+- [Excel adatok feltöltése Aspose.Cells és Smart Markers használatával](/cells/hu/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
+- [Hogyan automatizáljuk az Excel Smart Markereket Aspose.Cells for Java‑val](/cells/hu/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
+- [Hogyan valósítsuk meg az Aspose.Cells Smart Markereket C#‑ban dinamikus Excel jelentésekhez](/cells/hu/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)

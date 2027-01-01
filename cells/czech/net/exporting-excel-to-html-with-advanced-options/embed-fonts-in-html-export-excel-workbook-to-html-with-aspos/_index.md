@@ -173,6 +173,6 @@ Neváhejte experimentovat—měňte fonty, výběr listů nebo kombinujte více 
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-- [Nastavení výchozího písma při konverzi Excel do HTML s Aspose.Cells pro .NET \| Průvodce operacemi sešitu](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
-- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
+- [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/cs/java/workbook-operations/aspose-cells-java-excel-html-export/)
+- [Nastavení výchozího písma při konverzi Excel do HTML s Aspose.Cells pro .NET \| Průvodce operacemi sešitu](/cells/cs/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
+- [Jak exportovat Excel do HTML s mřížkovými čarami pomocí Aspose.Cells pro .NET](/cells/cs/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)

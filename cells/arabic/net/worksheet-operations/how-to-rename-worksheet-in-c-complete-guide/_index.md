@@ -220,6 +220,6 @@ namespace WorksheetDemo
 
 ## دروس ذات صلة
 
-- [كيفية تقسيم أجزاء ورقة العمل في Excel باستخدام Aspose.Cells .NET لتحليل بيانات محسّن](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
-- [تعيين ألوان تبويب ورقة العمل في Excel باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-- [كيفية فحص حماية كلمة مرور ورقة العمل في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
+- [كيفية تقسيم أجزاء ورقة العمل في Excel باستخدام Aspose.Cells .NET لتحليل بيانات محسّن](/cells/ar/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
+- [تعيين ألوان تبويب ورقة العمل في Excel باستخدام Aspose.Cells .NET - دليل شامل](/cells/ar/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
+- [كيفية فحص حماية كلمة مرور ورقة العمل في Excel باستخدام Aspose.Cells for .NET](/cells/ar/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)

@@ -234,6 +234,6 @@ Got a twist in your workflow or a stumbling block? Drop a comment, and we’ll t
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Excel-Arbeitsmappe als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-- [Wie man die Datenquelle einer Excel-Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und mit Aspose.Cells für Java als Bild exportiert](/cells/english/java/advanced-excel-charts/trendline-analysis/)
+- [Excel-Arbeitsmappe als Bild exportieren mit Aspose.Cells für Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/de/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
+- [Wie man die Datenquelle einer Excel-Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/de/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
+- [Wie man ein Excel‑Diagramm mit Trendlinie erstellt und mit Aspose.Cells für Java als Bild exportiert](/cells/de/java/advanced-excel-charts/trendline-analysis/)

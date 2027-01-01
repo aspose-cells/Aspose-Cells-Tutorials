@@ -273,6 +273,6 @@ Wszystkie te tematy opierają się na podstawowych koncepcjach, które omówili�
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak wyeksportować wykresy Excela jako SVG przy użyciu Aspose.Cells Java dla skalowalnych grafik wektorowych](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Jak przekonwertować wykresy Excela do SVG przy użyciu Aspose.Cells w Javie](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
+- [Jak wyeksportować wykresy Excela jako SVG przy użyciu Aspose.Cells Java dla skalowalnych grafik wektorowych](/cells/pl/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Jak przekonwertować wykresy Excela do SVG przy użyciu Aspose.Cells w Javie](/cells/pl/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
+- [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/pl/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)

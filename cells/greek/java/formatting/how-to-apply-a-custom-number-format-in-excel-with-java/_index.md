@@ -266,6 +266,6 @@ public class CustomNumberFormatDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
-- [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
-- [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
+- [Set Number Format Excel in Java – Complete Guide](/cells/el/java/formatting/set-number-format-excel-in-java-complete-guide/)
+- [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/el/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
+- [How to create excel workbook with currency format and bold font in Java](/cells/el/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)

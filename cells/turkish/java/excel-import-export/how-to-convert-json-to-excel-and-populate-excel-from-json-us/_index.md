@@ -191,6 +191,6 @@ Kodlamanın tadını çıkarın ve Java ile Excel iş akışlarınızı otomatik
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.Cells for Java ile JSON'u Excel'e Verimli Bir Şekilde Aktarma: Kapsamlı Bir Rehber](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-- [Aspose.Cells Java ile JSON Verisini Excel'e Aktarma: Kapsamlı Bir Rehber](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
+- [Aspose.Cells for Java ile JSON'u Excel'e Verimli Bir Şekilde Aktarma: Kapsamlı Bir Rehber](/cells/tr/java/import-export/import-json-to-excel-aspose-cells-java/)
+- [Aspose.Cells Java ile JSON Verisini Excel'e Aktarma: Kapsamlı Bir Rehber](/cells/tr/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Json'ı Excel'e Aktarma Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)

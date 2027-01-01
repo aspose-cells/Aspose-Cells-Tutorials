@@ -184,6 +184,6 @@ Export completed successfully. Check output.pptx.
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создавать и настраивать текстовые поля в Excel с помощью Aspose.Cells Java для улучшенной визуализации данных](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
-- [Как экспортировать диаграммы Excel в SVG с помощью Aspose.Cells Java для масштабируемой векторной графики](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-- [Как экспортировать лист Excel в PNG с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
+- [Как создавать и настраивать текстовые поля в Excel с помощью Aspose.Cells Java для улучшенной визуализации данных](/cells/ru/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
+- [Как экспортировать диаграммы Excel в SVG с помощью Aspose.Cells Java для масштабируемой векторной графики](/cells/ru/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
+- [Как экспортировать лист Excel в PNG с помощью Aspose.Cells Java](/cells/ru/java/workbook-operations/export-excel-to-png-aspose-cells-java/)

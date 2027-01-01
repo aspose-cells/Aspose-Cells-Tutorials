@@ -297,6 +297,6 @@ Silakan bereksperimen dengan lembar kerja khusus, pemformatan bersyarat, atau ba
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Mengonversi markdown ke Excel – Panduan Lengkap C#](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
-- [Cara Memuat Markdown ke Excel – Panduan Lengkap C#](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
-- [Cara Memuat Markdown ke Excel – Impor File Markdown dengan Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
+- [Mengonversi markdown ke Excel – Panduan Lengkap C#](/cells/id/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
+- [Cara Memuat Markdown ke Excel – Panduan Lengkap C#](/cells/id/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
+- [Cara Memuat Markdown ke Excel – Impor File Markdown dengan Aspose.Cells](/cells/id/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
