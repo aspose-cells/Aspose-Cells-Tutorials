@@ -196,6 +196,6 @@ Igen. Használja
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Dinamikus tömb képletek Java-ban: Excel munkafüzet létrehozása és minden képlet kiszámítása](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Hogyan használjuk az expand függvényt Excelben Java-val és az Aspose.Cells‑szel](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Hogyan használjuk a WRAPCOLS‑t Java-ban – Teljes útmutató az Excel tömb képletekhez](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Dinamikus tömb képletek Java-ban: Excel munkafüzet létrehozása és minden képlet kiszámítása](/cells/hu/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Hogyan használjuk az expand függvényt Excelben Java-val és az Aspose.Cells‑szel](/cells/hu/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Hogyan használjuk a WRAPCOLS‑t Java-ban – Teljes útmutató az Excel tömb képletekhez](/cells/hu/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

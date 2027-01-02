@@ -195,6 +195,6 @@ Ya. Gunakan
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Rumus Array Dinamis di Java: Membuat Workbook Excel dan Menghitung Semua Rumus](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Cara menggunakan fungsi expand di Excel dengan Java dan Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Cara Menggunakan WRAPCOLS di Java – Panduan Lengkap Rumus Array Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Rumus Array Dinamis di Java: Membuat Workbook Excel dan Menghitung Semua Rumus](/cells/id/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Cara menggunakan fungsi expand di Excel dengan Java dan Aspose.Cells](/cells/id/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Cara Menggunakan WRAPCOLS di Java – Panduan Lengkap Rumus Array Excel](/cells/id/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

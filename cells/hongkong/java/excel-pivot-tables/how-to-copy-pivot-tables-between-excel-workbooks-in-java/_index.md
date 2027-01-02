@@ -214,6 +214,6 @@ public class PivotCopyDemo {
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [在活頁簿之間複製樞紐分析表 – 步驟說明 Java 指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [如何使用 Aspose.Cells Java 複製樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [如何在 Java 中於工作表之間複製樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [在活頁簿之間複製樞紐分析表 – 步驟說明 Java 指南](/cells/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [如何使用 Aspose.Cells Java 複製樞紐分析表](/cells/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [如何在 Java 中於工作表之間複製樞紐分析表](/cells/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

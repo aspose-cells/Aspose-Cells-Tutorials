@@ -236,6 +236,6 @@ Nyugodtan kísérletezzen különböző diagramtípusokkal, táblázat‑stílus
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [PowerPoint létrehozása Excelből – Teljes Java útmutató](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Hogyan exportáljon Excel munkalapot PowerPointba az Aspose.Cells Java-ban](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Hogyan exportáljon alakzatot Excelből PowerPointba Java használatával](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [PowerPoint létrehozása Excelből – Teljes Java útmutató](/cells/hu/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Hogyan exportáljon Excel munkalapot PowerPointba az Aspose.Cells Java-ban](/cells/hu/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hogyan exportáljon alakzatot Excelből PowerPointba Java használatával](/cells/hu/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

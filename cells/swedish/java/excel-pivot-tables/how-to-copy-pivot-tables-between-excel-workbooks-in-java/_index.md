@@ -217,6 +217,6 @@ Känn dig fri att experimentera med de diskuterade variationerna och dela dina f
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Kopiera pivottabell mellan arbetsböcker – Steg‑för‑steg Java‑guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Hur man duplicerar pivottabeller med Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Hur man kopierar en pivottabell mellan arbetsblad i Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Kopiera pivottabell mellan arbetsböcker – Steg‑för‑steg Java‑guide](/cells/sv/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Hur man duplicerar pivottabeller med Aspose.Cells Java](/cells/sv/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Hur man kopierar en pivottabell mellan arbetsblad i Java](/cells/sv/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

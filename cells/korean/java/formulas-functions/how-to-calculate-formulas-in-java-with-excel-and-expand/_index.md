@@ -194,6 +194,6 @@ All 15 cells in the `A1:C5` block contain the source value **42**, confirming th
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Java에서 동적 배열 수식: Excel 워크북 생성 및 모든 수식 계산](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Java와 Aspose.Cells를 사용한 Excel에서 EXPAND 함수 사용 방법](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Java에서 WRAPCOLS 사용법 – Excel 배열 수식 완전 가이드](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java에서 동적 배열 수식: Excel 워크북 생성 및 모든 수식 계산](/cells/ko/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Java와 Aspose.Cells를 사용한 Excel에서 EXPAND 함수 사용 방법](/cells/ko/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Java에서 WRAPCOLS 사용법 – Excel 배열 수식 완전 가이드](/cells/ko/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

@@ -235,6 +235,6 @@ workbook.save("output/presentation.pdf", SaveFormat.PDF, saveOptions);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで探求したりするのに役立ちます。
 
-- [Excel から PowerPoint を作成 – 完全な Java ガイド](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Aspose.Cells を使用して Java で Excel シートを PowerPoint にエクスポートする方法](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Java を使用して Excel から PowerPoint へシェイプをエクスポートする方法](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Excel から PowerPoint を作成 – 完全な Java ガイド](/cells/ja/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Aspose.Cells を使用して Java で Excel シートを PowerPoint にエクスポートする方法](/cells/ja/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Java を使用して Excel から PowerPoint へシェイプをエクスポートする方法](/cells/ja/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

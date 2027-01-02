@@ -235,6 +235,6 @@ workbook.save("output/presentation.pdf", SaveFormat.PDF, saveOptions);
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία PowerPoint από Excel – Πλήρης Οδηγός Java](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Πώς να εξάγετε φύλλο Excel σε PowerPoint με Aspose.Cells σε Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Πώς να εξάγετε σχήμα από Excel σε PowerPoint χρησιμοποιώντας Java](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Δημιουργία PowerPoint από Excel – Πλήρης Οδηγός Java](/cells/el/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Πώς να εξάγετε φύλλο Excel σε PowerPoint με Aspose.Cells σε Java](/cells/el/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Πώς να εξάγετε σχήμα από Excel σε PowerPoint χρησιμοποιώντας Java](/cells/el/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

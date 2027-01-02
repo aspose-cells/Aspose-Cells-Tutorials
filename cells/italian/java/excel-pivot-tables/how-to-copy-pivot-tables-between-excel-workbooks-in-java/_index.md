@@ -218,6 +218,6 @@ Sentiti libero di sperimentare con le varianti discusse e condividi le tue stori
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Copia Tabella Pivot tra Cartelle di Lavoro – Guida Java Passo‑per‑Passo](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Come duplicare tabelle pivot usando Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Come copiare una tabella pivot tra fogli di lavoro in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Copia Tabella Pivot tra Cartelle di Lavoro – Guida Java Passo‑per‑Passo](/cells/it/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Come duplicare tabelle pivot usando Aspose.Cells Java](/cells/it/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Come copiare una tabella pivot tra fogli di lavoro in Java](/cells/it/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

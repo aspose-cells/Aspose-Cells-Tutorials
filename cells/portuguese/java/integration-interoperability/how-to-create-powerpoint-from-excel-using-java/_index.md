@@ -235,6 +235,6 @@ Sinta-se à vontade para experimentar diferentes tipos de gráficos, estilos de 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Create PowerPoint from Excel – Full Java Guide](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [How to export shape from Excel to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Create PowerPoint from Excel – Full Java Guide](/cells/pt/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/pt/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [How to export shape from Excel to PowerPoint using Java](/cells/pt/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

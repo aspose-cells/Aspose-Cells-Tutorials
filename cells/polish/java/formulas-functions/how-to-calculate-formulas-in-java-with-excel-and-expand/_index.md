@@ -195,6 +195,6 @@ Tak. Użyj
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i zbadać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Formuły dynamicznych tablic w Javie: Utwórz skoroszyt Excel i oblicz wszystkie formuły](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Jak używać funkcji expand w Excelu z Javą i Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych Excela](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Formuły dynamicznych tablic w Javie: Utwórz skoroszyt Excel i oblicz wszystkie formuły](/cells/pl/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Jak używać funkcji expand w Excelu z Javą i Aspose.Cells](/cells/pl/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych Excela](/cells/pl/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

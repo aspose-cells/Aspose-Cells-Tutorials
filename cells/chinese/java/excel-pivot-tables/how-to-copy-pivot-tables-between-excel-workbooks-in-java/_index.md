@@ -214,6 +214,6 @@ public class PivotCopyDemo {
 
 以下教程涵盖与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [在工作簿之间复制透视表 – 步骤详解 Java 指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [使用 Aspose.Cells Java 复制透视表](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [在工作表之间复制透视表的 Java 实现](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [在工作簿之间复制透视表 – 步骤详解 Java 指南](/cells/zh/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [使用 Aspose.Cells Java 复制透视表](/cells/zh/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [在工作表之间复制透视表的 Java 实现](/cells/zh/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

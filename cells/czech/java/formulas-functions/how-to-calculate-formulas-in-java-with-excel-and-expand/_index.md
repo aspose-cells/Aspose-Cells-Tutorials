@@ -194,6 +194,6 @@ Ano. Použijte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Dynamické pole vzorců v Javě: Vytvořit Excel sešit a vypočítat všechny vzorce](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Jak použít funkci expand v Excelu s Javou a Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Jak použít WRAPCOLS v Javě – Kompletní průvodce Excelovými polemi](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Dynamické pole vzorců v Javě: Vytvořit Excel sešit a vypočítat všechny vzorce](/cells/cs/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Jak použít funkci expand v Excelu s Javou a Aspose.Cells](/cells/cs/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Jak použít WRAPCOLS v Javě – Kompletní průvodce Excelovými polemi](/cells/cs/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

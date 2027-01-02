@@ -196,6 +196,6 @@ Ja. Use
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Dynamische array‑formules in Java: Excel‑werkmap maken en alle formules berekenen](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Hoe de expand‑functie te gebruiken in Excel met Java en Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Hoe WRAPCOLS te gebruiken in Java – Complete gids voor Excel‑array‑formules](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Dynamische array‑formules in Java: Excel‑werkmap maken en alle formules berekenen](/cells/nl/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Hoe de expand‑functie te gebruiken in Excel met Java en Aspose.Cells](/cells/nl/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Hoe WRAPCOLS te gebruiken in Java – Complete gids voor Excel‑array‑formules](/cells/nl/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

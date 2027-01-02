@@ -196,6 +196,6 @@ Evet. Kullan:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Java’da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluşturma ve Tüm Formülleri Hesaplama](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Java ve Aspose.Cells ile Excel’de expand işlevini nasıl kullanılır](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Java’da WRAPCOLS Kullanımı – Excel Dizi Formüllerine Tam Kılavuz](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java’da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluşturma ve Tüm Formülleri Hesaplama](/cells/tr/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Java ve Aspose.Cells ile Excel’de expand işlevini nasıl kullanılır](/cells/tr/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Java’da WRAPCOLS Kullanımı – Excel Dizi Formüllerine Tam Kılavuz](/cells/tr/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

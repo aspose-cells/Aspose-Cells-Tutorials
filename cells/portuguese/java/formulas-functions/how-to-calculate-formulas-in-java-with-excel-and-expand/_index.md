@@ -194,6 +194,6 @@ Sim. Use
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Fórmulas de Array Dinâmico em Java: Criar Pasta de Trabalho Excel e Calcular Todas as Fórmulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Como usar a função expand no Excel com Java e Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Como Usar WRAPCOLS em Java – Guia Completo de Fórmulas de Array no Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Fórmulas de Array Dinâmico em Java: Criar Pasta de Trabalho Excel e Calcular Todas as Fórmulas](/cells/pt/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Como usar a função expand no Excel com Java e Aspose.Cells](/cells/pt/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Como Usar WRAPCOLS em Java – Guia Completo de Fórmulas de Array no Excel](/cells/pt/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

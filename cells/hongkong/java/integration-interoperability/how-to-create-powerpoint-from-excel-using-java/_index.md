@@ -236,6 +236,6 @@ workbook.save("output/presentation.pdf", SaveFormat.PDF, saveOptions);
 
 以下教學與本指南緊密相關，能進一步深化您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並探索在專案中實作的其他方式。
 
-- [Create PowerPoint from Excel – Full Java Guide](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [How to export shape from Excel to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Create PowerPoint from Excel – Full Java Guide](/cells/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [How to export shape from Excel to PowerPoint using Java](/cells/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

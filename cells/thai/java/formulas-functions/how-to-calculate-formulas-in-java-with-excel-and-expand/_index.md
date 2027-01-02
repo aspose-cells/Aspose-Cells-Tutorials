@@ -194,6 +194,6 @@ Expanded values from A1:C5:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [How to use expand function in Excel with Java and Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/th/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [How to use expand function in Excel with Java and Aspose.Cells](/cells/th/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/th/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

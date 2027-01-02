@@ -237,6 +237,6 @@ Silakan bereksperimen dengan berbagai jenis diagram, gaya tabel, dan transisi sl
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Create PowerPoint from Excel – Full Java Guide](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [How to export shape from Excel to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Create PowerPoint from Excel – Full Java Guide](/cells/id/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/id/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [How to export shape from Excel to PowerPoint using Java](/cells/id/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

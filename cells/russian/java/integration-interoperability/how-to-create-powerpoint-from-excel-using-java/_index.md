@@ -238,6 +238,6 @@ workbook.save("output/presentation.pdf", SaveFormat.PDF, saveOptions);
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать PowerPoint из Excel – Полное руководство на Java](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Как экспортировать лист Excel в PowerPoint с помощью Aspose.Cells в Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Как экспортировать фигуру из Excel в PowerPoint с использованием Java](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Создать PowerPoint из Excel – Полное руководство на Java](/cells/ru/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Как экспортировать лист Excel в PowerPoint с помощью Aspose.Cells в Java](/cells/ru/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Как экспортировать фигуру из Excel в PowerPoint с использованием Java](/cells/ru/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

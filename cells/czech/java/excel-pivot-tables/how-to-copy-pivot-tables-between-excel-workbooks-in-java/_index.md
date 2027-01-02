@@ -218,6 +218,6 @@ Neváhejte experimentovat s diskutovanými variantami a sdílet své úspěšné
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Kopírování kontingenční tabulky mezi sešity – krok za krokem Java průvodce](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Jak duplikovat kontingenční tabulky pomocí Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Jak zkopírovat kontingenční tabulku mezi listy v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Kopírování kontingenční tabulky mezi sešity – krok za krokem Java průvodce](/cells/cs/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Jak duplikovat kontingenční tabulky pomocí Aspose.Cells Java](/cells/cs/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Jak zkopírovat kontingenční tabulku mezi listy v Javě](/cells/cs/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

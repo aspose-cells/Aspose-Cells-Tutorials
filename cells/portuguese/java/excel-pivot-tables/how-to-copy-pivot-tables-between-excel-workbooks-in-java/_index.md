@@ -218,6 +218,6 @@ Sinta-se à vontade para experimentar as variações discutidas e compartilhar s
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá-lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Copiar Tabela Dinâmica Entre Pastas de Trabalho – Guia Java Passo a Passo](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Como duplicar tabelas dinâmicas usando Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Como copiar uma tabela dinâmica entre planilhas em Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Copiar Tabela Dinâmica Entre Pastas de Trabalho – Guia Java Passo a Passo](/cells/pt/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Como duplicar tabelas dinâmicas usando Aspose.Cells Java](/cells/pt/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Como copiar uma tabela dinâmica entre planilhas em Java](/cells/pt/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

@@ -218,6 +218,6 @@ public class PivotCopyDemo {
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αντιγραφή Pivot Table μεταξύ βιβλίων εργασίας – Οδηγός βήμα‑βήμα Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Πώς να αντιγράψετε pivot tables χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Πώς να αντιγράψετε έναν pivot table μεταξύ φύλλων εργασίας σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Αντιγραφή Pivot Table μεταξύ βιβλίων εργασίας – Οδηγός βήμα‑βήμα Java](/cells/el/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Πώς να αντιγράψετε pivot tables χρησιμοποιώντας Aspose.Cells Java](/cells/el/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Πώς να αντιγράψετε έναν pivot table μεταξύ φύλλων εργασίας σε Java](/cells/el/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

@@ -237,6 +237,6 @@ Farklı grafik türleri, tablo stilleri ve slayt geçişleriyle denemeler yapmak
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Excel'den PowerPoint Oluşturma – Tam Java Kılavuzu](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Java'da Aspose.Cells ile Excel sayfasını PowerPoint'e nasıl dışa aktarılır](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Java kullanarak Excel'den PowerPoint'e şekil nasıl dışa aktarılır](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Excel'den PowerPoint Oluşturma – Tam Java Kılavuzu](/cells/tr/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Java'da Aspose.Cells ile Excel sayfasını PowerPoint'e nasıl dışa aktarılır](/cells/tr/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Java kullanarak Excel'den PowerPoint'e şekil nasıl dışa aktarılır](/cells/tr/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

@@ -218,6 +218,6 @@ public class PivotCopyDemo {
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Копировать сводную таблицу между рабочими книгами – пошаговое руководство Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Как дублировать сводные таблицы с помощью Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Как копировать сводную таблицу между листами в Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Копировать сводную таблицу между рабочими книгами – пошаговое руководство Java](/cells/ru/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Как дублировать сводные таблицы с помощью Aspose.Cells Java](/cells/ru/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Как копировать сводную таблицу между листами в Java](/cells/ru/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

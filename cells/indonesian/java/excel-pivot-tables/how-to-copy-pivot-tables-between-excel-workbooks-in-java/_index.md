@@ -218,6 +218,6 @@ Silakan bereksperimen dengan variasi yang dibahas, dan bagikan kisah sukses Anda
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Salin Tabel Pivot Antara Workbook – Panduan Java Langkah‑per‑Langkah](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Cara menduplikasi tabel pivot menggunakan Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Cara menyalin tabel pivot antara lembar kerja di Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Salin Tabel Pivot Antara Workbook – Panduan Java Langkah‑per‑Langkah](/cells/id/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Cara menduplikasi tabel pivot menggunakan Aspose.Cells Java](/cells/id/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Cara menyalin tabel pivot antara lembar kerja di Java](/cells/id/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

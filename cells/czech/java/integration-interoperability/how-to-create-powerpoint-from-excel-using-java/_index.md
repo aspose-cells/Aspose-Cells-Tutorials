@@ -235,6 +235,6 @@ Neváhejte experimentovat s různými typy grafů, styly tabulek a přechody mez
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit PowerPoint z Excelu – Kompletní Java průvodce](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Jak exportovat list Excelu do PowerPointu s Aspose.Cells v Javě](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Jak exportovat tvar z Excelu do PowerPointu pomocí Javy](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Vytvořit PowerPoint z Excelu – Kompletní Java průvodce](/cells/cs/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Jak exportovat list Excelu do PowerPointu s Aspose.Cells v Javě](/cells/cs/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Jak exportovat tvar z Excelu do PowerPointu pomocí Javy](/cells/cs/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)

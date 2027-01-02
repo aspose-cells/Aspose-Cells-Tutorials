@@ -218,6 +218,6 @@ Nyugodtan kísérletezz a tárgyalt változatokkal, és oszd meg sikertörténet
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Pivot tábla másolása munkafüzetek között – Lépésről‑lépésre Java útmutató](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Hogyan duplikáljunk pivot táblákat Aspose.Cells Java használatával](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Hogyan másoljunk pivot táblát munkalapok között Java-ban](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Pivot tábla másolása munkafüzetek között – Lépésről‑lépésre Java útmutató](/cells/hu/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Hogyan duplikáljunk pivot táblákat Aspose.Cells Java használatával](/cells/hu/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Hogyan másoljunk pivot táblát munkalapok között Java-ban](/cells/hu/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

@@ -195,6 +195,6 @@ Sí. Use
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Fórmulas de matriz dinámica en Java: crear libro de Excel y calcular todas las fórmulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [Cómo usar la función expand en Excel con Java y Aspose.Cells](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [Cómo usar WRAPCOLS en Java – Guía completa de fórmulas de matriz de Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Fórmulas de matriz dinámica en Java: crear libro de Excel y calcular todas las fórmulas](/cells/es/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [Cómo usar la función expand en Excel con Java y Aspose.Cells](/cells/es/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [Cómo usar WRAPCOLS en Java – Guía completa de fórmulas de matriz de Excel](/cells/es/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

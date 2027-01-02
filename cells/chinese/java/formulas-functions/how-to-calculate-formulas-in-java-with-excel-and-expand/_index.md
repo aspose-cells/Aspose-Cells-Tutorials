@@ -192,6 +192,6 @@ Expanded values from A1:C5:
 
 以下教程涵盖与本指南紧密相关的主题，构建在所示技术之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [Java 中的动态数组公式：创建 Excel 工作簿并计算所有公式](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
-- [如何在 Java 与 Aspose.Cells 中使用 Excel 的 expand 函数](/cells/english/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
-- [在 Java 中使用 WRAPCOLS – Excel 数组公式完整指南](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
+- [Java 中的动态数组公式：创建 Excel 工作簿并计算所有公式](/cells/zh/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
+- [如何在 Java 与 Aspose.Cells 中使用 Excel 的 expand 函数](/cells/zh/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/)
+- [在 Java 中使用 WRAPCOLS – Excel 数组公式完整指南](/cells/zh/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)

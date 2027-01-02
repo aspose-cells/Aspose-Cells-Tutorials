@@ -216,6 +216,6 @@ public class PivotCopyDemo {
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [คัดลอก Pivot Table ระหว่าง Workbooks – คู่มือ Java ขั้นตอนโดยขั้นตอน](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [วิธีทำ duplicate pivot tables ด้วย Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [วิธีคัดลอก pivot table ระหว่าง worksheets ใน Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [คัดลอก Pivot Table ระหว่าง Workbooks – คู่มือ Java ขั้นตอนโดยขั้นตอน](/cells/th/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [วิธีทำ duplicate pivot tables ด้วย Aspose.Cells Java](/cells/th/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [วิธีคัดลอก pivot table ระหว่าง worksheets ใน Java](/cells/th/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

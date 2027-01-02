@@ -235,6 +235,6 @@ Känn dig fri att experimentera med olika diagramtyper, tabellstilar och bildöv
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa PowerPoint från Excel – Full Java‑guide](/cells/english/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
-- [Hur man exporterar Excel‑blad till PowerPoint med Aspose.Cells i Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
-- [Hur man exporterar form från Excel till PowerPoint med Java](/cells/english/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
+- [Skapa PowerPoint från Excel – Full Java‑guide](/cells/sv/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/)
+- [Hur man exporterar Excel‑blad till PowerPoint med Aspose.Cells i Java](/cells/sv/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
+- [Hur man exporterar form från Excel till PowerPoint med Java](/cells/sv/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/)
