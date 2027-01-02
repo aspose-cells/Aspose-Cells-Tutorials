@@ -1,0 +1,7 @@
+Title: How to copy pivot tables between Excel workbooks in Java
+Slug: how-to-copy-pivot-tables-between-excel-workbooks-in-java
+Category: excel-pivot-tables
+ProcessedDate: 2027-01-02T05:56:40.099153
+SourceRepo: AI Search API
+Keywords: how to copy pivot, duplicate pivot table, duplicate excel pivot, define pivot table range, copy range between workbooks
+PRNumber: 231
