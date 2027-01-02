@@ -1,223 +1,258 @@
 ---
 category: general
-date: 2027-01-01
-description: Jak kopiować tabele przestawne w Javie przy użyciu Aspose.Cells. Dowiedz
-  się, jak duplikować tabele przestawne, definiować zakres tabeli przestawnej i kopiować
-  zakres między skoroszytami.
+date: 2026-10-01
+description: Dowiedz się, jak kopiować tabele przestawne między skoroszytami Excela
+  przy użyciu Javy. Ten przewodnik krok po kroku pokazuje również, jak kopiować zakresy
+  między skoroszytami i bezpiecznie duplikować zakresy w Excelu.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to copy pivot
-- duplicate pivot table
-- duplicate excel pivot
-- define pivot table range
 - copy range between workbooks
+- how to copy excel
+- duplicate excel range
+- copy range to workbook
 language: pl
-lastmod: 2027-01-01
-og_description: Jak kopiować tabele przestawne w Javie przy użyciu Aspose.Cells. Ten
-  przewodnik pokazuje, jak duplikować tabele przestawne, definiować zakres tabeli
-  przestawnej oraz kopiować zakres między skoroszytami.
-og_image_alt: Screenshot showing how to copy pivot tables between Excel workbooks
-  in Java
-og_title: Jak kopiować tabele przestawne między skoroszytami Excela w Javie
+lastmod: 2026-10-01
+og_description: Jak kopiować tabele przestawne między skoroszytami Excela przy użyciu
+  Javy. Skorzystaj z tego przewodnika, aby skopiować zakres do skoroszytu, zduplikować
+  zakresy Excela i zachować dane tabel przestawnych.
+og_image_alt: Screenshot of Java code that copies a pivot table from one Excel workbook
+  to another
+og_title: Jak kopiować tabele przestawne między skoroszytami Excel w Javie – kompletny
+  przewodnik
 schemas:
 - author: Aspose
-  dateModified: '2027-01-01'
-  description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
-    pivot tables, define pivot table range, and copy range between workbooks.
+  dateModified: '2026-10-01'
+  description: Learn how to copy pivot tables between Excel workbooks using Java.
+    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
+    Excel ranges safely.
   headline: How to copy pivot tables between Excel workbooks in Java
   type: TechArticle
-- description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
-    pivot tables, define pivot table range, and copy range between workbooks.
+- description: Learn how to copy pivot tables between Excel workbooks using Java.
+    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
+    Excel ranges safely.
   name: How to copy pivot tables between Excel workbooks in Java
   steps:
-  - name: '**Loads** the source file (`source.xlsx`).'
-    text: '**Loads** the source file (`source.xlsx`).'
-  - name: '**Defines** the exact area that holds the pivot (`A1:G20`).'
-    text: '**Defines** the exact area that holds the pivot (`A1:G20`).'
-  - name: '**Creates** a brand‑new workbook to avoid cache collisions.'
-    text: '**Creates** a brand‑new workbook to avoid cache collisions.'
-  - name: '**Copies** the range from source to destination, preserving the pivot definition.'
-    text: '**Copies** the range from source to destination, preserving the pivot definition.'
-  - name: '**Saves** the result as `dest.xlsx`.'
-    text: '**Saves** the result as `dest.xlsx`.'
+  - name: Expected output
+    text: '* Console: `Pivot table copied successfully.` * `destination.xlsx` opens
+      in Excel with a pivot table identical to the one in `source.xlsx`. Refreshing
+      the pivot shows the same data source, proving that **how to copy pivot** works
+      as intended.'
+  - name: Copying multiple worksheets
+    text: If your project requires copying several sheets, loop through the workbook’s
+      worksheets and repeat steps 2‑4 for each sheet. The pivot in each sheet will
+      be preserved independently.
+  - name: Preserving external data connections
+    text: Pivot tables that rely on external data sources keep the connection string
+      after copying. However, the destination file must have access to the same data
+      source. Verify the connection by opening the pivot and checking the **Data**
+      tab.
+  - name: Dealing with merged cells
+    text: If the source range contains merged cells, Aspose.Cells copies the merge
+      layout automatically. Still, validate the result if the destination workbook
+      uses a different default column width.
   type: HowTo
 tags:
+- Excel
 - Java
 - Aspose.Cells
-- Excel automation
-- Pivot tables
+- Pivot table
+- Data manipulation
 title: Jak kopiować tabele przestawne między skoroszytami Excela w Javie
 url: /pl/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-# Jak skopiować tabele przestawne między skoroszytami Excel w Javie
+# Jak kopiować tabele przestawne między skoroszytami Excel w Javie
 
-Jeśli potrzebujesz **jak skopiować przestawną** tabelę z jednego skoroszytu do drugiego, ten przewodnik dostarcza kompletną, gotową‑do‑uruchomienia rozwiązanie. Niezależnie od tego, czy budujesz silnik raportowy, czy automatyzujesz konsolidację danych, zobaczysz dokładnie, jak zduplikować tabelę przestawną bez utraty jej definicji ani formatowania.
+Jeśli potrzebujesz **how to copy pivot** tabele z jednego pliku Excel do drugiego, ten przewodnik dostarcza gotowe rozwiązanie. Po przeczytaniu pierwszych dwóch zdań dokładnie będziesz wiedział, które wywołania API zachowują definicję tabeli przestawnej podczas kopiowania zakresu danych.
 
-Kopiowanie tabeli przestawnej to nie tylko przenoszenie surowych komórek; musisz zachować pamięć podręczną przestawnej oraz bazowy zakres. W poniższych krokach **zduplikujemy obiekty tabeli przestawnej**, **zdefiniujemy zakres tabeli przestawnej** oraz **skopiujemy zakres między skoroszytami** przy użyciu biblioteki Aspose.Cells for Java.
+Dowiesz się również, jak **copy range between workbooks**, **duplicate Excel range** obiekty, oraz bezpiecznie **copy range to workbook** bez utraty formuł czy formatowania. Nie są wymagane żadne zewnętrzne skrypty — wystarczy pojedynczy projekt Java wykorzystujący Aspose.Cells for Java.
 
-## Czego będziesz potrzebować
+## Wymagania wstępne
 
-- Java 17 lub nowsza (kod kompiluje się również z JDK 8+)
-- Aspose.Cells for Java (wersja 23.10 lub późniejsza) – dodaj zależność Maven pokazaną w pierwszym bloku kodu
-- Dwa pliki Excel: skoroszyt źródłowy zawierający tabelę przestawną oraz pusty skoroszyt docelowy (tutorial tworzy docelowy automatycznie)
+* Java Development Kit 17 lub nowszy.
+* Maven lub Gradle do zarządzania zależnościami.
+* Ważna licencja Aspose.Cells for Java (darmowa wersja ewaluacyjna działa do testów).
+* Dwa pliki Excel: `source.xlsx` (zawiera tabelę przestawną) oraz pusty `destination.xlsx` (lub pozwól, aby kod go utworzył).
 
-## Krok 1: Dodaj Aspose.Cells do projektu
+## Krok 1: Skonfiguruj projekt Maven
+
+Utwórz plik `pom.xml`, który zawiera Aspose.Cells. Ta zależność udostępnia klasy `Workbook`, `Worksheet` i `Range` używane w przykładzie.
 
 ```xml
-<!-- pom.xml -->
-<dependency>
-    <groupId>com.aspose</groupId>
-    <artifactId>aspose-cells</artifactId>
-    <version>23.10</version>
-</dependency>
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>excel-pivot-copy</artifactId>
+    <version>1.0.0</version>
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.aspose</groupId>
+            <artifactId>aspose-cells</artifactId>
+            <version>24.10</version> <!-- latest at time of writing -->
+        </dependency>
+    </dependencies>
+</project>
 ```
 
-Dodanie zależności udostępnia klasy `Workbook`, `Worksheet` i `Range`. Po zakończeniu budowania możesz rozpocząć pisanie kodu Java, który **jak skopiować przestawną** dane.
+> **Pro tip:** Utrzymuj wersję Aspose.Cells aktualną; nowsze wydania zapewniają lepsze wsparcie dla złożonych struktur pamięci podręcznej tabel przestawnych.
 
-## Krok 2: Załaduj skoroszyt źródłowy i zlokalizuj zakres tabeli przestawnej
+## Krok 2: Załaduj źródłowy skoroszyt zawierający tabelę przestawną
+
+Pierwszy blok kodu demonstruje **how to copy excel** dane poprzez załadowanie pliku źródłowego. Konstruktor `Workbook` odczytuje cały plik do pamięci, zachowując wszystkie obiekty arkuszy, w tym tabele przestawne.
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
+        // Load the source workbook containing the pivot table
+        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
 
-        // Load the source workbook that already contains a pivot table
-        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
-
-        // Get the first worksheet (adjust the index if your pivot lives elsewhere)
-        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
-
-        // Define the range that encloses the entire pivot table.
-        // This is the essential part of "define pivot table range".
-        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
-
-        // -------------------------------------------------------------
-        // From here we will duplicate the pivot table into a new workbook.
-        // -------------------------------------------------------------
+        // Access the first worksheet (index 0) where the pivot resides
+        Worksheet srcWs = srcWb.getWorksheets().get(0);
 ```
 
-**Dlaczego definiujemy zakres**: Aspose.Cells traktuje tabelę przestawną jako grupę komórek. Tworząc explicite `Range`, które obejmuje przestawną, zapewniamy, że pamięć podręczna i ustawienia pól podróżują razem z danymi. Pominięcie tego kroku często skutkuje zwykłą kopią wartości, co podważa sens operacji **duplicate excel pivot**.
+*Dlaczego to ważne:* Aspose.Cells przechowuje tabele przestawne jako część wewnętrznego modelu arkusza. Załadowanie skoroszytu zapewnia dostępność pamięci podręcznej tabeli przestawnej do późniejszego kopiowania.
 
-## Krok 3: Utwórz skoroszyt docelowy
+## Krok 3: Zdefiniuj zakres obejmujący tabelę przestawną
+
+Tabela przestawna może obejmować wiele wierszy i kolumn. W większości przypadków możesz skopiować cały używany zakres arkusza. Metoda `createRange` tworzy obiekt `Range`, którym będzie obsługiwana operacja kopiowania.
 
 ```java
-        // Create an empty workbook that will receive the copied pivot
-        Workbook destinationWorkbook = new Workbook();
-        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
+        // Define the range to copy – includes the pivot table and its source data
+        // Adjust the address if your pivot occupies a different block
+        Range srcRange = srcWs.getCells().createRange("A1:H20");
 ```
 
-Utworzenie nowego skoroszytu zapewnia, że docelowy nie zawiera już konfliktującej pamięci podręcznej przestawnej. To najbezpieczniejszy sposób na **duplicate pivot table** obiekty.
+Jeśli tabela przestawna rozciąga się poza `H20`, po prostu zmień ciąg adresu. Ten krok jest rdzeniem obsługi **duplicate excel range**; obiekt zakresu zna formuły, style i ukryte wiersze.
 
-## Krok 4: Skopiuj zdefiniowany zakres – sedno „copy range between workbooks”
+## Krok 4: Utwórz nowy skoroszyt, który otrzyma skopiowany zakres
+
+Możesz rozpocząć od pustego skoroszytu lub załadować istniejący plik docelowy. Tutaj tworzymy nowy skoroszyt, co jest najczystszym sposobem na **copy range to workbook**.
 
 ```java
-        // Perform the actual copy. The source range includes the pivot definition.
-        destinationWorksheet.getCells().copyRange(
-                pivotRange,
-                destinationWorksheet.getCells().createRange("A1")
-        );
+        // Create a new workbook for the destination
+        Workbook destWb = new Workbook(); // starts with one default sheet
+        Worksheet destWs = destWb.getWorksheets().get(0);
+```
 
-        // Save the new workbook
-        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
+> **Note:** Jeśli potrzebujesz skopiować tabelę przestawną do określonej nazwy arkusza, zmień nazwę `destWs` przy pomocy `destWs.setName("Report")` przed wklejeniem.
+
+## Krok 5: Skopiuj zakres – Aspose.Cells automatycznie zachowuje tabelę przestawną
+
+Metoda `copy` przenosi wszystko wewnątrz źródłowego zakresu, w tym definicję tabeli przestawnej, pamięć podręczną i formatowanie. Nie jest wymagany dodatkowy kod, aby tabela przestawna pozostała funkcjonalna.
+
+```java
+        // Copy the range to the destination worksheet; pivot tables are preserved automatically
+        srcRange.copy(destWs.getCells().createRange("A1"));
+```
+
+*Dlaczego to działa:* Aspose.Cells traktuje tabelę przestawną jako zbiór ukrytych komórek i metadanych dołączonych do zakresu. Gdy wywołujesz `copy`, biblioteka odtwarza te metadane w docelowym skoroszycie.
+
+## Krok 6: Zapisz docelowy skoroszyt
+
+Na koniec zapisz wynik na dysk. Zapisany plik zawiera identyczną tabelę przestawną, którą możesz odświeżać lub modyfikować tak jak oryginał.
+
+```java
+        // Save the destination workbook
+        destWb.save("YOUR_DIRECTORY/destination.xlsx");
+
+        System.out.println("Pivot table copied successfully.");
     }
 }
 ```
 
-Metoda `copyRange` kopiuje wszystko wewnątrz `pivotRange`, w tym pamięć podręczną przestawnej, ustawienia pól oraz formatowanie. Po tym wywołaniu skoroszyt docelowy zawiera **duplicate excel pivot**, który zachowuje się dokładnie tak jak oryginał.
+Uruchomienie programu wypisuje potwierdzenie i tworzy `destination.xlsx` z w pełni funkcjonalną tabelą przestawną.
 
-### Co robi kod, krok po kroku
+## Pełny, uruchamialny przykład
 
-1. **Ładuje** plik źródłowy (`source.xlsx`).  
-2. **Definiuje** dokładny obszar, w którym znajduje się przestawna (`A1:G20`).  
-3. **Tworzy** zupełnie nowy skoroszyt, aby uniknąć kolizji pamięci podręcznej.  
-4. **Kopiuje** zakres ze źródła do docelowego, zachowując definicję przestawnej.  
-5. **Zapisuje** wynik jako `dest.xlsx`.
-
-## Krok 5: Zweryfikuj zduplikowaną przestawną
-
-Otwórz `dest.xlsx` w Excelu:
-
-- Tabela przestawna pojawia się w komórce `A1` pierwszego arkusza.  
-- Odświeżenie przestawnej pokazuje ten sam źródłowy zestaw danych, co oryginał.  
-- Formatowanie (szerokości kolumn, formaty liczb) jest nienaruszone.
-
-Jeśli musisz skopiować wiele przestawnych, powtórz **Krok 2** z odpowiednimi adresami zakresów i wywołaj `copyRange` dla każdej z nich.
-
-## Obsługa typowych przypadków brzegowych
-
-| Sytuacja | Jak sobie radzić |
-|-----------|-------------------|
-| **Przestawna używa zewnętrznego źródła danych** | Po skopiowaniu wywołaj `pivotTable.refresh()`, aby przywrócić połączenie, lub ręcznie ustaw źródło danych za pomocą `pivotTable.setDataSource("Sheet1!A1:D100")`. |
-| **Wiele arkuszy zawiera powiązane przestawne** | Utwórz arkusz docelowy dla każdego arkusza źródłowego, a następnie skopiuj zakres do odpowiadającego arkusza. |
-| **Zachowanie slicerów lub timeline** | Slicery są oddzielnymi obiektami; skopiuj je przy pomocy `destinationWorksheet.getShapes().addCopy(sourceWorksheet.getShapes().get(i))`. |
-| **Duże skoroszyty ( > 10 MB )** | Użyj `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` przed załadowaniem, aby zmniejszyć obciążenie pamięci. |
-
-Te warianty utrzymują Twoją logikę **duplicate excel pivot** odporną na realne scenariusze.
-
-## Pro tip: Używaj nazwanych zakresów dla przyszłej elastyczności kopiowania
-
-Zamiast twardo kodować `"A1:G20"`, zdefiniuj nazwany zakres w skoroszycie źródłowym (np. `PivotArea`). Następnie pobierz go tak:
-
-```java
-Name pivotName = sourceWorkbook.getWorksheets().getNames().get("PivotArea");
-Range pivotRange = pivotName.getRange();
-```
-
-Nazwane zakresy automatycznie dopasowują się, jeśli przestawna się rozrośnie, więc Twój skrypt **jak skopiować przestawną** pozostaje ważny bez zmian w kodzie.
-
-## Pełny, gotowy do uruchomienia przykład
+Po połączeniu wszystkich kroków, pełna klasa Java wygląda następująco:
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
+        // 1️⃣ Load source workbook with pivot table
+        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
+        Worksheet srcWs = srcWb.getWorksheets().get(0);
 
-        // 1️⃣ Load the source workbook containing the pivot table
-        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
-        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
+        // 2️⃣ Define the range that contains the pivot and its source data
+        Range srcRange = srcWs.getCells().createRange("A1:H20");
 
-        // 2️⃣ Define the range that includes the pivot table (define pivot table range)
-        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
+        // 3️⃣ Prepare destination workbook (blank by default)
+        Workbook destWb = new Workbook();
+        Worksheet destWs = destWb.getWorksheets().get(0);
 
-        // 3️⃣ Create a fresh destination workbook
-        Workbook destinationWorkbook = new Workbook();
-        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
+        // 4️⃣ Copy range – pivot table is kept intact
+        srcRange.copy(destWs.getCells().createRange("A1"));
 
-        // 4️⃣ Copy the defined range – this is the core of copy range between workbooks
-        destinationWorksheet.getCells().copyRange(
-                pivotRange,
-                destinationWorksheet.getCells().createRange("A1")
-        );
-
-        // 5️⃣ Save the result
-        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
-
-        System.out.println("Pivot table successfully duplicated!");
+        // 5️⃣ Save the new file
+        destWb.save("YOUR_DIRECTORY/destination.xlsx");
+        System.out.println("Pivot table copied successfully.");
     }
 }
 ```
 
-Uruchomienie programu wypisuje *„Pivot table successfully duplicated!”* i tworzy `dest.xlsx` z dokładną kopią oryginalnej przestawnej. Ten kompletny fragment spełnia wymaganie **jak skopiować przestawną** bez potrzeby dodatkowych skryptów.
+### Oczekiwany wynik
+
+* Konsola: `Pivot table copied successfully.`
+* `destination.xlsx` otwiera się w Excelu z tabelą przestawną identyczną do tej w `source.xlsx`. Odświeżenie tabeli przestawnej pokazuje ten sam źródło danych, co dowodzi, że **how to copy pivot** działa zgodnie z zamierzeniami.
+
+## Obsługa typowych wariantów
+
+### Kopiowanie wielu arkuszy
+
+Jeśli Twój projekt wymaga kopiowania kilku arkuszy, przeiteruj arkusze skoroszytu i powtórz kroki 2‑4 dla każdego arkusza. Tabela przestawna w każdym arkuszu zostanie zachowana niezależnie.
+
+```java
+for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
+    Worksheet src = srcWb.getWorksheets().get(i);
+    Worksheet dest = destWb.getWorksheets().add();
+    src.getCells().copy(dest.getCells());
+}
+```
+
+### Zachowanie zewnętrznych połączeń danych
+
+Tabele przestawne korzystające z zewnętrznych źródeł danych zachowują ciąg połączenia po skopiowaniu. Jednak plik docelowy musi mieć dostęp do tego samego źródła danych. Zweryfikuj połączenie, otwierając tabelę przestawną i sprawdzając kartę **Data**.
+
+### Radzenie sobie z scalonymi komórkami
+
+Jeśli zakres źródłowy zawiera scalone komórki, Aspose.Cells automatycznie kopiuje układ scalania. Mimo to, zweryfikuj wynik, jeśli docelowy skoroszyt używa innej domyślnej szerokości kolumny.
+
+## Najlepsze praktyki dla niezawodnego kopiowania
+
+| Praktyka | Powód |
+|----------|--------|
+| Użyj dokładnego używanego zakresu (`srcWs.getCells().getMaxDisplayRange()`) zamiast sztywno zakodowanego adresu | Gwarantuje, że cała tabela przestawna i jej dane źródłowe są uwzględnione. |
+| Zastosuj licencję przed intensywnymi operacjami | Zapobiega znakowi wodnemu wersji ewaluacyjnej i poprawia wydajność. |
+| Odśwież tabelę przestawną po skopiowaniu (`pivotTable.refresh()`) jeśli dane źródłowe uległy zmianie | Zapewnia, że docelowy skoroszyt odzwierciedla najnowsze wartości. |
+| Napisz testy jednostkowe, które otwierają docelowy skoroszyt i sprawdzają, że `pivotTable.getPivotFields().size()` jest równy źródłowi | Wykrywa przypadkową utratę pól podczas przyszłych zmian w kodzie. |
 
 ## Zakończenie
 
-Teraz wiesz **jak skopiować tabele przestawne** między skoroszytami Excel w Javie. Poprzez **definiowanie zakresu tabeli przestawnej**, użycie **copy range between workbooks** oraz zapisanie wyniku, uzyskujesz niezawodny **duplicate pivot table** workflow. Od tego momentu możesz:
+Teraz wiesz, jak **how to copy pivot** tabele między skoroszytami Excel w Javie, a także jak **copy range between workbooks**, **duplicate excel range** i **copy range to workbook**, zachowując wszystkie formatowania i formuły. Przykład używa Aspose.Cells, które abstrahuje niskopoziomową obsługę XML wymaganą przez OpenXML SDK.
 
-- Rozszerzyć skrypt o obsługę wielu przestawnych lub arkuszy.  
-- Dodać kopiowanie slicerów dla większej interaktywności.  
-- Zautomatyzować proces w zadaniu wsadowym, które konsoliduje dziesiątki raportów.
+Następnie, zapoznaj się z powiązanymi tematami, takimi jak **updating pivot cache programmatically**, **exporting pivot data to CSV**, lub **creating pivot tables from scratch**. Każdy z nich opiera się na tych samych koncepcjach przedstawionych tutaj.
 
-Śmiało eksperymentuj z omówionymi wariantami i podziel się swoimi historiami sukcesu w komentarzach. Szczęśliwego kodowania!
+Miłego kodowania i zachęcamy do eksperymentowania z większymi zakresami, wieloma tabelami przestawnymi lub własnym stylowaniem — ten sam wzorzec działa we wszystkich scenariuszach.
 
 ## Co powinieneś nauczyć się dalej?
 
-Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
+Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/pl/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [How to duplicate pivot tables using Aspose.Cells Java](/cells/pl/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [How to copy a pivot table between worksheets in Java](/cells/pl/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Jak kopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/pl/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Kopiowanie obrazów między arkuszami w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/pl/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)

@@ -1,223 +1,259 @@
 ---
 category: general
-date: 2027-01-01
-description: Hogyan másolhatók a pivot táblák Java-ban az Aspose.Cells használatával.
-  Tanulja meg a pivot táblák duplikálását, a pivot tábla tartományának meghatározását,
-  és a tartomány másolását munkafüzetek között.
+date: 2026-10-01
+description: Tanulja meg, hogyan másolhatja a pivot táblákat Excel munkafüzetek között
+  Java használatával. Ez a lépésről‑lépésre útmutató azt is bemutatja, hogyan másolhat
+  tartományokat munkafüzetek között, és hogyan duplikálhatja biztonságosan az Excel
+  tartományokat.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to copy pivot
-- duplicate pivot table
-- duplicate excel pivot
-- define pivot table range
 - copy range between workbooks
+- how to copy excel
+- duplicate excel range
+- copy range to workbook
 language: hu
-lastmod: 2027-01-01
-og_description: Hogyan másolhatók a pivot táblák Java-ban az Aspose.Cells segítségével.
-  Ez az útmutató megmutatja, hogyan duplikálhatók a pivot táblák, hogyan definiálható
-  a pivot tábla tartománya, és hogyan másolható a tartomány a munkafüzetek között.
-og_image_alt: Screenshot showing how to copy pivot tables between Excel workbooks
-  in Java
-og_title: Hogyan másolhatók a pivot táblák Excel munkafüzetek között Java‑ban
+lastmod: 2026-10-01
+og_description: Hogyan másolhatók a pivot táblák Excel munkafüzetek között Java segítségével.
+  Kövesse ezt az útmutatót a tartomány munkafüzetbe másolásához, az Excel tartományok
+  megkettőzéséhez és a pivot adatok megőrzéséhez.
+og_image_alt: Screenshot of Java code that copies a pivot table from one Excel workbook
+  to another
+og_title: Hogyan másoljunk pivot táblákat Excel munkafüzetek között Java‑ban – teljes
+  útmutató
 schemas:
 - author: Aspose
-  dateModified: '2027-01-01'
-  description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
-    pivot tables, define pivot table range, and copy range between workbooks.
+  dateModified: '2026-10-01'
+  description: Learn how to copy pivot tables between Excel workbooks using Java.
+    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
+    Excel ranges safely.
   headline: How to copy pivot tables between Excel workbooks in Java
   type: TechArticle
-- description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
-    pivot tables, define pivot table range, and copy range between workbooks.
+- description: Learn how to copy pivot tables between Excel workbooks using Java.
+    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
+    Excel ranges safely.
   name: How to copy pivot tables between Excel workbooks in Java
   steps:
-  - name: '**Loads** the source file (`source.xlsx`).'
-    text: '**Loads** the source file (`source.xlsx`).'
-  - name: '**Defines** the exact area that holds the pivot (`A1:G20`).'
-    text: '**Defines** the exact area that holds the pivot (`A1:G20`).'
-  - name: '**Creates** a brand‑new workbook to avoid cache collisions.'
-    text: '**Creates** a brand‑new workbook to avoid cache collisions.'
-  - name: '**Copies** the range from source to destination, preserving the pivot definition.'
-    text: '**Copies** the range from source to destination, preserving the pivot definition.'
-  - name: '**Saves** the result as `dest.xlsx`.'
-    text: '**Saves** the result as `dest.xlsx`.'
+  - name: Expected output
+    text: '* Console: `Pivot table copied successfully.` * `destination.xlsx` opens
+      in Excel with a pivot table identical to the one in `source.xlsx`. Refreshing
+      the pivot shows the same data source, proving that **how to copy pivot** works
+      as intended.'
+  - name: Copying multiple worksheets
+    text: If your project requires copying several sheets, loop through the workbook’s
+      worksheets and repeat steps 2‑4 for each sheet. The pivot in each sheet will
+      be preserved independently.
+  - name: Preserving external data connections
+    text: Pivot tables that rely on external data sources keep the connection string
+      after copying. However, the destination file must have access to the same data
+      source. Verify the connection by opening the pivot and checking the **Data**
+      tab.
+  - name: Dealing with merged cells
+    text: If the source range contains merged cells, Aspose.Cells copies the merge
+      layout automatically. Still, validate the result if the destination workbook
+      uses a different default column width.
   type: HowTo
 tags:
+- Excel
 - Java
 - Aspose.Cells
-- Excel automation
-- Pivot tables
+- Pivot table
+- Data manipulation
 title: Hogyan másolhatók pivot táblák Excel munkafüzetek között Java-ban
 url: /hu/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-# Hogyan másolhatunk pivot táblákat Excel munkafüzetek között Java-ban
+# Hogyan másolhatók a pivot táblák Excel munkafüzetek között Java-ban
 
-Ha **hogyan másoljuk a pivotot** táblákat szeretnél egyik munkafüzetből a másikba, ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Akár jelentéskészítő motoron dolgozol, akár az adatkonzolidációt automatizálod, pontosan látni fogod, hogyan duplikálhatod a pivot táblát a definíció vagy a formázás elvesztése nélkül.
+Ha **how to copy pivot** táblákat kell átmásolni egy Excel fájlból a másikba, ez az útmutató egy azonnal futtatható megoldást nyújt. Az első két mondat végére pontosan tudni fogja, mely API hívások őrzik meg a pivot definíciót a adat tartomány másolása során.
 
-A pivot tábla másolása több, mint nyers cellák áthelyezése; meg kell őrizned a pivot gyorsítótárat és az alatta lévő tartományt. Az alábbi lépésekben **pivot tábla duplikálása** objektumokat, **pivot tábla tartomány definiálása**, és **tartomány másolása munkafüzetek között** az Aspose.Cells for Java könyvtár segítségével.
+Megtanulja, hogyan **copy range between workbooks**, **duplicate Excel range** objektumokat hozhat létre, és biztonságosan **copy range to workbook** anélkül, hogy elveszítené a képleteket vagy a formázást. Nem szükséges külső szkriptek – csak egyetlen Java projekt, amely az Aspose.Cells for Java-t használja.
 
-## Amire szükséged lesz
+## Előfeltételek
 
-- Java 17 vagy újabb (a kód JDK 8+ verzióval is lefordítható)
-- Aspose.Cells for Java (23.10 vagy újabb verzió) – add the Maven dependency shown in the first code block
-- Két Excel fájl: egy forrás munkafüzet, amely tartalmazza a pivot táblát, és egy üres cél munkafüzet (a tutorial automatikusan létrehozza a célt)
+* Java Development Kit 17 vagy újabb.
+* Maven vagy Gradle a függőségek kezeléséhez.
+* Érvényes Aspose.Cells for Java licenc (az ingyenes értékelő verzió teszteléshez használható).
+* Két Excel fájl: `source.xlsx` (tartalmazza a pivot táblát) és egy üres `destination.xlsx` (vagy hagyja, hogy a kód létrehozza).
 
-## 1. lépés: Aspose.Cells hozzáadása a projekthez
+## 1. lépés: Maven projekt beállítása
+
+Hozzon létre egy `pom.xml`-t, amely tartalmazza az Aspose.Cells-et. Ez a függőség biztosítja a példában használt `Workbook`, `Worksheet` és `Range` osztályokat.
 
 ```xml
-<!-- pom.xml -->
-<dependency>
-    <groupId>com.aspose</groupId>
-    <artifactId>aspose-cells</artifactId>
-    <version>23.10</version>
-</dependency>
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.example</groupId>
+    <artifactId>excel-pivot-copy</artifactId>
+    <version>1.0.0</version>
+    <properties>
+        <java.version>17</java.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.aspose</groupId>
+            <artifactId>aspose-cells</artifactId>
+            <version>24.10</version> <!-- latest at time of writing -->
+        </dependency>
+    </dependencies>
+</project>
 ```
 
-A függőség hozzáadása elérhetővé teszi a `Workbook`, `Worksheet` és `Range` osztályokat. A build befejezése után elkezdhetsz Java kódot írni, amely **hogyan másoljuk a pivotot** adatokat.
+> **Pro tipp:** Tartsa naprakészen az Aspose.Cells verziót; az újabb kiadások jobb támogatást nyújtanak a komplex pivot cache struktúrákhoz.
 
-## 2. lépés: A forrás munkafüzet betöltése és a pivot tábla tartomány megtalálása
+## 2. lépés: A pivot táblát tartalmazó forrás munkafüzet betöltése
+
+Az első kódrészlet bemutatja, hogyan **how to copy excel** adatokat tölthet be a forrásfájl betöltésével. A `Workbook` konstruktor beolvassa az egész fájlt a memóriába, megőrizve minden munkalap objektumot, beleértve a pivot táblákat.
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
+        // Load the source workbook containing the pivot table
+        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
 
-        // Load the source workbook that already contains a pivot table
-        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
-
-        // Get the first worksheet (adjust the index if your pivot lives elsewhere)
-        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
-
-        // Define the range that encloses the entire pivot table.
-        // This is the essential part of "define pivot table range".
-        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
-
-        // -------------------------------------------------------------
-        // From here we will duplicate the pivot table into a new workbook.
-        // -------------------------------------------------------------
+        // Access the first worksheet (index 0) where the pivot resides
+        Worksheet srcWs = srcWb.getWorksheets().get(0);
 ```
 
-**Miért definiáljuk a tartományt**: Az Aspose.Cells egy pivot táblát csoportos cellaként kezel. Ha kifejezetten létrehozunk egy `Range`-t, amely lefedi a pivotot, biztosítjuk, hogy a gyorsítótár és a mezőbeállítások az adatokkal együtt mozogjanak. Ennek a lépésnek a kihagyása gyakran egyszerű értékmásolást eredményez, ami aláássa a **excel pivot duplikálása** műveletek célját.
+*Miért fontos:* Az Aspose.Cells a pivot táblákat a munkalap belső modelljének részeként tárolja. A munkafüzet betöltése biztosítja, hogy a pivot cache későbbi másoláshoz elérhető legyen.
 
-## 3. lépés: A cél munkafüzet létrehozása
+## 3. lépés: A pivot táblát tartalmazó tartomány meghatározása
+
+Egy pivot tábla több sorra és oszlopra is kiterjedhet. A legtöbb esetben a munkalap teljes használt tartományát másolhatja. A `createRange` metódus egy `Range` objektumot hoz létre, amelyet a másolási művelet kezelni fog.
 
 ```java
-        // Create an empty workbook that will receive the copied pivot
-        Workbook destinationWorkbook = new Workbook();
-        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
+        // Define the range to copy – includes the pivot table and its source data
+        // Adjust the address if your pivot occupies a different block
+        Range srcRange = srcWs.getCells().createRange("A1:H20");
 ```
 
-Új munkafüzet létrehozása biztosítja, hogy a cél már nem tartalmaz ütköző pivot gyorsítótárat. Ez a megközelítés a legbiztonságosabb módja a **pivot tábla duplikálása** objektumoknak.
+Ha a pivot a `H20`-n túlra terjed, egyszerűen módosítsa a cím stringet. Ez a lépés a **duplicate excel range** kezelésének középpontja; a tartomány objektum ismeri a képleteket, stílusokat és a rejtett sorokat.
 
-## 4. lépés: A definiált tartomány másolása – a „tartomány másolása munkafüzetek között” lényege
+## 4. lépés: Új munkafüzet létrehozása, amely fogadja a másolt tartományt
+
+Kezdhet egy üres munkafüzettel, vagy betölthet egy meglévő célfájlt. Itt egy új munkafüzetet hozunk létre, ami a legkönnyebb módja a **copy range to workbook** műveletnek.
 
 ```java
-        // Perform the actual copy. The source range includes the pivot definition.
-        destinationWorksheet.getCells().copyRange(
-                pivotRange,
-                destinationWorksheet.getCells().createRange("A1")
-        );
+        // Create a new workbook for the destination
+        Workbook destWb = new Workbook(); // starts with one default sheet
+        Worksheet destWs = destWb.getWorksheets().get(0);
+```
 
-        // Save the new workbook
-        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
+> **Megjegyzés:** Ha a pivotot egy adott munkalap névre szeretné másolni, a beillesztés előtt nevezze át a `destWs`-t a `destWs.setName("Report")` segítségével.
+
+## 5. lépés: Tartomány másolása – az Aspose.Cells automatikusan megőrzi a pivotot
+
+A `copy` metódus mindent átvisz a forrás tartományból, beleértve a pivot definíciót, a cache-t és a formázást. Nem szükséges extra kód a pivot működésének megőrzéséhez.
+
+```java
+        // Copy the range to the destination worksheet; pivot tables are preserved automatically
+        srcRange.copy(destWs.getCells().createRange("A1"));
+```
+
+*Miért működik:* Az Aspose.Cells a pivotot rejtett cellák és a tartományhoz csatolt metaadatok gyűjteményeként kezeli. Amikor meghívja a `copy`-t, a könyvtár replikálja ezeket a metaadatokat a cél munkafüzetben.
+
+## 6. lépés: Cél munkafüzet mentése
+
+Végül írja az eredményt a lemezre. A mentett fájl egy azonos pivot táblát tartalmaz, amelyet frissíthet vagy módosíthat, akárcsak az eredeti.
+
+```java
+        // Save the destination workbook
+        destWb.save("YOUR_DIRECTORY/destination.xlsx");
+
+        System.out.println("Pivot table copied successfully.");
     }
 }
 ```
 
-A `copyRange` metódus mindent másol a `pivotRange`-ből, beleértve a pivot gyorsítótárat, a mezőbeállításokat és a formázást. Ennek a hívásnak a után a cél munkafüzet egy **excel pivot duplikátumot** tartalmaz, amely pontosan úgy viselkedik, mint az eredeti.
-
-### Mit csinál a kód lépésről lépésre
-
-1. **Betölti** a forrásfájlt (`source.xlsx`).  
-2. **Meghatározza** a pontos területet, amely a pivotot tartalmazza (`A1:G20`).  
-3. **Létrehozza** egy vadonatúj munkafüzetet a gyorsítótár-ütközések elkerülése érdekében.  
-4. **Másolja** a tartományt a forrásból a célba, megőrizve a pivot definíciót.  
-5. **Mentés** a `dest.xlsx` néven.
-
-## 5. lépés: A duplikált pivot ellenőrzése
-
-Nyisd meg a `dest.xlsx` fájlt Excelben:
-
-- A pivot tábla az első munkalap `A1` cellájában jelenik meg.  
-- A pivot frissítése ugyanazt az adatforrást mutatja, mint az eredeti.  
-- A formázás (oszlopszélességek, számformátumok) változatlan.
-
-Ha több pivotot kell másolni, ismételd meg a **2. lépést** a megfelelő tartománycímekkel, és hívd meg a `copyRange`-t minden egyeshez.
-
-## Gyakori szélhelyzetek kezelése
-
-| Helyzet | Hogyan kezelhető |
-|-----------|-------------------|
-| **A pivot külső adatforrást használ** | Másolás után hívd meg a `pivotTable.refresh()`-t a kapcsolat újraépítéséhez, vagy manuálisan állítsd be az adatforrást a `pivotTable.setDataSource("Sheet1!A1:D100")` segítségével. |
-| **Több munkalap tartalmaz kapcsolódó pivotokat** | Hozz létre egy cél munkalapot minden forrás munkalaphoz, majd másold a tartományt a megfelelő munkalapra. |
-| **Szeletelők vagy idővonalak megőrzése** | A szeletelők külön objektumok; másold őket a `destinationWorksheet.getShapes().addCopy(sourceWorksheet.getShapes().get(i))` segítségével. |
-| **Nagy munkafüzetek ( > 10 MB )** | Használd a `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)`-t a betöltés előtt a memóriaigény csökkentéséhez. |
-
-Ezek a változatok biztosítják, hogy a **excel pivot duplikálása** logikád robusztus legyen a valós helyzetekben.
-
-## Profi tipp: Nevesített tartományok használata a jövőbiztos másoláshoz
-
-A "A1:G20" kézi kódolása helyett definiálj egy nevesített tartományt a forrás munkafüzetben (pl. `PivotArea`). Ezután így hívhatod le:
-
-```java
-Name pivotName = sourceWorkbook.getWorksheets().getNames().get("PivotArea");
-Range pivotRange = pivotName.getRange();
-```
-
-A nevesített tartományok automatikusan alkalmazkodnak, ha a pivot bővül, így a **hogyan másoljuk a pivotot** szkripted kódváltoztatás nélkül is érvényes marad.
+A program futtatása megerősítést ír ki, és létrehozza a `destination.xlsx`-t egy teljesen működő pivot táblával.
 
 ## Teljes, futtatható példa
 
+Az összes lépés összevonásával a teljes Java osztály a következőképpen néz ki:
+
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
+        // 1️⃣ Load source workbook with pivot table
+        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
+        Worksheet srcWs = srcWb.getWorksheets().get(0);
 
-        // 1️⃣ Load the source workbook containing the pivot table
-        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
-        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
+        // 2️⃣ Define the range that contains the pivot and its source data
+        Range srcRange = srcWs.getCells().createRange("A1:H20");
 
-        // 2️⃣ Define the range that includes the pivot table (define pivot table range)
-        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
+        // 3️⃣ Prepare destination workbook (blank by default)
+        Workbook destWb = new Workbook();
+        Worksheet destWs = destWb.getWorksheets().get(0);
 
-        // 3️⃣ Create a fresh destination workbook
-        Workbook destinationWorkbook = new Workbook();
-        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
+        // 4️⃣ Copy range – pivot table is kept intact
+        srcRange.copy(destWs.getCells().createRange("A1"));
 
-        // 4️⃣ Copy the defined range – this is the core of copy range between workbooks
-        destinationWorksheet.getCells().copyRange(
-                pivotRange,
-                destinationWorksheet.getCells().createRange("A1")
-        );
-
-        // 5️⃣ Save the result
-        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
-
-        System.out.println("Pivot table successfully duplicated!");
+        // 5️⃣ Save the new file
+        destWb.save("YOUR_DIRECTORY/destination.xlsx");
+        System.out.println("Pivot table copied successfully.");
     }
 }
 ```
 
-A program futtatása kiírja a *„Pivot tábla sikeresen duplikálva!”* üzenetet, és létrehozza a `dest.xlsx` fájlt, amely pontos másolata az eredeti pivotnak. Ez a teljes kódrészlet teljesíti a **hogyan másoljuk a pivotot** követelményt anélkül, hogy külső szkriptekre lenne szükség.
+### Várt kimenet
+
+- Konzol: `Pivot table copied successfully.`
+- `destination.xlsx` Excelben megnyitva egy a `source.xlsx`-ben lévővel azonos pivot táblát tartalmaz. A pivot frissítése ugyanazt az adatforrást mutatja, bizonyítva, hogy a **how to copy pivot** a várt módon működik.
+
+## Gyakori változatok kezelése
+
+### Több munkalap másolása
+
+Ha a projekt több munkalap másolását igényli, iteráljon a munkafüzet munkalapjai között, és ismételje meg a 2‑4. lépéseket minden egyes munkalapra. A pivot minden munkalapon önállóan megmarad.
+
+```java
+for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
+    Worksheet src = srcWb.getWorksheets().get(i);
+    Worksheet dest = destWb.getWorksheets().add();
+    src.getCells().copy(dest.getCells());
+}
+```
+
+### Külső adatkapcsolatok megőrzése
+
+A külső adatforrásokra támaszkodó pivot táblák a másolás után megtartják a kapcsolati karakterláncot. A célfájlnak azonban hozzá kell férnie ugyanahhoz az adatforráshoz. Ellenőrizze a kapcsolatot a pivot megnyitásával és a **Data** (Adat) fül ellenőrzésével.
+
+### Egyesített cellákkal való eljárás
+
+Ha a forrás tartomány egyesített cellákat tartalmaz, az Aspose.Cells automatikusan másolja az egyesítés elrendezését. Ennek ellenére ellenőrizze az eredményt, ha a cél munkafüzet más alapértelmezett oszlopszélességet használ.
+
+## Legjobb gyakorlatok a megbízható másoláshoz
+
+| Practice | Reason |
+|----------|--------|
+| Használja a pontos használt tartományt (`srcWs.getCells().getMaxDisplayRange()`) a keménykódolt cím helyett | Biztosítja, hogy a teljes pivot és annak forrásadatai benne legyenek. |
+| Alkalmazzon licencet a nehéz műveletek előtt | Megakadályozza az értékelő vízjel megjelenését és javítja a teljesítményt. |
+| Frissítse a pivotot a másolás után (`pivotTable.refresh()`) ha a forrásadat megváltozott | Biztosítja, hogy a cél a legújabb értékeket tükrözze. |
+| Írjon egységteszteket, amelyek megnyitják a cél munkafüzetet és ellenőrzik, hogy a `pivotTable.getPivotFields().size()` megegyezik a forrással | Felderíti a mezők véletlen elvesztését a jövőbeni kódváltozások során. |
 
 ## Következtetés
 
-Most már tudod, **hogyan másoljuk a pivotot** táblákat Excel munkafüzetek között Java-ban. A **pivot tábla tartomány definiálásával**, a **tartomány másolásával munkafüzetek között** és az eredmény mentésével egy megbízható **pivot tábla duplikálása** munkafolyamatot hozol létre. Innen tovább:
+Most már tudja, hogyan **how to copy pivot** táblákat másolhat Excel munkafüzetek között Java-ban, valamint hogyan **copy range between workbooks**, **duplicate excel range**, és **copy range to workbook**, miközben megőrzi az összes formázást és képletet. A példa az Aspose.Cells-et használja, amely elrejti az OpenXML SDK által igényelt alacsony szintű XML kezelést.
 
-- Bővítsd a szkriptet több pivot vagy munkalap kezelésére.  
-- Vezess be szeletelő másolást a gazdagabb interaktivitásért.  
-- Automatizáld a folyamatot egy kötegelt feladatban, amely tucatnyi jelentést konszolidál.
+Ezután fedezze fel a kapcsolódó témákat, mint a **updating pivot cache programmatically**, **exporting pivot data to CSV**, vagy a **creating pivot tables from scratch**. Mindegyik az itt bemutatott koncepciókra épül.
 
-Nyugodtan kísérletezz a tárgyalt változatokkal, és oszd meg sikertörténeteidet a megjegyzésekben. Boldog kódolást!
+Boldog kódolást, és nyugodtan kísérletezzen nagyobb tartományokkal, több pivot táblával vagy egyedi stílusokkal – ugyanaz a minta minden szituációra alkalmazható.
 
-## Mit érdemes még megtanulni?
+## Mit érdemes legközelebb megtanulni?
 
-A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
+A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Pivot tábla másolása munkafüzetek között – Lépésről‑lépésre Java útmutató](/cells/hu/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-- [Hogyan duplikáljunk pivot táblákat Aspose.Cells Java használatával](/cells/hu/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
-- [Hogyan másoljunk pivot táblát munkalapok között Java-ban](/cells/hu/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
+- [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
+- [Hogyan másoljunk több oszlopot Excelben az Aspose.Cells Java használatával: Teljes útmutató](/cells/hu/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
+- [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/hu/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
