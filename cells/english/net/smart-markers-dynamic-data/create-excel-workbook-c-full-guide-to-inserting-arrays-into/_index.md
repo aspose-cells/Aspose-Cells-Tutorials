@@ -252,4 +252,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)

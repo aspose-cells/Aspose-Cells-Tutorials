@@ -264,6 +264,6 @@ If you found this guide helpful, give it a star on GitHub, share it with teammat
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-- [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-- [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
+- [Load Save Excel Csv Aspose Cells Dotnet](/cells/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
+- [Aspose Cells Java Load Save Excel Csv](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
+- [Excel Aspose Cells Java Trim Save Csv](/cells/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)

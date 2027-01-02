@@ -250,4 +250,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to Adjust Shape Margins in Excel Using Aspose.Cells for Java](/cells/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java](/cells/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
-- [Aspose Cells Java Workbook Shape Copying Guide](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
+- [Aspose Cells Java Workbook Shape Copying Guide](/cells/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)

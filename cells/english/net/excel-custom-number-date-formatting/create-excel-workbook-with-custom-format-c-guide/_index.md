@@ -215,6 +215,6 @@ Got a twist you’d like to share? Drop a comment, and let’s keep the conversa
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
+- [Create Save Excel Workbook Aspose Cells Dotnet](/cells/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
+- [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
+- [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)

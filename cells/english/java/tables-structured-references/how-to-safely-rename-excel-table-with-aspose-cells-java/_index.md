@@ -230,4 +230,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-- [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
+- [Excel Query Table Management Aspose Cells Java](/cells/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)

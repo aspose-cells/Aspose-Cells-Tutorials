@@ -217,4 +217,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-- [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
+- [Excel Aspose Cells Dotnet Copy Range Data](/cells/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
