@@ -1,0 +1,7 @@
+Title: How to calculate formulas in Java with Excel and EXPAND
+Slug: how-to-calculate-formulas-in-java-with-excel-and-expand
+Category: formulas-functions
+ProcessedDate: 2027-01-02T05:56:46.595338
+SourceRepo: AI Search API
+Keywords: how to calculate formulas, set formula in excel, add formula to cell, how to use expand, create excel workbook java
+PRNumber: 231
