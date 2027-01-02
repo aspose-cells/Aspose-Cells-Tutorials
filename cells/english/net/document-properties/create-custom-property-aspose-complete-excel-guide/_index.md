@@ -191,4 +191,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-- [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
+- [Excel Workbook Property Management Aspose Cells Net](/cells/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
