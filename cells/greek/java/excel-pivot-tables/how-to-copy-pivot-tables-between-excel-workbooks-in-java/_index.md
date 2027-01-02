@@ -1,259 +1,223 @@
 ---
 category: general
-date: 2026-10-01
-description: Μάθετε πώς να αντιγράφετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel
-  χρησιμοποιώντας Java. Αυτός ο οδηγός βήμα‑βήμα δείχνει επίσης πώς να αντιγράψετε
-  περιοχές μεταξύ βιβλίων εργασίας και να δημιουργήσετε αντίγραφα ασφαλώς των περιοχών
-  Excel.
+date: 2027-01-01
+description: Πώς να αντιγράψετε πίνακες Pivot σε Java χρησιμοποιώντας το Aspose.Cells.
+  Μάθετε πώς να διπλασιάζετε πίνακες Pivot, να ορίζετε την περιοχή του πίνακα Pivot
+  και να αντιγράφετε την περιοχή μεταξύ βιβλίων εργασίας.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to copy pivot
+- duplicate pivot table
+- duplicate excel pivot
+- define pivot table range
 - copy range between workbooks
-- how to copy excel
-- duplicate excel range
-- copy range to workbook
 language: el
-lastmod: 2026-10-01
-og_description: Πώς να αντιγράψετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel χρησιμοποιώντας
-  Java. Ακολουθήστε αυτόν τον οδηγό για να αντιγράψετε περιοχή σε βιβλίο εργασίας,
-  να αντιγράψετε περιοχές Excel και να διατηρήσετε τα δεδομένα Pivot.
-og_image_alt: Screenshot of Java code that copies a pivot table from one Excel workbook
-  to another
-og_title: Πώς να αντιγράψετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel σε Java –
-  πλήρης οδηγός
+lastmod: 2027-01-01
+og_description: Πώς να αντιγράψετε πίνακες Pivot σε Java με το Aspose.Cells. Αυτός
+  ο οδηγός σας δείχνει πώς να διπλασιάσετε πίνακες Pivot, να ορίσετε την περιοχή του
+  πίνακα Pivot και να αντιγράψετε την περιοχή μεταξύ βιβλίων εργασίας.
+og_image_alt: Screenshot showing how to copy pivot tables between Excel workbooks
+  in Java
+og_title: Πώς να αντιγράψετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel σε Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-01'
-  description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+  dateModified: '2027-01-01'
+  description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   headline: How to copy pivot tables between Excel workbooks in Java
   type: TechArticle
-- description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+- description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   name: How to copy pivot tables between Excel workbooks in Java
   steps:
-  - name: Expected output
-    text: '* Console: `Pivot table copied successfully.` * `destination.xlsx` opens
-      in Excel with a pivot table identical to the one in `source.xlsx`. Refreshing
-      the pivot shows the same data source, proving that **how to copy pivot** works
-      as intended.'
-  - name: Copying multiple worksheets
-    text: If your project requires copying several sheets, loop through the workbook’s
-      worksheets and repeat steps 2‑4 for each sheet. The pivot in each sheet will
-      be preserved independently.
-  - name: Preserving external data connections
-    text: Pivot tables that rely on external data sources keep the connection string
-      after copying. However, the destination file must have access to the same data
-      source. Verify the connection by opening the pivot and checking the **Data**
-      tab.
-  - name: Dealing with merged cells
-    text: If the source range contains merged cells, Aspose.Cells copies the merge
-      layout automatically. Still, validate the result if the destination workbook
-      uses a different default column width.
+  - name: '**Loads** the source file (`source.xlsx`).'
+    text: '**Loads** the source file (`source.xlsx`).'
+  - name: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+    text: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+  - name: '**Creates** a brand‑new workbook to avoid cache collisions.'
+    text: '**Creates** a brand‑new workbook to avoid cache collisions.'
+  - name: '**Copies** the range from source to destination, preserving the pivot definition.'
+    text: '**Copies** the range from source to destination, preserving the pivot definition.'
+  - name: '**Saves** the result as `dest.xlsx`.'
+    text: '**Saves** the result as `dest.xlsx`.'
   type: HowTo
 tags:
-- Excel
 - Java
 - Aspose.Cells
-- Pivot table
-- Data manipulation
-title: Πώς να αντιγράψετε δυναμικούς πίνακες μεταξύ βιβλίων εργασίας Excel σε Java
+- Excel automation
+- Pivot tables
+title: Πώς να αντιγράψετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel με Java
 url: /el/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-# Πώς να αντιγράψετε πίνακες Pivot μεταξύ βιβλίων εργασίας Excel σε Java
+# Πώς να αντιγράψετε pivot tables μεταξύ βιβλίων εργασίας Excel σε Java
 
-Αν χρειάζεστε **how to copy pivot** πίνακες από ένα αρχείο Excel σε άλλο, αυτός ο οδηγός σας παρέχει μια έτοιμη προς εκτέλεση λύση. Μέχρι το τέλος των πρώτων δύο προτάσεων θα γνωρίζετε ακριβώς ποιες κλήσεις API διατηρούν τον ορισμό του pivot ενώ αντιγράφετε το εύρος δεδομένων.
+Αν χρειάζεστε να **αντιγράψετε pivot** tables από ένα βιβλίο εργασίας σε άλλο, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Είτε δημιουργείτε μια μηχανή αναφορών είτε αυτοματοποιείτε τη συγκέντρωση δεδομένων, θα δείτε ακριβώς πώς να αντιγράψετε έναν pivot table χωρίς να χάσετε τον ορισμό ή τη μορφοποίηση του.
 
-Θα μάθετε επίσης πώς να **copy range between workbooks**, **duplicate Excel range** αντικείμενα, και με ασφάλεια **copy range to workbook** χωρίς να χάσετε τύπους ή μορφοποίηση. Δεν απαιτούνται εξωτερικά σενάρια — απλώς ένα μόνο έργο Java που χρησιμοποιεί το Aspose.Cells for Java.
+Η αντιγραφή ενός pivot table είναι κάτι περισσότερο από τη μετακίνηση ακατέργαστων κελιών· πρέπει να διατηρήσετε την cache του pivot και το υποκείμενο εύρος. Στα παρακάτω βήματα θα **αντιγράψουμε αντικείμενα pivot table**, **ορίσουμε το εύρος του pivot table** και **αντιγράψουμε το εύρος μεταξύ βιβλίων εργασίας** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells for Java.
 
-## Προαπαιτούμενα
+## Τι θα χρειαστείτε
 
-* Java Development Kit 17 ή νεότερο.
-* Maven ή Gradle για τη διαχείριση εξαρτήσεων.
-* Έγκυρη άδεια Aspose.Cells for Java (η δωρεάν δοκιμαστική έκδοση λειτουργεί για δοκιμές).
-* Δύο αρχεία Excel: `source.xlsx` (περιέχει τον πίνακα pivot) και ένα κενό `destination.xlsx` (ή αφήστε τον κώδικα να το δημιουργήσει).
+- Java 17 ή νεότερη (ο κώδικας συντάσσεται επίσης με JDK 8+)
+- Aspose.Cells for Java (έκδοση 23.10 ή νεότερη) – προσθέστε την εξάρτηση Maven που φαίνεται στο πρώτο μπλοκ κώδικα
+- Δύο αρχεία Excel: ένα βιβλίο εργασίας προέλευσης που περιέχει τον pivot table και ένα κενό βιβλίο εργασίας προορισμού (το tutorial δημιουργεί αυτόματα το προορισμό)
 
-## Βήμα 1: Ρύθμιση του έργου Maven
-
-Δημιουργήστε ένα `pom.xml` που περιλαμβάνει το Aspose.Cells. Αυτή η εξάρτηση σας παρέχει τις κλάσεις `Workbook`, `Worksheet` και `Range` που χρησιμοποιούνται στο παράδειγμα.
+## Βήμα 1: Προσθέστε το Aspose.Cells στο έργο σας
 
 ```xml
-<project xmlns="http://maven.apache.org/POM/4.0.0" 
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
-         http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-
-    <groupId>com.example</groupId>
-    <artifactId>excel-pivot-copy</artifactId>
-    <version>1.0.0</version>
-    <properties>
-        <java.version>17</java.version>
-    </properties>
-
-    <dependencies>
-        <dependency>
-            <groupId>com.aspose</groupId>
-            <artifactId>aspose-cells</artifactId>
-            <version>24.10</version> <!-- latest at time of writing -->
-        </dependency>
-    </dependencies>
-</project>
+<!-- pom.xml -->
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-cells</artifactId>
+    <version>23.10</version>
+</dependency>
 ```
 
-> **Pro tip:** Διατηρήστε την έκδοση του Aspose.Cells ενημερωμένη· οι νεότερες εκδόσεις προσφέρουν καλύτερη υποστήριξη για σύνθετες δομές cache pivot.
+Η προσθήκη της εξάρτησης καθιστά διαθέσιμες τις κλάσεις `Workbook`, `Worksheet` και `Range`. Μετά την ολοκλήρωση της κατασκευής, μπορείτε να αρχίσετε να γράφετε κώδικα Java που **αντιγράφει δεδομένα pivot**.
 
-## Βήμα 2: Φόρτωση του πηγαίου βιβλίου εργασίας που περιέχει τον πίνακα pivot
-
-Το πρώτο μπλοκ κώδικα δείχνει **how to copy excel** δεδομένα φορτώνοντας το πηγαίο αρχείο. Ο κατασκευαστής `Workbook` διαβάζει ολόκληρο το αρχείο στη μνήμη, διατηρώντας όλα τα αντικείμενα φύλλων, συμπεριλαμβανομένων των pivot.
+## Βήμα 2: Φορτώστε το βιβλίο εργασίας προέλευσης και εντοπίστε το εύρος του pivot table
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // Load the source workbook containing the pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
 
-        // Access the first worksheet (index 0) where the pivot resides
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
+        // Load the source workbook that already contains a pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+
+        // Get the first worksheet (adjust the index if your pivot lives elsewhere)
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
+
+        // Define the range that encloses the entire pivot table.
+        // This is the essential part of "define pivot table range".
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
+
+        // -------------------------------------------------------------
+        // From here we will duplicate the pivot table into a new workbook.
+        // -------------------------------------------------------------
 ```
 
-*Γιατί είναι σημαντικό:* Το Aspose.Cells αποθηκεύει τους πίνακες pivot ως μέρος του εσωτερικού μοντέλου του φύλλου εργασίας. Η φόρτωση του βιβλίου εργασίας εξασφαλίζει ότι η cache του pivot είναι διαθέσιμη για μετέπειτα αντιγραφή.
+**Γιατί ορίζουμε το εύρος**: Το Aspose.Cells αντιμετωπίζει έναν pivot table ως μια ομαδοποιημένη ομάδα κελιών. Δημιουργώντας ρητά ένα `Range` που καλύπτει τον pivot, εγγυόμαστε ότι η cache και οι ρυθμίσεις πεδίων μεταφέρονται μαζί με τα δεδομένα. Η παράλειψη αυτού του βήματος συχνά οδηγεί σε απλή αντιγραφή τιμών, κάτι που αναιρεί το σκοπό των λειτουργιών **αντιγραφής excel pivot**.
 
-## Βήμα 3: Ορισμός του εύρους που περιλαμβάνει τον πίνακα pivot
-
-Ένας πίνακας pivot μπορεί να εκτείνεται σε πολλές γραμμές και στήλες. Στις περισσότερες περιπτώσεις μπορείτε να αντιγράψετε ολόκληρο το χρησιμοποιημένο εύρος του φύλλου. Η μέθοδος `createRange` δημιουργεί ένα αντικείμενο `Range` που θα διαχειριστεί η λειτουργία αντιγραφής.
+## Βήμα 3: Δημιουργήστε το βιβλίο εργασίας προορισμού
 
 ```java
-        // Define the range to copy – includes the pivot table and its source data
-        // Adjust the address if your pivot occupies a different block
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // Create an empty workbook that will receive the copied pivot
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 ```
 
-Αν το pivot επεκταθεί πέρα από το `H20`, απλώς αλλάξτε τη συμβολοσειρά διεύθυνσης. Αυτό το βήμα είναι ο πυρήνας της διαχείρισης **duplicate excel range**· το αντικείμενο range γνωρίζει τους τύπους, τα στυλ και τις κρυφές γραμμές.
+Η δημιουργία ενός νέου βιβλίου εργασίας εξασφαλίζει ότι ο προορισμός δεν περιέχει ήδη μια συγκρουόμενη cache pivot. Αυτή η προσέγγιση είναι ο πιο ασφαλής τρόπος για **αντιγραφή αντικειμένων pivot table**.
 
-## Βήμα 4: Δημιουργία νέου βιβλίου εργασίας που θα λάβει το αντιγραμμένο εύρος
-
-Μπορείτε είτε να ξεκινήσετε με ένα κενό βιβλίο εργασίας είτε να φορτώσετε ένα υπάρχον αρχείο προορισμού. Εδώ δημιουργούμε ένα νέο βιβλίο εργασίας, που είναι ο πιο καθαρός τρόπος για **copy range to workbook**.
+## Βήμα 4: Αντιγράψτε το ορισμένο εύρος – ο πυρήνας του «αντιγράψτε εύρος μεταξύ βιβλίων εργασίας»
 
 ```java
-        // Create a new workbook for the destination
-        Workbook destWb = new Workbook(); // starts with one default sheet
-        Worksheet destWs = destWb.getWorksheets().get(0);
-```
+        // Perform the actual copy. The source range includes the pivot definition.
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
 
-> **Note:** Αν χρειάζεται να αντιγράψετε το pivot σε ένα συγκεκριμένο όνομα φύλλου, μετονομάστε το `destWs` με `destWs.setName("Report")` πριν την επικόλληση.
-
-## Βήμα 5: Αντιγραφή του εύρους – το Aspose.Cells διατηρεί αυτόματα το pivot
-
-Η μέθοδος `copy` μεταφέρει όλα τα στοιχεία εντός του πηγαίου εύρους, συμπεριλαμβανομένου του ορισμού του pivot, της cache και της μορφοποίησης. Δεν απαιτείται επιπλέον κώδικας για να παραμείνει λειτουργικό το pivot.
-
-```java
-        // Copy the range to the destination worksheet; pivot tables are preserved automatically
-        srcRange.copy(destWs.getCells().createRange("A1"));
-```
-
-*Γιατί λειτουργεί:* Το Aspose.Cells αντιμετωπίζει το pivot ως μια συλλογή κρυφών κελιών και μεταδεδομένων που είναι συνδεδεμένα με το εύρος. Όταν καλείτε το `copy`, η βιβλιοθήκη αντιγράφει αυτά τα μεταδεδομένα στο βιβλίο εργασίας προορισμού.
-
-## Βήμα 6: Αποθήκευση του βιβλίου εργασίας προορισμού
-
-Τέλος, γράψτε το αποτέλεσμα στο δίσκο. Το αποθηκευμένο αρχείο περιέχει έναν ταυτόσημο πίνακα pivot που μπορείτε να ανανεώσετε ή να τροποποιήσετε όπως το αρχικό.
-
-```java
-        // Save the destination workbook
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-
-        System.out.println("Pivot table copied successfully.");
+        // Save the new workbook
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
     }
 }
 ```
 
-Η εκτέλεση του προγράμματος εκτυπώνει μια επιβεβαίωση και δημιουργεί το `destination.xlsx` με έναν πλήρως λειτουργικό pivot.
+Η μέθοδος `copyRange` αντιγράφει όλα τα περιεχόμενα του `pivotRange`, συμπεριλαμβανομένης της cache του pivot, των ρυθμίσεων πεδίων και της μορφοποίησης. Μετά από αυτή την κλήση, το βιβλίο εργασίας προορισμού περιέχει ένα **αντιγραμμένο excel pivot** που συμπεριφέρεται ακριβώς όπως το αρχικό.
+
+### Τι κάνει ο κώδικας, βήμα προς βήμα
+
+1. **Φορτώνει** το αρχείο προέλευσης (`source.xlsx`).  
+2. **Ορίζει** την ακριβή περιοχή που περιέχει τον pivot (`A1:G20`).  
+3. **Δημιουργεί** ένα ολοκαίνουργιο βιβλίο εργασίας για να αποφύγει συγκρούσεις cache.  
+4. **Αντιγράφει** το εύρος από την προέλευση στον προορισμό, διατηρώντας τον ορισμό του pivot.  
+5. **Αποθηκεύει** το αποτέλεσμα ως `dest.xlsx`.
+
+## Βήμα 5: Επαληθεύστε τον αντιγραμμένο pivot
+
+Ανοίξτε το `dest.xlsx` στο Excel:
+
+- Ο pivot table εμφανίζεται στο κελί `A1` του πρώτου φύλλου.  
+- Η ανανέωση του pivot δείχνει την ίδια πηγή δεδομένων με το αρχικό.  
+- Η μορφοποίηση (πλάτη στηλών, μορφές αριθμών) παραμένει αμετάβλητη.
+
+Αν χρειάζεται να αντιγράψετε πολλαπλούς pivots, επαναλάβετε το **Βήμα 2** με τις κατάλληλες διευθύνσεις εύρους και καλέστε `copyRange` για καθέναν.
+
+## Διαχείριση κοινών ειδικών περιπτώσεων
+
+| Κατάσταση | Πώς να το αντιμετωπίσετε |
+|-----------|--------------------------|
+| **Ο pivot χρησιμοποιεί εξωτερική πηγή δεδομένων** | Μετά την αντιγραφή, καλέστε `pivotTable.refresh()` για να επανασυνδέσετε, ή ορίστε χειροκίνητα την πηγή δεδομένων με `pivotTable.setDataSource("Sheet1!A1:D100")`. |
+| **Πολλαπλά φύλλα εργασίας περιέχουν σχετικούς pivots** | Δημιουργήστε ένα φύλλο εργασίας προορισμού για κάθε φύλλο προέλευσης, στη συνέχεια αντιγράψτε το εύρος στο αντίστοιχο φύλλο. |
+| **Διατήρηση slicers ή timelines** | Τα slicers είναι ξεχωριστά αντικείμενα· αντιγράψτε τα με `destinationWorksheet.getShapes().addCopy(sourceWorksheet.getShapes().get(i))`. |
+| **Μεγάλα βιβλία εργασίας (> 10 MB)** | Χρησιμοποιήστε `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` πριν τη φόρτωση για να μειώσετε την πίεση μνήμης. |
+
+Αυτές οι παραλλαγές διατηρούν τη λογική **αντιγραφής excel pivot** σας ανθεκτική σε πραγματικά σενάρια.
+
+## Συμβουλή επαγγελματία: Χρησιμοποιήστε ονομασμένα εύρη για αντιγραφή με προοπτική στο μέλλον
+
+Αντί να κωδικοποιείτε σκληρά το `"A1:G20"`, ορίστε ένα ονομασμένο εύρος στο βιβλίο εργασίας προέλευσης (π.χ., `PivotArea`). Στη συνέχεια ανακτήστε το με:
+
+```java
+Name pivotName = sourceWorkbook.getWorksheets().getNames().get("PivotArea");
+Range pivotRange = pivotName.getRange();
+```
+
+Τα ονομασμένα εύρη προσαρμόζονται αυτόματα αν ο pivot επεκταθεί, έτσι το σενάριό σας **για αντιγραφή pivot** παραμένει έγκυρο χωρίς αλλαγές κώδικα.
 
 ## Πλήρες, εκτελέσιμο παράδειγμα
 
-Συνδυάζοντας όλα τα βήματα, η πλήρης κλάση Java φαίνεται ως εξής:
-
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // 1️⃣ Load source workbook with pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
 
-        // 2️⃣ Define the range that contains the pivot and its source data
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // 1️⃣ Load the source workbook containing the pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
 
-        // 3️⃣ Prepare destination workbook (blank by default)
-        Workbook destWb = new Workbook();
-        Worksheet destWs = destWb.getWorksheets().get(0);
+        // 2️⃣ Define the range that includes the pivot table (define pivot table range)
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
 
-        // 4️⃣ Copy range – pivot table is kept intact
-        srcRange.copy(destWs.getCells().createRange("A1"));
+        // 3️⃣ Create a fresh destination workbook
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 
-        // 5️⃣ Save the new file
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-        System.out.println("Pivot table copied successfully.");
+        // 4️⃣ Copy the defined range – this is the core of copy range between workbooks
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
+
+        // 5️⃣ Save the result
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
+
+        System.out.println("Pivot table successfully duplicated!");
     }
 }
 ```
 
-### Αναμενόμενη έξοδος
-
-* Κονσόλα: `Pivot table copied successfully.`
-* Το `destination.xlsx` ανοίγει στο Excel με έναν πίνακα pivot ταυτόσημο με αυτόν του `source.xlsx`. Η ανανέωση του pivot εμφανίζει την ίδια πηγή δεδομένων, αποδεικνύοντας ότι το **how to copy pivot** λειτουργεί όπως προβλέπεται.
-
-## Διαχείριση κοινών παραλλαγών
-
-### Αντιγραφή πολλαπλών φύλλων εργασίας
-
-Αν το έργο σας απαιτεί την αντιγραφή πολλών φύλλων, κάντε βρόχο μέσω των φύλλων εργασίας του βιβλίου και επαναλάβετε τα βήματα 2‑4 για κάθε φύλλο. Το pivot σε κάθε φύλλο θα διατηρηθεί ανεξάρτητα.
-
-```java
-for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
-    Worksheet src = srcWb.getWorksheets().get(i);
-    Worksheet dest = destWb.getWorksheets().add();
-    src.getCells().copy(dest.getCells());
-}
-```
-
-### Διατήρηση εξωτερικών συνδέσεων δεδομένων
-
-Οι πίνακες pivot που βασίζονται σε εξωτερικές πηγές δεδομένων διατηρούν τη συμβολοσειρά σύνδεσης μετά την αντιγραφή. Ωστόσο, το αρχείο προορισμού πρέπει να έχει πρόσβαση στην ίδια πηγή δεδομένων. Επαληθεύστε τη σύνδεση ανοίγοντας το pivot και ελέγχοντας την καρτέλα **Data**.
-
-### Διαχείριση συγχωνευμένων κελιών
-
-Αν το πηγαίο εύρος περιέχει συγχωνευμένα κελιά, το Aspose.Cells αντιγράφει αυτόματα τη διάταξη συγχώνευσης. Παρόλα αυτά, επαληθεύστε το αποτέλεσμα αν το βιβλίο προορισμού χρησιμοποιεί διαφορετικό προεπιλεγμένο πλάτος στήλης.
-
-## Καλές πρακτικές για αξιόπιστη αντιγραφή
-
-| Πρακτική | Αιτία |
-|----------|--------|
-| Χρησιμοποιήστε το ακριβές χρησιμοποιημένο εύρος (`srcWs.getCells().getMaxDisplayRange()`) αντί για σκληρά κωδικοποιημένη διεύθυνση | Εγγυάται ότι περιλαμβάνονται ολόκληρος ο pivot και τα δεδομένα πηγής του. |
-| Εφαρμόστε άδεια πριν από βαριές λειτουργίες | Αποτρέπει το υδατογράφημα αξιολόγησης και βελτιώνει την απόδοση. |
-| Ανανεώστε το pivot μετά την αντιγραφή (`pivotTable.refresh()`) εάν τα δεδομένα πηγής έχουν αλλάξει | Εξασφαλίζει ότι ο προορισμός αντανακλά τις τελευταίες τιμές. |
-| Γράψτε μονάδες δοκιμών που ανοίγουν το βιβλίο εργασίας προορισμού και ελέγχουν ότι το `pivotTable.getPivotFields().size()` ταιριάζει με το πηγαίο | Ανιχνεύει τυχαία απώλεια πεδίων κατά τις μελλοντικές αλλαγές κώδικα. |
+Η εκτέλεση του προγράμματος εκτυπώνει *«Ο pivot table αντιγράφηκε επιτυχώς!»* και παράγει το `dest.xlsx` με ακριβή αντίγραφο του αρχικού pivot. Αυτό το πλήρες απόσπασμα ικανοποιεί την απαίτηση **για αντιγραφή pivot** χωρίς την ανάγκη εξωτερικών σεναρίων.
 
 ## Συμπέρασμα
 
-Τώρα γνωρίζετε **how to copy pivot** πίνακες μεταξύ βιβλίων εργασίας Excel σε Java, καθώς και πώς να **copy range between workbooks**, **duplicate excel range**, και **copy range to workbook** διατηρώντας όλη τη μορφοποίηση και τους τύπους. Το παράδειγμα χρησιμοποιεί το Aspose.Cells, το οποίο αφαιρεί την ανάγκη για χαμηλού επιπέδου διαχείριση XML που απαιτεί το OpenXML SDK.
+Τώρα γνωρίζετε **πώς να αντιγράψετε pivot** tables μεταξύ βιβλίων εργασίας Excel σε Java. Με το **ορισμό του εύρους του pivot table**, τη χρήση του **copy range between workbooks** και την αποθήκευση του αποτελέσματος, επιτυγχάνετε μια αξιόπιστη ροή εργασίας **αντιγραφής pivot table**. Από εδώ μπορείτε:
 
-Στη συνέχεια, εξερευνήστε συναφή θέματα όπως **updating pivot cache programmatically**, **exporting pivot data to CSV**, ή **creating pivot tables from scratch**. Κάθε ένα από αυτά βασίζεται στις ίδιες έννοιες που παρουσιάζονται εδώ.
+- Να επεκτείνετε το σενάριο για να διαχειριστεί πολλαπλούς pivots ή φύλλα εργασίας.  
+- Να ενσωματώσετε την αντιγραφή slicer για πιο πλούσια αλληλεπίδραση.  
+- Να αυτοματοποιήσετε τη διαδικασία σε εργασία batch που ενοποιεί δεκάδες αναφορές.
 
-Καλό κώδικα, και μη διστάσετε να πειραματιστείτε με μεγαλύτερα εύρη, πολλαπλά pivots ή προσαρμοσμένο στυλ — το ίδιο μοτίβο ισχύει για όλα τα σενάρια.
+Νιώστε ελεύθεροι να πειραματιστείτε με τις παραπάνω παραλλαγές και να μοιραστείτε τις επιτυχίες σας στα σχόλια. Καλή προγραμματιστική!
 
-## Τι πρέπει να μάθετε στη συνέχεια;
+## Τι θα πρέπει να μάθετε στη συνέχεια;
 
-Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
+Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Πώς να αντιγράψετε πολλαπλές στήλες στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός](/cells/el/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Αντιγραφή εικόνων μεταξύ φύλλων στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/el/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Αντιγραφή Pivot Table μεταξύ βιβλίων εργασίας – Οδηγός βήμα‑βήμα Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Πώς να αντιγράψετε pivot tables χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Πώς να αντιγράψετε έναν pivot table μεταξύ φύλλων εργασίας σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

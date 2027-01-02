@@ -1,255 +1,221 @@
 ---
 category: general
-date: 2026-10-01
-description: Java를 사용하여 Excel 워크북 간에 피벗 테이블을 복사하는 방법을 배웁니다. 이 단계별 가이드는 워크북 간에 범위를
-  복사하고 Excel 범위를 안전하게 복제하는 방법도 보여줍니다.
+date: 2027-01-01
+description: Java에서 Aspose.Cells를 사용하여 피벗 테이블을 복사하는 방법. 피벗 테이블 복제, 피벗 테이블 범위 정의, 워크북
+  간 범위 복사를 배웁니다.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to copy pivot
+- duplicate pivot table
+- duplicate excel pivot
+- define pivot table range
 - copy range between workbooks
-- how to copy excel
-- duplicate excel range
-- copy range to workbook
 language: ko
-lastmod: 2026-10-01
-og_description: Java를 사용하여 Excel 워크북 간에 피벗 테이블을 복사하는 방법. 이 가이드를 따라 범위를 워크북에 복사하고,
-  Excel 범위를 복제하며, 피벗 데이터를 보존하세요.
-og_image_alt: Screenshot of Java code that copies a pivot table from one Excel workbook
-  to another
-og_title: Java에서 Excel 워크북 간 피벗 테이블 복사 방법 – 완전 가이드
+lastmod: 2027-01-01
+og_description: Java와 Aspose.Cells를 사용하여 피벗 테이블을 복사하는 방법. 이 가이드는 피벗 테이블을 복제하고, 피벗
+  테이블 범위를 정의하며, 워크북 간에 범위를 복사하는 방법을 보여줍니다.
+og_image_alt: Screenshot showing how to copy pivot tables between Excel workbooks
+  in Java
+og_title: Java에서 Excel 워크북 간 피벗 테이블 복사 방법
 schemas:
 - author: Aspose
-  dateModified: '2026-10-01'
-  description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+  dateModified: '2027-01-01'
+  description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   headline: How to copy pivot tables between Excel workbooks in Java
   type: TechArticle
-- description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+- description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   name: How to copy pivot tables between Excel workbooks in Java
   steps:
-  - name: Expected output
-    text: '* Console: `Pivot table copied successfully.` * `destination.xlsx` opens
-      in Excel with a pivot table identical to the one in `source.xlsx`. Refreshing
-      the pivot shows the same data source, proving that **how to copy pivot** works
-      as intended.'
-  - name: Copying multiple worksheets
-    text: If your project requires copying several sheets, loop through the workbook’s
-      worksheets and repeat steps 2‑4 for each sheet. The pivot in each sheet will
-      be preserved independently.
-  - name: Preserving external data connections
-    text: Pivot tables that rely on external data sources keep the connection string
-      after copying. However, the destination file must have access to the same data
-      source. Verify the connection by opening the pivot and checking the **Data**
-      tab.
-  - name: Dealing with merged cells
-    text: If the source range contains merged cells, Aspose.Cells copies the merge
-      layout automatically. Still, validate the result if the destination workbook
-      uses a different default column width.
+  - name: '**Loads** the source file (`source.xlsx`).'
+    text: '**Loads** the source file (`source.xlsx`).'
+  - name: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+    text: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+  - name: '**Creates** a brand‑new workbook to avoid cache collisions.'
+    text: '**Creates** a brand‑new workbook to avoid cache collisions.'
+  - name: '**Copies** the range from source to destination, preserving the pivot definition.'
+    text: '**Copies** the range from source to destination, preserving the pivot definition.'
+  - name: '**Saves** the result as `dest.xlsx`.'
+    text: '**Saves** the result as `dest.xlsx`.'
   type: HowTo
 tags:
-- Excel
 - Java
 - Aspose.Cells
-- Pivot table
-- Data manipulation
+- Excel automation
+- Pivot tables
 title: Java에서 Excel 워크북 간 피벗 테이블 복사 방법
 url: /ko/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
 # Java에서 Excel 워크북 간 피벗 테이블 복사 방법
 
-한 Excel 파일에서 다른 파일로 **how to copy pivot** 테이블을 복사해야 한다면, 이 가이드는 바로 실행할 수 있는 솔루션을 제공합니다. 처음 두 문장을 읽고 나면 데이터 범위를 복사하면서 피벗 정의를 유지하는 정확한 API 호출을 알게 됩니다.
+워크북 간에 **피벗 테이블 복사**가 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 보고 엔진을 구축하거나 데이터 통합을 자동화할 때, 피벗 테이블 정의와 서식을 잃지 않고 정확히 복제하는 방법을 확인할 수 있습니다.
 
-또한 **copy range between workbooks**, **duplicate Excel range** 객체를 복사하고, 수식이나 서식을 잃지 않게 **copy range to workbook** 하는 방법도 배울 수 있습니다. 외부 스크립트는 필요 없으며, Aspose.Cells for Java를 사용하는 단일 Java 프로젝트만 있으면 됩니다.
+피벗 테이블을 복사하는 것은 단순히 셀을 이동하는 것이 아니라 피벗 캐시와 기본 범위를 보존해야 합니다. 아래 단계에서는 Aspose.Cells for Java 라이브러리를 사용하여 **피벗 테이블 객체 복제**, **피벗 테이블 범위 정의**, 그리고 **워크북 간 범위 복사**를 수행합니다.
 
-## 사전 요구 사항
+## 필요 사항
 
-* Java Development Kit 17 이상.
-* Maven 또는 Gradle을 사용하여 종속성을 관리합니다.
-* 유효한 Aspose.Cells for Java 라이선스(무료 평가판도 테스트에 사용할 수 있음).
-* `source.xlsx`(피벗 테이블 포함)와 빈 `destination.xlsx`(또는 코드가 생성하도록 함) 두 개의 Excel 파일.
+- Java 17 이상 (코드는 JDK 8+에서도 컴파일됩니다)
+- Aspose.Cells for Java (버전 23.10 이상) – 첫 번째 코드 블록에 표시된 Maven 의존성을 추가하세요
+- 두 개의 Excel 파일: 피벗 테이블이 포함된 원본 워크북과 빈 대상 워크북(튜토리얼에서 자동으로 생성)
 
-## Step 1: Maven 프로젝트 설정
-
-`Aspose.Cells`를 포함하는 `pom.xml`을 생성합니다. 이 종속성을 통해 예제에서 사용되는 `Workbook`, `Worksheet`, `Range` 클래스를 사용할 수 있습니다.
+## 1단계: Aspose.Cells를 프로젝트에 추가
 
 ```xml
-<project xmlns="http://maven.apache.org/POM/4.0.0" 
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
-         http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-
-    <groupId>com.example</groupId>
-    <artifactId>excel-pivot-copy</artifactId>
-    <version>1.0.0</version>
-    <properties>
-        <java.version>17</java.version>
-    </properties>
-
-    <dependencies>
-        <dependency>
-            <groupId>com.aspose</groupId>
-            <artifactId>aspose-cells</artifactId>
-            <version>24.10</version> <!-- latest at time of writing -->
-        </dependency>
-    </dependencies>
-</project>
+<!-- pom.xml -->
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-cells</artifactId>
+    <version>23.10</version>
+</dependency>
 ```
 
-> **Pro tip:** Aspose.Cells 버전을 최신으로 유지하세요; 최신 릴리스는 복잡한 피벗 캐시 구조에 대한 지원을 개선합니다.
+의존성을 추가하면 `Workbook`, `Worksheet`, `Range` 클래스가 사용 가능해집니다. 빌드가 완료되면 **피벗 테이블 복사** 데이터를 작성할 수 있습니다.
 
-## Step 2: 피벗 테이블이 포함된 소스 워크북 로드
-
-첫 번째 코드 블록은 소스 파일을 로드하여 **how to copy excel** 데이터를 복사하는 방법을 보여줍니다. `Workbook` 생성자는 전체 파일을 메모리로 읽어들여 피벗을 포함한 모든 시트 객체를 보존합니다.
+## 2단계: 원본 워크북을 로드하고 피벗 테이블 범위를 찾기
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // Load the source workbook containing the pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
 
-        // Access the first worksheet (index 0) where the pivot resides
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
+        // Load the source workbook that already contains a pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+
+        // Get the first worksheet (adjust the index if your pivot lives elsewhere)
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
+
+        // Define the range that encloses the entire pivot table.
+        // This is the essential part of "define pivot table range".
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
+
+        // -------------------------------------------------------------
+        // From here we will duplicate the pivot table into a new workbook.
+        // -------------------------------------------------------------
 ```
 
-*Why this matters:* Aspose.Cells는 피벗 테이블을 워크시트 내부 모델의 일부로 저장합니다. 워크북을 로드하면 이후 복사 시 피벗 캐시를 사용할 수 있습니다.
+**범위를 정의하는 이유**: Aspose.Cells는 피벗 테이블을 셀 그룹으로 취급합니다. 피벗을 포함하는 `Range`를 명시적으로 생성하면 캐시와 필드 설정이 데이터와 함께 이동함을 보장합니다. 이 단계를 건너뛰면 값만 복사되는 경우가 많아 **피벗 복제** 목적에 맞지 않습니다.
 
-## Step 3: 피벗 테이블을 포함하는 범위 정의
-
-피벗 테이블은 여러 행과 열에 걸칠 수 있습니다. 대부분의 경우 시트의 전체 사용 범위를 복사하면 됩니다. `createRange` 메서드는 복사 작업이 처리할 `Range` 객체를 생성합니다.
+## 3단계: 대상 워크북 만들기
 
 ```java
-        // Define the range to copy – includes the pivot table and its source data
-        // Adjust the address if your pivot occupies a different block
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // Create an empty workbook that will receive the copied pivot
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 ```
 
-피벗이 `H20`을 넘어 확장되면 주소 문자열을 변경하면 됩니다. 이 단계는 **duplicate excel range** 처리의 핵심이며, 범위 객체는 수식, 스타일 및 숨겨진 행을 인식합니다.
+새 워크북을 만들면 대상에 충돌 가능한 피벗 캐시가 이미 존재하지 않게 됩니다. 이 방법이 **피벗 테이블 객체 복제**에 가장 안전합니다.
 
-## Step 4: 복사된 범위를 받을 새 워크북 생성
-
-빈 워크북을 시작하거나 기존 대상 파일을 로드할 수 있습니다. 여기서는 새 워크북을 생성하는데, 이는 **copy range to workbook**을 수행하는 가장 깔끔한 방법입니다.
+## 4단계: 정의한 범위 복사 – “워크북 간 범위 복사” 핵심
 
 ```java
-        // Create a new workbook for the destination
-        Workbook destWb = new Workbook(); // starts with one default sheet
-        Worksheet destWs = destWb.getWorksheets().get(0);
-```
+        // Perform the actual copy. The source range includes the pivot definition.
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
 
-> **Note:** 피벗을 특정 시트 이름으로 복사해야 하는 경우, 붙여넣기 전에 `destWs.setName("Report")` 로 `destWs`의 이름을 바꾸세요.
-
-## Step 5: 범위 복사 – Aspose.Cells가 피벗을 자동으로 보존
-
-`copy` 메서드는 피벗 정의, 캐시 및 서식을 포함하여 소스 범위 내부의 모든 내용을 전송합니다. 피벗을 정상적으로 유지하기 위해 추가 코드는 필요하지 않습니다.
-
-```java
-        // Copy the range to the destination worksheet; pivot tables are preserved automatically
-        srcRange.copy(destWs.getCells().createRange("A1"));
-```
-
-*Why it works:* Aspose.Cells는 피벗을 범위에 연결된 숨겨진 셀 및 메타데이터 컬렉션으로 취급합니다. `copy`를 호출하면 라이브러리가 해당 메타데이터를 대상 워크북에 복제합니다.
-
-## Step 6: 대상 워크북 저장
-
-마지막으로 결과를 디스크에 기록합니다. 저장된 파일에는 원본과 동일한 피벗 테이블이 포함되어 있어 새로 고치거나 수정할 수 있습니다.
-
-```java
-        // Save the destination workbook
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-
-        System.out.println("Pivot table copied successfully.");
+        // Save the new workbook
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
     }
 }
 ```
 
-프로그램을 실행하면 확인 메시지가 출력되고, 완전한 피벗이 포함된 `destination.xlsx`가 생성됩니다.
+`copyRange` 메서드는 `pivotRange` 내부의 모든 것을 복사합니다. 여기에는 피벗 캐시, 필드 설정, 서식이 포함됩니다. 이 호출 이후 대상 워크북에는 원본과 동일하게 동작하는 **피벗 복제**가 포함됩니다.
+
+### 코드가 수행하는 작업 단계별 설명
+
+1. **로드**: 원본 파일(`source.xlsx`)을 불러옵니다.  
+2. **정의**: 피벗이 위치한 정확한 영역(`A1:G20`)을 지정합니다.  
+3. **생성**: 캐시 충돌을 방지하기 위해 새 워크북을 만듭니다.  
+4. **복사**: 원본에서 대상 워크북으로 범위를 복사해 피벗 정의를 보존합니다.  
+5. **저장**: 결과를 `dest.xlsx`로 저장합니다.
+
+## 5단계: 복제된 피벗 확인하기
+
+Excel에서 `dest.xlsx`를 열어보세요:
+
+- 첫 번째 시트의 셀 `A1`에 피벗 테이블이 표시됩니다.  
+- 피벗을 새로 고치면 원본과 동일한 데이터 소스를 사용합니다.  
+- 서식(열 너비, 숫자 형식)도 그대로 유지됩니다.
+
+여러 피벗을 복사해야 한다면, 적절한 범위 주소로 **2단계**를 반복하고 각 피벗마다 `copyRange`를 호출하면 됩니다.
+
+## 일반적인 엣지 케이스 처리
+
+| 상황 | 해결 방법 |
+|-----------|-------------------|
+| **피벗이 외부 데이터 소스를 사용** | 복사 후 `pivotTable.refresh()`를 호출해 링크를 재설정하거나, `pivotTable.setDataSource("Sheet1!A1:D100")`으로 데이터 소스를 수동 설정합니다. |
+| **여러 시트에 연관된 피벗이 존재** | 각 원본 시트마다 대상 시트를 만든 뒤, 해당 시트에 범위를 복사합니다. |
+| **슬라이서 또는 타임라인 보존** | 슬라이서는 별도 객체이므로 `destinationWorksheet.getShapes().addCopy(sourceWorksheet.getShapes().get(i))` 로 복사합니다. |
+| **대용량 워크북( > 10 MB )** | 로드 전에 `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)`를 사용해 메모리 부담을 줄입니다. |
+
+이러한 변형을 통해 **피벗 복제** 로직을 실제 시나리오에서도 견고하게 유지할 수 있습니다.
+
+## 팁: 향후 복사를 위해 이름이 지정된 범위 사용하기
+
+하드코딩된 `"A1:G20"` 대신, 원본 워크북에 이름이 지정된 범위(예: `PivotArea`)를 정의하고 다음과 같이 가져옵니다:
+
+```java
+Name pivotName = sourceWorkbook.getWorksheets().getNames().get("PivotArea");
+Range pivotRange = pivotName.getRange();
+```
+
+이름이 지정된 범위는 피벗이 확장될 경우 자동으로 조정되므로, **피벗 복사** 스크립트를 코드 변경 없이 그대로 사용할 수 있습니다.
 
 ## 전체 실행 가능한 예제
 
-모든 단계를 합치면, 완전한 Java 클래스는 다음과 같습니다:
-
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // 1️⃣ Load source workbook with pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
 
-        // 2️⃣ Define the range that contains the pivot and its source data
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // 1️⃣ Load the source workbook containing the pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
 
-        // 3️⃣ Prepare destination workbook (blank by default)
-        Workbook destWb = new Workbook();
-        Worksheet destWs = destWb.getWorksheets().get(0);
+        // 2️⃣ Define the range that includes the pivot table (define pivot table range)
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
 
-        // 4️⃣ Copy range – pivot table is kept intact
-        srcRange.copy(destWs.getCells().createRange("A1"));
+        // 3️⃣ Create a fresh destination workbook
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 
-        // 5️⃣ Save the new file
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-        System.out.println("Pivot table copied successfully.");
+        // 4️⃣ Copy the defined range – this is the core of copy range between workbooks
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
+
+        // 5️⃣ Save the result
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
+
+        System.out.println("Pivot table successfully duplicated!");
     }
 }
 ```
 
-### 예상 출력
-
-* 콘솔: `Pivot table copied successfully.`
-* `destination.xlsx`를 Excel에서 열면 `source.xlsx`와 동일한 피벗 테이블이 표시됩니다. 피벗을 새로 고치면 동일한 데이터 소스를 보여주며, **how to copy pivot**이 의도대로 작동함을 증명합니다.
-
-## 일반적인 변형 처리
-
-### 여러 워크시트 복사
-
-프로젝트에서 여러 시트를 복사해야 하는 경우, 워크북의 워크시트를 순회하면서 각 시트에 대해 단계 2‑4를 반복합니다. 각 시트의 피벗은 독립적으로 보존됩니다.
-
-```java
-for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
-    Worksheet src = srcWb.getWorksheets().get(i);
-    Worksheet dest = destWb.getWorksheets().add();
-    src.getCells().copy(dest.getCells());
-}
-```
-
-### 외부 데이터 연결 보존
-
-외부 데이터 소스를 사용하는 피벗 테이블은 복사 후에도 연결 문자열을 유지합니다. 그러나 대상 파일이 동일한 데이터 소스에 접근할 수 있어야 합니다. 피벗을 열고 **Data** 탭을 확인하여 연결을 검증하세요.
-
-### 병합 셀 처리
-
-소스 범위에 병합 셀이 포함된 경우, Aspose.Cells가 병합 레이아웃을 자동으로 복사합니다. 다만, 대상 워크북이 다른 기본 열 너비를 사용한다면 결과를 검증하세요.
-
-## 안정적인 복사를 위한 모범 사례
-
-| 실천 방안 | 이유 |
-|----------|--------|
-| 정밀한 사용 범위(`srcWs.getCells().getMaxDisplayRange()`)를 하드코딩된 주소 대신 사용 | 피벗 전체와 소스 데이터가 모두 포함됨을 보장합니다. |
-| 무거운 작업 전에 라이선스를 적용 | 평가용 워터마크를 방지하고 성능을 향상시킵니다. |
-| 소스 데이터가 변경된 경우 복사 후 피벗을 새로 고침(`pivotTable.refresh()`) | 대상가 최신 값을 반영하도록 합니다. |
-| 대상 워크북을 열고 `pivotTable.getPivotFields().size()`가 소스와 일치하는지 확인하는 단위 테스트 작성 | 향후 코드 변경 시 필드 손실을 감지합니다. |
+프로그램을 실행하면 *“Pivot table successfully duplicated!”* 가 출력되고, 원본 피벗과 정확히 동일한 `dest.xlsx` 파일이 생성됩니다. 이 완전한 스니펫은 **피벗 복사** 요구 사항을 외부 스크립트 없이도 만족합니다.
 
 ## 결론
 
-이제 Java에서 Excel 워크북 간 **how to copy pivot** 테이블을 복사하는 방법과 **copy range between workbooks**, **duplicate excel range**, **copy range to workbook**을 수행하면서 모든 서식과 수식을 보존하는 방법을 알게 되었습니다. 예제는 Aspose.Cells를 사용하며, 이는 OpenXML SDK가 필요로 하는 저수준 XML 처리를 추상화합니다.
+이제 Java에서 Excel 워크북 간 **피벗 테이블 복사** 방법을 알게 되었습니다. **피벗 테이블 범위 정의**, **워크북 간 범위 복사**를 사용하고 결과를 저장하면 신뢰할 수 있는 **피벗 복제** 워크플로를 구현할 수 있습니다. 다음 단계로 할 수 있는 일은:
 
-다음으로 **updating pivot cache programmatically**, **exporting pivot data to CSV**, **creating pivot tables from scratch**와 같은 관련 주제를 탐색해 보세요. 각각은 여기서 보여준 동일한 개념을 기반으로 합니다.
+- 여러 피벗이나 시트를 처리하도록 스크립트를 확장하기  
+- 슬라이서 복사를 포함해 인터랙티브 기능 강화하기  
+- 수십 개의 보고서를 통합하는 배치 작업으로 자동화하기
 
-코딩을 즐기시고, 더 큰 범위, 여러 피벗, 맞춤 스타일링을 실험해 보세요 – 동일한 패턴이 모든 시나리오에 적용됩니다.
+다양한 변형을 실험해 보고, 성공 사례를 댓글로 공유해 주세요. 즐거운 코딩 되세요!
 
 ## 다음에 배울 내용은?
 
-다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
+다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 코드 예제와 상세 설명을 제공합니다.
 
-- [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만들기: 종합 가이드](/cells/ko/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [Aspose.Cells Java를 사용하여 Excel에서 여러 열 복사하기: 완전 가이드](/cells/ko/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Aspose.Cells for Java를 사용하여 Excel 시트 간 이미지 복사: 종합 가이드](/cells/ko/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [How to duplicate pivot tables using Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [How to copy a pivot table between worksheets in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

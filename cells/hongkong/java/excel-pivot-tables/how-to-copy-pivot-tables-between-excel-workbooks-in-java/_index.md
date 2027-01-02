@@ -1,253 +1,219 @@
 ---
 category: general
-date: 2026-10-01
-description: 學習如何使用 Java 在 Excel 活頁簿之間複製樞紐分析表。本分步指南亦說明如何在活頁簿之間複製範圍以及安全地複製 Excel 範圍。
+date: 2027-01-01
+description: 如何在 Java 中使用 Aspose.Cells 複製樞紐分析表。學習如何複製樞紐分析表、定義樞紐分析表範圍，以及在工作簿之間複製範圍。
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to copy pivot
+- duplicate pivot table
+- duplicate excel pivot
+- define pivot table range
 - copy range between workbooks
-- how to copy excel
-- duplicate excel range
-- copy range to workbook
 language: zh-hant
-lastmod: 2026-10-01
-og_description: 使用 Java 在 Excel 活頁簿之間複製樞紐分析表。請參考本指南，將範圍複製至活頁簿、複製 Excel 範圍，並保留樞紐資料。
-og_image_alt: Screenshot of Java code that copies a pivot table from one Excel workbook
-  to another
-og_title: 如何在 Java 中於 Excel 活頁簿之間複製樞紐分析表 – 完整指南
+lastmod: 2027-01-01
+og_description: 如何在 Java 中使用 Aspose.Cells 複製樞紐分析表。本指南將向您展示如何複製樞紐分析表、定義樞紐分析表範圍，以及在工作簿之間複製範圍。
+og_image_alt: Screenshot showing how to copy pivot tables between Excel workbooks
+  in Java
+og_title: 如何在 Java 中於 Excel 工作簿之間複製樞紐分析表
 schemas:
 - author: Aspose
-  dateModified: '2026-10-01'
-  description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+  dateModified: '2027-01-01'
+  description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   headline: How to copy pivot tables between Excel workbooks in Java
   type: TechArticle
-- description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+- description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   name: How to copy pivot tables between Excel workbooks in Java
   steps:
-  - name: Expected output
-    text: '* Console: `Pivot table copied successfully.` * `destination.xlsx` opens
-      in Excel with a pivot table identical to the one in `source.xlsx`. Refreshing
-      the pivot shows the same data source, proving that **how to copy pivot** works
-      as intended.'
-  - name: Copying multiple worksheets
-    text: If your project requires copying several sheets, loop through the workbook’s
-      worksheets and repeat steps 2‑4 for each sheet. The pivot in each sheet will
-      be preserved independently.
-  - name: Preserving external data connections
-    text: Pivot tables that rely on external data sources keep the connection string
-      after copying. However, the destination file must have access to the same data
-      source. Verify the connection by opening the pivot and checking the **Data**
-      tab.
-  - name: Dealing with merged cells
-    text: If the source range contains merged cells, Aspose.Cells copies the merge
-      layout automatically. Still, validate the result if the destination workbook
-      uses a different default column width.
+  - name: '**Loads** the source file (`source.xlsx`).'
+    text: '**Loads** the source file (`source.xlsx`).'
+  - name: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+    text: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+  - name: '**Creates** a brand‑new workbook to avoid cache collisions.'
+    text: '**Creates** a brand‑new workbook to avoid cache collisions.'
+  - name: '**Copies** the range from source to destination, preserving the pivot definition.'
+    text: '**Copies** the range from source to destination, preserving the pivot definition.'
+  - name: '**Saves** the result as `dest.xlsx`.'
+    text: '**Saves** the result as `dest.xlsx`.'
   type: HowTo
 tags:
-- Excel
 - Java
 - Aspose.Cells
-- Pivot table
-- Data manipulation
-title: 如何在 Java 中於 Excel 活頁簿之間複製樞紐分析表
+- Excel automation
+- Pivot tables
+title: 如何在 Java 中於 Excel 工作簿之間複製樞紐分析表
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
 # 如何在 Java 中於 Excel 活頁簿之間複製樞紐分析表
 
-如果你需要 **how to copy pivot** 從一個 Excel 檔案複製到另一個檔案，本指南提供即時可執行的解決方案。閱讀完前兩句後，你將確切了解哪些 API 呼叫在複製資料範圍時會保留樞紐分析表的定義。
+如果你需要 **how to copy pivot** 樞紐分析表從一個活頁簿複製到另一個活頁簿，本指南提供完整、可直接執行的解決方案。無論你是構建報表引擎或自動化資料整合，都能清楚看到如何在不遺失定義或格式的情況下複製樞紐分析表。
 
-你還會學習如何 **copy range between workbooks**、**duplicate Excel range** 物件，以及安全地 **copy range to workbook** 而不遺失公式或格式。無需外部腳本——只需一個使用 Aspose.Cells for Java 的單一 Java 專案。
+複製樞紐分析表不只是搬移原始儲存格；必須保留樞紐快取與底層範圍。以下步驟中，我們將使用 Aspose.Cells for Java 函式庫 **duplicate pivot table** 物件、**define pivot table range**，以及 **copy range between workbooks**。
 
-## 前置條件
+## 需求環境
 
-* Java Development Kit 17 或更新版本。
-* Maven 或 Gradle 以管理相依性。
-* 有效的 Aspose.Cells for Java 授權（免費評估版可用於測試）。
-* 兩個 Excel 檔案：`source.xlsx`（包含樞紐分析表）以及空的 `destination.xlsx`（或讓程式碼自行建立）。
+- Java 17 或更新版本（程式碼亦可在 JDK 8+ 上編譯）
+- Aspose.Cells for Java（版本 23.10 或更新）— 在第一個程式碼區塊中加入 Maven 依賴
+- 兩個 Excel 檔案：一個包含樞紐分析表的來源活頁簿，以及一個空的目標活頁簿（本教學會自動建立目標活頁簿）
 
-## 步驟 1：設定 Maven 專案
-
-建立包含 Aspose.Cells 的 `pom.xml`。此相依性提供範例中使用的 `Workbook`、`Worksheet` 與 `Range` 類別。
+## Step 1: Add Aspose.Cells to your project
 
 ```xml
-<project xmlns="http://maven.apache.org/POM/4.0.0" 
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
-         http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-
-    <groupId>com.example</groupId>
-    <artifactId>excel-pivot-copy</artifactId>
-    <version>1.0.0</version>
-    <properties>
-        <java.version>17</java.version>
-    </properties>
-
-    <dependencies>
-        <dependency>
-            <groupId>com.aspose</groupId>
-            <artifactId>aspose-cells</artifactId>
-            <version>24.10</version> <!-- latest at time of writing -->
-        </dependency>
-    </dependencies>
-</project>
+<!-- pom.xml -->
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-cells</artifactId>
+    <version>23.10</version>
+</dependency>
 ```
 
-> **專業提示：** 保持 Aspose.Cells 版本為最新；較新版本會提供對複雜樞紐快取結構的更佳支援。
+加入此依賴後，即可使用 `Workbook`、`Worksheet` 與 `Range` 類別。建置完成後，你就可以開始撰寫 **how to copy pivot** 資料的 Java 程式碼。
 
-## 步驟 2：載入包含樞紐分析表的來源活頁簿
-
-第一段程式碼示範 **how to copy excel** 資料的方式，透過載入來源檔案。`Workbook` 建構子會將整個檔案讀入記憶體，保留所有工作表物件，包括樞紐分析表。
+## Step 2: Load the source workbook and locate the pivot table range
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // Load the source workbook containing the pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
 
-        // Access the first worksheet (index 0) where the pivot resides
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
+        // Load the source workbook that already contains a pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+
+        // Get the first worksheet (adjust the index if your pivot lives elsewhere)
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
+
+        // Define the range that encloses the entire pivot table.
+        // This is the essential part of "define pivot table range".
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
+
+        // -------------------------------------------------------------
+        // From here we will duplicate the pivot table into a new workbook.
+        // -------------------------------------------------------------
 ```
 
-*為何這很重要：* Aspose.Cells 將樞紐分析表儲存為工作表內部模型的一部份。載入活頁簿可確保樞紐快取在之後的複製中可用。
+**為何要定義範圍**：Aspose.Cells 將樞紐分析表視為一組已分組的儲存格。透過明確建立覆蓋樞紐的 `Range`，可確保快取與欄位設定一併搬移。若省略此步驟，往往只會得到純值的複製，失去 **duplicate excel pivot** 操作的意義。
 
-## 步驟 3：定義包含樞紐分析表的範圍
-
-樞紐分析表可能跨越多列多欄。大多情況下，你可以複製工作表的整個已使用範圍。`createRange` 方法會建立一個 `Range` 物件，由複製操作處理。
+## Step 3: Create the destination workbook
 
 ```java
-        // Define the range to copy – includes the pivot table and its source data
-        // Adjust the address if your pivot occupies a different block
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // Create an empty workbook that will receive the copied pivot
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 ```
 
-如果樞紐分析表超出 `H20`，只需變更地址字串。此步驟是 **duplicate excel range** 處理的核心；範圍物件會包含公式、樣式與隱藏列的資訊。
+建立全新的活頁簿可確保目標端不會已有衝突的樞紐快取。此做法是 **duplicate pivot table** 物件最安全的方式。
 
-## 步驟 4：建立將接收複製範圍的新活頁簿
-
-你可以從空白活頁簿開始，或載入現有的目的檔案。此處我們建立全新的活頁簿，這是 **copy range to workbook** 最乾淨的方式。
+## Step 4: Copy the defined range – the core of "copy range between workbooks"
 
 ```java
-        // Create a new workbook for the destination
-        Workbook destWb = new Workbook(); // starts with one default sheet
-        Worksheet destWs = destWb.getWorksheets().get(0);
-```
+        // Perform the actual copy. The source range includes the pivot definition.
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
 
-> **注意：** 若需將樞紐分析表複製至特定工作表名稱，請在貼上前使用 `destWs.setName("Report")` 重新命名 `destWs`。
-
-## 步驟 5：複製範圍 – Aspose.Cells 會自動保留樞紐分析表
-
-`copy` 方法會傳輸來源範圍內的所有內容，包括樞紐分析表的定義、快取與格式。無需額外程式碼即可保持樞紐分析表的功能。
-
-```java
-        // Copy the range to the destination worksheet; pivot tables are preserved automatically
-        srcRange.copy(destWs.getCells().createRange("A1"));
-```
-
-*為何它能運作：* Aspose.Cells 將樞紐分析表視為隱藏儲存格與附屬於範圍的中繼資料集合。呼叫 `copy` 時，函式庫會在目標活頁簿中複製該中繼資料。
-
-## 步驟 6：儲存目的活頁簿
-
-最後，將結果寫入磁碟。儲存的檔案會包含與原始檔案相同的樞紐分析表，你可以像原本一樣重新整理或修改它。
-
-```java
-        // Save the destination workbook
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-
-        System.out.println("Pivot table copied successfully.");
+        // Save the new workbook
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
     }
 }
 ```
 
-執行程式會印出確認訊息，並產生具有完整功能樞紐分析表的 `destination.xlsx`。
+`copyRange` 方法會複製 `pivotRange` 內的所有內容，包含樞紐快取、欄位設定與格式。呼叫此方法後，目標活頁簿將擁有一個 **duplicate excel pivot**，其行為與原始檔案完全相同。
 
-## 完整、可執行的範例
+### 程式碼執行流程說明
 
-將所有步驟結合起來，完整的 Java 類別如下所示：
+1. **載入**來源檔案 (`source.xlsx`).  
+2. **定義**包含樞紐的精確區域 (`A1:G20`).  
+3. **建立**全新活頁簿以避免快取衝突.  
+4. **複製**來源至目標的範圍，保留樞紐定義.  
+5. **儲存**結果為 `dest.xlsx`.
+
+## Step 5: Verify the duplicated pivot
+
+在 Excel 中開啟 `dest.xlsx`：
+
+- 樞紐分析表出現在第一個工作表的 `A1` 儲存格。  
+- 重新整理樞紐後，資料來源與原始檔相同。  
+- 格式（欄寬、數字格式）保持不變。
+
+若需複製多個樞紐，請以適當的範圍地址重複 **Step 2**，並對每個範圍呼叫 `copyRange`。
+
+## Handling common edge cases
+
+| Situation | How to address it |
+|-----------|-------------------|
+| **樞紐使用外部資料來源** | 複製後，呼叫 `pivotTable.refresh()` 重新建立連結，或使用 `pivotTable.setDataSource("Sheet1!A1:D100")` 手動設定資料來源。 |
+| **多個工作表包含相關樞紐** | 為每個來源工作表建立對應的目標工作表，然後將範圍複製至相符的工作表。 |
+| **保留切片器或時間軸** | 切片器是獨立物件；可使用 `destinationWorksheet.getShapes().addCopy(sourceWorksheet.getShapes().get(i))` 進行複製。 |
+| **大型活頁簿（> 10 MB）** | 在載入前使用 `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` 以降低記憶體壓力。 |
+
+這些變化確保你的 **duplicate excel pivot** 邏輯在實務情境中保持穩健。
+
+## Pro tip: Use named ranges for future‑proof copying
+
+與其硬編碼 "A1:G20"，不如在來源活頁簿中定義命名範圍（例如 `PivotArea`），然後透過以下方式取得：
+
+```java
+Name pivotName = sourceWorkbook.getWorksheets().getNames().get("PivotArea");
+Range pivotRange = pivotName.getRange();
+```
+
+命名範圍會自動調整，讓你的 **how to copy pivot** 程式碼無需更改即可保持有效。
+
+## Full, runnable example
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // 1️⃣ Load source workbook with pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
 
-        // 2️⃣ Define the range that contains the pivot and its source data
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // 1️⃣ Load the source workbook containing the pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
 
-        // 3️⃣ Prepare destination workbook (blank by default)
-        Workbook destWb = new Workbook();
-        Worksheet destWs = destWb.getWorksheets().get(0);
+        // 2️⃣ Define the range that includes the pivot table (define pivot table range)
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
 
-        // 4️⃣ Copy range – pivot table is kept intact
-        srcRange.copy(destWs.getCells().createRange("A1"));
+        // 3️⃣ Create a fresh destination workbook
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 
-        // 5️⃣ Save the new file
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-        System.out.println("Pivot table copied successfully.");
+        // 4️⃣ Copy the defined range – this is the core of copy range between workbooks
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
+
+        // 5️⃣ Save the result
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
+
+        System.out.println("Pivot table successfully duplicated!");
     }
 }
 ```
 
-### 預期輸出
+執行程式會印出 *“Pivot table successfully duplicated!”*，並產生包含原始樞紐完整副本的 `dest.xlsx`。此完整程式碼片段滿足 **how to copy pivot** 的需求，且不需任何外部腳本。
 
-* 主控台：`Pivot table copied successfully.`
-* `destination.xlsx` 在 Excel 中開啟時，會顯示與 `source.xlsx` 中相同的樞紐分析表。重新整理樞紐分析表會顯示相同的資料來源，證明 **how to copy pivot** 如預期運作。
+## Conclusion
 
-## 處理常見變化
+現在你已了解如何在 Java 中於 Excel 活頁簿之間 **how to copy pivot** 樞紐分析表。透過 **defining the pivot table range**、使用 **copy range between workbooks**，並儲存結果，即可建立可靠的 **duplicate pivot table** 工作流程。接下來你可以：
 
-### 複製多個工作表
+- 擴充腳本以處理多個樞紐或多個工作表。  
+- 加入切片器複製以提升互動性。  
+- 在批次工作中自動化此流程，以整合數十份報表。
 
-如果你的專案需要複製多個工作表，請遍歷活頁簿的工作表，並對每個工作表重複步驟 2‑4。每個工作表中的樞紐分析表都會獨立保留。
-
-```java
-for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
-    Worksheet src = srcWb.getWorksheets().get(i);
-    Worksheet dest = destWb.getWorksheets().add();
-    src.getCells().copy(dest.getCells());
-}
-```
-
-### 保留外部資料連線
-
-依賴外部資料來源的樞紐分析表在複製後會保留連線字串。然而，目的檔案必須能存取相同的資料來源。請開啟樞紐分析表並檢查 **Data** 索引標籤以驗證連線。
-
-### 處理合併儲存格
-
-如果來源範圍包含合併儲存格，Aspose.Cells 會自動複製合併佈局。但若目的活頁簿使用不同的預設欄寬，仍需驗證結果。
-
-## 可靠複製的最佳實踐
-
-| 做法 | 原因 |
-|----------|--------|
-| 使用精確的已使用範圍 (`srcWs.getCells().getMaxDisplayRange()`) 而非硬編碼地址 | 確保整個樞紐分析表及其來源資料皆被包含。 |
-| 在執行大量操作前套用授權 | 避免評估水印並提升效能。 |
-| 若來源資料變更，於複製後重新整理樞紐分析表 (`pivotTable.refresh()`) | 確保目的檔案反映最新值。 |
-| 撰寫單元測試，開啟目的活頁簿並斷言 `pivotTable.getPivotFields().size()` 與來源相符 | 在未來程式變更時偵測欄位意外遺失。 |
-
-## 結論
-
-現在你已了解如何在 Java 中於 Excel 活頁簿之間 **how to copy pivot** 樞紐分析表，同時也掌握 **copy range between workbooks**、**duplicate excel range** 以及 **copy range to workbook**，且能保留所有格式與公式。此範例使用 Aspose.Cells，將 OpenXML SDK 所需的低階 XML 處理抽象化。
-
-接下來，可探索相關主題，如 **updating pivot cache programmatically**、**exporting pivot data to CSV**，或 **creating pivot tables from scratch**。這些皆建立在此處示範的相同概念之上。
-
-祝程式開發順利，歡迎嘗試更大的範圍、多個樞紐分析表或自訂樣式——相同的模式適用於所有情境。
+歡迎嘗試上述變化，並在留言區分享你的成功案例。祝開發愉快！
 
 ## 接下來該學什麼？
 
-以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
+以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在專案中探索其他實作方式。
 
-- [如何使用 Aspose.Cells for Java 在 Excel 中建立樞紐分析表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells Java 複製 Excel 中的多欄位：完整指南](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [如何使用 Aspose.Cells for Java 在 Excel 工作表之間複製圖片：完整指南](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [在活頁簿之間複製樞紐分析表 – 步驟說明 Java 指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [如何使用 Aspose.Cells Java 複製樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [如何在 Java 中於工作表之間複製樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)

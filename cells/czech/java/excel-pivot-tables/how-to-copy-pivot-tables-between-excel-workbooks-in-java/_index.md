@@ -1,258 +1,223 @@
 ---
 category: general
-date: 2026-10-01
-description: Naučte se, jak pomocí Javy kopírovat kontingenční tabulky mezi sešity
-  Excel. Tento krok‑za‑krokem průvodce také ukazuje, jak kopírovat rozsah mezi sešity
-  a bezpečně duplikovat rozsahy v Excelu.
+date: 2027-01-01
+description: Jak kopírovat kontingenční tabulky v Javě pomocí Aspose.Cells. Naučte
+  se duplikovat kontingenční tabulky, definovat oblast kontingenční tabulky a kopírovat
+  oblast mezi sešity.
 draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
 - how to copy pivot
+- duplicate pivot table
+- duplicate excel pivot
+- define pivot table range
 - copy range between workbooks
-- how to copy excel
-- duplicate excel range
-- copy range to workbook
 language: cs
-lastmod: 2026-10-01
-og_description: Jak kopírovat kontingenční tabulky mezi sešity Excelu pomocí Javy.
-  Postupujte podle tohoto návodu pro kopírování rozsahu do sešitu, duplikování rozsahů
-  v Excelu a zachování dat kontingenční tabulky.
-og_image_alt: Screenshot of Java code that copies a pivot table from one Excel workbook
-  to another
-og_title: Jak kopírovat kontingenční tabulky mezi sešity Excel v Javě – kompletní
-  průvodce
+lastmod: 2027-01-01
+og_description: Jak kopírovat kontingenční tabulky v Javě s Aspose.Cells. Tento průvodce
+  vám ukáže, jak duplikovat kontingenční tabulky, definovat oblast kontingenční tabulky
+  a kopírovat oblast mezi sešity.
+og_image_alt: Screenshot showing how to copy pivot tables between Excel workbooks
+  in Java
+og_title: Jak zkopírovat kontingenční tabulky mezi sešity Excelu v Javě
 schemas:
 - author: Aspose
-  dateModified: '2026-10-01'
-  description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+  dateModified: '2027-01-01'
+  description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   headline: How to copy pivot tables between Excel workbooks in Java
   type: TechArticle
-- description: Learn how to copy pivot tables between Excel workbooks using Java.
-    This step‑by‑step guide also shows how to copy range between workbooks and duplicate
-    Excel ranges safely.
+- description: How to copy pivot tables in Java using Aspose.Cells. Learn to duplicate
+    pivot tables, define pivot table range, and copy range between workbooks.
   name: How to copy pivot tables between Excel workbooks in Java
   steps:
-  - name: Expected output
-    text: '* Console: `Pivot table copied successfully.` * `destination.xlsx` opens
-      in Excel with a pivot table identical to the one in `source.xlsx`. Refreshing
-      the pivot shows the same data source, proving that **how to copy pivot** works
-      as intended.'
-  - name: Copying multiple worksheets
-    text: If your project requires copying several sheets, loop through the workbook’s
-      worksheets and repeat steps 2‑4 for each sheet. The pivot in each sheet will
-      be preserved independently.
-  - name: Preserving external data connections
-    text: Pivot tables that rely on external data sources keep the connection string
-      after copying. However, the destination file must have access to the same data
-      source. Verify the connection by opening the pivot and checking the **Data**
-      tab.
-  - name: Dealing with merged cells
-    text: If the source range contains merged cells, Aspose.Cells copies the merge
-      layout automatically. Still, validate the result if the destination workbook
-      uses a different default column width.
+  - name: '**Loads** the source file (`source.xlsx`).'
+    text: '**Loads** the source file (`source.xlsx`).'
+  - name: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+    text: '**Defines** the exact area that holds the pivot (`A1:G20`).'
+  - name: '**Creates** a brand‑new workbook to avoid cache collisions.'
+    text: '**Creates** a brand‑new workbook to avoid cache collisions.'
+  - name: '**Copies** the range from source to destination, preserving the pivot definition.'
+    text: '**Copies** the range from source to destination, preserving the pivot definition.'
+  - name: '**Saves** the result as `dest.xlsx`.'
+    text: '**Saves** the result as `dest.xlsx`.'
   type: HowTo
 tags:
-- Excel
 - Java
 - Aspose.Cells
-- Pivot table
-- Data manipulation
-title: Jak zkopírovat kontingenční tabulky mezi sešity Excelu v Javě
+- Excel automation
+- Pivot tables
+title: Jak kopírovat kontingenční tabulky mezi sešity Excelu v Javě
 url: /cs/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-# Jak kopírovat kontingenční tabulky mezi sešity Excelu v Javě
+# Jak zkopírovat kontingenční tabulky mezi sešity Excelu v Javě
 
-Pokud potřebujete **how to copy pivot** tabulky z jednoho souboru Excel do druhého, tento průvodce vám poskytne připravené řešení. Na konci prvních dvou vět budete přesně vědět, které volání API zachovají definici kontingenční tabulky při kopírování datového rozsahu.
+Pokud potřebujete **how to copy pivot** tabulky z jednoho sešitu do druhého, tento průvodce vám poskytne kompletní, připravené řešení. Ať už budujete reportingový engine nebo automatizujete konsolidaci dat, uvidíte přesně, jak duplikovat kontingenční tabulku, aniž byste ztratili její definici nebo formátování.
 
-Také se naučíte, jak **copy range between workbooks**, **duplicate Excel range** objekty, a bezpečně **copy range to workbook** bez ztráty vzorců nebo formátování. Není potřeba žádné externí skripty – stačí jeden projekt v Javě, který používá Aspose.Cells for Java.
+Kopírování kontingenční tabulky není jen přesun surových buněk; musíte zachovat pivot cache a podkladový rozsah. V následujících krocích budeme **duplicate pivot table** objekty, **define pivot table range**, a **copy range between workbooks** pomocí knihovny Aspose.Cells pro Javu.
 
-## Požadavky
+## Co budete potřebovat
 
-* Java Development Kit 17 nebo novější.
-* Maven nebo Gradle pro správu závislostí.
-* Platná licence Aspose.Cells for Java (bezplatná zkušební verze funguje pro testování).
-* Dva soubory Excel: `source.xlsx` (obsahuje kontingenční tabulku) a prázdný `destination.xlsx` (nebo nechte kód jej vytvořit).
+- Java 17 nebo novější (kód se také kompiluje s JDK 8+)
+- Aspose.Cells pro Javu (verze 23.10 nebo novější) – přidejte Maven závislost uvedenou v prvním kódu
+- Dvě soubory Excel: zdrojový sešit obsahující kontingenční tabulku a prázdný cílový sešit (tutorial vytvoří cílový automaticky)
 
-## Krok 1: Nastavení Maven projektu
-
-Vytvořte soubor `pom.xml`, který zahrnuje Aspose.Cells. Tato závislost vám poskytne třídy `Workbook`, `Worksheet` a `Range` používané v příkladu.
+## Krok 1: Přidejte Aspose.Cells do svého projektu
 
 ```xml
-<project xmlns="http://maven.apache.org/POM/4.0.0" 
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
-         http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-
-    <groupId>com.example</groupId>
-    <artifactId>excel-pivot-copy</artifactId>
-    <version>1.0.0</version>
-    <properties>
-        <java.version>17</java.version>
-    </properties>
-
-    <dependencies>
-        <dependency>
-            <groupId>com.aspose</groupId>
-            <artifactId>aspose-cells</artifactId>
-            <version>24.10</version> <!-- latest at time of writing -->
-        </dependency>
-    </dependencies>
-</project>
+<!-- pom.xml -->
+<dependency>
+    <groupId>com.aspose</groupId>
+    <artifactId>aspose-cells</artifactId>
+    <version>23.10</version>
+</dependency>
 ```
 
-> **Tip:** Udržujte verzi Aspose.Cells aktuální; novější vydání přidávají lepší podporu pro složité struktury pivot cache.
+Přidání závislosti zpřístupní třídy `Workbook`, `Worksheet` a `Range`. Po dokončení sestavení můžete začít psát Java kód, který **how to copy pivot** data.
 
-## Krok 2: Načtení zdrojového sešitu, který obsahuje kontingenční tabulku
-
-První blok kódu ukazuje **how to copy excel** data načtením zdrojového souboru. Konstruktor `Workbook` načte celý soubor do paměti a zachová všechny objekty listů, včetně kontingenčních tabulek.
+## Krok 2: Načtěte zdrojový sešit a najděte rozsah kontingenční tabulky
 
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // Load the source workbook containing the pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
 
-        // Access the first worksheet (index 0) where the pivot resides
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
+        // Load the source workbook that already contains a pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+
+        // Get the first worksheet (adjust the index if your pivot lives elsewhere)
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
+
+        // Define the range that encloses the entire pivot table.
+        // This is the essential part of "define pivot table range".
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
+
+        // -------------------------------------------------------------
+        // From here we will duplicate the pivot table into a new workbook.
+        // -------------------------------------------------------------
 ```
 
-*Proč je to důležité:* Aspose.Cells ukládá kontingenční tabulky jako součást interního modelu listu. Načtení sešitu zajišťuje, že pivot cache je k dispozici pro pozdější kopírování.
+**Why we define the range**: Aspose.Cells považuje kontingenční tabulku za seskupenou sadu buněk. Explicitním vytvořením `Range`, který zahrnuje pivot, zajišťujeme, že cache a nastavení polí cestují s daty. Přeskočení tohoto kroku často vede k prostému kopírování hodnot, což podkopává účel **duplicate excel pivot** operací.
 
-## Krok 3: Definování rozsahu, který zahrnuje kontingenční tabulku
-
-Kontingenční tabulka může zasahovat do více řádků a sloupců. Ve většině případů můžete zkopírovat celý použitý rozsah listu. Metoda `createRange` vytvoří objekt `Range`, který bude zpracován při operaci kopírování.
+## Krok 3: Vytvořte cílový sešit
 
 ```java
-        // Define the range to copy – includes the pivot table and its source data
-        // Adjust the address if your pivot occupies a different block
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // Create an empty workbook that will receive the copied pivot
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 ```
 
-Pokud se kontingenční tabulka rozšiřuje za `H20`, stačí změnit řetězec adresy. Tento krok je jádrem zpracování **duplicate excel range**; objekt rozsahu zná vzorce, styly a skryté řádky.
+Vytvoření nového sešitu zajišťuje, že cílový sešit neobsahuje již konfliktní pivot cache. Tento přístup je nejbezpečnější způsob, jak **duplicate pivot table** objekty.
 
-## Krok 4: Vytvoření nového sešitu, který přijme zkopírovaný rozsah
-
-Můžete začít s prázdným sešitem nebo načíst existující cílový soubor. Zde vytvoříme nový sešit, což je nejčistší způsob, jak **copy range to workbook**.
+## Krok 4: Zkopírujte definovaný rozsah – jádro "copy range between workbooks"
 
 ```java
-        // Create a new workbook for the destination
-        Workbook destWb = new Workbook(); // starts with one default sheet
-        Worksheet destWs = destWb.getWorksheets().get(0);
-```
+        // Perform the actual copy. The source range includes the pivot definition.
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
 
-> **Poznámka:** Pokud potřebujete zkopírovat kontingenční tabulku do konkrétního názvu listu, přejmenujte `destWs` pomocí `destWs.setName("Report")` před vložením.
-
-## Krok 5: Kopírování rozsahu – Aspose.Cells automaticky zachovává kontingenční tabulku
-
-Metoda `copy` přenese vše uvnitř zdrojového rozsahu, včetně definice kontingenční tabulky, cache a formátování. Není potřeba žádný další kód k zachování funkčnosti kontingenční tabulky.
-
-```java
-        // Copy the range to the destination worksheet; pivot tables are preserved automatically
-        srcRange.copy(destWs.getCells().createRange("A1"));
-```
-
-*Proč to funguje:* Aspose.Cells považuje kontingenční tabulku za kolekci skrytých buněk a metadat připojených k rozsahu. Když zavoláte `copy`, knihovna replikuje tato metadata v cílovém sešitu.
-
-## Krok 6: Uložení cílového sešitu
-
-Nakonec výsledek zapíšete na disk. Uložený soubor obsahuje identickou kontingenční tabulku, kterou můžete aktualizovat nebo upravit stejně jako originál.
-
-```java
-        // Save the destination workbook
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-
-        System.out.println("Pivot table copied successfully.");
+        // Save the new workbook
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
     }
 }
 ```
 
-Spuštění programu vypíše potvrzení a vytvoří `destination.xlsx` s plně funkční kontingenční tabulkou.
+Metoda `copyRange` zkopíruje vše uvnitř `pivotRange`, včetně pivot cache, nastavení polí a formátování. Po tomto volání obsahuje cílový sešit **duplicate excel pivot**, který se chová přesně jako originál.
+
+### Co kód dělá, krok po kroku
+
+1. **Načte** zdrojový soubor (`source.xlsx`).  
+2. **Definuje** přesnou oblast, která obsahuje pivot (`A1:G20`).  
+3. **Vytvoří** zcela nový sešit, aby se předešlo kolizím cache.  
+4. **Zkopíruje** rozsah ze zdroje do cíle, zachovávajíc definici pivotu.  
+5. **Uloží** výsledek jako `dest.xlsx`.
+
+## Krok 5: Ověřte duplikovanou kontingenční tabulku
+
+Otevřete `dest.xlsx` v Excelu:
+
+- Kontingenční tabulka se objeví v buňce `A1` na první listu.  
+- Aktualizace pivotu ukáže stejný zdroj dat jako originál.  
+- Formátování (šířky sloupců, formáty čísel) je zachováno.
+
+Pokud potřebujete zkopírovat více pivotů, opakujte **Krok 2** s odpovídajícími adresami rozsahů a zavolejte `copyRange` pro každý z nich.
+
+## Řešení běžných okrajových případů
+
+| Situace | Jak to řešit |
+|-----------|-------------------|
+| **Pivot používá externí zdroj dat** | Po kopírování zavolejte `pivotTable.refresh()`, aby se znovu navázal odkaz, nebo ručně nastavte zdroj dat pomocí `pivotTable.setDataSource("Sheet1!A1:D100")`. |
+| **Více listů obsahuje související pivoty** | Vytvořte cílový list pro každý zdrojový list a poté zkopírujte rozsah do odpovídajícího listu. |
+| **Zachování slicerů nebo časových os** | Slicery jsou samostatné objekty; zkopírujte je pomocí `destinationWorksheet.getShapes().addCopy(sourceWorksheet.getShapes().get(i))`. |
+| **Velké sešity ( > 10 MB )** | Použijte `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` před načtením, aby se snížil tlak na paměť. |
+
+Tyto varianty udržují vaši logiku **duplicate excel pivot** robustní v reálných scénářích.
+
+## Pro tip: Používejte pojmenované rozsahy pro budoucí kopírování
+
+Místo pevného kódování "A1:G20" definujte pojmenovaný rozsah ve zdrojovém sešitu (např. `PivotArea`). Pak jej načtěte pomocí:
+
+```java
+Name pivotName = sourceWorkbook.getWorksheets().getNames().get("PivotArea");
+Range pivotRange = pivotName.getRange();
+```
+
+Pojmenované rozsahy se automaticky přizpůsobí, pokud se pivot rozšíří, takže váš skript **how to copy pivot** zůstane platný bez změn kódu.
 
 ## Kompletní, spustitelný příklad
 
-Spojením všech kroků dohromady vypadá kompletní třída Java takto:
-
 ```java
 import com.aspose.cells.*;
 
 public class PivotCopyDemo {
     public static void main(String[] args) throws Exception {
-        // 1️⃣ Load source workbook with pivot table
-        Workbook srcWb = new Workbook("YOUR_DIRECTORY/source.xlsx");
-        Worksheet srcWs = srcWb.getWorksheets().get(0);
 
-        // 2️⃣ Define the range that contains the pivot and its source data
-        Range srcRange = srcWs.getCells().createRange("A1:H20");
+        // 1️⃣ Load the source workbook containing the pivot table
+        Workbook sourceWorkbook = new Workbook("YOUR_DIRECTORY/source.xlsx");
+        Worksheet sourceWorksheet = sourceWorkbook.getWorksheets().get(0);
 
-        // 3️⃣ Prepare destination workbook (blank by default)
-        Workbook destWb = new Workbook();
-        Worksheet destWs = destWb.getWorksheets().get(0);
+        // 2️⃣ Define the range that includes the pivot table (define pivot table range)
+        Range pivotRange = sourceWorksheet.getCells().createRange("A1:G20");
 
-        // 4️⃣ Copy range – pivot table is kept intact
-        srcRange.copy(destWs.getCells().createRange("A1"));
+        // 3️⃣ Create a fresh destination workbook
+        Workbook destinationWorkbook = new Workbook();
+        Worksheet destinationWorksheet = destinationWorkbook.getWorksheets().get(0);
 
-        // 5️⃣ Save the new file
-        destWb.save("YOUR_DIRECTORY/destination.xlsx");
-        System.out.println("Pivot table copied successfully.");
+        // 4️⃣ Copy the defined range – this is the core of copy range between workbooks
+        destinationWorksheet.getCells().copyRange(
+                pivotRange,
+                destinationWorksheet.getCells().createRange("A1")
+        );
+
+        // 5️⃣ Save the result
+        destinationWorkbook.save("YOUR_DIRECTORY/dest.xlsx");
+
+        System.out.println("Pivot table successfully duplicated!");
     }
 }
 ```
 
-### Očekávaný výstup
-
-* Konzole: `Pivot table copied successfully.`
-* `destination.xlsx` se otevře v Excelu s kontingenční tabulkou identickou s tou v `source.xlsx`. Aktualizace kontingenční tabulky ukáže stejný zdroj dat, což dokazuje, že **how to copy pivot** funguje podle očekávání.
-
-## Řešení běžných variant
-
-### Kopírování více listů
-
-Pokud váš projekt vyžaduje kopírování několika listů, projděte smyčkou listy sešitu a opakujte kroky 2‑4 pro každý list. Kontingenční tabulka v každém listu bude zachována nezávisle.
-
-```java
-for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
-    Worksheet src = srcWb.getWorksheets().get(i);
-    Worksheet dest = destWb.getWorksheets().add();
-    src.getCells().copy(dest.getCells());
-}
-```
-
-### Zachování externích datových připojení
-
-Kontingenční tabulky, které závisí na externích zdrojích dat, si po kopírování zachovají řetězec připojení. Cílový soubor však musí mít přístup ke stejnému datovému zdroji. Ověřte připojení otevřením kontingenční tabulky a kontrolou záložky **Data**.
-
-### Práce se sloučenými buňkami
-
-Pokud zdrojový rozsah obsahuje sloučené buňky, Aspose.Cells automaticky zkopíruje rozložení sloučení. Přesto výsledek ověřte, pokud cílový sešit používá jinou výchozí šířku sloupce.
-
-## Nejlepší postupy pro spolehlivé kopírování
-
-| Postup | Důvod |
-|----------|--------|
-| Použijte přesný použitý rozsah (`srcWs.getCells().getMaxDisplayRange()`) místo pevně zadané adresy | Zaručuje, že je zahrnuta celá kontingenční tabulka i její zdrojová data. |
-| Aplikujte licenci před náročnými operacemi | Zabrání vodoznaku z hodnocení a zlepšuje výkon. |
-| Obnovte kontingenční tabulku po kopírování (`pivotTable.refresh()`), pokud se zdrojová data změnila | Zajišťuje, že cíl odráží nejnovější hodnoty. |
-| Napište jednotkové testy, které otevřou cílový sešit a ověří, že `pivotTable.getPivotFields().size()` odpovídá zdroji | Detekuje náhodnou ztrátu polí během budoucích změn kódu. |
+Spuštěním programu se vypíše *„Pivot table successfully duplicated!“* a vytvoří se `dest.xlsx` s přesnou kopií originálního pivotu. Tento kompletní úryvek splňuje požadavek **how to copy pivot** bez potřeby externích skriptů.
 
 ## Závěr
 
-Nyní víte, jak **how to copy pivot** tabulky mezi sešity Excelu v Javě, stejně jako jak **copy range between workbooks**, **duplicate excel range** a **copy range to workbook** při zachování veškerého formátování a vzorců. Příklad používá Aspose.Cells, který abstrahuje nízkoúrovňové zpracování XML vyžadované OpenXML SDK.
+Nyní víte **how to copy pivot** tabulky mezi sešity Excelu v Javě. Definováním **pivot table range**, použitím **copy range between workbooks** a uložením výsledku získáte spolehlivý workflow **duplicate pivot table**. Odtud můžete:
 
-Dále prozkoumejte související témata, jako je **updating pivot cache programmatically**, **exporting pivot data to CSV** nebo **creating pivot tables from scratch**. Každé z nich staví na stejných konceptech předvedených zde.
+- Rozšířit skript pro zpracování více pivotů nebo listů.  
+- Zahrnout kopírování slicerů pro bohatší interaktivitu.  
+- Automatizovat proces v dávkové úloze, která konsoliduje desítky reportů.
 
-Šťastné programování a neváhejte experimentovat s většími rozsahy, více kontingenčními tabulkami nebo vlastním stylingem – stejný vzor platí ve všech scénářích.
+Neváhejte experimentovat s diskutovanými variantami a sdílet své úspěšné příběhy v komentářích. Šťastné kódování!
 
 ## Co byste se měli naučit dál?
 
-Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
+Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/cs/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-- [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/cs/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
-- [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/cs/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
+- [Kopírování kontingenční tabulky mezi sešity – krok za krokem Java průvodce](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
+- [Jak duplikovat kontingenční tabulky pomocí Aspose.Cells Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-pivot-tables-using-aspose-cells-java/)
+- [Jak zkopírovat kontingenční tabulku mezi listy v Javě](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
