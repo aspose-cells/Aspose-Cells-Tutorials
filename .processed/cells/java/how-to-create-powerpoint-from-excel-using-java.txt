@@ -1,0 +1,7 @@
+Title: How to create PowerPoint from Excel using Java
+Slug: how-to-create-powerpoint-from-excel-using-java
+Category: integration-interoperability
+ProcessedDate: 2027-01-02T05:56:43.902522
+SourceRepo: AI Search API
+Keywords: create powerpoint from excel, convert excel to pptx, convert xlsx to pptx, save excel as powerpoint, export excel to pptx
+PRNumber: 231
